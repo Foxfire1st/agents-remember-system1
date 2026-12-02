@@ -1,7 +1,7 @@
 # Experiment B v2 — `AR-Family-Router-v2` (Hybrid Stage-1 + Leave-One-Out File Overlap)
 
-- **Memory root:** `/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember` (`071b9d0b744b`)
-- **Trained in:** `147.2s` (`5` epochs) → `/home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-family-router-v2` | Temperature `T = 2.054`
+- **Memory root:** `~/projects/ar-coordination/memory-repos/ar-agents-remember` (`071b9d0b744b`)
+- **Trained in:** `147.2s` (`5` epochs) → `~/projects/ar-coordination/experiments/decision-model/models/ar-family-router-v2` | Temperature `T = 2.054`
 
 ## Split 1: Held-Out Invariants on Seen Families (`val_seen`, 127 invariants)
 

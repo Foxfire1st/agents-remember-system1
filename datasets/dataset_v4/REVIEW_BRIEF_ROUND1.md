@@ -41,7 +41,7 @@
 
 ## 4. What to Inspect (`dataset_v4/audit_slices/` — `191` High-Priority Audit Pairs)
 
-Please inspect `dataset_v4/MANIFEST.json`, `dataset_v4/build_dataset_v4.py`, and the 4 audit slices (all under `/home/firefox/projects/ar-coordination/experiments/decision-model/dataset_v4/`):
+Please inspect `dataset_v4/MANIFEST.json`, `dataset_v4/build_dataset_v4.py`, and the 4 audit slices (all under `~/projects/ar-coordination/experiments/decision-model/dataset_v4/`):
 
 1. **`audit_slices/01_disputed_and_lowcos_transitions.json` (`63` pairs):**
    - ALL **`49`** pre-cutoff same-ID historical transitions where the old v3 NLI teacher said `COEXISTS` (we tentatively relabeled them `1`, **but** some may be genuine scope-hijacks / ID-reuses that should be `0` or `-1` `AMBIGUOUS_DROP`!).

@@ -18,7 +18,7 @@ Design rule:
 import json
 from pathlib import Path
 
-OUT_DIR = Path("/home/firefox/projects/agents-remember-system1/datasets/dataset_v4.1")
+OUT_DIR = Path.home() / "projects/agents-remember-system1/datasets/dataset_v4.1"
 WORK_DIR = OUT_DIR / "work"
 
 RUBRIC = """You are adjudicating invariant pairs from `agents-remember` for a binary Curator collision dataset (`SAME_GUARANTEE_TARGET = 1`, `DISTINCT_COEXISTS = 0`, `AMBIGUOUS_DROP = -1`).

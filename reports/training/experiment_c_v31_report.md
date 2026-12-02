@@ -1,7 +1,7 @@
 # Experiment C v3.1 — `AR-Spec-Relation-v3.1` (Parallel-Config / Diff-Param / Diff-Actor / Equiv Patch)
 
-- **Memory root:** `/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember` (`071b9d0b744b`)
-- **Trained in:** `450.1s` (`5` epochs, `bf16=True`) → `/home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v3.1`
+- **Memory root:** `~/projects/ar-coordination/memory-repos/ar-agents-remember` (`071b9d0b744b`)
+- **Trained in:** `450.1s` (`5` epochs, `bf16=True`) → `~/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v3.1`
 - **Temperature Scaling:** `T = 1.873` (fitted on `val_hist_clean`, tested out-of-sample on `val_live_57`)
 - **Train (1722):** `{'COEXISTS': 732, 'EQUIVALENT': 134, 'A_STRONGER': 179, 'B_STRONGER': 179, 'CONTRADICTS': 498}` *(+120 v3.1 contrastive pairs × 2 symmetry, strictly train-only)*
 - **Val Hist Clean (317, 100% real):** `{'COEXISTS': 85, 'EQUIVALENT': 12, 'A_STRONGER': 41, 'B_STRONGER': 41, 'CONTRADICTS': 138}`

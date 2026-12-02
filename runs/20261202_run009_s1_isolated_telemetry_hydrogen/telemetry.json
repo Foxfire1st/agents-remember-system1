@@ -44,7 +44,7 @@
       "total_incl_cache": 714930
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-BUG-L74_A1_base_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-BUG-L74_A1_base_s2_r1.json",
     "raw_output_sha256": "1eed3345577592309dd4a9764fdf8706ff53a6b18fb3ee49f919fc1693a8c809",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -169,7 +169,7 @@
       "total_incl_cache": 534217
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-BUG-L74_A1_base_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-BUG-L74_A1_base_s2_r2.json",
     "raw_output_sha256": "73422dbc421b56940e5845060ac40f56f143e4744dbd58a5b909848589c896d6",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -294,7 +294,7 @@
       "total_incl_cache": 600352
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-BUG-L74_A1_base_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-BUG-L74_A1_base_s2_r3.json",
     "raw_output_sha256": "23b552157ffe429dfbd8faa4e9d70b7aec7ddb44eec00e51ca2435039e7d87b1",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -419,7 +419,7 @@
       "total_incl_cache": 425633
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-BUG-L74_B1_s1_plus_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-BUG-L74_B1_s1_plus_s2_r1.json",
     "raw_output_sha256": "77d5686f432551a54b8c1f83f027072aba1cef89be2bdb79f2b6ad8942f527ff",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -544,7 +544,7 @@
       "total_incl_cache": 488962
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-BUG-L74_B1_s1_plus_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-BUG-L74_B1_s1_plus_s2_r2.json",
     "raw_output_sha256": "830c397091240ca96ede39d42e43bff8efcf370111a0b6e41c38b0e471fbcfee",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -669,7 +669,7 @@
       "total_incl_cache": 373753
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-BUG-L74_B1_s1_plus_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-BUG-L74_B1_s1_plus_s2_r3.json",
     "raw_output_sha256": "58c16da5af75375a4de65141ee1ab346ea777f3e2bc4dd4ab5ae49864802035e",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -794,7 +794,7 @@
       "total_incl_cache": 2038254
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DASH-START_A1_base_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DASH-START_A1_base_s2_r1.json",
     "raw_output_sha256": "79d71a10bbb301717382d3ba9139ba730af8d84abc7b04daa6353f7aae7f3dcf",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -987,7 +987,7 @@
       "total_incl_cache": 1847121
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DASH-START_A1_base_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DASH-START_A1_base_s2_r2.json",
     "raw_output_sha256": "ce5c2553ab2545012db794d3d46f56715803cb402dc61bf5b2595e691bc1ad1b",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -1180,7 +1180,7 @@
       "total_incl_cache": 1985466
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DASH-START_A1_base_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DASH-START_A1_base_s2_r3.json",
     "raw_output_sha256": "02737fe3651dddf9107b1b83993fd1f3a2708a937ad0e9193863fce636f1dbf7",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -1373,7 +1373,7 @@
       "total_incl_cache": 1034250
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DASH-START_B1_s1_plus_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DASH-START_B1_s1_plus_s2_r1.json",
     "raw_output_sha256": "1fb009ba34dcf5bf1d36cbbe3dbaf9c926b4db779c407eb8d6bcc5f62844960d",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -1566,7 +1566,7 @@
       "total_incl_cache": 1349017
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DASH-START_B1_s1_plus_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DASH-START_B1_s1_plus_s2_r2.json",
     "raw_output_sha256": "3dfcc2de09f6a3181cd021db5c288d578d3bab4819fb4d6b1fb281c205d9cf87",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -1759,7 +1759,7 @@
       "total_incl_cache": 1337123
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DASH-START_B1_s1_plus_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DASH-START_B1_s1_plus_s2_r3.json",
     "raw_output_sha256": "c63ac462c1b1edbbdff260ab00ff2295dff956ea1b197af62dbe425731077e69",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -1952,7 +1952,7 @@
       "total_incl_cache": 171595
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L20_A1_base_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L20_A1_base_s2_r1.json",
     "raw_output_sha256": "f409ea52b6a142ec96521126beecda4c6817d4e9a93b0a54f245bc0fa93143d8",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -2060,7 +2060,7 @@
       "total_incl_cache": 158788
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L20_A1_base_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L20_A1_base_s2_r2.json",
     "raw_output_sha256": "dfc87c539c4b20d3d89268ff8ecc93d0a251a72859aadee9dc394a31268c8380",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -2168,7 +2168,7 @@
       "total_incl_cache": 190647
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L20_A1_base_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L20_A1_base_s2_r3.json",
     "raw_output_sha256": "f9998e9963a683fdb37ddafd45cf4e3dafed0ee96556e51e37a6fdb5c39e1b1b",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -2276,7 +2276,7 @@
       "total_incl_cache": 126955
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L20_B1_s1_plus_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L20_B1_s1_plus_s2_r1.json",
     "raw_output_sha256": "92c3ffa02c195de75d37925824b9720889f56f2bcdba9840b88686cf0955c6e5",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -2384,7 +2384,7 @@
       "total_incl_cache": 94956
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L20_B1_s1_plus_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L20_B1_s1_plus_s2_r2.json",
     "raw_output_sha256": "18ad51a9775ab48324415db4e40b147c3e7698fbb6d2df77758de27b7d52bf90",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -2492,7 +2492,7 @@
       "total_incl_cache": 136488
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L20_B1_s1_plus_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L20_B1_s1_plus_s2_r3.json",
     "raw_output_sha256": "4fece310f7dfb94996c20626b49cb81f7d426a7f566a4e82df6281ad3ff3262e",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -2600,7 +2600,7 @@
       "total_incl_cache": 235542
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L25_A1_base_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L25_A1_base_s2_r1.json",
     "raw_output_sha256": "fda4e8798813f1736b6a8be6338b3412a88c895578298aedaac013dab283eadc",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -2708,7 +2708,7 @@
       "total_incl_cache": 247270
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L25_A1_base_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L25_A1_base_s2_r2.json",
     "raw_output_sha256": "06308ae1db11ae2db932bbecfb17f205d6722f2c816e44bc3327fb5e4167c5ea",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -2816,7 +2816,7 @@
       "total_incl_cache": 236501
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L25_A1_base_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L25_A1_base_s2_r3.json",
     "raw_output_sha256": "3a1906b05089608ed8d7191d046d8a3f29afc80b875ec66c2cacd3e966c35a42",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -2924,7 +2924,7 @@
       "total_incl_cache": 221381
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L25_B1_s1_plus_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L25_B1_s1_plus_s2_r1.json",
     "raw_output_sha256": "bf0169d7dfe318ebc9e4d921cfc7a53ecc50cc5ae4f93efe11aa0202e442d600",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3032,7 +3032,7 @@
       "total_incl_cache": 164263
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L25_B1_s1_plus_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L25_B1_s1_plus_s2_r2.json",
     "raw_output_sha256": "93fa6fdeede30e59a2f95963a9a99c2ee48e5bc80a507629a9a5adbfdb2756c5",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3140,7 +3140,7 @@
       "total_incl_cache": 209614
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L25_B1_s1_plus_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-DEP-L25_B1_s1_plus_s2_r3.json",
     "raw_output_sha256": "461dd35559cfd1f162c37fc98867061ee5c9a8b4b0f597071fd415ae2a150c32",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3248,7 +3248,7 @@
       "total_incl_cache": 1619913
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-KNO-COMPACT_A1_base_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-KNO-COMPACT_A1_base_s2_r1.json",
     "raw_output_sha256": "5585ed080b1296b259fd8b147e9d2bc2880c4d902dd5fe48e68cfd2b17dfa0e3",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3458,7 +3458,7 @@
       "total_incl_cache": 1702322
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-KNO-COMPACT_A1_base_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-KNO-COMPACT_A1_base_s2_r2.json",
     "raw_output_sha256": "2cfeb3462800360e271d474dadafdb1cf0364c551639196829ade470d6f0acb2",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3668,7 +3668,7 @@
       "total_incl_cache": 1532482
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-KNO-COMPACT_A1_base_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-KNO-COMPACT_A1_base_s2_r3.json",
     "raw_output_sha256": "637c8ee6bdaa6126632ad471062219348ee717e22b885d26802b6a4920534420",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3878,7 +3878,7 @@
       "total_incl_cache": 1158041
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-KNO-COMPACT_B1_s1_plus_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-KNO-COMPACT_B1_s1_plus_s2_r1.json",
     "raw_output_sha256": "476c8d4af8001dbd78f6792548663cb4c7325ec5f1dc2d6a1c1c58c015d4aed7",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -4088,7 +4088,7 @@
       "total_incl_cache": 1143781
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-KNO-COMPACT_B1_s1_plus_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-KNO-COMPACT_B1_s1_plus_s2_r2.json",
     "raw_output_sha256": "6e9cf9e2ce8af6d660995b384f20198e7c86f1abb133a11b3671b24e49ff50b5",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -4298,7 +4298,7 @@
       "total_incl_cache": 1133805
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-KNO-COMPACT_B1_s1_plus_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-KNO-COMPACT_B1_s1_plus_s2_r3.json",
     "raw_output_sha256": "8df05421d547893722e155f0bd76cd21d46a74c4cb7d800c038873bada1332b8",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -4508,7 +4508,7 @@
       "total_incl_cache": 2109017
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-LRL-BUDGET_A1_base_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-LRL-BUDGET_A1_base_s2_r1.json",
     "raw_output_sha256": "8544766922550501e8302c4d475e0e171f5bfbdf21ea6e2349c03212967e8d6f",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -4718,7 +4718,7 @@
       "total_incl_cache": 2232925
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-LRL-BUDGET_A1_base_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-LRL-BUDGET_A1_base_s2_r2.json",
     "raw_output_sha256": "3064f13b9cf022a49a05d799fcbe16e47b7d8980d4e07b5607964f3fa5b56c2c",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -4928,7 +4928,7 @@
       "total_incl_cache": 2261888
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-LRL-BUDGET_A1_base_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-LRL-BUDGET_A1_base_s2_r3.json",
     "raw_output_sha256": "71e3ed88d7fa6a62da39846f56418181b8ee9130c825244e7d2f13e83dce188a",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -5138,7 +5138,7 @@
       "total_incl_cache": 2019754
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-LRL-BUDGET_B1_s1_plus_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-LRL-BUDGET_B1_s1_plus_s2_r1.json",
     "raw_output_sha256": "32462de804c27f78435b87b49fdff22fc225da58438e0f7e455f80c83d32e8af",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -5348,7 +5348,7 @@
       "total_incl_cache": 1779136
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-LRL-BUDGET_B1_s1_plus_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-LRL-BUDGET_B1_s1_plus_s2_r2.json",
     "raw_output_sha256": "0a15f1dc2cb3b77bcd30d4d62bafea8b91051e3903f8c9b7c746aa5a9f1c6111",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -5558,7 +5558,7 @@
       "total_incl_cache": 1753691
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-LRL-BUDGET_B1_s1_plus_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_AR-HO-LRL-BUDGET_B1_s1_plus_s2_r3.json",
     "raw_output_sha256": "0a739d1c36b0c7e20e838b1f7110bf623fe6b5f5fdeffe7d19b39c76c865609f",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -5768,7 +5768,7 @@
       "total_incl_cache": 91612
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-FIRSTPRIN_A1_base_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-FIRSTPRIN_A1_base_s2_r1.json",
     "raw_output_sha256": "ba5a51f0ab594dfb651dc318c7394fbe42d2886feabff5f54779fd76e5f1c08b",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -5876,7 +5876,7 @@
       "total_incl_cache": 144287
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-FIRSTPRIN_A1_base_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-FIRSTPRIN_A1_base_s2_r2.json",
     "raw_output_sha256": "841c801fb2ea2820e327d9b151156d554510dcf4eed681a73425ce43cf938198",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -5984,7 +5984,7 @@
       "total_incl_cache": 145557
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-FIRSTPRIN_A1_base_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-FIRSTPRIN_A1_base_s2_r3.json",
     "raw_output_sha256": "12e05c0b1db142b6034b43386544e5c6240dc28774c48c64c8eb7aaaa854b4b8",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -6092,7 +6092,7 @@
       "total_incl_cache": 71019
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-FIRSTPRIN_B1_s1_plus_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-FIRSTPRIN_B1_s1_plus_s2_r1.json",
     "raw_output_sha256": "1a228d68a0cf1afa6db78bb51ea38ab4142dae4250456f123e331845b9a0fe5a",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -6200,7 +6200,7 @@
       "total_incl_cache": 119623
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-FIRSTPRIN_B1_s1_plus_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-FIRSTPRIN_B1_s1_plus_s2_r2.json",
     "raw_output_sha256": "b129d01118fa529ea8288a093879e3bbc17ec194b1c7fa12e47a1694bfe3411b",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -6308,7 +6308,7 @@
       "total_incl_cache": 90816
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-FIRSTPRIN_B1_s1_plus_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-FIRSTPRIN_B1_s1_plus_s2_r3.json",
     "raw_output_sha256": "fe1bb987f0f142d7dbd1cde2396166e6d02d700a8cedff919fccea64dbb43a88",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -6416,7 +6416,7 @@
       "total_incl_cache": 93155
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13a_A1_base_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13a_A1_base_s2_r1.json",
     "raw_output_sha256": "224f708b14ed9b15bcaa36ec7ca818c2cbbda6f3920c3c3a89c9f9a937316633",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -6524,7 +6524,7 @@
       "total_incl_cache": 96682
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13a_A1_base_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13a_A1_base_s2_r2.json",
     "raw_output_sha256": "14fcced6d5da0bb040c8ee7e59eb0671adca1760042e2cbf8b9ebddc62b18786",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -6632,7 +6632,7 @@
       "total_incl_cache": 93824
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13a_A1_base_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13a_A1_base_s2_r3.json",
     "raw_output_sha256": "6a2cd5c560c19c3f456512d130e12dabd8c0d12498d2af8a40d89f044438f720",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -6740,7 +6740,7 @@
       "total_incl_cache": 123442
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13a_B1_s1_plus_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13a_B1_s1_plus_s2_r1.json",
     "raw_output_sha256": "26abc3fbf67079ae4b03a28328d641d57b9c9c1e3d55c74b44648a83d63c7d97",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -6848,7 +6848,7 @@
       "total_incl_cache": 68098
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13a_B1_s1_plus_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13a_B1_s1_plus_s2_r2.json",
     "raw_output_sha256": "4360bb5d0343940c408485ebfa5a0c94b24e02421f54d0a80f28b268a45b9d96",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -6956,7 +6956,7 @@
       "total_incl_cache": 120198
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13a_B1_s1_plus_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13a_B1_s1_plus_s2_r3.json",
     "raw_output_sha256": "2892d7181821869cf859e97833f63e589e5bb49a2a66b60a77509bee2c586393",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -7064,7 +7064,7 @@
       "total_incl_cache": 213450
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13b_A1_base_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13b_A1_base_s2_r1.json",
     "raw_output_sha256": "57db3ffda53d61c632dd0782279f689017c12bed0f8a38d54c248b1aee88ad35",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -7172,7 +7172,7 @@
       "total_incl_cache": 97964
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13b_A1_base_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13b_A1_base_s2_r2.json",
     "raw_output_sha256": "ebe1e30f49992acbf13e73fade243a3a4a8fbd2dcbc6acc5dd5fe876b8890bd4",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -7280,7 +7280,7 @@
       "total_incl_cache": 168348
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13b_A1_base_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13b_A1_base_s2_r3.json",
     "raw_output_sha256": "fc9c8f8e7013162881e827236d8dee30eddb77a72891ec1997ed2dc56860c268",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -7388,7 +7388,7 @@
       "total_incl_cache": 135519
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13b_B1_s1_plus_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13b_B1_s1_plus_s2_r1.json",
     "raw_output_sha256": "2f46de7856d0c4f2d0b91d8afeb8fa5d62cdc9d1ed0d9ba72df1e3be54784563",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -7496,7 +7496,7 @@
       "total_incl_cache": 111902
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13b_B1_s1_plus_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13b_B1_s1_plus_s2_r2.json",
     "raw_output_sha256": "00234b044de126a8fe8a61950719ab39b481555dc026d20146f24caa8e9d21e0",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -7604,7 +7604,7 @@
       "total_incl_cache": 136157
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13b_B1_s1_plus_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L13b_B1_s1_plus_s2_r3.json",
     "raw_output_sha256": "cf252dfdd5d9d03ff07feebc83743d6c9f770a24d6f573b7bdcd5788e4339d7f",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -7712,7 +7712,7 @@
       "total_incl_cache": 127698
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b1_A1_base_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b1_A1_base_s2_r1.json",
     "raw_output_sha256": "273754f0bc043ac00dd9e5b3d6f2eb4dddab9d848a3a198ac18668bea6b22bfa",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -7820,7 +7820,7 @@
       "total_incl_cache": 92266
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b1_A1_base_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b1_A1_base_s2_r2.json",
     "raw_output_sha256": "20f2f68c94b0a1c6f05f95c03637de411ec1a2c80a01b05004b8bdeca3d6c12e",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -7928,7 +7928,7 @@
       "total_incl_cache": 90037
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b1_A1_base_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b1_A1_base_s2_r3.json",
     "raw_output_sha256": "ee7cce2c2f61c30d9bf2d3533f8ae2259bf0f8d1c7146355a132b6bd73377b4e",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8036,7 +8036,7 @@
       "total_incl_cache": 93846
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b1_B1_s1_plus_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b1_B1_s1_plus_s2_r1.json",
     "raw_output_sha256": "0e90df1341f0a2168b6a8d52c003caedf4b7618016723330f92c0f4e1aaf809f",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8144,7 +8144,7 @@
       "total_incl_cache": 70139
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b1_B1_s1_plus_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b1_B1_s1_plus_s2_r2.json",
     "raw_output_sha256": "2433a4bac1f8dcf9415f9214678be6e591684cefc2f1c27bc3128c18135a84f8",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8252,7 +8252,7 @@
       "total_incl_cache": 120205
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b1_B1_s1_plus_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b1_B1_s1_plus_s2_r3.json",
     "raw_output_sha256": "1d2898b53f46505ea01a178de4ea2a5006a8f1221df2cf7c45e1a8f259242ed9",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8360,7 +8360,7 @@
       "total_incl_cache": 105368
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b2_A1_base_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b2_A1_base_s2_r1.json",
     "raw_output_sha256": "83bd1dc6cd8984a38059202d35c532869cacca33a5e3801ee1f9795188b4b9ea",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8468,7 +8468,7 @@
       "total_incl_cache": 115904
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b2_A1_base_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b2_A1_base_s2_r2.json",
     "raw_output_sha256": "0b56975df6aea58ff7b94f3ba9368c81227d2183e91b8ef5655fb2c7a2d7e277",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8576,7 +8576,7 @@
       "total_incl_cache": 91884
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b2_A1_base_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b2_A1_base_s2_r3.json",
     "raw_output_sha256": "68897a5e01a8e6d53a8fa379e35730f87f21574c6e6631d2086c38853a59967c",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8684,7 +8684,7 @@
       "total_incl_cache": 72302
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b2_B1_s1_plus_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b2_B1_s1_plus_s2_r1.json",
     "raw_output_sha256": "82c885d0912991014ce7c0dfed08f3571bff0fd3d58eeb714d87db40947c0eae",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8792,7 +8792,7 @@
       "total_incl_cache": 94691
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b2_B1_s1_plus_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b2_B1_s1_plus_s2_r2.json",
     "raw_output_sha256": "1fd47add935b1e337b65465655ca19a1e403b62c46760ab2a29593a5014f518c",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8900,7 +8900,7 @@
       "total_incl_cache": 104529
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b2_B1_s1_plus_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-L14b2_B1_s1_plus_s2_r3.json",
     "raw_output_sha256": "c9d8c805cf9baa671851de210c44f3c3279735451374ae5965ec32d8c86b61fd",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9008,7 +9008,7 @@
       "total_incl_cache": 424997
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-R05_A1_base_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-R05_A1_base_s2_r1.json",
     "raw_output_sha256": "f270d1fd5e68a3014ceaa991c6ec18b695e2f0413b8dc6e566ba310fc9e9089e",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9167,7 +9167,7 @@
       "total_incl_cache": 466335
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-R05_A1_base_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-R05_A1_base_s2_r2.json",
     "raw_output_sha256": "61ab59e7a233acc11ecd53a2f7027eddde91e49284fbedf93ab445d2c32063dd",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9326,7 +9326,7 @@
       "total_incl_cache": 522761
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-R05_A1_base_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-R05_A1_base_s2_r3.json",
     "raw_output_sha256": "dea0c6cccf8aa2039198a510e34312ccd18be7c43f98bfcfbe289e5ca3399720",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9485,7 +9485,7 @@
       "total_incl_cache": 437581
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-R05_B1_s1_plus_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-R05_B1_s1_plus_s2_r1.json",
     "raw_output_sha256": "48bd7ae7542b66c71decb482db6844fe18869b30216b57ae1992b2f474e4ca1f",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9644,7 +9644,7 @@
       "total_incl_cache": 491909
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-R05_B1_s1_plus_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-R05_B1_s1_plus_s2_r2.json",
     "raw_output_sha256": "59e490451c3149231967a35af0458bec89643a749fb3386cfc81e9b822739ff8",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9803,7 +9803,7 @@
       "total_incl_cache": 451978
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-R05_B1_s1_plus_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-R05_B1_s1_plus_s2_r3.json",
     "raw_output_sha256": "458f1b03a29ce8eeaeb408e96c6f45d3d67278657e888986150f4f9e1baefd4a",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9962,7 +9962,7 @@
       "total_incl_cache": 115399
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-README_A1_base_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-README_A1_base_s2_r1.json",
     "raw_output_sha256": "19142c0557f3b4635e5d595e0a0433b254bcb479837284a230b432e2eb0fdde9",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10070,7 +10070,7 @@
       "total_incl_cache": 88906
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-README_A1_base_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-README_A1_base_s2_r2.json",
     "raw_output_sha256": "8ce6e1c0b26455ef5dcdb888e1a52efe7476ef95b452dc36aea181804b5106d8",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10178,7 +10178,7 @@
       "total_incl_cache": 113651
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-README_A1_base_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-README_A1_base_s2_r3.json",
     "raw_output_sha256": "be72e9f3c719d32bbb7513217ae9ae00cefbd00f0fd69c8b824ec0bfe2c11036",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10286,7 +10286,7 @@
       "total_incl_cache": 69430
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-README_B1_s1_plus_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-README_B1_s1_plus_s2_r1.json",
     "raw_output_sha256": "42425018138f749122335da89a60db8198a03303de47c276d2dcd50e0246c956",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10394,7 +10394,7 @@
       "total_incl_cache": 89510
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-README_B1_s1_plus_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-README_B1_s1_plus_s2_r2.json",
     "raw_output_sha256": "e6a2e283dbf6665197933d73ce764cc767a14c28cced1d8c2866c7e11129b365",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10502,7 +10502,7 @@
       "total_incl_cache": 67565
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-README_B1_s1_plus_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-README_B1_s1_plus_s2_r3.json",
     "raw_output_sha256": "b6247935c8394b83559ac9742fb4b4afbfdc5a40f9af9f82a47fe69cfe9aa88c",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10610,7 +10610,7 @@
       "total_incl_cache": 91046
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-STAGE07_A1_base_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-STAGE07_A1_base_s2_r1.json",
     "raw_output_sha256": "b48db2b74c046d5f49829902cfcb2134b1cf0de3ef6f4bcc3234e7045837abab",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10718,7 +10718,7 @@
       "total_incl_cache": 115017
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-STAGE07_A1_base_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-STAGE07_A1_base_s2_r2.json",
     "raw_output_sha256": "db6772ba9e861589d4ae0e90eba552121cc0aca3aa2656948b3b60f9f7214958",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10826,7 +10826,7 @@
       "total_incl_cache": 91061
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-STAGE07_A1_base_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-STAGE07_A1_base_s2_r3.json",
     "raw_output_sha256": "057f13ad82af1cbca329f7783a670fd52d05fc40597301ac2fff9817bd99722c",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10934,7 +10934,7 @@
       "total_incl_cache": 89599
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-STAGE07_B1_s1_plus_s2_r1.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-STAGE07_B1_s1_plus_s2_r1.json",
     "raw_output_sha256": "6059cc5a2a75a9cba42b189c48ef5a9837c229c7b9b559a118de0d6fd9a3da15",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -11042,7 +11042,7 @@
       "total_incl_cache": 68972
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-STAGE07_B1_s1_plus_s2_r2.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-STAGE07_B1_s1_plus_s2_r2.json",
     "raw_output_sha256": "8f147b543bf0835dc9d0ec1f80915e66c664c7f9348f93beaecb25937fa177d6",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -11150,7 +11150,7 @@
       "total_incl_cache": 68454
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-STAGE07_B1_s1_plus_s2_r3.json",
+    "raw_output_path": "~/projects/agents-remember-system1/runs/20261202_run009_s1_isolated_telemetry_hydrogen/raw/SUITE_RH-HO-STAGE07_B1_s1_plus_s2_r3.json",
     "raw_output_sha256": "b09aebaf0f4aac6381cc137fbac915e663eb56a2b6ba02c4a2dd8ea047c45b42",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",

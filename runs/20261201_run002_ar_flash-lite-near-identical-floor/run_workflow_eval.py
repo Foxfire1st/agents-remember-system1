@@ -16,7 +16,7 @@ import json
 import time
 from pathlib import Path
 
-RUN_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run002_ar_flash-lite-near-identical-floor")
+RUN_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model/runs/20261201_run002_ar_flash-lite-near-identical-floor"
 PACK = json.loads((RUN_DIR / "pack.json").read_text(encoding="utf-8"))
 MANIFEST = json.loads((RUN_DIR / "MANIFEST.json").read_text(encoding="utf-8"))
 SUITES = ["TEMPORAL-12", "DEP-L8"]

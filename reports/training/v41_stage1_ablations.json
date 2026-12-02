@@ -1,6 +1,6 @@
 {
   "schema": "ar-gate5-stage1-ablations/v1",
-  "dataset_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/datasets/dataset_v4.1/all_records.json",
+  "dataset_path": "~/projects/ar-coordination/experiments/decision-model/datasets/dataset_v4.1/all_records.json",
   "dataset_sha256": "d161c9b8b5d56e2510fd7907289ca8dd8584e328deac508aef76d20db95757eb",
   "base_model": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
   "seeds": [
@@ -447,7 +447,7 @@
   "winner": {
     "arm": "T3_same_id_cap50",
     "seed": 2026,
-    "checkpoint_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v4.1-winner",
+    "checkpoint_dir": "~/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v4.1-winner",
     "model_checkpoint_sha256": "ded6b02e4e63d5a5056463aac76c04c0df9a7ebeac83c0be20ec88f8b31032d1",
     "val_live_164_thr05": {
       "threshold": 0.5,

@@ -1,8 +1,8 @@
 # Experiment C v2 — `AR-Spec-Relation-v2` (Directional DeBERTa-v3-large-mnli)
 
-- **Memory root:** `/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember` (`071b9d0b744b`)
+- **Memory root:** `~/projects/ar-coordination/memory-repos/ar-agents-remember` (`071b9d0b744b`)
 - **Base model:** `MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli` (5-class head, discriminative LR `8e-6`/`5e-5`, `5` epochs in `1023.1s` on `cuda`)
-- **Saved checkpoint:** `/home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v2`
+- **Saved checkpoint:** `~/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v2`
 - **Upgrades over v1:** directional NLI backbone + 2x directional class balancing + same-family `COEXISTS` up to `cos<0.97` + 104 minimal contrastive train-only key/branch pairs. **Val set remains 100% real AR pairs (`308`).**
 
 ## 1. Three-Way Held-Out Benchmark: Zero-Shot MNLI vs `v1` vs **`v2`**

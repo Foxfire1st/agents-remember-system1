@@ -29,8 +29,8 @@ from typing import Any
 import numpy as np
 import torch
 
-EXP_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model")
-RH_REPO = Path("/home/firefox/projects/ar-coordination/memory-repos/ar-rh-proof-skeleton")
+EXP_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model"
+RH_REPO = Path.home() / "projects/ar-coordination/memory-repos/ar-rh-proof-skeleton"
 OUT_DIR = EXP_DIR / "cross_repo_rh"
 
 sys.path.insert(0, str(EXP_DIR))

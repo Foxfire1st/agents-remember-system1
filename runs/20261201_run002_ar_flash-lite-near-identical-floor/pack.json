@@ -4,7 +4,7 @@
       "suite_key": "TEMPORAL-12",
       "base_ref": "071b9d0b744b",
       "target_ref": "13b501e30",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run002_ar_flash-lite-near-identical-floor/snapshots/TEMPORAL-12",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261201_run002_ar_flash-lite-near-identical-floor/snapshots/TEMPORAL-12",
       "snapshot_live_fams": [
         "FAM-04M3Z0",
         "FAM-06ZJJ0",
@@ -1209,7 +1209,7 @@
       "suite_key": "DEP-L8",
       "base_ref": "dd778a792~1",
       "target_ref": "dd778a792",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run002_ar_flash-lite-near-identical-floor/snapshots/DEP-L8",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261201_run002_ar_flash-lite-near-identical-floor/snapshots/DEP-L8",
       "snapshot_live_fams": [
         "FAM-04M3Z0",
         "FAM-06ZJJ0",

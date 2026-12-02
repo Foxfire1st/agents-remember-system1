@@ -1,10 +1,10 @@
 # Experiment C — AR Spec-Relation Decision Model (`ar-spec-relation-v1`)
 
-- **Memory root:** `/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember` (`071b9d0b744b`)
+- **Memory root:** `~/projects/ar-coordination/memory-repos/ar-agents-remember` (`071b9d0b744b`)
 - **Training source:** 100% REAL `ar-agents-remember` Git history (`454` transitions across `clarify`/`strengthen`/`weaken`/`replace`) + REAL simultaneously-live high-similarity `COEXISTS` pairs — **zero synthetic sentences**
 - **Zero-leakage invariant-ID split:** Train `1148` pairs (`{'COEXISTS': 452, 'CLARIFY_DUP': 216, 'A_STRONGER': 91, 'B_STRONGER': 91, 'CONFLICTS_REPLACES': 298}`), Val `308` pairs (`{'COEXISTS': 96, 'CLARIFY_DUP': 62, 'A_STRONGER': 31, 'B_STRONGER': 31, 'CONFLICTS_REPLACES': 88}`); all 30 Stage-1/2 spot-check & MNLI-trap invariants pinned strictly OUT of training
 - **Base model:** `BAAI/bge-reranker-base` (5-class head) fine-tuned `6` epochs in `64.5s` on `cuda`
-- **Saved checkpoint:** `/home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v1`
+- **Saved checkpoint:** `~/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v1`
 
 ## 1. Held-Out Validation Benchmark: Zero-Shot DeBERTa-v3 MNLI vs `AR-Spec-Relation-v1`
 

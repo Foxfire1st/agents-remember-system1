@@ -31,8 +31,8 @@ import io
 from pathlib import Path
 from typing import Any
 
-EXP_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model")
-MEM_REPO = Path("/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember")
+EXP_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model"
+MEM_REPO = Path.home() / "projects/ar-coordination/memory-repos/ar-agents-remember"
 OUT_DIR = EXP_DIR / "system12_harness" / "phase_b1"
 
 sys.path.insert(0, str(EXP_DIR))

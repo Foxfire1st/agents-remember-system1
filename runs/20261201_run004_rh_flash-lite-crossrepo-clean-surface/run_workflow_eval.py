@@ -13,7 +13,7 @@ import json
 import time
 from pathlib import Path
 
-RUN_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run004_rh_flash-lite-crossrepo-clean-surface")
+RUN_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model/runs/20261201_run004_rh_flash-lite-crossrepo-clean-surface"
 PACK = json.loads((RUN_DIR / "pack.json").read_text(encoding="utf-8"))
 MANIFEST = json.loads((RUN_DIR / "MANIFEST.json").read_text(encoding="utf-8"))
 SUITES = ["RH-R20a", "RH-R18", "RH-R06-Stage00"]

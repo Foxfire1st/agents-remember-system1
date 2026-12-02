@@ -23,7 +23,7 @@ import collections
 import json
 from pathlib import Path
 
-OUT_PATH = Path("/home/firefox/projects/ar-coordination/experiments/decision-model/datasets/dataset_v3/contrastive_patch_v31.json")
+OUT_PATH = Path.home() / "projects/ar-coordination/experiments/decision-model/datasets/dataset_v3/contrastive_patch_v31.json"
 
 PAIRS: list[dict[str, str]] = [
     # =========================================================================

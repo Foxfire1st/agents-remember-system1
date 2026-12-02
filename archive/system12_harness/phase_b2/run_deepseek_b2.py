@@ -23,11 +23,11 @@ import time
 from pathlib import Path
 from typing import Any
 
-B2_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model/system12_harness/phase_b2")
+B2_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model/system12_harness/phase_b2"
 sys.path.insert(0, str(B2_DIR))
 from scoring import build_prompt, extract_json_decisions, score_dummy, score_historical  # noqa: E402
 
-HERMES_BIN = "/home/firefox/.local/bin/hermes"
+HERMES_BIN = "~/.local/bin/hermes"
 
 
 def run_single_hermes_arm(

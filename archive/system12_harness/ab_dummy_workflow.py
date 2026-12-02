@@ -15,8 +15,8 @@ import json
 import time
 from pathlib import Path
 
-HARNESS_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model/system12_harness")
-MEM_ROOT = "/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember"
+HARNESS_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model/system12_harness"
+MEM_ROOT = "~/projects/ar-coordination/memory-repos/ar-agents-remember"
 
 pack = json.loads((HARNESS_DIR / "dummy_leaf_pack.json").read_text(encoding="utf-8"))
 

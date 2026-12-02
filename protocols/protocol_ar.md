@@ -1,6 +1,6 @@
 # Repeatable Evaluation Protocol — `ar-agents-remember` (`protocol_ar.md`)
 
-Use this template for every clean A/B run against `/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember`.
+Use this template for every clean A/B run against `~/projects/ar-coordination/memory-repos/ar-agents-remember`.
 
 ---
 
@@ -32,7 +32,7 @@ Use this template for every clean A/B run against `/home/firefox/projects/ar-coo
    ```bash
    python3 src/eval/new_run.py --repo ar --slug <slug> --split <DEV|BLIND> --hypothesis "<one-line change>"
    ```
-2. Export **isolated read-only snapshots** via `git archive <base_ref> knowledge onboarding` strictly into `runs/<run_id>/snapshots/<suite>/`. Never point any agent at `/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember` directly or at another run's folder.
+2. Export **isolated read-only snapshots** via `git archive <base_ref> knowledge onboarding` strictly into `runs/<run_id>/snapshots/<suite>/`. Never point any agent at `~/projects/ar-coordination/memory-repos/ar-agents-remember` directly or at another run's folder.
 3. Freeze System 1 before launching any System-2 agent: record exact script SHA-256 and model checkpoint paths/hashes in `MANIFEST.json`.
 
 ---

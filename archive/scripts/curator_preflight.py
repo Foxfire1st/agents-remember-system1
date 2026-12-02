@@ -33,7 +33,7 @@ from sentence_transformers import SentenceTransformer
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-DEFAULT_MEMORY_ROOT = Path("/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember")
+DEFAULT_MEMORY_ROOT = Path.home() / "projects/ar-coordination/memory-repos/ar-agents-remember"
 FAMILY_MODEL_DIR = SCRIPT_DIR / "models" / "ar-family-router-v1"
 SPEC_MODEL_DIR = SCRIPT_DIR / "models" / "ar-spec-relation-v2"
 EMB_MODEL_NAME = "BAAI/bge-large-en-v1.5"

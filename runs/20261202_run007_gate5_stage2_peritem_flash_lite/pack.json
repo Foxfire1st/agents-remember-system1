@@ -4,9 +4,9 @@
   "created_at": "2026-12-02T03:01:10.800458+00:00",
   "dataset_sha256": "d161c9b8b5d56e2510fd7907289ca8dd8584e328deac508aef76d20db95757eb",
   "prereg_sha256": "a7737b81895c36d0257bdd1d8301e429c28a2aaa25799931579c083cb61c5f86",
-  "spec_model_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v4.1-t5combo-vhbest",
+  "spec_model_dir": "~/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v4.1-t5combo-vhbest",
   "spec_model_checkpoint_sha256": "5d84ac73468b023a3d5952018d59ccd22699b4658d7b02ef6086d480cfacf50c",
-  "fam_model_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-family-router-v2-efc680322",
+  "fam_model_dir": "~/projects/ar-coordination/experiments/decision-model/models/ar-family-router-v2-efc680322",
   "fam_model_checkpoint_sha256": "c0fa4af5a4ff54ee3d6bf80e09a20ce1a81ba109c0cc5a43f1b6667f74459af0",
   "scorer_version": "strict_scorer/v2.0",
   "holdout_checks": {
@@ -63,7 +63,7 @@
       "era": "post_cutoff",
       "commit_sha": "a92ab19adcfc5aa6c23653cced3aff83759d85c3",
       "base_sha": "5b039e2fc925fd2b207b5a6f6e0a4f71791453d3",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/AR-HO-DEP-L20",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/AR-HO-DEP-L20",
       "a2_preflight_total_ms": 1.21,
       "s1_preflight_total_ms": 655.02,
       "items": [
@@ -912,7 +912,7 @@
       "era": "post_cutoff",
       "commit_sha": "d6893bba1be79cb436358d388dc1693ea3cc73ae",
       "base_sha": "ffa3c3b93bdb4b19070ab8d96d966e2e2880d06b",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/AR-HO-LRL-BUDGET",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/AR-HO-LRL-BUDGET",
       "a2_preflight_total_ms": 6.67,
       "s1_preflight_total_ms": 2038.15,
       "items": [
@@ -9726,7 +9726,7 @@
       "era": "post_cutoff",
       "commit_sha": "9ee80041a98346e4d25764d972308a33310b2a26",
       "base_sha": "771fc4eaaf2e637aaa4095c761abeb0daa6790aa",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/AR-HO-BUG-L74",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/AR-HO-BUG-L74",
       "a2_preflight_total_ms": 1.45,
       "s1_preflight_total_ms": 421.46,
       "items": [
@@ -11280,7 +11280,7 @@
       "era": "post_cutoff",
       "commit_sha": "fce85ac439c1e7000fdaaaaeaae619dedd31a95d",
       "base_sha": "7d275d0b7d592363360dbc176fb94f8a3f8bc7f3",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/AR-HO-DASH-START",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/AR-HO-DASH-START",
       "a2_preflight_total_ms": 5.95,
       "s1_preflight_total_ms": 1522.31,
       "items": [
@@ -23695,7 +23695,7 @@
       "era": "post_cutoff",
       "commit_sha": "03f25e1ce4d2f7eae597cebad3df89c67b997195",
       "base_sha": "2d1ca3017e749df202cd9799858b8821fbd94323",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/AR-HO-DEP-L25",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/AR-HO-DEP-L25",
       "a2_preflight_total_ms": 0.73,
       "s1_preflight_total_ms": 273.95,
       "items": [
@@ -25105,7 +25105,7 @@
       "era": "post_cutoff",
       "commit_sha": "3c2a5ebb9881a2e844e858a4ede8ab85b3df3b63",
       "base_sha": "071b9d0b744be0802ab3afee65764baab6159547",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/AR-HO-KNO-COMPACT",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/AR-HO-KNO-COMPACT",
       "a2_preflight_total_ms": 5.8,
       "s1_preflight_total_ms": 1793.09,
       "items": [
@@ -36151,7 +36151,7 @@
       "era": "post_r18",
       "commit_sha": "2aab65695b8110803499de9d491480f919859019",
       "base_sha": "9efceff90f53f03f707f8a22e8e03071e731ebf7",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-L13a",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-L13a",
       "a2_preflight_total_ms": 0.53,
       "s1_preflight_total_ms": 340.4,
       "items": [
@@ -36512,7 +36512,7 @@
       "era": "post_r18",
       "commit_sha": "345b2d0f8d938e9636c7c6fbdd331a7d3c812553",
       "base_sha": "f24d1cfe7d884a5fcf67b54b1049e0ef46d32f6d",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-L13b",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-L13b",
       "a2_preflight_total_ms": 0.35,
       "s1_preflight_total_ms": 183.7,
       "items": [
@@ -36862,7 +36862,7 @@
       "era": "post_r18",
       "commit_sha": "48e365a874ed0df119d97874166dc217055c5f0a",
       "base_sha": "b1501cc2bb475069f02963cdf1d6ef4cc3c232c5",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-L14b1",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-L14b1",
       "a2_preflight_total_ms": 0.34,
       "s1_preflight_total_ms": 247.62,
       "items": [
@@ -37345,7 +37345,7 @@
       "era": "post_r18",
       "commit_sha": "981a07f7d89513f9d34cf1eb05172f899dddafb9",
       "base_sha": "fbdfbeee2dcfa403991d731760ac0f64470c20f2",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-L14b2",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-L14b2",
       "a2_preflight_total_ms": 0.33,
       "s1_preflight_total_ms": 215.43,
       "items": [
@@ -37826,7 +37826,7 @@
       "era": "unseen_pre_r18",
       "commit_sha": "186db0e884cf2eb32d111334f1854c1182811e30",
       "base_sha": "6ded37d5ec745516ed7ec900ed9d36310213624d",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-R05",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-R05",
       "a2_preflight_total_ms": 0.96,
       "s1_preflight_total_ms": 613.11,
       "items": [
@@ -39024,7 +39024,7 @@
       "era": "unseen_pre_r18",
       "commit_sha": "703c749f22f2c1cf6277a812be2bd2da40be5a1b",
       "base_sha": "9bfc1ac5ad5ab24342d3b010cc55d50a6cd33878",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-README",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-README",
       "a2_preflight_total_ms": 0.35,
       "s1_preflight_total_ms": 193.5,
       "items": [
@@ -39382,7 +39382,7 @@
       "era": "unseen_pre_r18",
       "commit_sha": "295b094c462a16defe04803544d24939ddd2b050",
       "base_sha": "b0fdad3ebcefdb3991911ea0f5c61e79b8e1cfef",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-FIRSTPRIN",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-FIRSTPRIN",
       "a2_preflight_total_ms": 0.37,
       "s1_preflight_total_ms": 220.94,
       "items": [
@@ -39740,7 +39740,7 @@
       "era": "unseen_pre_r18",
       "commit_sha": "d593c5d12686051c76c75d1fc1fbe1fbd0b37b88",
       "base_sha": "b4e8e941c01d159deaa95454af7c65228bceb5af",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-STAGE07",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/snapshots/RH-HO-STAGE07",
       "a2_preflight_total_ms": 0.39,
       "s1_preflight_total_ms": 256.01,
       "items": [

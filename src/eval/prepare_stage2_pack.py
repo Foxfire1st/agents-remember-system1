@@ -124,7 +124,7 @@ def main() -> None:
     }
 
     for hname, ho, hsha in loaded_holdouts:
-        repo = Path(ho["repo_path"])
+        repo = Path(ho["repo_path"]).expanduser()
         repo_key = ho["repo_key"]
         for s in ho["suites"]:
             skey = s["suite_key"]
@@ -184,7 +184,7 @@ def main() -> None:
                 "era": s["era"],
                 "commit_sha": s["commit_sha"],
                 "base_sha": s["base_sha"],
-                "snapshot_dir": str(snap_dir),
+                "snapshot_dir": snap_dir.relative_to(PROJECT_ROOT).as_posix(),
                 "a2_preflight_total_ms": round(a2_total_ms, 2),
                 "s1_preflight_total_ms": round(s1_total_ms, 2),
                 "items": pack_items,

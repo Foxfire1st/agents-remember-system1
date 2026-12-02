@@ -55,6 +55,6 @@
 
 ## 5. Requested Reply Format (Save under `reviews/dataset_v4/round2/`)
 
-Please save your Round 2 review directly to `/home/firefox/projects/ar-coordination/experiments/decision-model/reviews/dataset_v4/round2/<opus|deepseek|riemann>.md` and reply via `role_message` to `9bec7b58-3088-4f6a-b329-073f2517f47e` with:
+Please save your Round 2 review directly to `~/projects/ar-coordination/experiments/decision-model/reviews/dataset_v4/round2/<opus|deepseek|riemann>.md` and reply via `role_message` to `9bec7b58-3088-4f6a-b329-073f2517f47e` with:
 - **Verdict:** `SATISFIED` or `CHANGES_REQUESTED`
 - Any remaining per-pair overrides/drops (`pair_id`, `proposed_label`, `reason`) or structural blockers.

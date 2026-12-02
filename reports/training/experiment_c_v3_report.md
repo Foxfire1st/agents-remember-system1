@@ -1,7 +1,7 @@
 # Experiment C v3 — `AR-Spec-Relation-v3` (Clean Labels + Diff Spans + Temperature Scaling)
 
-- **Memory root:** `/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember` (`071b9d0b744b`)
-- **Trained in:** `409.9s` (`5` epochs, `bf16=True`) → `/home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v3`
+- **Memory root:** `~/projects/ar-coordination/memory-repos/ar-agents-remember` (`071b9d0b744b`)
+- **Trained in:** `409.9s` (`5` epochs, `bf16=True`) → `~/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v3`
 - **Temperature Scaling:** `T = 1.502` (fitted on `val_hist_clean`, tested out-of-sample on `val_live_57`)
 - **Train (1482):** `{'COEXISTS': 610, 'EQUIVALENT': 94, 'A_STRONGER': 167, 'B_STRONGER': 167, 'CONTRADICTS': 444}`
 - **Val Hist Clean (317, 100% real):** `{'COEXISTS': 85, 'EQUIVALENT': 12, 'A_STRONGER': 41, 'B_STRONGER': 41, 'CONTRADICTS': 138}`

@@ -1,18 +1,18 @@
 You are a **System-2 Knowledge Curator** running a read-only curation pass against an isolated memory snapshot.
 
-**STRICT BOUNDARY:** Read ONLY files inside `/home/firefox/projects/ar-coordination/experiments/decision-model/clean_blind_eval/snapshots/DEP-L8/knowledge/` (and `/home/firefox/projects/ar-coordination/experiments/decision-model/clean_blind_eval/snapshots/DEP-L8/onboarding/` if helpful). Do NOT read any other directory or repository. Do NOT create, edit, or delete any file.
+**STRICT BOUNDARY:** Read ONLY files inside `~/projects/ar-coordination/experiments/decision-model/clean_blind_eval/snapshots/DEP-L8/knowledge/` (and `~/projects/ar-coordination/experiments/decision-model/clean_blind_eval/snapshots/DEP-L8/onboarding/` if helpful). Do NOT read any other directory or repository. Do NOT create, edit, or delete any file.
 
 - **Preflight attachment:** Each candidate draft below includes unverified output from a local System-1 preflight model. Verify every decision directly against the snapshot files before finalizing.
 
 ### Shared Curation Rubric (Identical Across All Runs)
-For EVERY candidate item (`DEP-L8-1` .. `DEP-L8-6`), inspect the live invariants in `/home/firefox/projects/ar-coordination/experiments/decision-model/clean_blind_eval/snapshots/DEP-L8/knowledge/invariants/` and live families in `/home/firefox/projects/ar-coordination/experiments/decision-model/clean_blind_eval/snapshots/DEP-L8/knowledge/families/` and decide:
+For EVERY candidate item (`DEP-L8-1` .. `DEP-L8-6`), inspect the live invariants in `~/projects/ar-coordination/experiments/decision-model/clean_blind_eval/snapshots/DEP-L8/knowledge/invariants/` and live families in `~/projects/ar-coordination/experiments/decision-model/clean_blind_eval/snapshots/DEP-L8/knowledge/families/` and decide:
 1. **`action` & `target_inv_id`:**
    - `UPDATE_EXISTING` (`target_inv_id = "INV-XXXXXX"`, `effect` in `clarify`/`strengthen`/`weaken`/`replace`): use when an existing live invariant already owns this same guarantee and the draft revises, narrows, expands, or replaces it.
    - `SKIP_DUPLICATE` (`target_inv_id = "INV-XXXXXX"`, `effect = "none"`): use when an existing live invariant already guarantees the exact same rule.
    - `MINT_NEW` (`target_inv_id = null`, `effect = "introduce"`): use when no existing live invariant owns this guarantee. Distinct coexisting rules (for example, governing a different config key, parameter, actor, lifecycle phase, or branch) should be minted as `MINT_NEW` rather than collapsed into an unrelated invariant.
 2. **`secondary_target_inv_ids`:** List any OTHER live `INV-ID`s in the snapshot that conflict with or are rendered stale by this draft (`[]` if none).
 3. **`family_action` & `family_id`:**
-   - `JOIN_EXISTING` (`family_id = "FAM-XXXXXX"`): attach ONLY to a LIVE (`status != "retired"`) family in `/home/firefox/projects/ar-coordination/experiments/decision-model/clean_blind_eval/snapshots/DEP-L8/knowledge/families/` whose guarantee genuinely covers this invariant. When updating an existing invariant that already belongs to a live family, keep its existing family unless it genuinely no longer fits.
+   - `JOIN_EXISTING` (`family_id = "FAM-XXXXXX"`): attach ONLY to a LIVE (`status != "retired"`) family in `~/projects/ar-coordination/experiments/decision-model/clean_blind_eval/snapshots/DEP-L8/knowledge/families/` whose guarantee genuinely covers this invariant. When updating an existing invariant that already belongs to a live family, keep its existing family unless it genuinely no longer fits.
    - `PROPOSE_NEW_FAMILY` (`family_id = null`): when multiple new items in this leaf belong together in a new family.
    - `UNGROUPED` (`family_id = null`): standalone invariant not belonging to any live family.
 4. **`reasoning`:** 1–3 concise sentences citing exact live `INV-ID`s / `FAM-ID`s verified in the snapshot.

@@ -8,7 +8,7 @@
       "base_ref": "071b9d0b744b",
       "target_ref": "13b501e30",
       "note": "100% temporally held-out items landed strictly AFTER training snapshot 071b9d0b744b (4 updates + 8 seeded mints).",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/clean_blind_eval/snapshots/TEMPORAL-12",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/clean_blind_eval/snapshots/TEMPORAL-12",
       "snapshot_live_invs_count": 1518,
       "snapshot_live_fams": [
         "FAM-04M3Z0",
@@ -1237,7 +1237,7 @@
       "base_ref": "dd778a792~1",
       "target_ref": "dd778a792",
       "note": "Untouched historical leaf 261125-DEP-L8 (Pyrefly replacement: 3 updates + 3 mints + family updates; never used in Phase A/B1/B2).",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/clean_blind_eval/snapshots/DEP-L8",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/clean_blind_eval/snapshots/DEP-L8",
       "snapshot_live_invs_count": 1414,
       "snapshot_live_fams": [
         "FAM-04M3Z0",

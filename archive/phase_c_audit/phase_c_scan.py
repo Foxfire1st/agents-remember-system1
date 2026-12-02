@@ -25,8 +25,8 @@ from typing import Any
 import numpy as np
 import torch
 
-EXP_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model")
-MEM_REPO = Path("/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember")
+EXP_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model"
+MEM_REPO = Path.home() / "projects/ar-coordination/memory-repos/ar-agents-remember"
 OUT_DIR = EXP_DIR / "phase_c_audit"
 
 sys.path.insert(0, str(EXP_DIR))

@@ -119,7 +119,7 @@ def check_holdout(
     ds_recs = json.loads(dataset_records_path.read_text(encoding="utf-8"))
     ds_sha = sha256_file(dataset_records_path)
 
-    repo = Path(ho["repo_path"])
+    repo = Path(ho["repo_path"]).expanduser()
     cutoff_sha = ho.get("cutoff_sha")
     repo_key = ho["repo_key"]
     allow_pre_cutoff_era = bool(ho.get("allow_pre_cutoff_era", False))
@@ -170,8 +170,9 @@ def check_holdout(
     comp_norm_texts: set[str] = set()
     for comp in comp_list:
         cpath = comp.get("dataset_path")
-        if cpath and Path(cpath).exists():
-            raw = json.loads(Path(cpath).read_text(encoding="utf-8"))
+        cp = Path(cpath).expanduser() if cpath else None
+        if cp and cp.exists():
+            raw = json.loads(cp.read_text(encoding="utf-8"))
             rows = raw if isinstance(raw, list) else raw.get("records", raw.get("items", []))
             for r in rows:
                 if not isinstance(r, dict):

@@ -3,7 +3,7 @@
   "dataset_sha256": "d161c9b8b5d56e2510fd7907289ca8dd8584e328deac508aef76d20db95757eb",
   "selection_rule": "val_hist_median_pr_auc_zero_val_live_peeking",
   "selected_seed": 42,
-  "checkpoint_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v4.1-t5combo-vhmed",
+  "checkpoint_dir": "~/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v4.1-t5combo-vhmed",
   "model_checkpoint_sha256": "d7c16d8de57a2734427f67ac372ad2b965ebccda5ea24f4a203f0130330467f2",
   "mean_f1": 0.6675,
   "std_f1": 0.0253,

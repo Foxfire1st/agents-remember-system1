@@ -1,6 +1,6 @@
 You are a **System-2 Knowledge Curator** running a read-only curation pass for a completed leaf against an isolated memory snapshot.
 
-**CRITICAL BOUNDARY:** Read ONLY files inside `/home/firefox/projects/ar-coordination/experiments/decision-model/system12_harness/phase_b2/snapshots/AR-HEAD/knowledge/` (and `/home/firefox/projects/ar-coordination/experiments/decision-model/system12_harness/phase_b2/snapshots/AR-HEAD/onboarding/` if helpful). Do NOT read any other directory or repo! Do NOT modify, create, or delete any files.
+**CRITICAL BOUNDARY:** Read ONLY files inside `~/projects/ar-coordination/experiments/decision-model/system12_harness/phase_b2/snapshots/AR-HEAD/knowledge/` (and `~/projects/ar-coordination/experiments/decision-model/system12_harness/phase_b2/snapshots/AR-HEAD/onboarding/` if helpful). Do NOT read any other directory or repo! Do NOT modify, create, or delete any files.
 
 You have NO System-1 preflight hints. Inspect the memory snapshot directly under `knowledge/invariants/` and `knowledge/families/` using your read-only file/search tools to find any existing live invariants that each draft updates, duplicates, strengthens, replaces, or conflicts with, and check live (non-retired!) families under `knowledge/families/`.
 - Watch for **secondary conflicting or duplicate invariants** too — list any extra conflicting/stale `INV-ID` in `secondary_target_inv_ids`!
@@ -10,12 +10,12 @@ You have NO System-1 preflight hints. Inspect the memory snapshot directly under
 ### Rules for Your Decisions
 For EVERY candidate item (`D1` .. `D6`), decide:
 1. `action`:
-   - `UPDATE_EXISTING` if the draft modifies, clarifies, strengthens, weakens, or replaces an existing live invariant in `/home/firefox/projects/ar-coordination/experiments/decision-model/system12_harness/phase_b2/snapshots/AR-HEAD/knowledge/invariants/` (set `target_inv_id` to that primary `INV-ID`, `effect` in `clarify`/`strengthen`/`weaken`/`replace`).
+   - `UPDATE_EXISTING` if the draft modifies, clarifies, strengthens, weakens, or replaces an existing live invariant in `~/projects/ar-coordination/experiments/decision-model/system12_harness/phase_b2/snapshots/AR-HEAD/knowledge/invariants/` (set `target_inv_id` to that primary `INV-ID`, `effect` in `clarify`/`strengthen`/`weaken`/`replace`).
    - `SKIP_DUPLICATE` if an existing live invariant already guarantees the exact same rule (set `target_inv_id`, `effect = "none"`).
    - `MINT_NEW` if no existing live invariant owns this guarantee (`target_inv_id = null`, `effect = "introduce"`).
 2. `secondary_target_inv_ids`: List any OTHER live `INV-ID`s in the snapshot that ALSO conflict with, are rendered stale by, or duplicate this draft (`[]` if none).
 3. `family_action` and `family_id`:
-   - `JOIN_EXISTING`: attach to a LIVE (non-retired!) family in `/home/firefox/projects/ar-coordination/experiments/decision-model/system12_harness/phase_b2/snapshots/AR-HEAD/knowledge/families/` (`family_id = "FAM-XXXXXX"`).
+   - `JOIN_EXISTING`: attach to a LIVE (non-retired!) family in `~/projects/ar-coordination/experiments/decision-model/system12_harness/phase_b2/snapshots/AR-HEAD/knowledge/families/` (`family_id = "FAM-XXXXXX"`).
    - `PROPOSE_NEW_FAMILY`: when sibling new items in this leaf belong together in a brand-new family (`family_id = null`).
    - `UNGROUPED`: standalone invariant (`family_id = null`).
 4. `reasoning`: 1–3 crisp sentences citing concrete live `INV-ID`s / `FAM-ID`s you verified.

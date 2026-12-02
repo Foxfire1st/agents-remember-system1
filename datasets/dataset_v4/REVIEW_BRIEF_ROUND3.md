@@ -34,4 +34,4 @@
 - `dataset_v4/split_exclusions_ledger.json` (full per-record exclusion ledger)
 - `dataset_v4/MANIFEST.json`, `dataset_v4/all_records.json`, `dataset_v4/dropped_records.json`
 
-Please save your Round 3 delta sign-off to `/home/firefox/projects/ar-coordination/experiments/decision-model/reviews/dataset_v4/round3/<opus|deepseek|riemann>.md` and reply via `role_message` to `9bec7b58-3088-4f6a-b329-073f2517f47e` with **`SATISFIED`** (or any remaining blocker). Once all 3 seats sign `SATISFIED`, we will generate the interactive browser HTML spot-check viewer for the developer.
+Please save your Round 3 delta sign-off to `~/projects/ar-coordination/experiments/decision-model/reviews/dataset_v4/round3/<opus|deepseek|riemann>.md` and reply via `role_message` to `9bec7b58-3088-4f6a-b329-073f2517f47e` with **`SATISFIED`** (or any remaining blocker). Once all 3 seats sign `SATISFIED`, we will generate the interactive browser HTML spot-check viewer for the developer.

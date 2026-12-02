@@ -104,8 +104,13 @@ def format_s1_only(it: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
+def resolve_snap_dir(raw: str) -> Path:
+    p = Path(raw).expanduser()
+    return p if p.is_absolute() else (PROJECT_ROOT / p).resolve()
+
+
 def build_item_prompt(suite_pack: dict[str, Any], it: dict[str, Any], arm: str) -> str:
-    snap_dir = suite_pack["snapshot_dir"]
+    snap_dir = resolve_snap_dir(suite_pack["snapshot_dir"])
     siblings = [f"{x['item_id']} ({x['title']})" for x in suite_pack["items"] if x["item_id"] != it["item_id"]]
     sib_line = "; ".join(siblings) if siblings else "(single-item leaf)"
 
@@ -468,7 +473,7 @@ def main() -> None:
                     "arm": arm,
                     "rep": rep,
                     "prompt_text": ptxt,
-                    "snapshot_dir": sp["snapshot_dir"],
+                    "snapshot_dir": str(resolve_snap_dir(sp["snapshot_dir"])),
                 })
 
     print(
@@ -521,7 +526,7 @@ def main() -> None:
         items = suite_items_map[skey]
         s1_decs = [make_s1_only_decision(it) for it in items]
         s1_total_preflight_sec += sum(it["system1_v41"]["latency_ms"] for it in items) / 1000.0
-        scored_s1 = sc.score_decisions(items, s1_decs, Path(sp["snapshot_dir"]), suite_key=skey)
+        scored_s1 = sc.score_decisions(items, s1_decs, resolve_snap_dir(sp["snapshot_dir"]), suite_key=skey)
         s1_only_suite_scores[skey] = scored_s1
         s1_only_rows.extend(scored_s1["rows"])
 
@@ -556,7 +561,7 @@ def main() -> None:
     for skey in active_suites:
         sp = pack["suites"][skey]
         items = suite_items_map[skey]
-        snap_dir = Path(sp["snapshot_dir"])
+        snap_dir = resolve_snap_dir(sp["snapshot_dir"])
         for it in items:
             item_meta[it["item_id"]] = {
                 "suite_key": skey,
@@ -725,7 +730,7 @@ def main() -> None:
                             total_tokens=suite_tot if has_all_tok else None,
                         ),
                         parse_error=parse_err,
-                        raw_output_path=str(suite_raw_path),
+                        raw_output_path=suite_raw_path.relative_to(PROJECT_ROOT).as_posix(),
                         raw_output_sha256=sha256_str(suite_raw_txt),
                         scored={k: v for k, v in scored.items() if k != "rows"},
                         items=item_recs,

@@ -12,7 +12,7 @@ import sys
 import time
 from pathlib import Path
 
-B2_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model/system12_harness/phase_b2")
+B2_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model/system12_harness/phase_b2"
 sys.path.insert(0, str(B2_DIR))
 from scoring import OUTPUT_SCHEMA, build_prompt, score_dummy, score_historical  # noqa: E402
 

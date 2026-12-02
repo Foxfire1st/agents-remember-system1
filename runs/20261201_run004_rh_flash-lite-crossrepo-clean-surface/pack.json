@@ -4,7 +4,7 @@
       "suite_key": "RH-R20a",
       "base_ref": "f998b22~1",
       "target_ref": "f998b22",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run004_rh_flash-lite-crossrepo-clean-surface/snapshots/RH-R20a",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261201_run004_rh_flash-lite-crossrepo-clean-surface/snapshots/RH-R20a",
       "snapshot_live_fams": [
         "FAM-033QTE",
         "FAM-AWJSBW",
@@ -600,7 +600,7 @@
       "suite_key": "RH-R18",
       "base_ref": "02aeddc~1",
       "target_ref": "02aeddc",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run004_rh_flash-lite-crossrepo-clean-surface/snapshots/RH-R18",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261201_run004_rh_flash-lite-crossrepo-clean-surface/snapshots/RH-R18",
       "snapshot_live_fams": [
         "FAM-033QTE",
         "FAM-AWJSBW",
@@ -1266,7 +1266,7 @@
       "suite_key": "RH-R06-Stage00",
       "base_ref": "9becc52~1",
       "target_ref": "9becc52",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run004_rh_flash-lite-crossrepo-clean-surface/snapshots/RH-R06-Stage00",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261201_run004_rh_flash-lite-crossrepo-clean-surface/snapshots/RH-R06-Stage00",
       "snapshot_live_fams": [
         "FAM-033QTE",
         "FAM-AWJSBW",

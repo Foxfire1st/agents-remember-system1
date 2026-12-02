@@ -16,7 +16,7 @@ import json
 import time
 from pathlib import Path
 
-BASE_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model/cross_repo_rh")
+BASE_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model/cross_repo_rh"
 PACKS = json.loads((BASE_DIR / "rh_replay_packs.json").read_text(encoding="utf-8"))
 PACK_BY_KEY = {p["leaf_key"]: p for p in PACKS}
 

@@ -11,7 +11,7 @@ import json
 import time
 from pathlib import Path
 
-RUN_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run003_ar_flash-lite-blind-verification")
+RUN_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model/runs/20261201_run003_ar_flash-lite-blind-verification"
 PACK = json.loads((RUN_DIR / "pack.json").read_text(encoding="utf-8"))
 MANIFEST = json.loads((RUN_DIR / "MANIFEST.json").read_text(encoding="utf-8"))
 SUITES = ["BLIND-POST-10", "BLIND-BUG-L77", "BLIND-BUG-L32", "BLIND-BUG-L78"]

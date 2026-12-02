@@ -3,7 +3,7 @@
   "name": "AR-BLIND-POST-EFC680322",
   "frozen_at": "2026-12-02T02:38:27.061811+00:00",
   "repo_key": "ar",
-  "repo_path": "/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember",
+  "repo_path": "~/projects/ar-coordination/memory-repos/ar-agents-remember",
   "cutoff_sha": "efc680322",
   "allow_pre_cutoff_era": false,
   "excluded_candidates": [
@@ -837,7 +837,7 @@
       ]
     }
   ],
-  "verified_against_dataset": "/home/firefox/projects/ar-coordination/experiments/decision-model/datasets/dataset_v4.1/all_records.json",
+  "verified_against_dataset": "~/projects/ar-coordination/experiments/decision-model/datasets/dataset_v4.1/all_records.json",
   "verified_against_dataset_sha256": "d161c9b8b5d56e2510fd7907289ca8dd8584e328deac508aef76d20db95757eb",
   "target_origin_counts": {
     "post_cutoff_target": 1,

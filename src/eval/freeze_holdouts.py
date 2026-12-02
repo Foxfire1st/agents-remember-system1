@@ -39,8 +39,8 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(PROJECT_ROOT / "src" / "eval"))
 import check_leakage_ancestry as cla  # noqa: E402
 
-AR_REPO = Path("/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember")
-RH_REPO = Path("/home/firefox/projects/ar-coordination/memory-repos/ar-rh-proof-skeleton")
+AR_REPO = Path.home() / "projects/ar-coordination/memory-repos/ar-agents-remember"
+RH_REPO = Path.home() / "projects/ar-coordination/memory-repos/ar-rh-proof-skeleton"
 HOLDOUT_DIR = PROJECT_ROOT / "datasets" / "holdouts"
 DEFAULT_DATASET = PROJECT_ROOT / "datasets" / "dataset_v4.1" / "all_records.json"
 

@@ -4,7 +4,7 @@
       "suite_key": "BLIND-POST-10",
       "base_ref": "071b9d0b744b",
       "target_ref": "13b501e30",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run003_ar_flash-lite-blind-verification/snapshots/BLIND-POST-10",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261201_run003_ar_flash-lite-blind-verification/snapshots/BLIND-POST-10",
       "snapshot_live_fams": [
         "FAM-04M3Z0",
         "FAM-06ZJJ0",
@@ -1002,7 +1002,7 @@
       "suite_key": "BLIND-BUG-L77",
       "base_ref": "893ae2f48~1",
       "target_ref": "893ae2f48",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run003_ar_flash-lite-blind-verification/snapshots/BLIND-BUG-L77",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261201_run003_ar_flash-lite-blind-verification/snapshots/BLIND-BUG-L77",
       "snapshot_live_fams": [
         "FAM-04M3Z0",
         "FAM-06ZJJ0",
@@ -1603,7 +1603,7 @@
       "suite_key": "BLIND-BUG-L32",
       "base_ref": "4efebd85a~1",
       "target_ref": "4efebd85a",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run003_ar_flash-lite-blind-verification/snapshots/BLIND-BUG-L32",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261201_run003_ar_flash-lite-blind-verification/snapshots/BLIND-BUG-L32",
       "snapshot_live_fams": [
         "FAM-04M3Z0",
         "FAM-06ZJJ0",
@@ -2284,7 +2284,7 @@
       "suite_key": "BLIND-BUG-L78",
       "base_ref": "934debc1a~1",
       "target_ref": "934debc1a",
-      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run003_ar_flash-lite-blind-verification/snapshots/BLIND-BUG-L78",
+      "snapshot_dir": "~/projects/ar-coordination/experiments/decision-model/runs/20261201_run003_ar_flash-lite-blind-verification/snapshots/BLIND-BUG-L78",
       "snapshot_live_fams": [
         "FAM-04M3Z0",
         "FAM-06ZJJ0",

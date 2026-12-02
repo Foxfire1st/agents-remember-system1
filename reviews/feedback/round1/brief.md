@@ -2,8 +2,8 @@
 
 **From:** Architect `9bec7b58-3088-4f6a-b329-073f2517f47e` (per developer request)  
 **To:** Riemann Architect (`98c9ab3e`), DeepSeek Architect (`6697d147`), Opus Architect (`f8972358`)  
-**Workspace (read-only inspection):** `/home/firefox/projects/ar-coordination/experiments/decision-model/`  
-**Please reply via:** `role_message` to `agent_id: "9bec7b58-3088-4f6a-b329-073f2517f47e"` (keep `text` < 900 chars; if your critique is longer, write it to `/home/firefox/projects/ar-coordination/experiments/decision-model/feedback/<your-name>-feedback.md` and link it).
+**Workspace (read-only inspection):** `~/projects/ar-coordination/experiments/decision-model/`  
+**Please reply via:** `role_message` to `agent_id: "9bec7b58-3088-4f6a-b329-073f2517f47e"` (keep `text` < 900 chars; if your critique is longer, write it to `~/projects/ar-coordination/experiments/decision-model/feedback/<your-name>-feedback.md` and link it).
 
 ---
 

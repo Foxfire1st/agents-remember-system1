@@ -1,6 +1,6 @@
 # Decision Log — `decision-model` Experiment
 
-Chronological architectural, modeling, evaluation, and governance log for `/home/firefox/projects/ar-coordination/experiments/decision-model/`.  
+Chronological architectural, modeling, evaluation, and governance log for `~/projects/ar-coordination/experiments/decision-model/`.  
 Timestamps use local `CET` (`UTC+1`), grounded in artifact creation times and review receipts. Every entry is append-only (superseded decisions stay visible with a `Superseded by DM-XXX` pointer so the GitHub history remains transparent).
 
 ---
@@ -322,8 +322,8 @@ Timestamps use local `CET` (`UTC+1`), grounded in artifact creation times and re
 
 
 ### `DM-031` — `2026-12-02 06:42 CET` — Promoted to Standalone Repository `agents-remember-system1` (Git Initialized & Pushed)
-- **Status:** Executed (`/home/firefox/projects/agents-remember-system1`, remote `https://github.com/Foxfire1st/agents-remember-system1`)
-- **Action:** Moved project wholesale out of `ar-coordination/experiments/decision-model/` to `/home/firefox/projects/agents-remember-system1` alongside `ar-coordination/` and `agents-remember/`. Updated active script/config path references (`17` files) while keeping immutable `runs/`, `reviews/`, `datasets/holdouts/*.json`, and `archive/` untouched. Re-verified `.venv-rocm` and `src/eval/verify_scorer_determinism.py` pass at the new path.
+- **Status:** Executed (`~/projects/agents-remember-system1`, remote `https://github.com/Foxfire1st/agents-remember-system1`)
+- **Action:** Moved project wholesale out of `ar-coordination/experiments/decision-model/` to `~/projects/agents-remember-system1` alongside `ar-coordination/` and `agents-remember/`. Updated active script/config path references (`17` files) while keeping immutable `runs/`, `reviews/`, `datasets/holdouts/*.json`, and `archive/` untouched. Re-verified `.venv-rocm` and `src/eval/verify_scorer_determinism.py` pass at the new path.
 - **Version Control:** Initialized standalone Git repository (`main`), added `.gitignore` exclusions for `.venv-rocm/`, `models/`, `models_export/`, `cache/`, `**/snapshots/`, `*.npz`, `*.tar`, and `reviews/grok_bot_mail_box/`, and pushed initial import to `https://github.com/Foxfire1st/agents-remember-system1` (closing Grok's Round 3 git-versioning requirement before any v2 pre-registration or hold-out freeze).
 - **Archive Note:** DeepSeek updated `reviews/runs/round3/deepseek.md` with two minor wording clarifications (`SHA-256: db7e1af3…`, 94 lines; verdict and evidence unchanged from `DM-030`).
 
@@ -352,3 +352,12 @@ Timestamps use local `CET` (`UTC+1`), grounded in artifact creation times and re
   - Flags same exploratory deviations as Grok/DeepSeek (`T5_combo` & seed `137` `argmax(val_hist)` not in pre-reg; pre-reg edited at `03:43` post-Stage 1; `B2` dropped `40` `A2` statements on `19/35` items so `B2-A2` confounded layout + S1; unreported `run007` ungrouped regression `9.00 → 5.67`; `A2 -28.5%` wall unverified without tokens).
   - Additional checker hardening queued before v2 freeze: make `check_leakage_ancestry.py` fail closed on omitted `--components`, omitted DEV registry, git rc=128, or `--allow-skip-cos`; add RH cutoff-memory check; add `run005`–`run009` (all 35 v1 items) to `protocols/registry/dev_inspected_registry.json`; log prompt-template SHA in every `MANIFEST.json`.
   - Recommends two high-leverage next steps: (1) zero-LLM measurement of historical `impact(files)` miss rate (exact accuracy ceiling for Curator S1), and (2) whole-memory **Consolidator batch** duplicate/subsumption/family proposals (where `impact` cannot help and S1's ~0.69 F1 on two-record pairs directly targets duplicate & family quality).
+
+
+### `DM-034` — `2026-12-02 09:37 CET` — Local Home Path Scrub, Pre-Commit Guard & Standing Rule (`AGENTS.md` §2.7)
+- **Status:** Executed (`0` local home paths remaining across all tracked files)
+- **Changes:**
+  - Replaced hardcoded local home paths across `9` active `src/` scripts with `Path.home()` / `Path(__file__).resolve()` and added `.expanduser()` + repo-relative path storage in `src/eval/{check_leakage_ancestry,prepare_stage2_pack,run_agy_isolated_eval}.py` so new runs never emit local user paths.
+  - Added gitignored local scrub helper (`tools/local_scrub_paths.py`) and installed `.git/hooks/pre-commit` to block any future commit containing `/home/<user>/` or `/Users/<user>/`.
+  - Scrubbed `124` historical tracked files (`~/...`) with zero semantic or label edits. The 3 burned v1 hold-out `.sha256` sidecars were refreshed solely for their `repo_path` / `verified_against_dataset` path scrub (`AR-BLIND-POST-EFC680322`: `f1e63a3a… -> 74e886b0…`; `RH-BLIND-POST-R18`: `b7017ddc… -> a3889523…`; `RH-ZERO-SHOT-PRE-R18-UNSEEN`: `4e77c5aa… -> d028c6f5…`).
+  - Documented as Standing Rule #7 in `AGENTS.md`.

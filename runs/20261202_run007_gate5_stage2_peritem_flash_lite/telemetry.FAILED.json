@@ -129,7 +129,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_A1_control_raw_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_A1_control_raw_r1.json",
       "raw_output_sha256": "238b8b87a559b710c10143129eed7f7a2c88388ffb3dd021d21efb7facb42f35",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -244,7 +244,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_A1_control_raw_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_A1_control_raw_r2.json",
       "raw_output_sha256": "5add3669bdd646496eb0cbd3b13dee02614e8ce7bf8e1744af76a1cd1af21fa1",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -359,7 +359,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_A1_control_raw_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_A1_control_raw_r3.json",
       "raw_output_sha256": "33c24b12bfa3ea115fb6071b3fa638ccac42954304266a812f311ad29ac933ad",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -474,7 +474,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_A2_product_baseline_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_A2_product_baseline_r1.json",
       "raw_output_sha256": "12cdc9952fac34768e51eeca100f95be8c295b1c7e0f83d925fc441149516de5",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -589,7 +589,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_A2_product_baseline_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_A2_product_baseline_r2.json",
       "raw_output_sha256": "fee6e5657ff2e6b78406616a196135fc4674c1454a030f63fa478a66c2290dc5",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -704,7 +704,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_A2_product_baseline_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_A2_product_baseline_r3.json",
       "raw_output_sha256": "4f20972baaace18bbf8ad4687e59c3247d7cf8797f1fbb10d0d1958939bbb0b4",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -819,7 +819,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_B2_product_plus_s1_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_B2_product_plus_s1_r1.json",
       "raw_output_sha256": "9767ceea8a7935628a0c1b585c25b90a5370342a26cdd4e954844eacc45984db",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -934,7 +934,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_B2_product_plus_s1_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_B2_product_plus_s1_r2.json",
       "raw_output_sha256": "b709b0de73ebe5f88755e329e65179c618178d1f199711e3832d9d26c9441d26",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -1049,7 +1049,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_B2_product_plus_s1_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-BUG-L74_B2_product_plus_s1_r3.json",
       "raw_output_sha256": "043b8da9816f7ab7fe1253b6b82d268471a7ed8b5ef0087970c5b7673aae36f5",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -1164,7 +1164,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_A1_control_raw_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_A1_control_raw_r1.json",
       "raw_output_sha256": "5a0528502490f94ac0164255ba0434462e2f0fea54a892e24a3c152d51fb7016",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -1347,7 +1347,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_A1_control_raw_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_A1_control_raw_r2.json",
       "raw_output_sha256": "67303d860f71bbca13f2255853d04a2b83c4e5621bb5a56727ccd9c1bcd29a4f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -1530,7 +1530,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_A1_control_raw_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_A1_control_raw_r3.json",
       "raw_output_sha256": "01e0b07bb7059bbdfe0c279520715d0f32ccad4bfda7b17e67befcb056fde6ab",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -1713,7 +1713,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_A2_product_baseline_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_A2_product_baseline_r1.json",
       "raw_output_sha256": "1d76b959fdc2e55800be4bb7d6da0434c21278b48d65d3357854e2004b536ccf",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -1896,7 +1896,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_A2_product_baseline_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_A2_product_baseline_r2.json",
       "raw_output_sha256": "a719436e37f5229c59733cd74829f018e5fdb18a5faabaf5736e5d154b8dd746",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -2079,7 +2079,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_A2_product_baseline_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_A2_product_baseline_r3.json",
       "raw_output_sha256": "2ff565635d4a469cf51586f1d3d3016fc59dc4b0771c1561efb6719343f5ed2e",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -2262,7 +2262,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_B2_product_plus_s1_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_B2_product_plus_s1_r1.json",
       "raw_output_sha256": "6b066cf636289c4955dc7c585704e081ba44d500e2fe37df6920821461d3f11f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -2445,7 +2445,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_B2_product_plus_s1_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_B2_product_plus_s1_r2.json",
       "raw_output_sha256": "0ecb83b4bebf26a9ebc491e504e279f9aaf832debc98a18cf248f877ee154d86",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -2628,7 +2628,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_B2_product_plus_s1_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DASH-START_B2_product_plus_s1_r3.json",
       "raw_output_sha256": "3a61515282c521aedfcef72c16422496c65cb99038aab2d4f8ab00bc2eec89ca",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -2811,7 +2811,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_A1_control_raw_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_A1_control_raw_r1.json",
       "raw_output_sha256": "31e12cf68e68bbec797573662c7c8cd4266d80c0dbaf8d3f6f6bfed0ba37b573",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -2909,7 +2909,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_A1_control_raw_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_A1_control_raw_r2.json",
       "raw_output_sha256": "88b9d7c187b5a419e30cf8b9abf2a1569a0cb04102e562df839b6d00c0fc2685",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -3007,7 +3007,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_A1_control_raw_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_A1_control_raw_r3.json",
       "raw_output_sha256": "9a3071aab43a8a7c34614a125312d23c2261f783179952dd0d4e04a9549e7e04",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -3105,7 +3105,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_A2_product_baseline_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_A2_product_baseline_r1.json",
       "raw_output_sha256": "6043c7eb3f590b1177b320b24a48de042da037b7366c00535f6209a921f9363e",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -3203,7 +3203,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_A2_product_baseline_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_A2_product_baseline_r2.json",
       "raw_output_sha256": "71624d3f6e90d370d7b5282b137be4af5d0ad33a3e6f5294a89921a1de836776",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -3301,7 +3301,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_A2_product_baseline_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_A2_product_baseline_r3.json",
       "raw_output_sha256": "cb65c67ca9d8cc74fa19f76cfa15833645e16b1a06524fdd277cc15daf5e99dc",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -3399,7 +3399,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_B2_product_plus_s1_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_B2_product_plus_s1_r1.json",
       "raw_output_sha256": "86e6ee37fe3e0349a87742043a0e817265128b400f38b272eca342c4c8e319de",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -3497,7 +3497,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_B2_product_plus_s1_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_B2_product_plus_s1_r2.json",
       "raw_output_sha256": "529ff15c741a26001428aec2161416301ecb0f3a81ca7cddb0bdad76f4ac58ee",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -3595,7 +3595,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_B2_product_plus_s1_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L20_B2_product_plus_s1_r3.json",
       "raw_output_sha256": "a56ad1a103e8dd065335ac075a100e9228f02032a50d6672fbff4ae0d0033e68",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -3693,7 +3693,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"8e176013-b083-4e5d-98a6-98d2a45754e3\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m47s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m47s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_A1_control_raw_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_A1_control_raw_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -3791,7 +3791,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_A1_control_raw_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_A1_control_raw_r2.json",
       "raw_output_sha256": "007ce5ff35a2e8a63943482fe2e9991eaf922f813b32d7b0d5f4450e700feea8",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -3889,7 +3889,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"17da5609-bf79-4a9e-b702-f65f7e3033af\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m45s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m45s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_A1_control_raw_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_A1_control_raw_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -3987,7 +3987,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_A2_product_baseline_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_A2_product_baseline_r1.json",
       "raw_output_sha256": "a95c8d9911f8fcd136ef0cd3f9d45629157937f315de451f6765cc715e9d24d7",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -4085,7 +4085,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_A2_product_baseline_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_A2_product_baseline_r2.json",
       "raw_output_sha256": "4d4fc84901a690f86462f4e1c0ee3f7f746bdc7e965f854a464ea95a04391305",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -4183,7 +4183,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_A2_product_baseline_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_A2_product_baseline_r3.json",
       "raw_output_sha256": "341f22591b3494a6f29a8df5db58d7032b5926a815af08668f2b27316c1691b4",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -4281,7 +4281,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_B2_product_plus_s1_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_B2_product_plus_s1_r1.json",
       "raw_output_sha256": "81d4dc2fef2f4a5481c6792199d516708b6cc4c00d53374d15e92655f43a0d27",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -4379,7 +4379,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_B2_product_plus_s1_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_B2_product_plus_s1_r2.json",
       "raw_output_sha256": "6e433524e47f4bc5040925ac9122b54f99a8518f578a69739379b57be969e798",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -4477,7 +4477,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": null,
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_B2_product_plus_s1_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-DEP-L25_B2_product_plus_s1_r3.json",
       "raw_output_sha256": "c230fe2163bebc03a2b1e09332e661833736b3857950c1d7f9da50f0c8b04a19",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -4575,7 +4575,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"c951fb7a-58e7-41a3-9849-ef3c8e3f3408\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m43s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m43s.; failed to run agent \"d1e24587-4074-4c4e-8e29-177ba8e1a814\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.; failed to run agent \"9772c71c-333f-4860-a7fb-07876e04407e\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m42s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m42s.; failed to run agent \"b00f5386-9eef-40ee-8850-9437b0f5974a\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.; failed to run agent \"f5cf9857-5ad8-4c53-b7dd-46528cc6c8fa\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m39s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m39s.; failed to run agent \"10ee6d88-f7d4-40c5-9efc-5765341cde4d\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_A1_control_raw_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_A1_control_raw_r1.json",
       "raw_output_sha256": "1cc48a24ea1f96fa308c8a6a512063d4bb2ce164dde8ac39290889c63e4e10cf",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -4775,7 +4775,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"b099b691-2f0c-4ce4-9edd-5060879ab38b\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m47s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m47s.; failed to run agent \"328ed716-aff9-4877-aa29-68bfe7ab7432\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m40s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m40s.; failed to run agent \"ef258a23-1284-4580-b61e-645425543eb5\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m42s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m42s.; failed to run agent \"495f4d88-a453-463e-a95b-631942c16941\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m40s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m40s.; failed to run agent \"2cae7bc4-04af-43f9-ae19-ef3291af78ac\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.; failed to run agent \"baee14b0-0776-4466-bdb4-9295592e94d5\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_A1_control_raw_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_A1_control_raw_r2.json",
       "raw_output_sha256": "ce4e341dbf059e36e66a8f23317947c68a012f6de70ed786cde1c465d35e77a3",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -4975,7 +4975,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"6149ce2e-fc44-48da-9de1-e8a6faab8f0d\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m45s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m45s.; failed to run agent \"14f2e2c8-facc-4867-91f4-2f24678fd982\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m43s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m43s.; failed to run agent \"4388a452-9fc8-4077-b628-5cb7cc1e6e4c\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m42s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m42s.; failed to run agent \"c4049c06-1557-43ea-a994-146a8d3a5c6d\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m39s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m39s.; failed to run agent \"2fa1194a-aca5-454c-9076-309fc1854da3\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.; failed to run agent \"818a0ca9-2cc9-48d0-9b90-2a311d3f6269\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m37s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m37s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_A1_control_raw_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_A1_control_raw_r3.json",
       "raw_output_sha256": "000692f4d52cdeac61944f2990b59c0302c87f5434a69afbcc5a4b382f4bdb4b",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -5175,7 +5175,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"28eea5f4-06ba-4ffb-bec0-a5b1410acde0\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m44s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m44s.; failed to run agent \"ddbdbf14-bff6-48ab-b32e-50c364843cb9\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m43s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m43s.; failed to run agent \"58a2799c-c7aa-458f-8a71-96df6517f445\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m42s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m42s.; failed to run agent \"c85c3cf9-fa40-4a3a-954e-095d024dfdc5\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m39s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m39s.; failed to run agent \"246d530e-28e9-4487-b4d9-01897f42c91d\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.; failed to run agent \"9b34b4ea-c05f-4453-b0d0-48afcace7665\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m37s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m37s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_A2_product_baseline_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_A2_product_baseline_r1.json",
       "raw_output_sha256": "0930dc05e8ee30710790d711856bfc0ca7ceeb3fa3995901d45462a0f9748062",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -5375,7 +5375,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"c9e44a61-e85c-4151-8c28-6a84d735bdb6\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m44s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m44s.; failed to run agent \"04de520d-d6f4-4631-84c3-435c04e89d76\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m40s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m40s.; failed to run agent \"7045e8bb-d27c-4959-bc1a-c87264b05b5c\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m41s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m41s.; failed to run agent \"47f37626-97d1-440a-a69f-3ea81e095644\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m39s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m39s.; failed to run agent \"d093b62c-0d5f-403c-a3a8-6cca42797c7e\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.; failed to run agent \"46db0da0-da8e-49c4-b242-dd48bfbe8f6c\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m37s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m37s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_A2_product_baseline_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_A2_product_baseline_r2.json",
       "raw_output_sha256": "2d32b18b82928d33f187ac1a73a9e31824b75c481f3bd1261ab267be52f620ab",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -5575,7 +5575,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"47f01744-31e2-4c7e-8cc6-56b9ba0ca5b0\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m43s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m43s.; failed to run agent \"ab8124d2-98ee-4cf1-a42a-a44df8153973\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.; failed to run agent \"3a137ea4-9d19-4967-b363-ee772793fba5\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m41s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m41s.; failed to run agent \"f9dcd7c9-b0dc-453e-b841-86bced79e8a0\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m39s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m39s.; failed to run agent \"bd8d4032-cb72-4270-8b1a-f08d519f01e2\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.; failed to run agent \"2cbcf57c-1a1a-4ff6-b407-ce60831f29bb\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m37s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m37s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_A2_product_baseline_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_A2_product_baseline_r3.json",
       "raw_output_sha256": "351df4747ae8ca2fd763067910423686a7d91adcd749eccceebd0d8faeb7d0f0",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -5775,7 +5775,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"3f06bad4-dc4d-4460-b9df-b1d765df837b\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m42s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m42s.; failed to run agent \"9b0956a4-c1c1-4426-a750-b7b6aea28245\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m43s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m43s.; failed to run agent \"cb5e671a-31cd-42f0-98c2-c41c5a485527\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m41s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m41s.; failed to run agent \"1a02c945-acb9-4222-a36d-4fa305ab7a50\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m39s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m39s.; failed to run agent \"f7f2617a-86bc-41a2-a584-e2102e443680\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.; failed to run agent \"3f5316aa-7b15-4a7d-a2b7-25c10fbf81ce\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m36s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m36s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_B2_product_plus_s1_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_B2_product_plus_s1_r1.json",
       "raw_output_sha256": "bde469e8c58bf7a86e4c5468213a426a8a45bebff41addd49c3ef2e4fd48da8d",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -5975,7 +5975,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"fb518185-7c57-4bc4-b8e6-3f0c3eb0f21a\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m43s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m43s.; failed to run agent \"d0f3e233-0926-48b8-aee1-f2fd86df2e3a\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m43s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m43s.; failed to run agent \"084c6381-240a-4875-99ac-a71ae4c5c6d3\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m40s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m40s.; failed to run agent \"7d492f8a-cbfc-403e-a45b-e2c19569130d\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.; failed to run agent \"dc01b1dc-afd6-4857-a030-ceb75590dca1\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m36s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m36s.; failed to run agent \"b7681d45-05eb-40bb-a5dc-4dba65060f8c\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.; failed to run agent \"cd839b02-197b-4da0-aeb3-4727bfe6ca63\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_B2_product_plus_s1_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_B2_product_plus_s1_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -6175,7 +6175,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"cce60349-e064-4731-a824-bc0c7a156ba9\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m47s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m47s.; failed to run agent \"bfbd8132-6745-4a06-8d1c-dd2536248c5b\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m41s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m41s.; failed to run agent \"103a9dde-a2de-4ee3-be30-7d51d46543a1\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m42s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m42s.; failed to run agent \"424ef4bd-2193-4c77-a069-8b6e3d5b3f73\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m40s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m40s.; failed to run agent \"c4d39147-b0e2-4a96-9aa7-acdb991548f4\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.; failed to run agent \"2921c274-309d-4593-a8fc-1d3f42e15a9f\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m38s.; failed to run agent \"023bbd7f-7bfa-44c4-869c-4e81cb71e5fd\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m34s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m34s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_B2_product_plus_s1_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-KNO-COMPACT_B2_product_plus_s1_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -6375,7 +6375,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"1bd3a3db-82ae-4cc7-9586-5d7baeef0480\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m36s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m36s.; failed to run agent \"d1dbc628-30d0-42db-a22c-4bfc21b447ab\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.; failed to run agent \"fa78ea7f-9c4b-4913-8a29-a9e4a44b35ce\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m34s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m34s.; failed to run agent \"202be0b6-eb4f-4c01-9268-453d6cc8625c\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.; failed to run agent \"729f0834-e9be-4ca9-be84-3aa68e3c9b2c\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.; failed to run agent \"c520b781-ea4b-4244-b92f-4a0fd5487af1\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.; failed to run agent \"a42c543b-f38e-4024-b0ed-a9722ae20000\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_A1_control_raw_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_A1_control_raw_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -6575,7 +6575,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"3f57e762-3b65-476b-929e-bee19107f8af\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m36s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m36s.; failed to run agent \"552de4e7-9445-491f-ab68-fa8246ea24ba\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.; failed to run agent \"5040b467-c541-41d4-9f2f-aae7f417f5f9\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.; failed to run agent \"094a2c84-aae9-44cd-99a4-dd4a784dbdaf\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.; failed to run agent \"75a1a5e6-54ef-4b26-88b2-295db3bddf84\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m31s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m31s.; failed to run agent \"b68ae76b-9ec9-4b07-afcd-449c8853131b\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.; failed to run agent \"b6519b2c-6752-4dbf-8634-479f6cef231f\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_A1_control_raw_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_A1_control_raw_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -6775,7 +6775,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"e614062b-f359-4c6c-a531-c800b23edc5e\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.; failed to run agent \"707ad587-e845-4649-861d-59d3e03d36dc\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.; failed to run agent \"8b7bcbfb-4dd2-48ba-a3ea-8652e538fac7\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.; failed to run agent \"3f64b0f1-671f-4b9b-b377-8b72b46c565f\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.; failed to run agent \"048519da-a429-46f9-a990-e97918815964\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.; failed to run agent \"84cfd18a-141a-493e-ab24-68e8b6b23869\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.; failed to run agent \"05b0412e-659e-43eb-8a42-b3f34fab2965\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_A1_control_raw_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_A1_control_raw_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -6975,7 +6975,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"8fc6f5bc-0cf9-4944-9cdd-e9732ca5edda\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m36s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m36s.; failed to run agent \"2f6fbaf0-9155-4063-988b-16682be9d4b9\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.; failed to run agent \"15e77f2e-aa19-4e31-bedc-ad4495e3a0bc\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.; failed to run agent \"02ec04bb-3c3f-452b-82a8-f396a52cdfa2\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.; failed to run agent \"b28c8f1a-6647-456f-849e-5004247db4e9\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m31s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m31s.; failed to run agent \"75f8d3df-3b51-4df4-8d3a-45bb464629ea\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.; failed to run agent \"f042dce2-1fbd-4268-a84f-c1b3e357f9fb\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_A2_product_baseline_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_A2_product_baseline_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -7175,7 +7175,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"9f023d73-3d59-4e8e-a872-0a28b14b9d91\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m36s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m36s.; failed to run agent \"53ca5229-52aa-4570-a907-59938755373a\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.; failed to run agent \"27090d18-0380-4d9e-9d70-374cd6b50adb\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.; failed to run agent \"a7f637d8-cb01-46bb-912e-372153d01cb3\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.; failed to run agent \"15b76d40-7da6-4341-b859-69aab45973c6\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m31s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m31s.; failed to run agent \"27552561-9b9c-46fa-8fd8-24a66e8e7c41\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.; failed to run agent \"d842fd88-d13d-4fad-9980-d2f0bb8aaeaf\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_A2_product_baseline_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_A2_product_baseline_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -7375,7 +7375,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"8dfea381-d9a7-4602-84b2-d908e17d79e6\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.; failed to run agent \"d9a07474-3f34-4ace-9cf4-aad2a1f49122\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.; failed to run agent \"8346d8f1-89ad-4b19-bd52-97dc6906d850\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.; failed to run agent \"80776291-9971-4664-94d5-50d159a611a9\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.; failed to run agent \"9e67033d-12d9-45ed-8e77-9bb2952bb973\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m31s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m31s.; failed to run agent \"87215f04-6493-4295-a9f9-5e36f07ae8dd\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.; failed to run agent \"b8454d3e-f9f2-47dd-a8e1-8cc750b25481\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_A2_product_baseline_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_A2_product_baseline_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -7575,7 +7575,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"eea26ace-df26-4957-9425-bad402e52eba\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m31s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m31s.; failed to run agent \"4b6293d4-d1b7-4856-8e2d-ed512aa5044c\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m34s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m34s.; failed to run agent \"e55b37b9-8c9a-4e21-af3e-7c1364736b3f\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.; failed to run agent \"f0cf1bdf-3bb4-4820-a1c8-eab32f9b4cc7\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.; failed to run agent \"444ac6cb-e976-4521-8414-4e1058fadeaf\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.; failed to run agent \"befbf081-35bf-4fe1-8165-07601c4ff839\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.; failed to run agent \"3b56a0fc-f4b6-4830-a644-c6281195240e\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_B2_product_plus_s1_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_B2_product_plus_s1_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -7775,7 +7775,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"8aa548e9-81be-4882-a433-0c5f7ad7b966\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.; failed to run agent \"e644f31a-419a-486a-b69c-63410de873f4\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m34s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m34s.; failed to run agent \"c4b92a30-b0fb-4c50-901a-8fef034b5171\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m31s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m31s.; failed to run agent \"833df8ec-bbfe-4516-a15a-cdd1f2a16552\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.; failed to run agent \"dfc64bdc-9d6b-4f48-ac14-f39cb269aeb4\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.; failed to run agent \"56f77690-5be2-4cb3-bb68-9f7b451c2dbf\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.; failed to run agent \"ceddbfe7-ec53-4b33-bcf4-7c43c7c215f3\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_B2_product_plus_s1_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_B2_product_plus_s1_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -7975,7 +7975,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"04909fb6-8135-4811-b165-d340fcf6cd4f\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m35s.; failed to run agent \"b7dc8a6b-05f7-4afc-86de-76e686c230d1\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m34s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m34s.; failed to run agent \"29827bed-94b3-4187-8722-abe1350defaf\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m33s.; failed to run agent \"74d14fd2-104d-4595-9dd9-d3c9eb68a21b\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m32s.; failed to run agent \"8b1f534d-9d5b-433b-99b0-a13f763c10d5\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.; failed to run agent \"6f8720f7-a2d0-4e1c-8eba-a1dce2d2f6c0\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m30s.; failed to run agent \"1a9e4652-8cb4-4a33-a481-445324ef2177\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_B2_product_plus_s1_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_AR-HO-LRL-BUDGET_B2_product_plus_s1_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -8175,7 +8175,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"d7547351-78b8-4c10-9046-097b2e92e1a7\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_A1_control_raw_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_A1_control_raw_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -8273,7 +8273,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"b1386fbf-29b6-413c-9a91-f113fc565481\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_A1_control_raw_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_A1_control_raw_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -8371,7 +8371,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"c864ebcc-5a82-4ed1-8e2a-215be08397e3\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_A1_control_raw_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_A1_control_raw_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -8469,7 +8469,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"54652b91-9891-4b6c-9425-dc12706357d4\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_A2_product_baseline_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_A2_product_baseline_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -8567,7 +8567,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"b02c705e-b181-460e-9f1d-3c1643acc0e3\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m29s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_A2_product_baseline_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_A2_product_baseline_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -8665,7 +8665,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"2ed6ed78-5645-472a-bb44-4359509d0b99\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_A2_product_baseline_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_A2_product_baseline_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -8763,7 +8763,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"22a222d2-ed3d-46b6-a8fa-61230738aae0\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_B2_product_plus_s1_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_B2_product_plus_s1_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -8861,7 +8861,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"b495029c-1df1-4a82-9cab-e80d1b561b17\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_B2_product_plus_s1_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_B2_product_plus_s1_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -8959,7 +8959,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"3d859f05-add2-46a3-9fe6-03101f5b11be\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_B2_product_plus_s1_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-FIRSTPRIN_B2_product_plus_s1_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -9057,7 +9057,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"29e9725f-efa1-49e0-a1a3-c6754715f908\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_A1_control_raw_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_A1_control_raw_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -9155,7 +9155,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"deb249e2-b17c-4f0b-9769-757910bdc0c3\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_A1_control_raw_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_A1_control_raw_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -9253,7 +9253,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"7030a427-35d5-4142-982e-77061ef13d67\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_A1_control_raw_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_A1_control_raw_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -9351,7 +9351,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"085d8ec9-cefc-4cd7-a240-1f4a3a7b7e78\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_A2_product_baseline_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_A2_product_baseline_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -9449,7 +9449,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"f3f8f165-0759-452f-8f41-b5e8348d04ac\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_A2_product_baseline_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_A2_product_baseline_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -9547,7 +9547,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"efd73ee2-6b3d-4b96-b950-d6c418911dd9\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_A2_product_baseline_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_A2_product_baseline_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -9645,7 +9645,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"ee9d913c-dcff-4889-9076-6818ee4e63ae\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_B2_product_plus_s1_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_B2_product_plus_s1_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -9743,7 +9743,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"6ca4ecbc-2cdf-4a77-9e1c-f3682cea1179\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_B2_product_plus_s1_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_B2_product_plus_s1_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -9841,7 +9841,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"1515ecd9-c508-4691-89f1-8e5f5e5b3cbb\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_B2_product_plus_s1_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13a_B2_product_plus_s1_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -9939,7 +9939,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"578708d5-e911-44f2-8798-d2ba1772857d\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_A1_control_raw_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_A1_control_raw_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -10037,7 +10037,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"6656be4a-1891-45ae-8502-e81c7c25b85f\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_A1_control_raw_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_A1_control_raw_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -10135,7 +10135,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"d58beccc-eea8-4294-bd9a-227938a71557\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_A1_control_raw_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_A1_control_raw_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -10233,7 +10233,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"b882f0b7-e83b-43de-8638-86aab12873e8\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_A2_product_baseline_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_A2_product_baseline_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -10331,7 +10331,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"7b684718-8c02-4c04-84de-f39eec0151b6\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_A2_product_baseline_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_A2_product_baseline_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -10429,7 +10429,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"5b6bd4b0-7463-4856-96a8-5d654234f286\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m28s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_A2_product_baseline_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_A2_product_baseline_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -10527,7 +10527,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"ba7920ba-37b6-456f-b405-0ca85a837633\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m27s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m27s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_B2_product_plus_s1_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_B2_product_plus_s1_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -10625,7 +10625,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"7f68bd60-ae69-41fe-afe4-915d6f564c9a\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m27s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m27s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_B2_product_plus_s1_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_B2_product_plus_s1_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -10723,7 +10723,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"f0cc307d-ad2b-4528-9c4b-58164296a208\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m27s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m27s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_B2_product_plus_s1_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L13b_B2_product_plus_s1_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -10821,7 +10821,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"a3fce1b7-788a-48eb-846e-49e4dbecc65f\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m27s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m27s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_A1_control_raw_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_A1_control_raw_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -10919,7 +10919,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"88e1c695-5db3-471e-bba2-cc2301dadf5b\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_A1_control_raw_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_A1_control_raw_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -11017,7 +11017,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"b0b11927-7de7-448b-8e2f-4fcf38f798c1\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m27s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m27s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_A1_control_raw_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_A1_control_raw_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -11115,7 +11115,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"2625de24-77e6-4787-bef8-f00dd1e2d9ca\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_A2_product_baseline_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_A2_product_baseline_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -11213,7 +11213,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"aee7fa64-a3ab-4371-a378-5e5623189c1c\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_A2_product_baseline_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_A2_product_baseline_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -11311,7 +11311,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"30ad789c-c589-4a6f-903e-c9b6c6e84032\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_A2_product_baseline_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_A2_product_baseline_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -11409,7 +11409,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"0cd2e725-2708-4d78-9687-743cc5940781\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_B2_product_plus_s1_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_B2_product_plus_s1_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -11507,7 +11507,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"a14258e2-c7c3-4e3e-a800-e231aa38cfef\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_B2_product_plus_s1_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_B2_product_plus_s1_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -11605,7 +11605,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"0dfc79d0-d5b4-4c22-a4cd-cc71d0ed44c4\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_B2_product_plus_s1_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b1_B2_product_plus_s1_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -11703,7 +11703,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"e6e3018c-6db8-44fc-944b-a33d511e65ea\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_A1_control_raw_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_A1_control_raw_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -11801,7 +11801,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"b4658b48-f02a-47e0-92ff-3226fcf8ac50\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_A1_control_raw_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_A1_control_raw_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -11899,7 +11899,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"f2529640-3e83-45dd-a611-4d7ded977b84\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_A1_control_raw_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_A1_control_raw_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -11997,7 +11997,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"80aa25c2-1f62-4656-9a9c-71396511cb54\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_A2_product_baseline_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_A2_product_baseline_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -12095,7 +12095,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"f422fbd9-c8f5-40cb-ad26-f1d4db36eee0\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_A2_product_baseline_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_A2_product_baseline_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -12193,7 +12193,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"7a5d2659-c1b6-46af-987c-c7a9a903035a\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_A2_product_baseline_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_A2_product_baseline_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -12291,7 +12291,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"1f98860f-7718-4c7c-bf6f-7cfc5aa0f304\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_B2_product_plus_s1_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_B2_product_plus_s1_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -12389,7 +12389,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"f91da78b-620c-45ac-bd2c-a820209bb19e\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_B2_product_plus_s1_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_B2_product_plus_s1_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -12487,7 +12487,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"fa7d9245-77cb-40d9-b53e-a830a60bfb8c\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_B2_product_plus_s1_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-L14b2_B2_product_plus_s1_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -12585,7 +12585,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"47f43aa5-278d-46ed-89ed-de70274db281\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.; failed to run agent \"0318ad78-5484-4623-8a83-f3662e15ce30\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.; failed to run agent \"03abf5b2-1205-4b85-95c4-871f7e099f26\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.; failed to run agent \"fedc58b1-0a46-46bc-8f38-02d884b2fe01\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_A1_control_raw_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_A1_control_raw_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -12734,7 +12734,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"9cbedc79-935d-444e-876a-c9e3734a0076\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.; failed to run agent \"866b37d9-baed-4cac-ba26-b4c04ea9b00a\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.; failed to run agent \"c4bc0973-9f77-4956-9b4e-57b3d8e96130\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.; failed to run agent \"c8a2cc10-82bc-4bf4-a455-153de4ba9e1c\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_A1_control_raw_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_A1_control_raw_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -12883,7 +12883,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"3f3a7e75-62f0-4790-a220-c7d57a45361a\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.; failed to run agent \"fa2c732d-6b08-4209-8d8e-33a2b56a0f2f\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m25s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m25s.; failed to run agent \"cf146f4c-bd30-4243-b17e-fb2e71832147\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.; failed to run agent \"32dd914b-c469-407b-9582-53145fa1e2aa\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_A1_control_raw_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_A1_control_raw_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -13032,7 +13032,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"ea920b19-5aa3-41d7-9667-65b6778d0ba7\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.; failed to run agent \"79a3d4b1-d639-4e4f-9034-b509bce1f9cd\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.; failed to run agent \"951de877-4890-4ec7-8cf7-45868fda2efe\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.; failed to run agent \"36f250aa-9be1-4499-9a14-04e9480e2085\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_A2_product_baseline_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_A2_product_baseline_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -13181,7 +13181,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"9d174414-89df-423d-8f39-629b1e3f8cb0\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.; failed to run agent \"f86aa2b7-a84e-45a0-8bb8-64d5f3957649\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.; failed to run agent \"9797716c-8403-4a43-b85e-a79d57a87ea2\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.; failed to run agent \"915d48e7-43df-4867-9497-83c6be5894d0\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_A2_product_baseline_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_A2_product_baseline_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -13330,7 +13330,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"0013f480-50c5-4331-addd-f4aed0ab4863\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m26s.; failed to run agent \"3f5e32ef-39ac-4a96-a007-86d91d1773d1\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.; failed to run agent \"dd662d95-8748-4d27-9905-36986705c58e\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.; failed to run agent \"bc833cad-37ca-453d-a7bb-563524feb618\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_A2_product_baseline_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_A2_product_baseline_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -13479,7 +13479,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"8202796d-d280-4da2-ad53-6612f6d6cfec\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m25s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m25s.; failed to run agent \"380c9367-82ad-40ca-ac50-a438f41a13ce\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.; failed to run agent \"5f31bc37-91f6-4436-a806-1edc042dd97e\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.; failed to run agent \"7c2cf744-3a2b-42f8-b675-874193185d01\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_B2_product_plus_s1_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_B2_product_plus_s1_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -13628,7 +13628,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"2f25c9ea-b413-4859-b78d-ded229d14dbc\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m25s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m25s.; failed to run agent \"c6cad155-88ab-4d46-ad43-1675cf36d2d0\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.; failed to run agent \"2e9a2646-f813-4d46-b829-590a8830b593\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.; failed to run agent \"26917186-52a3-441d-a648-581acd7ba652\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_B2_product_plus_s1_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_B2_product_plus_s1_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -13777,7 +13777,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"b32d3d34-9c51-41e8-b77f-ff635d055e91\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m25s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m25s.; failed to run agent \"f49b118b-6ef1-4256-a84b-63c288198e10\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m24s.; failed to run agent \"55b40e18-4f77-43cd-8d18-fc5640c42d5f\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.; failed to run agent \"de2ec4a7-dbd5-48a9-9adf-f2fbc31bfa07\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m23s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_B2_product_plus_s1_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-R05_B2_product_plus_s1_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -13926,7 +13926,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"4f7cf31e-f5bd-4b8b-aea5-944fc80e9373\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_A1_control_raw_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_A1_control_raw_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -14024,7 +14024,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"d55ddbd1-a8d1-44b9-8655-41095003ca00\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_A1_control_raw_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_A1_control_raw_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -14122,7 +14122,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"f5bc5b51-4476-405a-8f0b-d342717d30fa\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_A1_control_raw_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_A1_control_raw_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -14220,7 +14220,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"27af179d-562f-48ae-bf6d-3223a32e4dfd\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_A2_product_baseline_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_A2_product_baseline_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -14318,7 +14318,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"f5c46655-a3ca-4534-9d54-c3df5a3a171c\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_A2_product_baseline_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_A2_product_baseline_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -14416,7 +14416,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"b758a7af-e8c7-438f-a806-e08f1887f007\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_A2_product_baseline_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_A2_product_baseline_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -14514,7 +14514,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"07151fcc-ee4f-4ade-b349-04765b4e5b91\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m19s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m19s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_B2_product_plus_s1_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_B2_product_plus_s1_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -14612,7 +14612,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"9b9a3a66-8d14-4fea-b01b-ce7becd4ccfb\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_B2_product_plus_s1_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_B2_product_plus_s1_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -14710,7 +14710,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"76eda185-6b89-48f5-8753-aceb28791f81\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_B2_product_plus_s1_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-README_B2_product_plus_s1_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -14808,7 +14808,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"7daf675b-9930-4882-98dc-8df4eb3447ab\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_A1_control_raw_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_A1_control_raw_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -14906,7 +14906,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"dd9dd8fa-3044-433a-b577-a5a65084ffab\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_A1_control_raw_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_A1_control_raw_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -15004,7 +15004,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"1f375eac-a75f-4d0a-ad63-abf05f71d46c\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_A1_control_raw_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_A1_control_raw_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -15102,7 +15102,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"116fa37e-57f6-4815-9dff-1cde5325952e\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_A2_product_baseline_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_A2_product_baseline_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -15200,7 +15200,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"eb2d8533-1e99-481e-a8e8-f1609115bf0e\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m21s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m21s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_A2_product_baseline_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_A2_product_baseline_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -15298,7 +15298,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"ce228224-c688-4fa7-8315-748889ee0886\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m21s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m21s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_A2_product_baseline_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_A2_product_baseline_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -15396,7 +15396,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"3daf5c71-e005-498d-9901-40d26bdba863\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m22s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_B2_product_plus_s1_r1.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_B2_product_plus_s1_r1.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -15494,7 +15494,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"ac70c277-6ac8-442f-99c5-0b52101f1925\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m21s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m21s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_B2_product_plus_s1_r2.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_B2_product_plus_s1_r2.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",
@@ -15592,7 +15592,7 @@
         "uncached_in_plus_out": null
       },
       "parse_error": "failed to run agent \"fa6c60ed-181a-49be-8a87-6ddac91fd096\": generating and executing: transport error (ResourceExhausted, HTTP 429): You have exhausted your capacity on this model. Your quota will reset after 8m21s.: RESOURCE_EXHAUSTED (code 429): You have exhausted your capacity on this model. Your quota will reset after 8m21s.",
-      "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_B2_product_plus_s1_r3.json",
+      "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run007_gate5_stage2_peritem_flash_lite/raw/SUITE_RH-HO-STAGE07_B2_product_plus_s1_r3.json",
       "raw_output_sha256": "7478e7d941cd6bd87aba625cd1c5f9901e6c207371a2008ec945a356b3f7839f",
       "scored": {
         "scorer_version": "strict_scorer/v2.0",

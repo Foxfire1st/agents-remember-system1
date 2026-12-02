@@ -25,7 +25,7 @@ from typing import Any
 
 RUN_DIR = Path(__file__).resolve().parent
 EXP_DIR = RUN_DIR.parent.parent
-RH_REPO = Path("/home/firefox/projects/ar-coordination/memory-repos/ar-rh-proof-skeleton")
+RH_REPO = Path.home() / "projects/ar-coordination/memory-repos/ar-rh-proof-skeleton"
 
 sys.path.insert(0, str(EXP_DIR))
 from curator_preflight_v2 import CuratorPreflightV2  # noqa: E402

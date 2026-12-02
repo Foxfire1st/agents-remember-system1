@@ -15,7 +15,7 @@ import json
 import time
 from pathlib import Path
 
-BASE_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model/system12_harness/phase_b1")
+BASE_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model/system12_harness/phase_b1"
 PACKS = json.loads((BASE_DIR / "phase_b1_packs.json").read_text(encoding="utf-8"))
 PACK_BY_KEY = {p["leaf_key"]: p for p in PACKS}
 

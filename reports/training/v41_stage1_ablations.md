@@ -16,6 +16,6 @@
 ## Single Winning Checkpoint
 
 - **Arm / Seed:** `T3_same_id_cap50` (seed `2026`)
-- **Checkpoint:** `/home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v4.1-winner` (`SHA-256: ded6b02e4e63d5a5056463aac76c04c0df9a7ebeac83c0be20ec88f8b31032d1`)
+- **Checkpoint:** `~/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v4.1-winner` (`SHA-256: ded6b02e4e63d5a5056463aac76c04c0df9a7ebeac83c0be20ec88f8b31032d1`)
 - **`val_live` (164):** F1 **`0.6857`** `[0.5495, 0.8]` | BalAcc `0.8179` | PR-AUC `0.7862` | Acc `79.9%` | ECE `0.1876`
 - **`T4b` Sensitivity:** Human-162 F1 `0.6857` | No-17-Dissent (147) F1 `0.7129`

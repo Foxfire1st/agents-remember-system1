@@ -3,7 +3,7 @@
   "name": "RH-BLIND-POST-R18",
   "frozen_at": "2026-12-02T02:40:24.914246+00:00",
   "repo_key": "rh",
-  "repo_path": "/home/firefox/projects/ar-coordination/memory-repos/ar-rh-proof-skeleton",
+  "repo_path": "~/projects/ar-coordination/memory-repos/ar-rh-proof-skeleton",
   "cutoff_sha": "02aeddc1b",
   "allow_pre_cutoff_era": false,
   "excluded_candidates": [
@@ -190,7 +190,7 @@
       ]
     }
   ],
-  "verified_against_dataset": "/home/firefox/projects/ar-coordination/experiments/decision-model/datasets/dataset_v4.1/all_records.json",
+  "verified_against_dataset": "~/projects/ar-coordination/experiments/decision-model/datasets/dataset_v4.1/all_records.json",
   "verified_against_dataset_sha256": "d161c9b8b5d56e2510fd7907289ca8dd8584e328deac508aef76d20db95757eb",
   "target_origin_counts": {
     "rh_zero_shot_unseen_target": 3,

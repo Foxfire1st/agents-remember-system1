@@ -24,7 +24,7 @@ import sys
 import time
 from pathlib import Path
 
-PROJECT_ROOT = Path("/home/firefox/projects/agents-remember-system1")
+PROJECT_ROOT = Path.home() / "projects/agents-remember-system1"
 sys.path.insert(0, str(PROJECT_ROOT / "src" / "eval"))
 import strict_scorer as sc
 import telemetry as tel

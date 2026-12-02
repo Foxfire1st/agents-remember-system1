@@ -1,9 +1,9 @@
 # Experiment B — AR Family Router Decision Model (`ar-family-router-v1`)
 
-- **Memory root:** `/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember` (`071b9d0b744b`)
+- **Memory root:** `~/projects/ar-coordination/memory-repos/ar-agents-remember` (`071b9d0b744b`)
 - **Corpus:** `1518` live invariants (`763` grouped, `755` ungrouped) across `119` live families
 - **Base model:** `BAAI/bge-reranker-base` fine-tuned for `5` epochs in `135.8s` on `cuda`
-- **Saved checkpoint:** `/home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-family-router-v1`
+- **Saved checkpoint:** `~/projects/ar-coordination/experiments/decision-model/models/ar-family-router-v1`
 - **Zero-leakage splits:** `train=496` invs (`2983` pairs, 1:5 pos:hard-neg) | `val_seen=127` invs | `val_unseen=140` invs across `24` completely unseen families
 
 ## Split 1: Held-Out Invariants on Seen Families (`val_seen`)

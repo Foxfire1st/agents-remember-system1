@@ -22,8 +22,8 @@ import tarfile
 from pathlib import Path
 from typing import Any
 
-EXP_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model")
-MEM_REPO = Path("/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember")
+EXP_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model"
+MEM_REPO = Path.home() / "projects/ar-coordination/memory-repos/ar-agents-remember"
 B1_DIR = EXP_DIR / "system12_harness" / "phase_b1"
 B2_DIR = EXP_DIR / "system12_harness" / "phase_b2"
 

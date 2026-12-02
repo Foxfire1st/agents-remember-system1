@@ -133,8 +133,8 @@ def mine_git_revisions(memory_root: Path, target_invs: set[str]) -> dict[str, di
 
 
 def main() -> None:
-    memory_root = Path("/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember")
-    out_path = Path("/home/firefox/projects/agents-remember-system1/mined_transitions.json")
+    memory_root = Path.home() / "projects/ar-coordination/memory-repos/ar-agents-remember"
+    out_path = Path(__file__).resolve().parents[2] / "mined_transitions.json"
 
     effects = load_history_effects(memory_root)
     print(f"History (INV, rev) labels found: {len(effects)}")

@@ -29,8 +29,8 @@ import tarfile
 from pathlib import Path
 from typing import Any
 
-EXP_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model")
-MEM_REPO = Path("/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember")
+EXP_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model"
+MEM_REPO = Path.home() / "projects/ar-coordination/memory-repos/ar-agents-remember"
 OUT_DIR = EXP_DIR / "clean_blind_eval"
 TRAIN_CUTOFF = "071b9d0b744b"
 DEP_L8_COMMIT = "dd778a792"

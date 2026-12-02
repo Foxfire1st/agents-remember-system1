@@ -52,7 +52,7 @@ from train_family_router_v2 import (  # noqa: E402
     load_structural_maps,
 )
 
-AR_REPO = Path("/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember")
+AR_REPO = Path.home() / "projects/ar-coordination/memory-repos/ar-agents-remember"
 
 
 def dir_weights_sha256(ckpt_dir: Path) -> str:

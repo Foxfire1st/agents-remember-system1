@@ -34,7 +34,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_A1_control_raw_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_A1_control_raw_r1.json",
     "raw_output_sha256": "317cfc17b614a20b97725999e55aeda1fe5d287397b5158229cc90279234ed53",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -149,7 +149,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_A1_control_raw_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_A1_control_raw_r2.json",
     "raw_output_sha256": "5ce296ffdbcb0341e4dbfe65c8483f84b62799370a58492ff877d9a870f7a1cd",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -264,7 +264,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_A1_control_raw_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_A1_control_raw_r3.json",
     "raw_output_sha256": "0351a3a57cba0a70c65905ecb9fb02571a88f4a48055def35760cf42f9e52a4e",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -379,7 +379,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_A2_product_baseline_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_A2_product_baseline_r1.json",
     "raw_output_sha256": "c3f7422ed3e7de42adc7a3b624e7886b5fdaae9a719d8fb0e2a9c69559d3421b",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -494,7 +494,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_A2_product_baseline_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_A2_product_baseline_r2.json",
     "raw_output_sha256": "cebdf1e1329f38a40ab7117ef6eb20413aebe2255874706782436592d42c6316",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -609,7 +609,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_A2_product_baseline_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_A2_product_baseline_r3.json",
     "raw_output_sha256": "f1c0b9bd8cc25b8240b82d60ccae5ce7e34cd68342843c81b90c76fd95526ab3",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -724,7 +724,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_B2_product_plus_s1_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_B2_product_plus_s1_r1.json",
     "raw_output_sha256": "fa2dd14834ad400d6b8d1f1116c8d9c9c154b71e6d5c8111116ae4ceda11af08",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -839,7 +839,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_B2_product_plus_s1_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_B2_product_plus_s1_r2.json",
     "raw_output_sha256": "7ff06fd4356a420301c2445b6e360aee0ad3eb6da00c00978adddbf75c03ae1f",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -954,7 +954,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_B2_product_plus_s1_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-BUG-L74_B2_product_plus_s1_r3.json",
     "raw_output_sha256": "e57f269c5a2af116c5cb5789027324d950ccb85598278a01d621d4f022301c6c",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -1069,7 +1069,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_A1_control_raw_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_A1_control_raw_r1.json",
     "raw_output_sha256": "33b1becbe6bbe3680082fd477f3146d5907cb95b5762435f2c532e3567fe5e14",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -1252,7 +1252,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_A1_control_raw_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_A1_control_raw_r2.json",
     "raw_output_sha256": "5c87c2e3e7fd503b66dcee061521ec71448369d081aa31bbb0615ff15f453eac",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -1435,7 +1435,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_A1_control_raw_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_A1_control_raw_r3.json",
     "raw_output_sha256": "234ad19054ac13c8f3dce929808d98a5f72dd7dcc6054c620a4688c22f4c72f0",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -1618,7 +1618,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_A2_product_baseline_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_A2_product_baseline_r1.json",
     "raw_output_sha256": "c34a18f535c3959585ba4828300408462f4401357fc037f20ff22c543037766f",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -1801,7 +1801,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_A2_product_baseline_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_A2_product_baseline_r2.json",
     "raw_output_sha256": "3fee73938ffcc305d89bc604c3c067a2957b2bf58aa586b9ffeb2bd8c99a9fa0",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -1984,7 +1984,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_A2_product_baseline_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_A2_product_baseline_r3.json",
     "raw_output_sha256": "c0ecf422b8cc2572891215b83a4316631d4b0bd71158e294da8deb2c75ace0f4",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -2167,7 +2167,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_B2_product_plus_s1_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_B2_product_plus_s1_r1.json",
     "raw_output_sha256": "ea06ec1560979a3d74cce93b65fde3fc36eada6db434a17f2d8361ce100d6062",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -2350,7 +2350,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_B2_product_plus_s1_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_B2_product_plus_s1_r2.json",
     "raw_output_sha256": "a2ababae3fa46188fe1d8ae34bd65387103576c2a199853052571273bf881806",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -2533,7 +2533,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_B2_product_plus_s1_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DASH-START_B2_product_plus_s1_r3.json",
     "raw_output_sha256": "0c5ef1fb74ffce78fe5caa5dfbe4da13a871b498dd98a29d1a94ffaa8b75c5d3",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -2716,7 +2716,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_A1_control_raw_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_A1_control_raw_r1.json",
     "raw_output_sha256": "29c7764824e8fd21a95649d06a5440c2b64a7b1f45aab2ba7c46aabc647f4c58",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -2814,7 +2814,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_A1_control_raw_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_A1_control_raw_r2.json",
     "raw_output_sha256": "ef1fc18e599685210f11b727a0392bfc5a6d7279e8e36c1d36e427e558a92ab8",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -2912,7 +2912,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_A1_control_raw_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_A1_control_raw_r3.json",
     "raw_output_sha256": "d66770fe106b72c91a1cc3d8195f121c3ee198f0918e46e6eb00837ca9acfe62",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3010,7 +3010,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_A2_product_baseline_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_A2_product_baseline_r1.json",
     "raw_output_sha256": "eafcafac2a4d206f3bf825e5e437364d9963a80ae425b07b3f1e6f76b817d5af",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3108,7 +3108,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_A2_product_baseline_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_A2_product_baseline_r2.json",
     "raw_output_sha256": "f3084e8257cef357e1ddc6db920b64a748a9a3e56535753d9aa13bc8ac99f879",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3206,7 +3206,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_A2_product_baseline_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_A2_product_baseline_r3.json",
     "raw_output_sha256": "da5f2e675fb32ffc20a444f701c7526ab620681a9664d2d033e17a9bf7822b17",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3304,7 +3304,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_B2_product_plus_s1_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_B2_product_plus_s1_r1.json",
     "raw_output_sha256": "3599faebcb1b42382b8246ea9f4187a3cc5d763dc792c8e8968309cee1e79f77",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3402,7 +3402,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_B2_product_plus_s1_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_B2_product_plus_s1_r2.json",
     "raw_output_sha256": "47758651fc6cc1aa9b57d0653a075c1dd1ca337086ab99afc47ec21af1a70b44",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3500,7 +3500,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_B2_product_plus_s1_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L20_B2_product_plus_s1_r3.json",
     "raw_output_sha256": "491501a0e552ad7ccabf85eaa88ff76d82d14d6a3cd39497850ad5808a8926a1",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3598,7 +3598,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_A1_control_raw_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_A1_control_raw_r1.json",
     "raw_output_sha256": "196f3e3dc6408624ab4b4e3ac3c2f574ad9ce00ff627fca1933905755d934199",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3696,7 +3696,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_A1_control_raw_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_A1_control_raw_r2.json",
     "raw_output_sha256": "b1ba8c9788a49dec2ad7699f5f14422ca866b3a848aba087aef349d8309a9c7d",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3794,7 +3794,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_A1_control_raw_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_A1_control_raw_r3.json",
     "raw_output_sha256": "c28b8ae5ad91e131ae4b4fec6cf89542c37feb2818bd3ae871e29b522563a607",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3892,7 +3892,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_A2_product_baseline_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_A2_product_baseline_r1.json",
     "raw_output_sha256": "161f48662f60ca13a43a6d12471f0e09c558f6b3ea99560a22e85f462bacf9b7",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -3990,7 +3990,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_A2_product_baseline_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_A2_product_baseline_r2.json",
     "raw_output_sha256": "ce9b068858ec14c88841458118063d99c09a0a253a5b675eff5c8c1a7e3eae99",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -4088,7 +4088,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_A2_product_baseline_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_A2_product_baseline_r3.json",
     "raw_output_sha256": "e1d4eb70226a0dfe52a80f4a0f10985249ca1ad076004c071663c38df1e2f5fb",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -4186,7 +4186,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_B2_product_plus_s1_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_B2_product_plus_s1_r1.json",
     "raw_output_sha256": "76c75b1b9e79f5862efa750ecf6f3d85b0e252b5cc43e67b0979d93db85fa0c9",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -4284,7 +4284,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_B2_product_plus_s1_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_B2_product_plus_s1_r2.json",
     "raw_output_sha256": "9e4b0a472a966be73575c88eab3fd369ec1b1ac32565f2e4a9e22685c620187c",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -4382,7 +4382,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_B2_product_plus_s1_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-DEP-L25_B2_product_plus_s1_r3.json",
     "raw_output_sha256": "943a410f20cea3a10dc0bea0d2109d372098b0d00dea8f4b6bc01c6e10dfc985",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -4480,7 +4480,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_A1_control_raw_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_A1_control_raw_r1.json",
     "raw_output_sha256": "9c13c968bb290029c7c99a07504c4a2379e798b06a96875cd598abbdcb848a36",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -4680,7 +4680,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_A1_control_raw_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_A1_control_raw_r2.json",
     "raw_output_sha256": "01d6ff4711cb95f66d10e73ffd6d20886dc3306e01aa825c266625550930083e",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -4880,7 +4880,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_A1_control_raw_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_A1_control_raw_r3.json",
     "raw_output_sha256": "4339664e85debf5e706e191811d9daf2dd7f36bf373cb47fc633aa906f6255e6",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -5080,7 +5080,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_A2_product_baseline_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_A2_product_baseline_r1.json",
     "raw_output_sha256": "da6e9f9bef379de88d37bccb08038a70d7f35b6b2e749c2d9639e9ccd07bbf85",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -5280,7 +5280,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_A2_product_baseline_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_A2_product_baseline_r2.json",
     "raw_output_sha256": "2391f5be16a9a88024ed2808ee6374419a24077ea79990c326e7aa5a819fe0f0",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -5480,7 +5480,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_A2_product_baseline_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_A2_product_baseline_r3.json",
     "raw_output_sha256": "f7d5f59b394a9b59132d52a0b0c0fc68af4c8dc3a561f27679618909a705e66d",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -5680,7 +5680,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_B2_product_plus_s1_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_B2_product_plus_s1_r1.json",
     "raw_output_sha256": "c1cf4fc152c89df9e81ab290e6e815ea07430172b72f3b0e2f5a0e35c649f163",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -5880,7 +5880,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_B2_product_plus_s1_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_B2_product_plus_s1_r2.json",
     "raw_output_sha256": "f17d625c90c6e5c477c45561b4546f3eeae6ace717176d7ce1161d2c641bef2d",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -6080,7 +6080,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_B2_product_plus_s1_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-KNO-COMPACT_B2_product_plus_s1_r3.json",
     "raw_output_sha256": "f21cd23d30244b663bfc6e4e056aeedfb71ac23a5f1832bc165535dbc1489b8e",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -6280,7 +6280,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_A1_control_raw_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_A1_control_raw_r1.json",
     "raw_output_sha256": "5ec7d5d344db19425c5b08f9e06a1f827617007339e24b2e8d70736bc25fdc37",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -6480,7 +6480,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_A1_control_raw_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_A1_control_raw_r2.json",
     "raw_output_sha256": "0e37ede9ab5acc142968e74e64411aacf8f537877f12fec820d74fac60e7ac24",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -6680,7 +6680,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_A1_control_raw_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_A1_control_raw_r3.json",
     "raw_output_sha256": "b72374fd2e99f8a445337b8e92906a643ae5709e03a92a8b0d0178208a79f42b",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -6880,7 +6880,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_A2_product_baseline_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_A2_product_baseline_r1.json",
     "raw_output_sha256": "0d960d80b136a7fad8b67e2eae508c9873a18ff29ff855a5a11fc32143639042",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -7080,7 +7080,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_A2_product_baseline_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_A2_product_baseline_r2.json",
     "raw_output_sha256": "a58f5d9ae60fb596dcb5afd18e255b1325712ae615664e07d94ab05f2e65360c",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -7280,7 +7280,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_A2_product_baseline_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_A2_product_baseline_r3.json",
     "raw_output_sha256": "a707874ec272c747ad1088d271a8db3af41ccfc6d26bedc47d402a252c51ee70",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -7480,7 +7480,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_B2_product_plus_s1_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_B2_product_plus_s1_r1.json",
     "raw_output_sha256": "552d6d51cab2f0b8e2be002172de446cc943d9353f60102692fa6f36a75dcc64",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -7680,7 +7680,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_B2_product_plus_s1_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_B2_product_plus_s1_r2.json",
     "raw_output_sha256": "27d3749a3328e5dcce883e2670c14d8a79dc370f1651feed2e1839c9c911c4b4",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -7880,7 +7880,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_B2_product_plus_s1_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_AR-HO-LRL-BUDGET_B2_product_plus_s1_r3.json",
     "raw_output_sha256": "f31148f7b42867ac4b48f3c142ca3d2072e1ae59115c41b0adcfb3b9f400f4a5",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8080,7 +8080,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_A1_control_raw_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_A1_control_raw_r1.json",
     "raw_output_sha256": "303ced401fd1b6849696c451129881633173738d27fd35d64f0580d150042e6c",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8178,7 +8178,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_A1_control_raw_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_A1_control_raw_r2.json",
     "raw_output_sha256": "65efcf73511ecde61e18c41506543d4f4a6240a1706e90f5d869f2bfffa90753",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8276,7 +8276,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_A1_control_raw_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_A1_control_raw_r3.json",
     "raw_output_sha256": "be4eca79ec8b71d5e711e34b36f67fedcfa4268025ebf2cc341cc442ebade892",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8374,7 +8374,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_A2_product_baseline_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_A2_product_baseline_r1.json",
     "raw_output_sha256": "280b755de2d41b1fdc0a793f7b270d8c1465277d76d85810a9029daacf249073",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8472,7 +8472,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_A2_product_baseline_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_A2_product_baseline_r2.json",
     "raw_output_sha256": "e344e825e3f9bd91e4bf88372096f61db6902e2af0a086acb418bea2f1ebc85a",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8570,7 +8570,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_A2_product_baseline_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_A2_product_baseline_r3.json",
     "raw_output_sha256": "11af95b66e53ef551aeaa37bc95b1b40c6110c446deeaaf287a8c65c8751b4a9",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8668,7 +8668,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_B2_product_plus_s1_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_B2_product_plus_s1_r1.json",
     "raw_output_sha256": "ae9fc7fc1e56e70fc462dbf6b8149f062a39c0e7df1aa8e6b9e3a26d4a47f4c1",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8766,7 +8766,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_B2_product_plus_s1_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_B2_product_plus_s1_r2.json",
     "raw_output_sha256": "c421de5f988248980f529d1101d8f0528cea8cec2cd346937530aa17ef9beee9",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8864,7 +8864,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_B2_product_plus_s1_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-FIRSTPRIN_B2_product_plus_s1_r3.json",
     "raw_output_sha256": "ba5f4636a4ba1a20ff8420c6127c44b6555666af154edf9f5d70ae758b1f2dd5",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -8962,7 +8962,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_A1_control_raw_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_A1_control_raw_r1.json",
     "raw_output_sha256": "414a1c8cf10db85d359980b11cfee5e8c9b42c7ef6b6479e9a6ba3f9f1929270",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9060,7 +9060,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_A1_control_raw_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_A1_control_raw_r2.json",
     "raw_output_sha256": "c9b2e3ad4650518807f26f877c9922e65ca5aef0166663e899b3ee30513b5f09",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9158,7 +9158,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_A1_control_raw_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_A1_control_raw_r3.json",
     "raw_output_sha256": "1e132e9865c27775d9ebd05e283fbaeb336f57aa9936205daff9d16450dfd817",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9256,7 +9256,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_A2_product_baseline_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_A2_product_baseline_r1.json",
     "raw_output_sha256": "f0c71508551856135294c75bc8e2d9b71ecef8f82e25abb7cbe7fbf72dd01cec",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9354,7 +9354,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_A2_product_baseline_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_A2_product_baseline_r2.json",
     "raw_output_sha256": "a500e96d5dea579088db169f29fca9cc318c0046843537678067670caa23069e",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9452,7 +9452,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_A2_product_baseline_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_A2_product_baseline_r3.json",
     "raw_output_sha256": "2014462c61eb67a355b19bda40e7930b56c03d4eee8d72f7943955d35e91f2da",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9550,7 +9550,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_B2_product_plus_s1_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_B2_product_plus_s1_r1.json",
     "raw_output_sha256": "20841aa51f695c8096573568f25d304136d87b893090abe6ad73ba465ee6926f",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9648,7 +9648,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_B2_product_plus_s1_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_B2_product_plus_s1_r2.json",
     "raw_output_sha256": "0acb0b8405c945a569b81264400f08abc0e07c2aa9f2220c6e6141c73262572f",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9746,7 +9746,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_B2_product_plus_s1_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13a_B2_product_plus_s1_r3.json",
     "raw_output_sha256": "40b65fafaec74741cb7c40fabfde45e6a1215bfb378d725d6a7d499cf9f70834",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9844,7 +9844,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_A1_control_raw_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_A1_control_raw_r1.json",
     "raw_output_sha256": "b1545509c0b25ac66cb9861811d194470f127f68610c9814720bb9c0d9627172",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -9942,7 +9942,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_A1_control_raw_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_A1_control_raw_r2.json",
     "raw_output_sha256": "81731d66308ca147259353195e3ec28c4949e1c9ad19e1f0c5bb0426ccf0e76c",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10040,7 +10040,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_A1_control_raw_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_A1_control_raw_r3.json",
     "raw_output_sha256": "95171608e04153d458a681566bed785496d5a7f0217b917b69c903cc5551a02f",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10138,7 +10138,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_A2_product_baseline_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_A2_product_baseline_r1.json",
     "raw_output_sha256": "7e89d0981cda3a46f38282d19187ca4fa378e7af19cec9095c550063833fdb81",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10236,7 +10236,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_A2_product_baseline_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_A2_product_baseline_r2.json",
     "raw_output_sha256": "236da75164909b9b4aace3c03a5224262af00c753f1e246abdd84b7d17b757ef",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10334,7 +10334,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_A2_product_baseline_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_A2_product_baseline_r3.json",
     "raw_output_sha256": "854b5f8a1e11d444b662f6e74536e4976aa3bd7534e63e38154174bbfebf8c14",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10432,7 +10432,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_B2_product_plus_s1_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_B2_product_plus_s1_r1.json",
     "raw_output_sha256": "fa85ec5b0540e246899c0a481bc8be36e4214746c46c0f284265809c9d5996dd",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10530,7 +10530,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_B2_product_plus_s1_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_B2_product_plus_s1_r2.json",
     "raw_output_sha256": "da91533b1e8b5f75e6f0e75eae9bd96407e710a2ca74e388b7462dffe98636b4",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10628,7 +10628,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_B2_product_plus_s1_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L13b_B2_product_plus_s1_r3.json",
     "raw_output_sha256": "971a3888fba25665fd84af4ee89604402d015874fb197c7c797b8e0a8548b8f6",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10726,7 +10726,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_A1_control_raw_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_A1_control_raw_r1.json",
     "raw_output_sha256": "f74320ff5e62c39277a9915cdeafa9c16a610e49984fd7e655a6f22a4c2689c5",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10824,7 +10824,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_A1_control_raw_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_A1_control_raw_r2.json",
     "raw_output_sha256": "21488fe3831b35473844091333ec59948f29ab74dbb77602b0a0b06072b5c74b",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -10922,7 +10922,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_A1_control_raw_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_A1_control_raw_r3.json",
     "raw_output_sha256": "3cedb2625d7dc0d6ad58b9e37db19796a1bd438b2680079d9b87a89f5bcc2609",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -11020,7 +11020,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_A2_product_baseline_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_A2_product_baseline_r1.json",
     "raw_output_sha256": "c213511575b9a331960b9a8d1fa174c9fbe46dbb1b9e563a46ce757cdc45476a",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -11118,7 +11118,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_A2_product_baseline_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_A2_product_baseline_r2.json",
     "raw_output_sha256": "b88bb2119f33f972fd90f20d9f03865b52aabd2b1bcecf3d8fd9917f052538a3",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -11216,7 +11216,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_A2_product_baseline_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_A2_product_baseline_r3.json",
     "raw_output_sha256": "80e7c8f5ca12a9c9a416c6dfea1c06977147911278d8f0cb1d9dfcdafd949393",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -11314,7 +11314,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_B2_product_plus_s1_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_B2_product_plus_s1_r1.json",
     "raw_output_sha256": "d4db4f9120e573a0a95018135df6f700499f0e35ea63ca5afe42ff97a175e9d7",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -11412,7 +11412,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_B2_product_plus_s1_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_B2_product_plus_s1_r2.json",
     "raw_output_sha256": "d3e08436012f9dc0d12d015047581bbe6a6d18a1c4640b12c657976246064ee7",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -11510,7 +11510,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_B2_product_plus_s1_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b1_B2_product_plus_s1_r3.json",
     "raw_output_sha256": "ebd4997933bd68ad2775281a9d70a9cbc1a7ddae719bf8893c3bec63948aa1c0",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -11608,7 +11608,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_A1_control_raw_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_A1_control_raw_r1.json",
     "raw_output_sha256": "ff04d13f84ffa100608e3d2faa8aad93c108be99d612bf86ba6dc29164f558f5",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -11706,7 +11706,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_A1_control_raw_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_A1_control_raw_r2.json",
     "raw_output_sha256": "acfefb0a3cf91113c08027c5b61574cbd30a4b5b10616a1b3304b3ad40559b34",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -11804,7 +11804,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_A1_control_raw_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_A1_control_raw_r3.json",
     "raw_output_sha256": "65357af5ae19d3ea0237c0567d2cc7588eb231668ed91883713c21f7a6ea28cf",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -11902,7 +11902,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_A2_product_baseline_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_A2_product_baseline_r1.json",
     "raw_output_sha256": "77444cd71e7213c9fc6eead74558a73b577c95a272da7273036eb5abf6446331",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -12000,7 +12000,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_A2_product_baseline_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_A2_product_baseline_r2.json",
     "raw_output_sha256": "cee0a63d5a3031ed7a9080511ccd328025b9179e9f4af735ed2402c59419f7aa",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -12098,7 +12098,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_A2_product_baseline_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_A2_product_baseline_r3.json",
     "raw_output_sha256": "17135a8a38553675ca0f8dfbc838537ff513b9c6bbf021efec2e5727622b34f0",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -12196,7 +12196,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_B2_product_plus_s1_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_B2_product_plus_s1_r1.json",
     "raw_output_sha256": "cb0eefcf1dce1b1341c603d4bbce0225f5b58c3820368feb6978611c468ba1fe",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -12294,7 +12294,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_B2_product_plus_s1_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_B2_product_plus_s1_r2.json",
     "raw_output_sha256": "6321830200ab9765c9fed7c24435af91b8144976748e0b2d6013f3275bf348ec",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -12392,7 +12392,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_B2_product_plus_s1_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-L14b2_B2_product_plus_s1_r3.json",
     "raw_output_sha256": "e53917a1acb9551cbc270dafafde4f6062b1cb07fea5f4ce4546d12ea2071e5f",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -12490,7 +12490,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_A1_control_raw_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_A1_control_raw_r1.json",
     "raw_output_sha256": "769696fbc757b8e2533ccdaaf01ff730d181d7106f11f76669046f55826d0cc4",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -12639,7 +12639,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_A1_control_raw_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_A1_control_raw_r2.json",
     "raw_output_sha256": "64ac815da3a6228114aee652754a7fe6f64d6d7f8b8969a8956ba07ba23afce3",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -12788,7 +12788,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_A1_control_raw_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_A1_control_raw_r3.json",
     "raw_output_sha256": "03155c6bcf62f221ff71f44c5eece5ef5a288358c9f995a12ef7f4cb3a101227",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -12937,7 +12937,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_A2_product_baseline_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_A2_product_baseline_r1.json",
     "raw_output_sha256": "68772ab051403236f75c75e0b256bfc582327c94102367abab63906be3348257",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -13086,7 +13086,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_A2_product_baseline_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_A2_product_baseline_r2.json",
     "raw_output_sha256": "5c5a756ced5fbce243e3af3837666d4185f2ba34df98ae33dc56251c57a0b288",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -13235,7 +13235,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_A2_product_baseline_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_A2_product_baseline_r3.json",
     "raw_output_sha256": "8c28f8939bc52fcb7ee77b675f4ce117477a0d5e35d21235e04170eb23f83231",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -13384,7 +13384,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_B2_product_plus_s1_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_B2_product_plus_s1_r1.json",
     "raw_output_sha256": "c1390275b922d2f286271dc9e366706c395124c2e6cfd13df921ad80cc279ec0",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -13533,7 +13533,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_B2_product_plus_s1_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_B2_product_plus_s1_r2.json",
     "raw_output_sha256": "7a257872e918661d52a620fdcd3dc5b306899adfc7b6d21b9e50fccafd578298",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -13682,7 +13682,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_B2_product_plus_s1_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-R05_B2_product_plus_s1_r3.json",
     "raw_output_sha256": "92fb872d70c2ee8e58550013465b05c0f6e59b77d5520c0b98fd4ef9658cc9b6",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -13831,7 +13831,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_A1_control_raw_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_A1_control_raw_r1.json",
     "raw_output_sha256": "c6e817679aee9def504ed139435995888f927bc5f9619cc8e557be3dda9d436a",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -13929,7 +13929,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_A1_control_raw_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_A1_control_raw_r2.json",
     "raw_output_sha256": "a4da7e318fcb8c65dae152b517611a85adc16dbab3c4e72db9f8eece2959da90",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -14027,7 +14027,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_A1_control_raw_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_A1_control_raw_r3.json",
     "raw_output_sha256": "ed9085ac79123a47fb74c8e1bd661edf02299d525103a69a02a7763fa41ba24d",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -14125,7 +14125,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_A2_product_baseline_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_A2_product_baseline_r1.json",
     "raw_output_sha256": "26c65c1e8f5c1c08085d323f302e4fd93d19f5a654a70df82fe09b0fc06f8baf",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -14223,7 +14223,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_A2_product_baseline_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_A2_product_baseline_r2.json",
     "raw_output_sha256": "93ebeec822369f2b733542712a92cd95d70e87b0c35d56cbd7ec31c31d3de548",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -14321,7 +14321,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_A2_product_baseline_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_A2_product_baseline_r3.json",
     "raw_output_sha256": "ffd051cade5e4c1f515a7400eb1d504022c5e9c7c5c7c1709b387e44d6e4b7f3",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -14419,7 +14419,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_B2_product_plus_s1_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_B2_product_plus_s1_r1.json",
     "raw_output_sha256": "dcb6efa333b3ae64c55faebd2ad07c0907a5056132b2441c4e08ea01429a6d86",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -14517,7 +14517,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_B2_product_plus_s1_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_B2_product_plus_s1_r2.json",
     "raw_output_sha256": "e827fb4ffeb3531d6dbe0e23d653df6910c1817dc88e862ffaac7edc8d48edd7",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -14615,7 +14615,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_B2_product_plus_s1_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-README_B2_product_plus_s1_r3.json",
     "raw_output_sha256": "748b98c284a45a7dca348dd969ba8c57e2bc9c3b72167116e867e76735b8c7ab",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -14713,7 +14713,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_A1_control_raw_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_A1_control_raw_r1.json",
     "raw_output_sha256": "9adb711bf5ede18ceae05f6e3d1b018d076071d2575375cd75e7191798a28058",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -14811,7 +14811,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_A1_control_raw_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_A1_control_raw_r2.json",
     "raw_output_sha256": "7e10f4affb98278c8011426923931609bbba23fd6555f9bf4a4c44de805dbb9e",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -14909,7 +14909,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_A1_control_raw_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_A1_control_raw_r3.json",
     "raw_output_sha256": "c5ca73131e1d2b514aaad04bbf0a4eef2ed8943667a663f071f0878393c07fb2",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -15007,7 +15007,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_A2_product_baseline_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_A2_product_baseline_r1.json",
     "raw_output_sha256": "11967f1a6a171fe97e348a31b7ac048fa316ab9c404e4464d330eec1a13eb2f3",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -15105,7 +15105,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_A2_product_baseline_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_A2_product_baseline_r2.json",
     "raw_output_sha256": "860995ed3a5d3579d1eb91652257ba64d9e8dd0ff6f4ef4ea1b4d492d72eeffe",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -15203,7 +15203,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_A2_product_baseline_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_A2_product_baseline_r3.json",
     "raw_output_sha256": "27d3d3d5d8a33d8f8777d7fccb7eb75437a44d252cf7a5ebeb58bc786fdbd347",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -15301,7 +15301,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_B2_product_plus_s1_r1.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_B2_product_plus_s1_r1.json",
     "raw_output_sha256": "385be802fefec0c2c07286a4fbc7ead8a8d2418ef25c08ff4b6da986c0031068",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -15399,7 +15399,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_B2_product_plus_s1_r2.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_B2_product_plus_s1_r2.json",
     "raw_output_sha256": "57e992be2d7fae4648945595cbbf3d98fd147577aee9eb94e8b6fa1a8de2695d",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",
@@ -15497,7 +15497,7 @@
       "uncached_in_plus_out": null
     },
     "parse_error": null,
-    "raw_output_path": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_B2_product_plus_s1_r3.json",
+    "raw_output_path": "~/projects/ar-coordination/experiments/decision-model/runs/20261202_run008_gate5_stage2_peritem_flash/raw/SUITE_RH-HO-STAGE07_B2_product_plus_s1_r3.json",
     "raw_output_sha256": "1beeebbaa319994b359b6ef15f336446bf4e7a61b2204bddd1f958a59b43cf4a",
     "scored": {
       "scorer_version": "strict_scorer/v2.0",

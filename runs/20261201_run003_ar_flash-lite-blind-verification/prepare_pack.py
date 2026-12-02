@@ -28,7 +28,7 @@ from typing import Any
 
 RUN_DIR = Path(__file__).resolve().parent
 EXP_DIR = RUN_DIR.parent.parent
-MEM_REPO = Path("/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember")
+MEM_REPO = Path.home() / "projects/ar-coordination/memory-repos/ar-agents-remember"
 TRAIN_CUTOFF = "071b9d0b744b"
 TARGET_TEMPORAL = "13b501e30"
 

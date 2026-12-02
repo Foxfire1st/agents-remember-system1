@@ -1,6 +1,6 @@
 # Repeatable Evaluation Protocol — `ar-rh-proof-skeleton` (`protocol_rh.md`)
 
-Use this template for every clean **cross-domain zero-shot** A/B run against `/home/firefox/projects/ar-coordination/memory-repos/ar-rh-proof-skeleton` (Lean 4 extractor, 8-stage Riemann Hypothesis proof skeleton, VitePress site, Concept Cards, SVG gates).
+Use this template for every clean **cross-domain zero-shot** A/B run against `~/projects/ar-coordination/memory-repos/ar-rh-proof-skeleton` (Lean 4 extractor, 8-stage Riemann Hypothesis proof skeleton, VitePress site, Concept Cards, SVG gates).
 
 > **Why this repo matters:** Zero tokens from `ar-rh-proof-skeleton` exist in System 1's training data (`ar-agents-remember` only). It tests **domain generalization** AND **small-repo behavior** (`~20–31` invariants, `4` families), where Family Router calibration and anchoring behave very differently from a 1,500-invariant / 119-family store.
 
@@ -25,7 +25,7 @@ Use this template for every clean **cross-domain zero-shot** A/B run against `/h
    ```bash
    python3 src/eval/new_run.py --repo rh --slug <slug> --split <DEV|BLIND> --hypothesis "<one-line change>"
    ```
-2. Export **isolated read-only snapshots** via `git archive <commit>~1 knowledge onboarding` strictly into `runs/<run_id>/snapshots/<suite>/`. Never point any agent at `/home/firefox/projects/ar-coordination/memory-repos/ar-rh-proof-skeleton` directly.
+2. Export **isolated read-only snapshots** via `git archive <commit>~1 knowledge onboarding` strictly into `runs/<run_id>/snapshots/<suite>/`. Never point any agent at `~/projects/ar-coordination/memory-repos/ar-rh-proof-skeleton` directly.
 3. Freeze System 1 and record exact commit SHAs, model hashes, and prompt SHA-256s in `MANIFEST.json`.
 
 ---

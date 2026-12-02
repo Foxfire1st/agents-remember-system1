@@ -10,7 +10,7 @@ Models exported:
   - `BAAI/bge-large-en-v1.5` (Stage-1 bi-encoder, BERT-large — ONNX + INT8 only)
 
 All artifacts saved strictly inside:
-  `/home/firefox/projects/agents-remember-system1/models_export/`
+  `models_export/`
 """
 
 from __future__ import annotations

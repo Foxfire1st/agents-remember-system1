@@ -15,7 +15,7 @@ Phases:
 import json
 from pathlib import Path
 
-WORK_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model")
+WORK_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model"
 OUT_DIR = WORK_DIR / "datasets" / "dataset_v3"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 

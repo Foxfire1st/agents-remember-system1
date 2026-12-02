@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Generate a 100% self-contained interactive HTML dataset control & spot-check viewer:
-  `/home/firefox/projects/agents-remember-system1/datasets/dataset_v4/review_controls.html`
+  `~/projects/agents-remember-system1/datasets/dataset_v4/review_controls.html`
 
 Zero external network dependencies (works directly via `file://...` in any browser).
 Features:
@@ -20,7 +20,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-OUT_DIR = Path("/home/firefox/projects/agents-remember-system1/datasets/dataset_v4")
+OUT_DIR = Path.home() / "projects/agents-remember-system1/datasets/dataset_v4"
 
 
 HTML_TEMPLATE = r"""<!DOCTYPE html>

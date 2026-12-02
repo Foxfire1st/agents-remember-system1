@@ -1,6 +1,6 @@
 # AGENTS.md — Experiment Discipline & Standing Rules (`decision-model`)
 
-> **Scope:** Applies to every agent working inside `/home/firefox/projects/agents-remember-system1/`.
+> **Scope:** Applies to every agent working inside `~/projects/agents-remember-system1/`.
 > **Workspace safety:** All memory repos (`ar-agents-remember`, `ar-rh-proof-skeleton`) are **100% READ-ONLY**. Never modify, commit, checkout, or clean them; always export isolated snapshots via `git archive <ref> knowledge onboarding` into the current run folder.
 
 ---
@@ -77,12 +77,16 @@ An independent cold review + a clean blind re-run exposed **10 concrete failures
      - `reviews/runs/roundN/<reviewer>.md` (e.g., `grok.md`)
      - `reviews/feedback/roundN/<seat>.md` (e.g., `opus.md`, `deepseek.md`, `riemann.md`, `neon.md`)
      - `reviews/datasets/dataset_v4/roundN/<seat>.md` (dataset relabeling audit rounds until all seats are `SATISFIED`).
+7. **No Local Home Paths in Tracked Files:**
+   - Never commit hardcoded local user home paths (`/home/<user>/` or `/Users/<user>/`) in code, configs, manifests, logs, or docs.
+   - In Python scripts, always use `Path(__file__).resolve()`, `Path.home()`, or repo-relative paths (and call `.expanduser()` when reading `~/` paths from JSON/configs). In prose, logs, and JSON metadata, use repo-relative paths or `~/`.
+   - Enforced locally by `.git/hooks/pre-commit` (which blocks commits containing local home paths) and the gitignored helper `tools/local_scrub_paths.py --fix`.
 
 ---
 
 ## Directory Ownership Layout
 
-Every file inside `/home/firefox/projects/agents-remember-system1/` belongs in one clear home:
+Every file inside `~/projects/agents-remember-system1/` belongs in one clear home:
 
 - `tasks/` — versioned strategy plans & revisions (`NNN-plan-vM-<slug>.md`)
 - `src/preflight/` — active System-1 inference engines (`curator_preflight_v41.py`, `curator_preflight_v2.py`, `curator_preflight_onnx.py`)

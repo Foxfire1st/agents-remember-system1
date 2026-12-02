@@ -14,7 +14,7 @@ import sys
 import time
 from pathlib import Path
 
-EVAL_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model/clean_blind_eval")
+EVAL_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model/clean_blind_eval"
 sys.path.insert(0, str(EVAL_DIR))
 from blind_protocol import OUTPUT_SCHEMA, build_symmetric_prompt, score_blind_strict  # noqa: E402
 

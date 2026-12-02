@@ -40,7 +40,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
 
-PROJECT_ROOT = Path("/home/firefox/projects/agents-remember-system1")
+PROJECT_ROOT = Path.home() / "projects/agents-remember-system1"
 V4_DIR = PROJECT_ROOT / "datasets" / "dataset_v4"
 V41_DIR = PROJECT_ROOT / "datasets" / "dataset_v4.1"
 WORK_DIR = V41_DIR / "work"

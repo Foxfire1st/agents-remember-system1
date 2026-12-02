@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Generate a 100% self-contained plain-English interactive HTML spot-check viewer:
-  `/home/firefox/projects/agents-remember-system1/datasets/dataset_v4.1/review_controls.html`
+  `~/projects/agents-remember-system1/datasets/dataset_v4.1/review_controls.html`
 
 Zero external network dependencies (opens directly via `file://...`).
 Key upgrades over v4 viewer:
@@ -30,7 +30,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-OUT_DIR = Path("/home/firefox/projects/agents-remember-system1/datasets/dataset_v4.1")
+OUT_DIR = Path.home() / "projects/agents-remember-system1/datasets/dataset_v4.1"
 
 
 HTML_TEMPLATE = r"""<!DOCTYPE html>

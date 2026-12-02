@@ -17,8 +17,8 @@ import json
 import time
 from pathlib import Path
 
-AUDIT_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model/phase_c_audit")
-MEM_REPO = Path("/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember")
+AUDIT_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model/phase_c_audit"
+MEM_REPO = Path.home() / "projects/ar-coordination/memory-repos/ar-agents-remember"
 DATA = json.loads((AUDIT_DIR / "phase_c_candidates.json").read_text(encoding="utf-8"))
 
 PAIR_SCHEMA = {

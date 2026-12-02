@@ -1,6 +1,6 @@
 # AR Memory Semantic Audit Report
 
-- **Memory root:** `/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember`
+- **Memory root:** `~/projects/ar-coordination/memory-repos/ar-agents-remember`
 - **Live invariants:** `1514` (`759` grouped, `755` ungrouped)
 - **Live families:** `118`
 - **Embedding model:** `BAAI/bge-large-en-v1.5`

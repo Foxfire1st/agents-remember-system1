@@ -11,7 +11,7 @@ import sys
 import time
 from pathlib import Path
 
-EXP_DIR = Path("/home/firefox/projects/ar-coordination/experiments/decision-model")
+EXP_DIR = Path.home() / "projects/ar-coordination/experiments/decision-model"
 HARNESS_DIR = EXP_DIR / "system12_harness"
 HARNESS_DIR.mkdir(parents=True, exist_ok=True)
 sys.path.insert(0, str(EXP_DIR))

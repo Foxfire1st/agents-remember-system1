@@ -3,7 +3,7 @@
 > [!CAUTION]
 > **Baseline Diagnostic Only (~95%+ False Positives on Contradictions!):** This was our initial **zero-shot** `DeBERTa-v3-large` MNLI probe. Zero-shot MNLI systematically misclassifies parallel configuration keys, complementary branches, and different-actor rules as `CONTRADICTION`. Do **NOT** treat `"Flagged Contradictions"` or `"Confirmed True Duplicates"` below as verified live store defects!
 
-- **Memory root:** `/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember` (`071b9d0b744b`)
+- **Memory root:** `~/projects/ar-coordination/memory-repos/ar-agents-remember` (`071b9d0b744b`)
 - **Stage 1 Retriever:** `BAAI/bge-large-en-v1.5`
 - **Stage 2 Decision Model:** `MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli` on `cuda`
 - **Pairs evaluated:** `450` (`900` directed NLI calls in `7.77s` = `17.3 ms/pair`)
