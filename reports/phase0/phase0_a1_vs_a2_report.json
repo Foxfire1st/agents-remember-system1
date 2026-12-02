@@ -1,6 +1,6 @@
 {
-  "schema": "plan002-phase0-report/v1",
-  "generated_at_utc": "2026-12-02T20:17:11Z",
+  "schema": "plan002-phase0-report/v2",
+  "generated_at_utc": "2026-12-02T20:59:54Z",
   "harness_version": "run_phase0_curator_eval/v1.0",
   "model": "Gemini 4 Hydrogen (Medium)",
   "repeats": 2,
@@ -19,16 +19,27 @@
       "sum_llm_wall_sec": 1889.3,
       "sum_bundle_build_sec": 0.0,
       "sum_triage_sec": 1633.38,
+      "sum_llm_triage_sec": 1633.38,
+      "mean_llm_triage_sec": 102.09,
       "sum_authoring_sec": 255.91,
       "sum_gates_sec": 0.0,
       "raw_triage_share": 0.8645,
+      "ml_compressible_llm_triage_share": 0.8645,
       "raw_authoring_share": 0.1355,
-      "e2e_triage_share_at_24pct_gates": 0.6536,
-      "e2e_triage_share_at_39pct_gates": 0.5239,
+      "plan_mode_ml_triage_sensitivity": {
+        "1x_auth_at_39pct_gates": 0.5239,
+        "2x_auth_at_39pct_gates": 0.4614,
+        "3x_auth_at_39pct_gates": 0.4122
+      },
       "sum_tool_calls": 483,
       "mean_tool_calls": 30.19,
       "mean_turns": 1,
+      "mean_agent_steps": 17.88,
+      "sum_input_tokens": 1370686,
+      "sum_output_tokens": 220422,
+      "sum_thinking_tokens": 117624,
       "sum_uncached_io_tokens": 1591108,
+      "sum_uncached_incl_thinking_tokens": 1708732,
       "mean_uncached_io_tokens": 99444.2,
       "sum_cache_read_tokens": 11025559,
       "sum_total_tokens": 1591108,
@@ -36,6 +47,14 @@
         "linked_coverage": 0.4957,
         "linked_covered": 115,
         "gt_linked": 232,
+        "bundle_present_coverage": 0.5,
+        "bundle_covered": 111,
+        "bundle_gt_overlap": 222,
+        "accuracy_given_coverage": 0.9652,
+        "correct_given_coverage": 111,
+        "specificity_given_coverage": 0.9796,
+        "tn_given_coverage": 96,
+        "covered_gt_unchanged": 98,
         "t1_affected_recall": 0.75,
         "tp_affected": 15,
         "gt_affected": 20,
@@ -46,6 +65,8 @@
         "tn_unchanged": 96,
         "gt_unchanged": 212,
         "hallucinated_inv_count": 0,
+        "retired_in_worklist_inv_count": 0,
+        "retired_off_worklist_inv_count": 0,
         "leaf_needs_new_accuracy": 0.75,
         "leaf_needs_new_matches": 12
       }
@@ -60,16 +81,27 @@
       "sum_llm_wall_sec": 1051.27,
       "sum_bundle_build_sec": 180.6,
       "sum_triage_sec": 888.58,
+      "sum_llm_triage_sec": 707.98,
+      "mean_llm_triage_sec": 44.25,
       "sum_authoring_sec": 343.29,
       "sum_gates_sec": 0.0,
       "raw_triage_share": 0.7213,
+      "ml_compressible_llm_triage_share": 0.5747,
       "raw_authoring_share": 0.2787,
-      "e2e_triage_share_at_24pct_gates": 0.5453,
-      "e2e_triage_share_at_39pct_gates": 0.4371,
+      "plan_mode_ml_triage_sensitivity": {
+        "1x_auth_at_39pct_gates": 0.3483,
+        "2x_auth_at_39pct_gates": 0.2724,
+        "3x_auth_at_39pct_gates": 0.2236
+      },
       "sum_tool_calls": 252,
       "mean_tool_calls": 15.75,
       "mean_turns": 1,
+      "mean_agent_steps": 11.75,
+      "sum_input_tokens": 1702974,
+      "sum_output_tokens": 138711,
+      "sum_thinking_tokens": 86905,
       "sum_uncached_io_tokens": 1841685,
+      "sum_uncached_incl_thinking_tokens": 1928590,
       "mean_uncached_io_tokens": 115105.3,
       "sum_cache_read_tokens": 10471449,
       "sum_total_tokens": 1841685,
@@ -77,6 +109,14 @@
         "linked_coverage": 0.9569,
         "linked_covered": 222,
         "gt_linked": 232,
+        "bundle_present_coverage": 1.0,
+        "bundle_covered": 222,
+        "bundle_gt_overlap": 222,
+        "accuracy_given_coverage": 0.973,
+        "correct_given_coverage": 216,
+        "specificity_given_coverage": 0.9804,
+        "tn_given_coverage": 200,
+        "covered_gt_unchanged": 204,
         "t1_affected_recall": 0.8,
         "tp_affected": 16,
         "gt_affected": 20,
@@ -86,7 +126,9 @@
         "t1_unchanged_specificity": 0.9434,
         "tn_unchanged": 200,
         "gt_unchanged": 212,
-        "hallucinated_inv_count": 2,
+        "hallucinated_inv_count": 0,
+        "retired_in_worklist_inv_count": 2,
+        "retired_off_worklist_inv_count": 0,
         "leaf_needs_new_accuracy": 0.6875,
         "leaf_needs_new_matches": 11
       }
@@ -104,16 +146,27 @@
         "sum_llm_wall_sec": 391.67,
         "sum_bundle_build_sec": 0.0,
         "sum_triage_sec": 348.22,
+        "sum_llm_triage_sec": 348.22,
+        "mean_llm_triage_sec": 87.06,
         "sum_authoring_sec": 43.45,
         "sum_gates_sec": 0.0,
         "raw_triage_share": 0.8891,
+        "ml_compressible_llm_triage_share": 0.8891,
         "raw_authoring_share": 0.1109,
-        "e2e_triage_share_at_24pct_gates": 0.6721,
-        "e2e_triage_share_at_39pct_gates": 0.5388,
+        "plan_mode_ml_triage_sensitivity": {
+          "1x_auth_at_39pct_gates": 0.5388,
+          "2x_auth_at_39pct_gates": 0.485,
+          "3x_auth_at_39pct_gates": 0.4409
+        },
         "sum_tool_calls": 98,
         "mean_tool_calls": 24.5,
         "mean_turns": 1,
+        "mean_agent_steps": 13.5,
+        "sum_input_tokens": 271601,
+        "sum_output_tokens": 42572,
+        "sum_thinking_tokens": 24084,
         "sum_uncached_io_tokens": 314173,
+        "sum_uncached_incl_thinking_tokens": 338257,
         "mean_uncached_io_tokens": 78543.2,
         "sum_cache_read_tokens": 1838091,
         "sum_total_tokens": 314173,
@@ -121,6 +174,14 @@
           "linked_coverage": 0.6667,
           "linked_covered": 20,
           "gt_linked": 30,
+          "bundle_present_coverage": 0.6667,
+          "bundle_covered": 20,
+          "bundle_gt_overlap": 30,
+          "accuracy_given_coverage": 1.0,
+          "correct_given_coverage": 20,
+          "specificity_given_coverage": 1.0,
+          "tn_given_coverage": 20,
+          "covered_gt_unchanged": 20,
           "t1_affected_recall": 1.0,
           "tp_affected": 0,
           "gt_affected": 0,
@@ -131,6 +192,8 @@
           "tn_unchanged": 20,
           "gt_unchanged": 30,
           "hallucinated_inv_count": 0,
+          "retired_in_worklist_inv_count": 0,
+          "retired_off_worklist_inv_count": 0,
           "leaf_needs_new_accuracy": 0.75,
           "leaf_needs_new_matches": 3
         }
@@ -145,16 +208,27 @@
         "sum_llm_wall_sec": 176.77,
         "sum_bundle_build_sec": 44.87,
         "sum_triage_sec": 173.03,
+        "sum_llm_triage_sec": 128.16,
+        "mean_llm_triage_sec": 32.04,
         "sum_authoring_sec": 48.61,
         "sum_gates_sec": 0.0,
         "raw_triage_share": 0.7807,
+        "ml_compressible_llm_triage_share": 0.5782,
         "raw_authoring_share": 0.2193,
-        "e2e_triage_share_at_24pct_gates": 0.5902,
-        "e2e_triage_share_at_39pct_gates": 0.4731,
+        "plan_mode_ml_triage_sensitivity": {
+          "1x_auth_at_39pct_gates": 0.3504,
+          "2x_auth_at_39pct_gates": 0.2874,
+          "3x_auth_at_39pct_gates": 0.2436
+        },
         "sum_tool_calls": 66,
         "mean_tool_calls": 16.5,
         "mean_turns": 1,
+        "mean_agent_steps": 9,
+        "sum_input_tokens": 390863,
+        "sum_output_tokens": 20919,
+        "sum_thinking_tokens": 12455,
         "sum_uncached_io_tokens": 411782,
+        "sum_uncached_incl_thinking_tokens": 424237,
         "mean_uncached_io_tokens": 102945.5,
         "sum_cache_read_tokens": 1929699,
         "sum_total_tokens": 411782,
@@ -162,6 +236,14 @@
           "linked_coverage": 1.0,
           "linked_covered": 30,
           "gt_linked": 30,
+          "bundle_present_coverage": 1.0,
+          "bundle_covered": 30,
+          "bundle_gt_overlap": 30,
+          "accuracy_given_coverage": 1.0,
+          "correct_given_coverage": 30,
+          "specificity_given_coverage": 1.0,
+          "tn_given_coverage": 30,
+          "covered_gt_unchanged": 30,
           "t1_affected_recall": 1.0,
           "tp_affected": 0,
           "gt_affected": 0,
@@ -172,6 +254,8 @@
           "tn_unchanged": 30,
           "gt_unchanged": 30,
           "hallucinated_inv_count": 0,
+          "retired_in_worklist_inv_count": 0,
+          "retired_off_worklist_inv_count": 0,
           "leaf_needs_new_accuracy": 0.5,
           "leaf_needs_new_matches": 2
         }
@@ -188,16 +272,27 @@
         "sum_llm_wall_sec": 665.62,
         "sum_bundle_build_sec": 0.0,
         "sum_triage_sec": 581.21,
+        "sum_llm_triage_sec": 581.21,
+        "mean_llm_triage_sec": 96.87,
         "sum_authoring_sec": 84.4,
         "sum_gates_sec": 0.0,
         "raw_triage_share": 0.8732,
+        "ml_compressible_llm_triage_share": 0.8732,
         "raw_authoring_share": 0.1268,
-        "e2e_triage_share_at_24pct_gates": 0.6601,
-        "e2e_triage_share_at_39pct_gates": 0.5292,
+        "plan_mode_ml_triage_sensitivity": {
+          "1x_auth_at_39pct_gates": 0.5292,
+          "2x_auth_at_39pct_gates": 0.4696,
+          "3x_auth_at_39pct_gates": 0.4221
+        },
         "sum_tool_calls": 196,
         "mean_tool_calls": 32.67,
         "mean_turns": 1,
+        "mean_agent_steps": 17,
+        "sum_input_tokens": 532048,
+        "sum_output_tokens": 77161,
+        "sum_thinking_tokens": 43298,
         "sum_uncached_io_tokens": 609209,
+        "sum_uncached_incl_thinking_tokens": 652507,
         "mean_uncached_io_tokens": 101534.8,
         "sum_cache_read_tokens": 3820620,
         "sum_total_tokens": 609209,
@@ -205,6 +300,14 @@
           "linked_coverage": 0.6538,
           "linked_covered": 34,
           "gt_linked": 52,
+          "bundle_present_coverage": 0.6522,
+          "bundle_covered": 30,
+          "bundle_gt_overlap": 46,
+          "accuracy_given_coverage": 0.9412,
+          "correct_given_coverage": 32,
+          "specificity_given_coverage": 1.0,
+          "tn_given_coverage": 30,
+          "covered_gt_unchanged": 30,
           "t1_affected_recall": 0.5,
           "tp_affected": 2,
           "gt_affected": 4,
@@ -215,6 +318,8 @@
           "tn_unchanged": 30,
           "gt_unchanged": 48,
           "hallucinated_inv_count": 0,
+          "retired_in_worklist_inv_count": 0,
+          "retired_off_worklist_inv_count": 0,
           "leaf_needs_new_accuracy": 0.5,
           "leaf_needs_new_matches": 3
         }
@@ -229,16 +334,27 @@
         "sum_llm_wall_sec": 300.02,
         "sum_bundle_build_sec": 64.64,
         "sum_triage_sec": 267.65,
+        "sum_llm_triage_sec": 203.0,
+        "mean_llm_triage_sec": 33.83,
         "sum_authoring_sec": 97.02,
         "sum_gates_sec": 0.0,
         "raw_triage_share": 0.7339,
+        "ml_compressible_llm_triage_share": 0.5567,
         "raw_authoring_share": 0.2661,
-        "e2e_triage_share_at_24pct_gates": 0.5549,
-        "e2e_triage_share_at_39pct_gates": 0.4448,
+        "plan_mode_ml_triage_sensitivity": {
+          "1x_auth_at_39pct_gates": 0.3373,
+          "2x_auth_at_39pct_gates": 0.2665,
+          "3x_auth_at_39pct_gates": 0.2202
+        },
         "sum_tool_calls": 77,
         "mean_tool_calls": 12.83,
         "mean_turns": 1,
+        "mean_agent_steps": 9.83,
+        "sum_input_tokens": 565593,
+        "sum_output_tokens": 39761,
+        "sum_thinking_tokens": 24848,
         "sum_uncached_io_tokens": 605354,
+        "sum_uncached_incl_thinking_tokens": 630202,
         "mean_uncached_io_tokens": 100892.3,
         "sum_cache_read_tokens": 2837345,
         "sum_total_tokens": 605354,
@@ -246,6 +362,14 @@
           "linked_coverage": 0.8846,
           "linked_covered": 46,
           "gt_linked": 52,
+          "bundle_present_coverage": 1.0,
+          "bundle_covered": 46,
+          "bundle_gt_overlap": 46,
+          "accuracy_given_coverage": 1.0,
+          "correct_given_coverage": 46,
+          "specificity_given_coverage": 1.0,
+          "tn_given_coverage": 44,
+          "covered_gt_unchanged": 44,
           "t1_affected_recall": 0.5,
           "tp_affected": 2,
           "gt_affected": 4,
@@ -256,6 +380,8 @@
           "tn_unchanged": 44,
           "gt_unchanged": 48,
           "hallucinated_inv_count": 0,
+          "retired_in_worklist_inv_count": 0,
+          "retired_off_worklist_inv_count": 0,
           "leaf_needs_new_accuracy": 0.5,
           "leaf_needs_new_matches": 3
         }
@@ -272,16 +398,27 @@
         "sum_llm_wall_sec": 832.01,
         "sum_bundle_build_sec": 0.0,
         "sum_triage_sec": 703.95,
+        "sum_llm_triage_sec": 703.95,
+        "mean_llm_triage_sec": 117.32,
         "sum_authoring_sec": 128.06,
         "sum_gates_sec": 0.0,
         "raw_triage_share": 0.8461,
+        "ml_compressible_llm_triage_share": 0.8461,
         "raw_authoring_share": 0.1539,
-        "e2e_triage_share_at_24pct_gates": 0.6396,
-        "e2e_triage_share_at_39pct_gates": 0.5127,
+        "plan_mode_ml_triage_sensitivity": {
+          "1x_auth_at_39pct_gates": 0.5127,
+          "2x_auth_at_39pct_gates": 0.4443,
+          "3x_auth_at_39pct_gates": 0.392
+        },
         "sum_tool_calls": 189,
         "mean_tool_calls": 31.5,
         "mean_turns": 1,
+        "mean_agent_steps": 21.67,
+        "sum_input_tokens": 567037,
+        "sum_output_tokens": 100689,
+        "sum_thinking_tokens": 50242,
         "sum_uncached_io_tokens": 667726,
+        "sum_uncached_incl_thinking_tokens": 717968,
         "mean_uncached_io_tokens": 111287.7,
         "sum_cache_read_tokens": 5366848,
         "sum_total_tokens": 667726,
@@ -289,6 +426,14 @@
           "linked_coverage": 0.4067,
           "linked_covered": 61,
           "gt_linked": 150,
+          "bundle_present_coverage": 0.4178,
+          "bundle_covered": 61,
+          "bundle_gt_overlap": 146,
+          "accuracy_given_coverage": 0.9672,
+          "correct_given_coverage": 59,
+          "specificity_given_coverage": 0.9583,
+          "tn_given_coverage": 46,
+          "covered_gt_unchanged": 48,
           "t1_affected_recall": 0.8125,
           "tp_affected": 13,
           "gt_affected": 16,
@@ -299,6 +444,8 @@
           "tn_unchanged": 46,
           "gt_unchanged": 134,
           "hallucinated_inv_count": 0,
+          "retired_in_worklist_inv_count": 0,
+          "retired_off_worklist_inv_count": 0,
           "leaf_needs_new_accuracy": 1.0,
           "leaf_needs_new_matches": 6
         }
@@ -313,16 +460,27 @@
         "sum_llm_wall_sec": 574.47,
         "sum_bundle_build_sec": 71.08,
         "sum_triage_sec": 447.9,
+        "sum_llm_triage_sec": 376.82,
+        "mean_llm_triage_sec": 62.8,
         "sum_authoring_sec": 197.65,
         "sum_gates_sec": 0.0,
         "raw_triage_share": 0.6938,
+        "ml_compressible_llm_triage_share": 0.5837,
         "raw_authoring_share": 0.3062,
-        "e2e_triage_share_at_24pct_gates": 0.5245,
-        "e2e_triage_share_at_39pct_gates": 0.4205,
+        "plan_mode_ml_triage_sensitivity": {
+          "1x_auth_at_39pct_gates": 0.3537,
+          "2x_auth_at_39pct_gates": 0.2708,
+          "3x_auth_at_39pct_gates": 0.2194
+        },
         "sum_tool_calls": 109,
         "mean_tool_calls": 18.17,
         "mean_turns": 1,
+        "mean_agent_steps": 15.5,
+        "sum_input_tokens": 746518,
+        "sum_output_tokens": 78031,
+        "sum_thinking_tokens": 49602,
         "sum_uncached_io_tokens": 824549,
+        "sum_uncached_incl_thinking_tokens": 874151,
         "mean_uncached_io_tokens": 137424.8,
         "sum_cache_read_tokens": 5704405,
         "sum_total_tokens": 824549,
@@ -330,6 +488,14 @@
           "linked_coverage": 0.9733,
           "linked_covered": 146,
           "gt_linked": 150,
+          "bundle_present_coverage": 1.0,
+          "bundle_covered": 146,
+          "bundle_gt_overlap": 146,
+          "accuracy_given_coverage": 0.9589,
+          "correct_given_coverage": 140,
+          "specificity_given_coverage": 0.9692,
+          "tn_given_coverage": 126,
+          "covered_gt_unchanged": 130,
           "t1_affected_recall": 0.875,
           "tp_affected": 14,
           "gt_affected": 16,
@@ -339,7 +505,9 @@
           "t1_unchanged_specificity": 0.9403,
           "tn_unchanged": 126,
           "gt_unchanged": 134,
-          "hallucinated_inv_count": 2,
+          "hallucinated_inv_count": 0,
+          "retired_in_worklist_inv_count": 2,
+          "retired_off_worklist_inv_count": 0,
           "leaf_needs_new_accuracy": 1.0,
           "leaf_needs_new_matches": 6
         }
@@ -355,8 +523,8 @@
       "a2_wall_sec": 59.56,
       "a1_tools": 21,
       "a2_tools": 19.5,
-      "a1_uncached": 78322,
-      "a2_uncached": 101448,
+      "a1_uncached_incl_think": 84417,
+      "a2_uncached_incl_think": 105018,
       "a1_cov": "4.0/8",
       "a2_cov": "8.0/8",
       "a1_aff": "0.0/0",
@@ -370,8 +538,8 @@
       "a2_wall_sec": 51.26,
       "a1_tools": 28,
       "a2_tools": 13.5,
-      "a1_uncached": 78764,
-      "a2_uncached": 104444,
+      "a1_uncached_incl_think": 84712,
+      "a2_uncached_incl_think": 107100,
       "a1_cov": "6.0/7",
       "a2_cov": "7.0/7",
       "a1_aff": "0.0/0",
@@ -385,8 +553,8 @@
       "a2_wall_sec": 80.96,
       "a1_tools": 25,
       "a2_tools": 14,
-      "a1_uncached": 69288,
-      "a2_uncached": 86708,
+      "a1_uncached_incl_think": 74572,
+      "a2_uncached_incl_think": 89950,
       "a1_cov": "6.0/12",
       "a2_cov": "9.0/12",
       "a1_aff": "0.0/1",
@@ -400,8 +568,8 @@
       "a2_wall_sec": 45.96,
       "a1_tools": 30.5,
       "a2_tools": 13,
-      "a1_uncached": 128899,
-      "a2_uncached": 105020,
+      "a1_uncached_incl_think": 136312,
+      "a2_uncached_incl_think": 109326,
       "a1_cov": "6.0/6",
       "a2_cov": "6.0/6",
       "a1_aff": "1.0/1",
@@ -415,8 +583,8 @@
       "a2_wall_sec": 55.41,
       "a1_tools": 42.5,
       "a2_tools": 11.5,
-      "a1_uncached": 106417,
-      "a2_uncached": 110949,
+      "a1_uncached_incl_think": 115368,
+      "a2_uncached_incl_think": 115824,
       "a1_cov": "5.0/8",
       "a2_cov": "8.0/8",
       "a1_aff": "0.0/0",
@@ -430,8 +598,8 @@
       "a2_wall_sec": 163.76,
       "a1_tools": 44,
       "a2_tools": 25,
-      "a1_uncached": 131664,
-      "a2_uncached": 123625,
+      "a1_uncached_incl_think": 141418,
+      "a2_uncached_incl_think": 135443,
       "a1_cov": "16.5/40",
       "a2_cov": "40.0/40",
       "a1_aff": "6.5/8",
@@ -445,8 +613,8 @@
       "a2_wall_sec": 85.77,
       "a1_tools": 25,
       "a2_tools": 15,
-      "a1_uncached": 99175,
-      "a2_uncached": 170050,
+      "a1_uncached_incl_think": 107748,
+      "a2_uncached_incl_think": 177224,
       "a1_cov": "8.0/23",
       "a2_cov": "21.0/23",
       "a1_aff": "0.0/0",
@@ -460,8 +628,8 @@
       "a2_wall_sec": 73.25,
       "a1_tools": 25.5,
       "a2_tools": 14.5,
-      "a1_uncached": 103024,
-      "a2_uncached": 118600,
+      "a1_uncached_incl_think": 109818,
+      "a2_uncached_incl_think": 124408,
       "a1_cov": "6.0/12",
       "a2_cov": "12.0/12",
       "a1_aff": "0.0/0",
@@ -470,11 +638,19 @@
   ],
   "phase0_triage_gate": {
     "threshold": 0.25,
-    "a2_raw_triage_share": 0.7213,
-    "a2_e2e_triage_share_at_24pct_gates": 0.5453,
-    "a2_e2e_triage_share_at_39pct_gates": 0.4371,
-    "verdict": "PASS_CLEAR",
-    "explanation": "Remaining A2 triage share is 72.1% raw and 43.7%\u201354.5% E2E-adjusted (even at 39.4% gate overhead), clearing the >= 25% threshold \u2014 Phases 1\u20132 GPU training are justified."
+    "a2_raw_triage_share_plan_mode": 0.7213,
+    "a2_ml_compressible_llm_triage_share_plan_mode": 0.5747,
+    "a2_mean_llm_triage_sec": 44.25,
+    "verdict": "NOT_MEASURED_PLAN_MODE_ONLY",
+    "explanation": "Read-only `--mode plan` omits real `knowledge_write` authoring, onboarding edits, and verification gates (`gates=0`), so `raw_triage * (1 - g)` cannot estimate real E2E Curator triage share. In absolute terms, A2 ML-compressible LLM triage averaged `44.2s/run` (`55.5s` incl. build) vs Phase 1.2's `102.2 min` median active curation (roughly `4\u20135%` even at `5x` slower real triage). Measure `triage / total` directly in a write-enabled full-curation replay or real production `curation_bundle` transcripts before committing Phase 1\u20132 GPU training."
+  },
+  "disclosures": {
+    "dropped_preflight_leaves": [
+      "261125-DEP-L26",
+      "261125-DEP-L19"
+    ],
+    "previously_inspected_template_leaf": "261130-FEA-L2",
+    "a1_scope": "A1_raw_repo_no_mcp (no MCP knowledge_read or persisted knowledge-worklist.json)"
   },
   "records": [
     {
@@ -512,6 +688,11 @@
       "scores": {
         "gt_linked_count": 40,
         "linked_covered_count": 17,
+        "bundle_gt_overlap_count": 40,
+        "bundle_covered_count": 17,
+        "covered_gt_unchanged_count": 11,
+        "correct_given_coverage": 17,
+        "tn_given_coverage": 11,
         "gt_affected_count": 8,
         "tp_affected": 6,
         "fn_affected": 2,
@@ -521,12 +702,16 @@
         "tn_unchanged": 11,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 2,
         "pred_new_inv_count": 1,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": true,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 24
     },
     {
       "leaf_id": "261112-BUG-L76",
@@ -563,6 +748,11 @@
       "scores": {
         "gt_linked_count": 40,
         "linked_covered_count": 16,
+        "bundle_gt_overlap_count": 40,
+        "bundle_covered_count": 16,
+        "covered_gt_unchanged_count": 9,
+        "correct_given_coverage": 14,
+        "tn_given_coverage": 7,
         "gt_affected_count": 8,
         "tp_affected": 7,
         "fn_affected": 1,
@@ -572,12 +762,16 @@
         "tn_unchanged": 7,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 2,
         "pred_new_inv_count": 1,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": true,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 26
     },
     {
       "leaf_id": "261112-BUG-L76",
@@ -614,6 +808,11 @@
       "scores": {
         "gt_linked_count": 40,
         "linked_covered_count": 40,
+        "bundle_gt_overlap_count": 40,
+        "bundle_covered_count": 40,
+        "covered_gt_unchanged_count": 32,
+        "correct_given_coverage": 38,
+        "tn_given_coverage": 31,
         "gt_affected_count": 8,
         "tp_affected": 7,
         "fn_affected": 1,
@@ -623,12 +822,16 @@
         "tn_unchanged": 31,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 2,
         "pred_new_inv_count": 1,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": true,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 24
     },
     {
       "leaf_id": "261112-BUG-L76",
@@ -665,6 +868,11 @@
       "scores": {
         "gt_linked_count": 40,
         "linked_covered_count": 40,
+        "bundle_gt_overlap_count": 40,
+        "bundle_covered_count": 40,
+        "covered_gt_unchanged_count": 32,
+        "correct_given_coverage": 36,
+        "tn_given_coverage": 29,
         "gt_affected_count": 8,
         "tp_affected": 7,
         "fn_affected": 1,
@@ -674,12 +882,16 @@
         "tn_unchanged": 29,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 2,
         "pred_new_inv_count": 2,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": true,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 28
     },
     {
       "leaf_id": "261125-DEP-L17",
@@ -716,6 +928,11 @@
       "scores": {
         "gt_linked_count": 7,
         "linked_covered_count": 5,
+        "bundle_gt_overlap_count": 7,
+        "bundle_covered_count": 5,
+        "covered_gt_unchanged_count": 5,
+        "correct_given_coverage": 5,
+        "tn_given_coverage": 5,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -725,12 +942,16 @@
         "tn_unchanged": 5,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 2,
         "pred_new_inv_count": 1,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": true,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 12
     },
     {
       "leaf_id": "261125-DEP-L17",
@@ -767,6 +988,11 @@
       "scores": {
         "gt_linked_count": 7,
         "linked_covered_count": 7,
+        "bundle_gt_overlap_count": 7,
+        "bundle_covered_count": 7,
+        "covered_gt_unchanged_count": 7,
+        "correct_given_coverage": 7,
+        "tn_given_coverage": 7,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -776,12 +1002,16 @@
         "tn_unchanged": 7,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 2,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": false,
         "leaf_new_match": false
-      }
+      },
+      "agent_steps": 15
     },
     {
       "leaf_id": "261125-DEP-L17",
@@ -818,6 +1048,11 @@
       "scores": {
         "gt_linked_count": 7,
         "linked_covered_count": 7,
+        "bundle_gt_overlap_count": 7,
+        "bundle_covered_count": 7,
+        "covered_gt_unchanged_count": 7,
+        "correct_given_coverage": 7,
+        "tn_given_coverage": 7,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -827,12 +1062,16 @@
         "tn_unchanged": 7,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 2,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": false,
         "leaf_new_match": false
-      }
+      },
+      "agent_steps": 8
     },
     {
       "leaf_id": "261125-DEP-L17",
@@ -869,6 +1108,11 @@
       "scores": {
         "gt_linked_count": 7,
         "linked_covered_count": 7,
+        "bundle_gt_overlap_count": 7,
+        "bundle_covered_count": 7,
+        "covered_gt_unchanged_count": 7,
+        "correct_given_coverage": 7,
+        "tn_given_coverage": 7,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -878,12 +1122,16 @@
         "tn_unchanged": 7,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 2,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": false,
         "leaf_new_match": false
-      }
+      },
+      "agent_steps": 7
     },
     {
       "leaf_id": "261125-DEP-L18",
@@ -920,6 +1168,11 @@
       "scores": {
         "gt_linked_count": 12,
         "linked_covered_count": 6,
+        "bundle_gt_overlap_count": 9,
+        "bundle_covered_count": 4,
+        "covered_gt_unchanged_count": 5,
+        "correct_given_coverage": 5,
+        "tn_given_coverage": 5,
         "gt_affected_count": 1,
         "tp_affected": 0,
         "fn_affected": 1,
@@ -929,12 +1182,16 @@
         "tn_unchanged": 5,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 1,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": false,
         "leaf_new_match": false
-      }
+      },
+      "agent_steps": 11
     },
     {
       "leaf_id": "261125-DEP-L18",
@@ -971,6 +1228,11 @@
       "scores": {
         "gt_linked_count": 12,
         "linked_covered_count": 6,
+        "bundle_gt_overlap_count": 9,
+        "bundle_covered_count": 4,
+        "covered_gt_unchanged_count": 5,
+        "correct_given_coverage": 5,
+        "tn_given_coverage": 5,
         "gt_affected_count": 1,
         "tp_affected": 0,
         "fn_affected": 1,
@@ -980,12 +1242,16 @@
         "tn_unchanged": 5,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 1,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": false,
         "leaf_new_match": false
-      }
+      },
+      "agent_steps": 12
     },
     {
       "leaf_id": "261125-DEP-L18",
@@ -1022,6 +1288,11 @@
       "scores": {
         "gt_linked_count": 12,
         "linked_covered_count": 9,
+        "bundle_gt_overlap_count": 9,
+        "bundle_covered_count": 9,
+        "covered_gt_unchanged_count": 9,
+        "correct_given_coverage": 9,
+        "tn_given_coverage": 9,
         "gt_affected_count": 1,
         "tp_affected": 0,
         "fn_affected": 1,
@@ -1031,12 +1302,16 @@
         "tn_unchanged": 9,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 1,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": false,
         "leaf_new_match": false
-      }
+      },
+      "agent_steps": 15
     },
     {
       "leaf_id": "261125-DEP-L18",
@@ -1073,6 +1348,11 @@
       "scores": {
         "gt_linked_count": 12,
         "linked_covered_count": 9,
+        "bundle_gt_overlap_count": 9,
+        "bundle_covered_count": 9,
+        "covered_gt_unchanged_count": 9,
+        "correct_given_coverage": 9,
+        "tn_given_coverage": 9,
         "gt_affected_count": 1,
         "tp_affected": 0,
         "fn_affected": 1,
@@ -1082,12 +1362,16 @@
         "tn_unchanged": 9,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 1,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": false,
         "leaf_new_match": false
-      }
+      },
+      "agent_steps": 15
     },
     {
       "leaf_id": "261125-DEP-L21",
@@ -1124,6 +1408,11 @@
       "scores": {
         "gt_linked_count": 8,
         "linked_covered_count": 4,
+        "bundle_gt_overlap_count": 8,
+        "bundle_covered_count": 4,
+        "covered_gt_unchanged_count": 4,
+        "correct_given_coverage": 4,
+        "tn_given_coverage": 4,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -1133,12 +1422,16 @@
         "tn_unchanged": 4,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 0,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": false,
         "pred_needs_new_leaf": false,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 17
     },
     {
       "leaf_id": "261125-DEP-L21",
@@ -1175,6 +1468,11 @@
       "scores": {
         "gt_linked_count": 8,
         "linked_covered_count": 4,
+        "bundle_gt_overlap_count": 8,
+        "bundle_covered_count": 4,
+        "covered_gt_unchanged_count": 4,
+        "correct_given_coverage": 4,
+        "tn_given_coverage": 4,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -1184,12 +1482,16 @@
         "tn_unchanged": 4,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 0,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": false,
         "pred_needs_new_leaf": false,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 10
     },
     {
       "leaf_id": "261125-DEP-L21",
@@ -1226,6 +1528,11 @@
       "scores": {
         "gt_linked_count": 8,
         "linked_covered_count": 8,
+        "bundle_gt_overlap_count": 8,
+        "bundle_covered_count": 8,
+        "covered_gt_unchanged_count": 8,
+        "correct_given_coverage": 8,
+        "tn_given_coverage": 8,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -1235,12 +1542,16 @@
         "tn_unchanged": 8,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 0,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": false,
         "pred_needs_new_leaf": false,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 9
     },
     {
       "leaf_id": "261125-DEP-L21",
@@ -1277,6 +1588,11 @@
       "scores": {
         "gt_linked_count": 8,
         "linked_covered_count": 8,
+        "bundle_gt_overlap_count": 8,
+        "bundle_covered_count": 8,
+        "covered_gt_unchanged_count": 8,
+        "correct_given_coverage": 8,
+        "tn_given_coverage": 8,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -1286,12 +1602,16 @@
         "tn_unchanged": 8,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 0,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": false,
         "pred_needs_new_leaf": false,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 12
     },
     {
       "leaf_id": "261128-LRL-L2",
@@ -1327,6 +1647,11 @@
       "scores": {
         "gt_linked_count": 6,
         "linked_covered_count": 6,
+        "bundle_gt_overlap_count": 6,
+        "bundle_covered_count": 6,
+        "covered_gt_unchanged_count": 5,
+        "correct_given_coverage": 6,
+        "tn_given_coverage": 5,
         "gt_affected_count": 1,
         "tp_affected": 1,
         "fn_affected": 0,
@@ -1336,12 +1661,16 @@
         "tn_unchanged": 5,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 0,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": false,
         "pred_needs_new_leaf": false,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 19
     },
     {
       "leaf_id": "261128-LRL-L2",
@@ -1378,6 +1707,11 @@
       "scores": {
         "gt_linked_count": 6,
         "linked_covered_count": 6,
+        "bundle_gt_overlap_count": 6,
+        "bundle_covered_count": 6,
+        "covered_gt_unchanged_count": 5,
+        "correct_given_coverage": 6,
+        "tn_given_coverage": 5,
         "gt_affected_count": 1,
         "tp_affected": 1,
         "fn_affected": 0,
@@ -1387,12 +1721,16 @@
         "tn_unchanged": 5,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 0,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": false,
         "pred_needs_new_leaf": false,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 21
     },
     {
       "leaf_id": "261128-LRL-L2",
@@ -1429,6 +1767,11 @@
       "scores": {
         "gt_linked_count": 6,
         "linked_covered_count": 6,
+        "bundle_gt_overlap_count": 6,
+        "bundle_covered_count": 6,
+        "covered_gt_unchanged_count": 5,
+        "correct_given_coverage": 6,
+        "tn_given_coverage": 5,
         "gt_affected_count": 1,
         "tp_affected": 1,
         "fn_affected": 0,
@@ -1438,12 +1781,16 @@
         "tn_unchanged": 5,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 0,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": false,
         "pred_needs_new_leaf": false,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 6
     },
     {
       "leaf_id": "261128-LRL-L2",
@@ -1480,6 +1827,11 @@
       "scores": {
         "gt_linked_count": 6,
         "linked_covered_count": 6,
+        "bundle_gt_overlap_count": 6,
+        "bundle_covered_count": 6,
+        "covered_gt_unchanged_count": 5,
+        "correct_given_coverage": 6,
+        "tn_given_coverage": 5,
         "gt_affected_count": 1,
         "tp_affected": 1,
         "fn_affected": 0,
@@ -1489,12 +1841,16 @@
         "tn_unchanged": 5,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 0,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": false,
         "pred_needs_new_leaf": false,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 6
     },
     {
       "leaf_id": "261128-LRL-L3",
@@ -1531,6 +1887,11 @@
       "scores": {
         "gt_linked_count": 12,
         "linked_covered_count": 1,
+        "bundle_gt_overlap_count": 12,
+        "bundle_covered_count": 1,
+        "covered_gt_unchanged_count": 1,
+        "correct_given_coverage": 1,
+        "tn_given_coverage": 1,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -1540,12 +1901,16 @@
         "tn_unchanged": 1,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 9,
         "pred_new_inv_count": 2,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": true,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 18
     },
     {
       "leaf_id": "261128-LRL-L3",
@@ -1582,6 +1947,11 @@
       "scores": {
         "gt_linked_count": 12,
         "linked_covered_count": 11,
+        "bundle_gt_overlap_count": 12,
+        "bundle_covered_count": 11,
+        "covered_gt_unchanged_count": 11,
+        "correct_given_coverage": 11,
+        "tn_given_coverage": 11,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -1591,12 +1961,16 @@
         "tn_unchanged": 11,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 9,
         "pred_new_inv_count": 2,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": true,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 21
     },
     {
       "leaf_id": "261128-LRL-L3",
@@ -1633,6 +2007,11 @@
       "scores": {
         "gt_linked_count": 12,
         "linked_covered_count": 12,
+        "bundle_gt_overlap_count": 12,
+        "bundle_covered_count": 12,
+        "covered_gt_unchanged_count": 12,
+        "correct_given_coverage": 12,
+        "tn_given_coverage": 12,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -1640,16 +2019,20 @@
         "fp_affected_total": 0,
         "gt_unchanged_count": 12,
         "tn_unchanged": 12,
-        "hallucinated_inv_count": 1,
-        "hallucinated_invs": [
+        "hallucinated_inv_count": 0,
+        "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 1,
+        "retired_in_worklist_invs": [
           "INV-WC3BS4"
         ],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 9,
         "pred_new_inv_count": 1,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": true,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 8
     },
     {
       "leaf_id": "261128-LRL-L3",
@@ -1686,6 +2069,11 @@
       "scores": {
         "gt_linked_count": 12,
         "linked_covered_count": 12,
+        "bundle_gt_overlap_count": 12,
+        "bundle_covered_count": 12,
+        "covered_gt_unchanged_count": 12,
+        "correct_given_coverage": 12,
+        "tn_given_coverage": 12,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -1693,16 +2081,20 @@
         "fp_affected_total": 0,
         "gt_unchanged_count": 12,
         "tn_unchanged": 12,
-        "hallucinated_inv_count": 1,
-        "hallucinated_invs": [
+        "hallucinated_inv_count": 0,
+        "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 1,
+        "retired_in_worklist_invs": [
           "INV-WC3BS4"
         ],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 9,
         "pred_new_inv_count": 1,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": true,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 10
     },
     {
       "leaf_id": "261128-LRL-L6",
@@ -1739,6 +2131,11 @@
       "scores": {
         "gt_linked_count": 23,
         "linked_covered_count": 9,
+        "bundle_gt_overlap_count": 21,
+        "bundle_covered_count": 9,
+        "covered_gt_unchanged_count": 9,
+        "correct_given_coverage": 9,
+        "tn_given_coverage": 9,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -1748,12 +2145,16 @@
         "tn_unchanged": 9,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 5,
         "pred_new_inv_count": 2,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": true,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 24
     },
     {
       "leaf_id": "261128-LRL-L6",
@@ -1790,6 +2191,11 @@
       "scores": {
         "gt_linked_count": 23,
         "linked_covered_count": 7,
+        "bundle_gt_overlap_count": 21,
+        "bundle_covered_count": 7,
+        "covered_gt_unchanged_count": 7,
+        "correct_given_coverage": 7,
+        "tn_given_coverage": 7,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -1799,12 +2205,16 @@
         "tn_unchanged": 7,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 5,
         "pred_new_inv_count": 2,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": true,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 17
     },
     {
       "leaf_id": "261128-LRL-L6",
@@ -1841,6 +2251,11 @@
       "scores": {
         "gt_linked_count": 23,
         "linked_covered_count": 21,
+        "bundle_gt_overlap_count": 21,
+        "bundle_covered_count": 21,
+        "covered_gt_unchanged_count": 21,
+        "correct_given_coverage": 21,
+        "tn_given_coverage": 21,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -1850,12 +2265,16 @@
         "tn_unchanged": 21,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 5,
         "pred_new_inv_count": 1,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": true,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 11
     },
     {
       "leaf_id": "261128-LRL-L6",
@@ -1892,6 +2311,11 @@
       "scores": {
         "gt_linked_count": 23,
         "linked_covered_count": 21,
+        "bundle_gt_overlap_count": 21,
+        "bundle_covered_count": 21,
+        "covered_gt_unchanged_count": 21,
+        "correct_given_coverage": 21,
+        "tn_given_coverage": 21,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -1901,12 +2325,16 @@
         "tn_unchanged": 21,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 5,
         "pred_new_inv_count": 2,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": true,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 12
     },
     {
       "leaf_id": "261130-FEA-L2",
@@ -1943,6 +2371,11 @@
       "scores": {
         "gt_linked_count": 8,
         "linked_covered_count": 2,
+        "bundle_gt_overlap_count": 8,
+        "bundle_covered_count": 2,
+        "covered_gt_unchanged_count": 2,
+        "correct_given_coverage": 2,
+        "tn_given_coverage": 2,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -1952,12 +2385,16 @@
         "tn_unchanged": 2,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 4,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": false,
         "leaf_new_match": false
-      }
+      },
+      "agent_steps": 14
     },
     {
       "leaf_id": "261130-FEA-L2",
@@ -1994,6 +2431,11 @@
       "scores": {
         "gt_linked_count": 8,
         "linked_covered_count": 8,
+        "bundle_gt_overlap_count": 8,
+        "bundle_covered_count": 8,
+        "covered_gt_unchanged_count": 8,
+        "correct_given_coverage": 8,
+        "tn_given_coverage": 8,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -2003,12 +2445,16 @@
         "tn_unchanged": 8,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 4,
         "pred_new_inv_count": 1,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": true,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 25
     },
     {
       "leaf_id": "261130-FEA-L2",
@@ -2045,6 +2491,11 @@
       "scores": {
         "gt_linked_count": 8,
         "linked_covered_count": 8,
+        "bundle_gt_overlap_count": 8,
+        "bundle_covered_count": 8,
+        "covered_gt_unchanged_count": 8,
+        "correct_given_coverage": 8,
+        "tn_given_coverage": 8,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -2054,12 +2505,16 @@
         "tn_unchanged": 8,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 4,
         "pred_new_inv_count": 1,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": true,
         "leaf_new_match": true
-      }
+      },
+      "agent_steps": 7
     },
     {
       "leaf_id": "261130-FEA-L2",
@@ -2096,6 +2551,11 @@
       "scores": {
         "gt_linked_count": 8,
         "linked_covered_count": 8,
+        "bundle_gt_overlap_count": 8,
+        "bundle_covered_count": 8,
+        "covered_gt_unchanged_count": 8,
+        "correct_given_coverage": 8,
+        "tn_given_coverage": 8,
         "gt_affected_count": 0,
         "tp_affected": 0,
         "fn_affected": 0,
@@ -2105,12 +2565,16 @@
         "tn_unchanged": 8,
         "hallucinated_inv_count": 0,
         "hallucinated_invs": [],
+        "retired_in_worklist_inv_count": 0,
+        "retired_in_worklist_invs": [],
+        "retired_off_worklist_inv_count": 0,
         "gt_new_inv_count": 4,
         "pred_new_inv_count": 0,
         "gt_needs_new_leaf": true,
         "pred_needs_new_leaf": false,
         "leaf_new_match": false
-      }
+      },
+      "agent_steps": 10
     }
   ]
 }
