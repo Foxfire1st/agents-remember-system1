@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-7",
+  "reasoning": "Candidate draft AR-HO-KNO-COMPACT-7 updates existing live invariant INV-YSQJ5K in family FAM-ZPQR9K by clarifying that Tier-2 knowledge references, plan-review criteria, curator family obligations, and brief/impact templates comprehensively document knowledge_read views and options.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-YSQJ5K"
+}

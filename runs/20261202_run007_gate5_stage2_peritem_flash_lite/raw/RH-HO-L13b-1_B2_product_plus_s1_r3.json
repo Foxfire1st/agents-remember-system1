@@ -1,0 +1,14 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-S1B3TM",
+  "item_id": "RH-HO-L13b-1",
+  "reasoning": "Live explainer corpus validation, concept schema, term/alias collisions, and Level-1 jargon order are already fully owned by INV-9NDAGK and INV-T2XTNN under family FAM-S1B3TM, while 56 Concept Cards sidebar alignment is owned by INV-VGNZKV. Therefore, draft RH-HO-L13b-1 is a duplicate of existing live invariants.",
+  "secondary_target_inv_ids": [
+    "INV-VGNZKV",
+    "INV-T2XTNN",
+    "INV-ZN8F2W"
+  ],
+  "target_inv_id": "INV-9NDAGK"
+}

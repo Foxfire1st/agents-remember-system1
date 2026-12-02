@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-7",
+  "reasoning": "Candidate draft AR-HO-KNO-COMPACT-7 expands the existing live invariant INV-YSQJ5K to document additional knowledge_read capabilities such as optional memoryRoot, default compact=true on impact and dependent, bounded records, and batched recordIds across Tier-2 references and templates.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-YSQJ5K"
+}

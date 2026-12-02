@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-1",
+      "reasoning": "No existing live invariant governs cache eviction order prioritizing retired masters, LRU above ceiling, active guarantees, and shortfall reporting. Minted as a new invariant within a proposed knowledge index cache budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-2",
+      "reasoning": "No existing live invariant specifies the read-only cache status report covering budget totals, per-master usage, pass decisions, and structured log lines. Minted as a new invariant within a proposed knowledge index cache budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-3",
+      "reasoning": "No existing live invariant mandates re-deriving master states from task documents during eviction planning and report reads. Minted as a new invariant within a proposed knowledge index cache budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-4",
+      "reasoning": "No existing live invariant defines the 16 GiB total cache budget with per-master 2 GiB guarantees and 4 GiB ceilings and boundary validations. Minted as a new invariant within a proposed knowledge index cache budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-5",
+      "reasoning": "No existing live invariant requires cached index attribution sidecars to record served masters for exact repository-qualified usage calculation. Minted as a new invariant within a proposed knowledge index cache budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-6",
+      "reasoning": "No existing live invariant enforces stating the served master across all review open routes and side builds. Minted as a new invariant within a proposed knowledge index cache budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

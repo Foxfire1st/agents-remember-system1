@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-BUG-L74-2",
+  "reasoning": "No existing live invariant in the snapshot bounds the native stdio memory session, call, and initialize timeouts with stage naming on expiry. Therefore, it must be minted as MINT_NEW and ungrouped.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

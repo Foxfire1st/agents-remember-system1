@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-033QTE",
+  "item_id": "RH-HO-L13a-1",
+  "reasoning": "INV-VGNZKV already owns the exact VitePress shell guarantee (MathJax 3 SVG, VITEPRESS_BASE, compact siteTitle, editorial light palette, and the four script-off Vue components), and RH-HO-L13a-1 strengthens it by adding 1:1 alignment of unique Foundational Concepts sidebar /concepts/<slug> links in site/docs/.vitepress/config.mts with live docs/concepts/*.md (guarded by tests/unit/test_concept_corpus_alignment.py). INV-VGNZKV remains a member of live family FAM-033QTE, whose static-site compiler and VitePress theme guarantee covers this shell invariant, and no other live invariant conflicts or becomes stale.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-VGNZKV"
+}

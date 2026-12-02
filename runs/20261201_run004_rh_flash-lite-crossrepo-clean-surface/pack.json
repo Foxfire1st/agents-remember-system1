@@ -1,0 +1,2034 @@
+{
+  "suites": {
+    "RH-R20a": {
+      "suite_key": "RH-R20a",
+      "base_ref": "f998b22~1",
+      "target_ref": "f998b22",
+      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run004_rh_flash-lite-crossrepo-clean-surface/snapshots/RH-R20a",
+      "snapshot_live_fams": [
+        "FAM-033QTE",
+        "FAM-AWJSBW",
+        "FAM-S1B3TM",
+        "FAM-ZD4QRG"
+      ],
+      "snapshot_retired_fams": [],
+      "system1_total_preflight_ms": 407.2,
+      "system1_only_updates_top1": "2/2",
+      "system1_only_mints_clean": "4/4",
+      "items": [
+        {
+          "item_id": "RH-R20a-1",
+          "title": "Archival-monograph DESIGN.md tokens, quiet borders and mobile diagram scroll",
+          "draft_statement": "The design system records the calm academic tokens in DESIGN.md and styles callouts with full borders or tinted surfaces rather than repeated left accent bars, with retina-scale diagram framing that scrolls inside its own container on narrow viewports instead of shrinking below legibility.",
+          "applicability": "Visual design specification in DESIGN.md paired with VitePress light-monograph CSS rules in site/docs/.vitepress/theme/tokens.css.",
+          "touched_files": [
+            "DESIGN.md",
+            "site/docs/.vitepress/theme/tokens.css",
+            "tests/unit/test_impeccable_setup.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-MFT343",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": [
+              "FAM-033QTE"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 18.1,
+              "family_router_v2": 11.2,
+              "spec_relation_v3": 18.7,
+              "total": 48.1
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 1
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-S1B3TM",
+                "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                "prob": 0.007,
+                "cosine": 0.5032,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.007,
+                  "cosine": 0.5032,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.007,
+                  "cosine": 0.474,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, 8-stage map and nearest-landmark DAG pipeline",
+                  "prob": 0.007,
+                  "cosine": 0.4454,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-CDQEJK",
+              "families": [
+                "FAM-S1B3TM"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7797,
+              "p_action": 0.2203,
+              "cosine": 0.5266,
+              "shared_files": 0,
+              "probs": {
+                "COEXISTS": 0.7797,
+                "EQUIVALENT": 0.0661,
+                "DRAFT_STRONGER": 0.0556,
+                "EXISTING_STRONGER": 0.0568,
+                "CONTRADICTS": 0.0417
+              },
+              "existing_statement": "Plain-text Concept Card attributes (term, aliases, inline_glimpse) and explicit {{term:slug|display}} overrides must fail closed on paired $...$, $$, \\(...\\), \\[...\\], or \\command LaTeX tokens while permitting lone currency $ and escaped \\$."
+            }
+          }
+        },
+        {
+          "item_id": "RH-R20a-2",
+          "title": "Conditional base-safe landing flagship and first-use-stage Concept Index",
+          "draft_statement": "The landing page embeds the flagship proof-architecture asset only when that exact asset key exists and both landing and Concept Index pages pass through the same base-URL asset rewriting as stage and concept pages, while the duplicate Landmark Pages wall is removed and unreferenced cards fall back deterministically in the Concept Index grouping.",
+          "applicability": "Generated landing index (index.md) and Concept Index (concepts/index.md) rendering and asset rewriting in src/rh_pipeline/site/{compiler,renderers}.py.",
+          "touched_files": [
+            "src/rh_pipeline/site/compiler.py",
+            "src/rh_pipeline/site/renderers.py",
+            "tests/unit/test_site_compiler.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-MVT85F",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": [
+              "FAM-033QTE"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 22.7,
+              "family_router_v2": 9.1,
+              "spec_relation_v3": 23.1,
+              "total": 54.9
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 3
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-033QTE",
+                "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                "prob": 0.1152,
+                "cosine": 0.5979,
+                "shared_files": 3
+              },
+              "top3": [
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.1152,
+                  "cosine": 0.5979,
+                  "shared_files": 3
+                },
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.0795,
+                  "cosine": 0.6194,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, 8-stage map and nearest-landmark DAG pipeline",
+                  "prob": 0.0221,
+                  "cosine": 0.5628,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-CDQEJK",
+              "families": [
+                "FAM-S1B3TM"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7698,
+              "p_action": 0.2302,
+              "cosine": 0.6368,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7698,
+                "EQUIVALENT": 0.0701,
+                "DRAFT_STRONGER": 0.0575,
+                "EXISTING_STRONGER": 0.059,
+                "CONTRADICTS": 0.0437
+              },
+              "existing_statement": "Plain-text Concept Card attributes (term, aliases, inline_glimpse) and explicit {{term:slug|display}} overrides must fail closed on paired $...$, $$, \\(...\\), \\[...\\], or \\command LaTeX tokens while permitting lone currency $ and escaped \\$."
+            }
+          }
+        },
+        {
+          "item_id": "RH-R20a-3",
+          "title": "Fail-closed atomic rh-build-site compilation, rendering and stale pruning",
+          "draft_statement": "compile_site validates audit/verification-status.json, dag/dag.json, Concept Cards, explainer jargon, stage docs, and XML-parsed SVG assets completely in memory before atomically writing compiled VitePress pages (emitting layout-aware VerificationBanner repo-layout props, a conditional Proof Journey intro link safe for overview-only CI builds, a conditional flagship diagram, a DAG-backed 8-pillar roadmap, a decluttered Concept Index summary, and base-rewritten index assets), preserving .vitepress/ untouched and pruning stale generated files.",
+          "applicability": "End-to-end static-site compilation across src/rh_pipeline/site/{compiler,renderers}.py, src/rh_pipeline/cli/build_site.py and [project.scripts] in pyproject.toml.",
+          "touched_files": [
+            "pyproject.toml",
+            "src/rh_pipeline/cli/build_site.py",
+            "src/rh_pipeline/site/compiler.py",
+            "src/rh_pipeline/site/renderers.py",
+            "tests/unit/test_site_compiler.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-V207JN",
+            "pre_fams": [
+              "FAM-033QTE"
+            ],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": [
+              "FAM-033QTE"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "OVERLAP_VERIFY_DISPOSITION",
+            "guidance": "Strong overlap with INV-V207JN (P(action)=0.97; tentative split: DRAFT_STRONGER=0.64 / CONTRADICTS=0.17). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+            "latency_ms": {
+              "embed_hybrid": 28.5,
+              "family_router_v2": 15.7,
+              "spec_relation_v3": 60.0,
+              "total": 104.2
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 9
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-033QTE",
+                "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                "prob": 0.1248,
+                "cosine": 0.8204,
+                "shared_files": 5
+              },
+              "top3": [
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.1248,
+                  "cosine": 0.8204,
+                  "shared_files": 5
+                },
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.1152,
+                  "cosine": 0.6885,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-AWJSBW",
+                  "title": "Phase 0 deterministic upstream audit and freshness-triage pipeline",
+                  "prob": 0.0681,
+                  "cosine": 0.6681,
+                  "shared_files": 1
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-V207JN",
+                "families": [
+                  "FAM-033QTE"
+                ],
+                "relation": "DRAFT_STRONGER",
+                "tentative": true,
+                "confidence": 0.6433,
+                "p_action": 0.9664,
+                "cosine": 0.9955,
+                "shared_files": 5,
+                "probs": {
+                  "COEXISTS": 0.0336,
+                  "EQUIVALENT": 0.0322,
+                  "DRAFT_STRONGER": 0.6433,
+                  "EXISTING_STRONGER": 0.1192,
+                  "CONTRADICTS": 0.1718
+                },
+                "existing_statement": "compile_site validates audit/verification-status.json, dag/dag.json, Concept Cards, explainer jargon, stage docs, and SVG assets completely in memory before atomically writing compiled VitePress pages (emitting layout-aware VerificationBanner repo-layout props, a conditional Proof Journey intro link safe for overview-only CI builds, and a DAG-backed 8-pillar roadmap), preserving .vitepress/ untouched and pruning stale generated files."
+              },
+              {
+                "inv_id": "INV-GXDXCT",
+                "families": [
+                  "FAM-033QTE"
+                ],
+                "relation": "CONTRADICTS",
+                "tentative": true,
+                "confidence": 0.4425,
+                "p_action": 0.7048,
+                "cosine": 0.737,
+                "shared_files": 0,
+                "probs": {
+                  "COEXISTS": 0.2952,
+                  "EQUIVALENT": 0.0771,
+                  "DRAFT_STRONGER": 0.0922,
+                  "EXISTING_STRONGER": 0.093,
+                  "CONTRADICTS": 0.4425
+                },
+                "existing_statement": "rh-proof-skeleton carries no GitHub Pages deployment workflow of its own, ignores generated site/docs outputs in .gitignore, and verifies static-site compilation and VitePress build on every PR via quality.yml site-build-check, while ar-rh-proof-skeleton/.github/workflows/pages.yml owns public GitHub Pages deployment."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "RH-R20a-4",
+          "title": "Shared visual_alt and SVG title alt-text resolution for figures and hovers",
+          "draft_statement": "Every Concept Card figure and hover popover carries meaningful alt text resolved from an explicit visual_alt frontmatter value, then the referenced SVG's own title, then a generic Diagram illustrating fallback, and the optional field is validated as non-empty when present.",
+          "applicability": "Alt-text resolution for Concept Card figures and inline <ConceptHover> popovers across models/concepts.py, site/compiler.py, site/renderers.py, and site/markdown_transforms.py.",
+          "touched_files": [
+            "src/rh_pipeline/models/concepts.py",
+            "src/rh_pipeline/site/markdown_transforms.py",
+            "src/rh_pipeline/site/renderers.py",
+            "tests/unit/test_site_compiler.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-AWJRQ7",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": [
+              "FAM-033QTE"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-S1B3TM ('Deterministic explainer, Concept Card and artifact schema validator suite', P=0.95).",
+            "latency_ms": {
+              "embed_hybrid": 15.8,
+              "family_router_v2": 10.0,
+              "spec_relation_v3": 27.0,
+              "total": 52.9
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 7
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-S1B3TM",
+                "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                "prob": 0.951,
+                "cosine": 0.6232,
+                "shared_files": 2
+              },
+              "top3": [
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.951,
+                  "cosine": 0.6232,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.1631,
+                  "cosine": 0.5713,
+                  "shared_files": 3
+                },
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, 8-stage map and nearest-landmark DAG pipeline",
+                  "prob": 0.007,
+                  "cosine": 0.5312,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-CDQEJK",
+              "families": [
+                "FAM-S1B3TM"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7697,
+              "p_action": 0.2303,
+              "cosine": 0.6966,
+              "shared_files": 2,
+              "probs": {
+                "COEXISTS": 0.7697,
+                "EQUIVALENT": 0.0658,
+                "DRAFT_STRONGER": 0.0558,
+                "EXISTING_STRONGER": 0.0592,
+                "CONTRADICTS": 0.0495
+              },
+              "existing_statement": "Plain-text Concept Card attributes (term, aliases, inline_glimpse) and explicit {{term:slug|display}} overrides must fail closed on paired $...$, $$, \\(...\\), \\[...\\], or \\command LaTeX tokens while permitting lone currency $ and escaped \\$."
+            }
+          }
+        },
+        {
+          "item_id": "RH-R20a-5",
+          "title": "XML-parsed SVG quality gate and stale-checked temporary allowlist",
+          "draft_statement": "Every SVG under docs/assets is parsed as XML and must carry a finite positive viewBox, non-empty title and desc, unique ids, and an effective authored font size of at least 10.5px on every text and tspan node, except for the fifteen exact asset keys in the temporary Stage 03-07 allowlist whose entries also fail when stale.",
+          "applicability": "XML parsing and quality validation of <memory>/docs/assets/**/*.svg in src/rh_pipeline/validate/svg.py, enforced by both rh-validate (src/rh_pipeline/cli/validate.py) and rh-build-site (src/rh_pipeline/site/compiler.py).",
+          "touched_files": [
+            "src/rh_pipeline/cli/validate.py",
+            "src/rh_pipeline/site/compiler.py",
+            "src/rh_pipeline/validate/svg.py",
+            "tests/unit/test_site_compiler.py",
+            "tests/unit/test_validate_svg.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-QDCDJD",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-S1B3TM"
+            ],
+            "existing_target_fams": [
+              "FAM-S1B3TM"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 25.4,
+              "family_router_v2": 9.7,
+              "spec_relation_v3": 21.7,
+              "total": 56.8
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 4
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-033QTE",
+                "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                "prob": 0.0316,
+                "cosine": 0.6304,
+                "shared_files": 2
+              },
+              "top3": [
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.0316,
+                  "cosine": 0.6304,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.0084,
+                  "cosine": 0.5787,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, 8-stage map and nearest-landmark DAG pipeline",
+                  "prob": 0.007,
+                  "cosine": 0.5397,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-4QG397",
+              "families": [
+                "FAM-033QTE"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7676,
+              "p_action": 0.2324,
+              "cosine": 0.7079,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7676,
+                "EQUIVALENT": 0.0627,
+                "DRAFT_STRONGER": 0.0619,
+                "EXISTING_STRONGER": 0.0659,
+                "CONTRADICTS": 0.0418
+              },
+              "existing_statement": "Stage dependency mini-map SVGs enforce a deterministic label character budget with middle-ellipsis path truncation, full upstream_path <title> tooltips, and unique per-stage/per-node clipPath and marker IDs so all 41 nodes fit cleanly inside their boxes."
+            }
+          }
+        },
+        {
+          "item_id": "RH-R20a-6",
+          "title": "Editorial light VitePress shell, MathJax 3 SVG and script-off Vue components",
+          "draft_statement": "The VitePress site configures build-time MathJax 3 SVG math (markdown.math: true + markdown-it-mathjax3 + committed package-lock.json + 8192 MB Node V8 heap cap on docs:build), inline-SVG-safe router.prefetchLinks: false, configurable VITEPRESS_BASE defaulting to /ar-rh-proof-skeleton/, compact navbar siteTitle 'RH Proof Explainer' framed inside the 272px sidebar header while retaining full HTML title 'Riemann Hypothesis Proof Explainer', a path-keyed multi-sidebar ('/stages/', '/concepts/', '/') with 16 collapsed groups and 56 unique stage-grouped /concepts/<slug> links aligned 1:1 with live docs/concepts/*.md so docFooter isolates journeys, an editorial light palette with 64ch/50ch measure and mobile scrollable diagram frames, and accessible script-off-readable VerificationBanner, ConceptReveal, ConceptHover, and ZoomTabs components.",
+          "applicability": "Static VitePress site configuration, package manifest, light-monograph CSS tokens and four globally registered Vue components under site/.",
+          "touched_files": [
+            "site/docs/.vitepress/config.mts",
+            "site/docs/.vitepress/theme/components/ConceptHover.vue",
+            "site/docs/.vitepress/theme/components/ConceptReveal.vue",
+            "site/docs/.vitepress/theme/components/VerificationBanner.vue",
+            "site/docs/.vitepress/theme/components/ZoomTabs.vue",
+            "site/docs/.vitepress/theme/tokens.css",
+            "site/package.json",
+            "tests/unit/test_concept_corpus_alignment.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-VGNZKV",
+            "pre_fams": [
+              "FAM-033QTE"
+            ],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": [
+              "FAM-033QTE"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "OVERLAP_VERIFY_DISPOSITION",
+            "guidance": "Strong overlap with INV-VGNZKV (P(action)=0.94; tentative split: CONTRADICTS=0.54 / DRAFT_STRONGER=0.22). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+            "latency_ms": {
+              "embed_hybrid": 46.9,
+              "family_router_v2": 10.5,
+              "spec_relation_v3": 32.9,
+              "total": 90.3
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 3
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-033QTE",
+                "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                "prob": 0.9503,
+                "cosine": 0.8095,
+                "shared_files": 8
+              },
+              "top3": [
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.9503,
+                  "cosine": 0.8095,
+                  "shared_files": 8
+                },
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.007,
+                  "cosine": 0.6993,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, 8-stage map and nearest-landmark DAG pipeline",
+                  "prob": 0.007,
+                  "cosine": 0.6547,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-VGNZKV",
+                "families": [
+                  "FAM-033QTE"
+                ],
+                "relation": "CONTRADICTS",
+                "tentative": true,
+                "confidence": 0.535,
+                "p_action": 0.9447,
+                "cosine": 0.9793,
+                "shared_files": 8,
+                "probs": {
+                  "COEXISTS": 0.0553,
+                  "EQUIVALENT": 0.0371,
+                  "DRAFT_STRONGER": 0.2228,
+                  "EXISTING_STRONGER": 0.1498,
+                  "CONTRADICTS": 0.535
+                },
+                "existing_statement": "The VitePress site configures build-time MathJax 3 SVG math (markdown.math: true + markdown-it-mathjax3 + committed package-lock.json + 8192 MB Node V8 heap cap on docs:build), configurable VITEPRESS_BASE defaulting to /ar-rh-proof-skeleton/, compact navbar siteTitle 'RH Proof Explainer' framed inside the 272px sidebar header while retaining full HTML title 'Riemann Hypothesis Proof Explainer', unique Foundational Concepts sidebar /concepts/<slug> links aligned 1:1 with live docs/concepts/*.md, an editorial light palette, and accessible script-off-readable VerificationBanner (supporting condensed and legacy repoLayout links), ConceptReveal, ConceptHover, and ZoomTabs (defaulting Level 1 to 'first-principles' with legacy 'abitur' URL aliases and outline-click/hash/Back-Forward navigation) components."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        }
+      ]
+    },
+    "RH-R18": {
+      "suite_key": "RH-R18",
+      "base_ref": "02aeddc~1",
+      "target_ref": "02aeddc",
+      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run004_rh_flash-lite-crossrepo-clean-surface/snapshots/RH-R18",
+      "snapshot_live_fams": [
+        "FAM-033QTE",
+        "FAM-AWJSBW",
+        "FAM-S1B3TM",
+        "FAM-ZD4QRG"
+      ],
+      "snapshot_retired_fams": [],
+      "system1_total_preflight_ms": 421.5,
+      "system1_only_updates_top1": "3/3",
+      "system1_only_mints_clean": "4/4",
+      "items": [
+        {
+          "item_id": "RH-R18-1",
+          "title": "Deterministic provenance-preserving Lean stub emission",
+          "draft_statement": "render_skeleton_file emits deterministic provenance-annotated Lean skeleton files with provenance headers, preserving structure/inductive/class/opaque/axiom and (when preserve_defs=True) def/abbrev bodies with EXTRACTED_DEF comments\u2014omitting := for verbatim where and equation-compiler | arm bodies\u2014while replacing theorem/lemma/instance (and non-preserved def/abbrev) bodies with EXTRACTED_STUB sorry lines and returning exact DagDeclarationRef line ranges.",
+          "applicability": "Deterministic Lean 4 skeleton file rendering and DagDeclarationRef line-range alignment in src/rh_pipeline/lean/stub_emitter.py.",
+          "touched_files": [
+            "src/rh_pipeline/lean/stub_emitter.py",
+            "tests/unit/test_stub_emitter.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-0SYK8A",
+            "pre_fams": [
+              "FAM-ZD4QRG"
+            ],
+            "post_fams": [
+              "FAM-ZD4QRG"
+            ],
+            "existing_target_fams": [
+              "FAM-ZD4QRG"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "OVERLAP_VERIFY_DISPOSITION",
+            "guidance": "Strong overlap with INV-0SYK8A (P(action)=0.94; tentative split: CONTRADICTS=0.59 / EXISTING_STRONGER=0.15). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+            "latency_ms": {
+              "embed_hybrid": 33.2,
+              "family_router_v2": 9.7,
+              "spec_relation_v3": 22.5,
+              "total": 65.4
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 3
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-ZD4QRG",
+                "title": "Phase 1 deterministic Lean 4 extractor, 8-stage map and nearest-landmark DAG pipeline",
+                "prob": 0.8666,
+                "cosine": 0.72,
+                "shared_files": 2
+              },
+              "top3": [
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, 8-stage map and nearest-landmark DAG pipeline",
+                  "prob": 0.8666,
+                  "cosine": 0.72,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.1106,
+                  "cosine": 0.6616,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.0307,
+                  "cosine": 0.6724,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-0SYK8A",
+                "families": [
+                  "FAM-ZD4QRG"
+                ],
+                "relation": "CONTRADICTS",
+                "tentative": true,
+                "confidence": 0.5947,
+                "p_action": 0.9403,
+                "cosine": 0.9861,
+                "shared_files": 2,
+                "probs": {
+                  "COEXISTS": 0.0597,
+                  "EQUIVALENT": 0.0549,
+                  "DRAFT_STRONGER": 0.1451,
+                  "EXISTING_STRONGER": 0.1455,
+                  "CONTRADICTS": 0.5947
+                },
+                "existing_statement": "render_skeleton_file emits deterministic self-contained Lean skeleton files with provenance headers, preserving structure/inductive/class/opaque/axiom and (when preserve_defs=True) def/abbrev bodies with EXTRACTED_DEF comments\u2014omitting := for verbatim where and equation-compiler | arm bodies\u2014while replacing theorem/lemma/instance (and non-preserved def/abbrev) bodies with EXTRACTED_STUB sorry lines and returning exact DagDeclarationRef line ranges."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "RH-R18-2",
+          "title": "Fail-closed plain-text LaTeX gate for card attributes and term overrides",
+          "draft_statement": "Plain-text Concept Card attributes (term, aliases, inline_glimpse) and explicit {{term:slug|display}} overrides must fail closed on paired $...$, $$, \\(...\\), \\[...\\], or \\command LaTeX tokens while permitting lone currency $ and escaped \\$.",
+          "applicability": "Plain-text Concept Card frontmatter attributes (term, aliases, inline_glimpse) and explicit {{term:slug|display}} display overrides validated across models/concepts.py, validate/concepts.py and validate/jargon.py (and invoked fail-closed by site/compiler.py).",
+          "touched_files": [
+            "src/rh_pipeline/models/concepts.py",
+            "src/rh_pipeline/validate/concepts.py",
+            "src/rh_pipeline/validate/jargon.py",
+            "tests/unit/test_site_compiler.py",
+            "tests/unit/test_validate_concepts.py",
+            "tests/unit/test_validate_jargon.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-CDQEJK",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-S1B3TM"
+            ],
+            "existing_target_fams": [
+              "FAM-S1B3TM"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-S1B3TM ('Deterministic explainer, Concept Card and artifact schema validator suite', P=0.99).",
+            "latency_ms": {
+              "embed_hybrid": 23.1,
+              "family_router_v2": 10.6,
+              "spec_relation_v3": 28.0,
+              "total": 61.8
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 5
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-S1B3TM",
+                "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                "prob": 0.989,
+                "cosine": 0.649,
+                "shared_files": 5
+              },
+              "top3": [
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.989,
+                  "cosine": 0.649,
+                  "shared_files": 5
+                },
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.0124,
+                  "cosine": 0.5877,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, 8-stage map and nearest-landmark DAG pipeline",
+                  "prob": 0.007,
+                  "cosine": 0.5757,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-HK005W",
+              "families": [
+                "FAM-033QTE"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7624,
+              "p_action": 0.2376,
+              "cosine": 0.751,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7624,
+                "EQUIVALENT": 0.0677,
+                "DRAFT_STRONGER": 0.0554,
+                "EXISTING_STRONGER": 0.0648,
+                "CONTRADICTS": 0.0496
+              },
+              "existing_statement": "expand_concept_directives expands {{concept:slug|inline prose}} into <ConceptReveal> and {{term:slug[|display]}} into <ConceptHover> with HTML-escaped attributes, preserves fenced code, inline code, and LaTeX math untouched, and fails closed with SiteDirectiveError on malformed or unknown directives."
+            }
+          }
+        },
+        {
+          "item_id": "RH-R18-3",
+          "title": "Shared concept_variants normalization and fail-closed collision gate",
+          "draft_statement": "Normalized concept terms, aliases, and generated -s/-es plurals must be computed by one shared concept_variants helper and fail closed without silent shadowing whenever two distinct Concept Cards collide.",
+          "applicability": "Concept variant generation, cross-card collision validation and jargon matcher construction across models/concepts.py, validate/concepts.py, validate/jargon.py and cli/validate.py.",
+          "touched_files": [
+            "src/rh_pipeline/cli/validate.py",
+            "src/rh_pipeline/models/concepts.py",
+            "src/rh_pipeline/validate/concepts.py",
+            "src/rh_pipeline/validate/jargon.py",
+            "tests/unit/test_site_compiler.py",
+            "tests/unit/test_validate_cli.py",
+            "tests/unit/test_validate_concepts.py",
+            "tests/unit/test_validate_jargon.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-T2XTNN",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-S1B3TM"
+            ],
+            "existing_target_fams": [
+              "FAM-S1B3TM"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-S1B3TM ('Deterministic explainer, Concept Card and artifact schema validator suite', P=0.98).",
+            "latency_ms": {
+              "embed_hybrid": 16.3,
+              "family_router_v2": 10.9,
+              "spec_relation_v3": 26.1,
+              "total": 53.3
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 5
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-S1B3TM",
+                "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                "prob": 0.9818,
+                "cosine": 0.6073,
+                "shared_files": 7
+              },
+              "top3": [
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.9818,
+                  "cosine": 0.6073,
+                  "shared_files": 7
+                },
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.0231,
+                  "cosine": 0.5031,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, 8-stage map and nearest-landmark DAG pipeline",
+                  "prob": 0.007,
+                  "cosine": 0.5363,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-ZN8F2W",
+              "families": [
+                "FAM-S1B3TM"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7747,
+              "p_action": 0.2253,
+              "cosine": 0.6837,
+              "shared_files": 2,
+              "probs": {
+                "COEXISTS": 0.7747,
+                "EQUIVALENT": 0.0674,
+                "DRAFT_STRONGER": 0.0576,
+                "EXISTING_STRONGER": 0.0584,
+                "CONTRADICTS": 0.042
+              },
+              "existing_statement": "validate_concept_corpus loads <memory>/docs/concepts/*.md and enforces sourcing via sources or lean_anchors, child_concepts resolution rejecting self-cycles while allowing distinct mutual cycles, cached Lean skeleton anchor resolution via rh_pipeline.lean.parser, and optional visual_ref file existence under docs/."
+            }
+          }
+        },
+        {
+          "item_id": "RH-R18-4",
+          "title": "Dual-repo CI site-build-check, gitignored outputs and Pages deployment split",
+          "draft_statement": "rh-proof-skeleton carries no GitHub Pages deployment workflow of its own, ignores generated site/docs outputs in .gitignore, and verifies static-site compilation and VitePress build on every PR via quality.yml site-build-check, while ar-rh-proof-skeleton/.github/workflows/pages.yml owns public GitHub Pages deployment.",
+          "applicability": "CI verification in .github/workflows/quality.yml, generated-output exclusions in .gitignore and the split of public GitHub Pages publishing to ar-rh-proof-skeleton/.github/workflows/pages.yml.",
+          "touched_files": [
+            ".github/workflows/quality.yml",
+            ".gitignore"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-GXDXCT",
+            "pre_fams": [
+              "FAM-033QTE"
+            ],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": [
+              "FAM-033QTE"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "OVERLAP_VERIFY_DISPOSITION",
+            "guidance": "Strong overlap with INV-GXDXCT (P(action)=0.60; tentative split: EXISTING_STRONGER=0.40 / DRAFT_STRONGER=0.11). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+            "latency_ms": {
+              "embed_hybrid": 27.3,
+              "family_router_v2": 9.3,
+              "spec_relation_v3": 23.0,
+              "total": 59.7
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 3
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-033QTE",
+                "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                "prob": 0.9838,
+                "cosine": 0.78,
+                "shared_files": 2
+              },
+              "top3": [
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.9838,
+                  "cosine": 0.78,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.0681,
+                  "cosine": 0.6818,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-AWJSBW",
+                  "title": "Phase 0 deterministic upstream audit pipeline",
+                  "prob": 0.007,
+                  "cosine": 0.7115,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-GXDXCT",
+                "families": [
+                  "FAM-033QTE"
+                ],
+                "relation": "EXISTING_STRONGER",
+                "tentative": true,
+                "confidence": 0.3969,
+                "p_action": 0.6031,
+                "cosine": 0.9769,
+                "shared_files": 2,
+                "probs": {
+                  "COEXISTS": 0.3969,
+                  "EQUIVALENT": 0.0424,
+                  "DRAFT_STRONGER": 0.1075,
+                  "EXISTING_STRONGER": 0.3969,
+                  "CONTRADICTS": 0.0564
+                },
+                "existing_statement": "rh-proof-skeleton removes its broken pages.yml, ignores generated site/docs outputs in .gitignore, and verifies static-site compilation and VitePress build on every PR via quality.yml site-build-check, while ar-rh-proof-skeleton/.github/workflows/pages.yml owns public GitHub Pages deployment."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "RH-R18-5",
+          "title": "Deterministic stage minimap SVG width budget, tooltips and unique SVG IDs",
+          "draft_statement": "Stage dependency mini-map SVGs enforce a deterministic label character budget with middle-ellipsis path truncation, full upstream_path <title> tooltips, and unique per-stage/per-node clipPath and marker IDs so all 41 nodes fit cleanly inside their boxes.",
+          "applicability": "Inline SVG stage dependency mini-map rendering in src/rh_pipeline/site/renderers.py across all 8 pillars and 41 extracted DAG nodes.",
+          "touched_files": [
+            "src/rh_pipeline/site/renderers.py",
+            "tests/unit/test_site_compiler.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-4QG397",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": [
+              "FAM-033QTE"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 22.2,
+              "family_router_v2": 9.5,
+              "spec_relation_v3": 19.2,
+              "total": 51.0
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 1
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-033QTE",
+                "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                "prob": 0.151,
+                "cosine": 0.6047,
+                "shared_files": 2
+              },
+              "top3": [
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.151,
+                  "cosine": 0.6047,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, 8-stage map and nearest-landmark DAG pipeline",
+                  "prob": 0.0914,
+                  "cosine": 0.6459,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-AWJSBW",
+                  "title": "Phase 0 deterministic upstream audit pipeline",
+                  "prob": 0.043,
+                  "cosine": 0.5163,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-V207JN",
+              "families": [
+                "FAM-033QTE"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7852,
+              "p_action": 0.2148,
+              "cosine": 0.5827,
+              "shared_files": 2,
+              "probs": {
+                "COEXISTS": 0.7852,
+                "EQUIVALENT": 0.0623,
+                "DRAFT_STRONGER": 0.057,
+                "EXISTING_STRONGER": 0.0583,
+                "CONTRADICTS": 0.0372
+              },
+              "existing_statement": "compile_site validates audit/verification-status.json, dag/dag.json, Concept Cards, explainer jargon, stage docs, and SVG assets completely in memory before atomically writing compiled VitePress pages (emitting layout-aware VerificationBanner repo-layout props, a conditional Proof Journey intro link safe for overview-only CI builds, and a DAG-backed 8-pillar roadmap), preserving .vitepress/ untouched and pruning stale generated files."
+            }
+          }
+        },
+        {
+          "item_id": "RH-R18-6",
+          "title": "Neutral same-length Markdown masking primitives below validate and site",
+          "draft_statement": "Low-level Markdown code, math, and directive masking primitives live in neutral rh_pipeline.markdown_mask below both validate and site, preserving exact same-length offsets across LF and CRLF inputs and re-exporting mask_code_spans from site.markdown_transforms.",
+          "applicability": "Shared low-level Markdown fenced-code, inline-code, math-end and directive-close primitives in src/rh_pipeline/markdown_mask.py consumed by validate/jargon.py and site/markdown_transforms.py.",
+          "touched_files": [
+            "src/rh_pipeline/markdown_mask.py",
+            "src/rh_pipeline/site/markdown_transforms.py",
+            "src/rh_pipeline/validate/jargon.py",
+            "tests/unit/test_markdown_mask.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-6RS2X5",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 21.2,
+              "family_router_v2": 9.7,
+              "spec_relation_v3": 24.8,
+              "total": 55.7
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 2
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-S1B3TM",
+                "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                "prob": 0.0355,
+                "cosine": 0.6601,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.0355,
+                  "cosine": 0.6601,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.0321,
+                  "cosine": 0.699,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, 8-stage map and nearest-landmark DAG pipeline",
+                  "prob": 0.007,
+                  "cosine": 0.6859,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-HK005W",
+              "families": [
+                "FAM-033QTE"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7613,
+              "p_action": 0.2387,
+              "cosine": 0.6641,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7613,
+                "EQUIVALENT": 0.0744,
+                "DRAFT_STRONGER": 0.0625,
+                "EXISTING_STRONGER": 0.0581,
+                "CONTRADICTS": 0.0437
+              },
+              "existing_statement": "expand_concept_directives expands {{concept:slug|inline prose}} into <ConceptReveal> and {{term:slug[|display]}} into <ConceptHover> with HTML-escaped attributes, preserves fenced code, inline code, and LaTeX math untouched, and fails closed with SiteDirectiveError on malformed or unknown directives."
+            }
+          }
+        },
+        {
+          "item_id": "RH-R18-7",
+          "title": "Editorial light VitePress shell, MathJax 3 SVG and script-off Vue components",
+          "draft_statement": "The VitePress site configures build-time MathJax 3 SVG math (markdown.math: true + markdown-it-mathjax3 + committed package-lock.json + 8192 MB Node V8 heap cap on docs:build), configurable VITEPRESS_BASE defaulting to /ar-rh-proof-skeleton/, compact navbar siteTitle 'RH Proof Explainer' framed inside the 272px sidebar header while retaining full HTML title 'Riemann Hypothesis Proof Explainer', an editorial light palette, and accessible script-off-readable VerificationBanner (supporting condensed and legacy repoLayout links), ConceptReveal, ConceptHover, and ZoomTabs (defaulting Level 1 to 'first-principles' with legacy 'abitur' URL aliases and outline-click/hash/Back-Forward navigation) components.",
+          "applicability": "Static VitePress site configuration, package manifest, light-monograph CSS tokens and four globally registered Vue components under site/.",
+          "touched_files": [
+            "site/docs/.vitepress/config.mts",
+            "site/docs/.vitepress/theme/components/ConceptHover.vue",
+            "site/docs/.vitepress/theme/components/ConceptReveal.vue",
+            "site/docs/.vitepress/theme/components/VerificationBanner.vue",
+            "site/docs/.vitepress/theme/components/ZoomTabs.vue",
+            "site/docs/.vitepress/theme/tokens.css",
+            "site/package.json"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-VGNZKV",
+            "pre_fams": [
+              "FAM-033QTE"
+            ],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": [
+              "FAM-033QTE"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "OVERLAP_VERIFY_DISPOSITION",
+            "guidance": "Strong overlap with INV-VGNZKV (P(action)=0.96; tentative split: DRAFT_STRONGER=0.40 / CONTRADICTS=0.37). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+            "latency_ms": {
+              "embed_hybrid": 39.1,
+              "family_router_v2": 10.0,
+              "spec_relation_v3": 25.4,
+              "total": 74.6
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 2
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-033QTE",
+                "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                "prob": 0.9558,
+                "cosine": 0.799,
+                "shared_files": 7
+              },
+              "top3": [
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.9558,
+                  "cosine": 0.799,
+                  "shared_files": 7
+                },
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.0131,
+                  "cosine": 0.676,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, 8-stage map and nearest-landmark DAG pipeline",
+                  "prob": 0.007,
+                  "cosine": 0.6359,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-VGNZKV",
+                "families": [
+                  "FAM-033QTE"
+                ],
+                "relation": "DRAFT_STRONGER",
+                "tentative": true,
+                "confidence": 0.4046,
+                "p_action": 0.9609,
+                "cosine": 0.9994,
+                "shared_files": 7,
+                "probs": {
+                  "COEXISTS": 0.0391,
+                  "EQUIVALENT": 0.0366,
+                  "DRAFT_STRONGER": 0.4046,
+                  "EXISTING_STRONGER": 0.1504,
+                  "CONTRADICTS": 0.3692
+                },
+                "existing_statement": "The VitePress site configures build-time MathJax 3 SVG math (markdown.math: true + markdown-it-mathjax3 + committed package-lock.json + 8192 MB Node V8 heap cap on docs:build), configurable VITEPRESS_BASE defaulting to /ar-rh-proof-skeleton/, compact navbar siteTitle 'RH Proof Explainer' framed inside the 272px sidebar header while retaining full HTML title 'Riemann Hypothesis Proof Explainer', an editorial light palette, and accessible script-off-readable VerificationBanner (supporting condensed and legacy repoLayout links), ConceptReveal, ConceptHover, and ZoomTabs (defaulting Level 1 to 'first-principles' with legacy 'abitur' URL aliases) components."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        }
+      ]
+    },
+    "RH-R06-Stage00": {
+      "suite_key": "RH-R06-Stage00",
+      "base_ref": "9becc52~1",
+      "target_ref": "9becc52",
+      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run004_rh_flash-lite-crossrepo-clean-surface/snapshots/RH-R06-Stage00",
+      "snapshot_live_fams": [
+        "FAM-033QTE",
+        "FAM-AWJSBW",
+        "FAM-S1B3TM",
+        "FAM-ZD4QRG"
+      ],
+      "snapshot_retired_fams": [],
+      "system1_total_preflight_ms": 522.0,
+      "system1_only_updates_top1": "7/7",
+      "system1_only_mints_clean": "1/1",
+      "items": [
+        {
+          "item_id": "RH-R06-Stage00-1",
+          "title": "Fail-closed atomic rh-build-site compilation, rendering and stale pruning",
+          "draft_statement": "compile_site validates audit/verification-status.json, dag/dag.json, Concept Cards, explainer jargon, stage docs, and SVG assets completely in memory before atomically writing compiled VitePress pages (emitting layout-aware VerificationBanner repo-layout props), preserving .vitepress/ untouched and pruning stale generated files.",
+          "applicability": "End-to-end static-site compilation across src/rh_pipeline/site/{compiler,renderers}.py, src/rh_pipeline/cli/build_site.py and [project.scripts] in pyproject.toml.",
+          "touched_files": [
+            "pyproject.toml",
+            "src/rh_pipeline/cli/build_site.py",
+            "src/rh_pipeline/site/compiler.py",
+            "src/rh_pipeline/site/renderers.py",
+            "tests/unit/test_site_compiler.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-V207JN",
+            "pre_fams": [
+              "FAM-033QTE"
+            ],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": [
+              "FAM-033QTE"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "OVERLAP_VERIFY_DISPOSITION",
+            "guidance": "Strong overlap with INV-V207JN (P(action)=0.93; tentative split: DRAFT_STRONGER=0.59 / EXISTING_STRONGER=0.25). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+            "latency_ms": {
+              "embed_hybrid": 26.0,
+              "family_router_v2": 10.6,
+              "spec_relation_v3": 26.8,
+              "total": 63.4
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 6
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-AWJSBW",
+                "title": "Phase 0 deterministic upstream audit pipeline",
+                "prob": 0.9426,
+                "cosine": 0.6682,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-AWJSBW",
+                  "title": "Phase 0 deterministic upstream audit pipeline",
+                  "prob": 0.9426,
+                  "cosine": 0.6682,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.8909,
+                  "cosine": 0.7895,
+                  "shared_files": 5
+                },
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.748,
+                  "cosine": 0.6743,
+                  "shared_files": 1
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-V207JN",
+                "families": [
+                  "FAM-033QTE"
+                ],
+                "relation": "DRAFT_STRONGER",
+                "tentative": true,
+                "confidence": 0.5861,
+                "p_action": 0.9282,
+                "cosine": 0.9859,
+                "shared_files": 5,
+                "probs": {
+                  "COEXISTS": 0.0718,
+                  "EQUIVALENT": 0.0335,
+                  "DRAFT_STRONGER": 0.5861,
+                  "EXISTING_STRONGER": 0.2492,
+                  "CONTRADICTS": 0.0594
+                },
+                "existing_statement": "compile_site validates audit/verification-status.json, dag/dag.json, Concept Cards, explainer jargon, stage docs, and SVG assets completely in memory before atomically writing compiled VitePress pages, preserving .vitepress/ untouched and pruning stale generated files."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "RH-R06-Stage00-2",
+          "title": "Versioned 8-stage condensed map and import-only Stage 00 DAG",
+          "draft_statement": "load_stage_map validates the versioned 8-stage condensed dag/stage-map.json (00_statement..07_congruences, mapping the 3 live Stage 00 files with empty Stage 01-07 lists) and build_dag constructs dag/dag.json with depends_on edges derived strictly from resolved Lean import statements among mapped nodes without cross-matching duplicate symbol names.",
+          "applicability": "Versioned stage-map validation and import-only proof dependency DAG construction across src/rh_pipeline/graph/stage_map.py, dag/stage-map.json and dag/dag.json.",
+          "touched_files": [
+            "dag/dag.json",
+            "dag/stage-map.json",
+            "src/rh_pipeline/graph/stage_map.py",
+            "tests/unit/test_stage_map.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-Y5X0FK",
+            "pre_fams": [
+              "FAM-ZD4QRG"
+            ],
+            "post_fams": [
+              "FAM-ZD4QRG"
+            ],
+            "existing_target_fams": [
+              "FAM-ZD4QRG"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "OVERLAP_VERIFY_DISPOSITION",
+            "guidance": "Strong overlap with INV-Y5X0FK (P(action)=0.54; tentative split: EXISTING_STRONGER=0.18 / CONTRADICTS=0.18). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+            "latency_ms": {
+              "embed_hybrid": 27.5,
+              "family_router_v2": 12.3,
+              "spec_relation_v3": 28.6,
+              "total": 68.5
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 5
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-ZD4QRG",
+                "title": "Phase 1 deterministic Lean 4 extractor, stage map and Stage 00 skeleton pipeline",
+                "prob": 0.9801,
+                "cosine": 0.7176,
+                "shared_files": 4
+              },
+              "top3": [
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, stage map and Stage 00 skeleton pipeline",
+                  "prob": 0.9801,
+                  "cosine": 0.7176,
+                  "shared_files": 4
+                },
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.0076,
+                  "cosine": 0.6105,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.007,
+                  "cosine": 0.6298,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-Y5X0FK",
+                "families": [
+                  "FAM-ZD4QRG"
+                ],
+                "relation": "EXISTING_STRONGER",
+                "tentative": true,
+                "confidence": 0.1843,
+                "p_action": 0.5392,
+                "cosine": 0.9814,
+                "shared_files": 4,
+                "probs": {
+                  "COEXISTS": 0.4608,
+                  "EQUIVALENT": 0.0773,
+                  "DRAFT_STRONGER": 0.0985,
+                  "EXISTING_STRONGER": 0.1843,
+                  "CONTRADICTS": 0.1792
+                },
+                "existing_statement": "load_stage_map validates the 21-stage versioned dag/stage-map.json (mapping all 5 conforming Stage 00 files with empty Stage 01-20 lists) and build_dag constructs dag/dag.json with depends_on edges derived strictly from resolved Lean import statements among mapped nodes without cross-matching duplicate symbol names."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "RH-R06-Stage00-3",
+          "title": "Read-only upstream and replay provenance collection with fail-closed validation",
+          "draft_statement": "collect_provenance reads upstream Git HEAD/branch (including detached HEAD), lean-toolchain, Mathlib rev, root comparator.json plus optional comparator/ config and recursive digests, tracked documentation/verification note digests (requiring verification/NOTES.md or GUIDE.md and paired verification/ files when present), and optional ReplayPin read-only while failing closed with AuditInputError on missing or invalid inputs.",
+          "applicability": "Read-only provenance collection over local riemann-hypothesis and optional alpoge-rh-replay Git checkouts in src/rh_pipeline/audit/provenance.py.",
+          "touched_files": [
+            "src/rh_pipeline/audit/provenance.py",
+            "tests/unit/test_audit_provenance.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-MVJ01Q",
+            "pre_fams": [
+              "FAM-AWJSBW"
+            ],
+            "post_fams": [
+              "FAM-AWJSBW"
+            ],
+            "existing_target_fams": [
+              "FAM-AWJSBW"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "CONFLICT_OR_REPLACE",
+            "guidance": "Conflicts with INV-MVJ01Q (conf=0.80). Update INV-MVJ01Q with effect=replace or resolve.",
+            "latency_ms": {
+              "embed_hybrid": 29.8,
+              "family_router_v2": 11.6,
+              "spec_relation_v3": 22.2,
+              "total": 63.7
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 2
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-AWJSBW",
+                "title": "Phase 0 deterministic upstream audit pipeline",
+                "prob": 0.9848,
+                "cosine": 0.7323,
+                "shared_files": 2
+              },
+              "top3": [
+                {
+                  "id": "FAM-AWJSBW",
+                  "title": "Phase 0 deterministic upstream audit pipeline",
+                  "prob": 0.9848,
+                  "cosine": 0.7323,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, stage map and Stage 00 skeleton pipeline",
+                  "prob": 0.0864,
+                  "cosine": 0.6879,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.007,
+                  "cosine": 0.6552,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-MVJ01Q",
+                "families": [
+                  "FAM-AWJSBW"
+                ],
+                "relation": "CONTRADICTS",
+                "tentative": false,
+                "confidence": 0.802,
+                "p_action": 0.9637,
+                "cosine": 0.9831,
+                "shared_files": 2,
+                "probs": {
+                  "COEXISTS": 0.0363,
+                  "EQUIVALENT": 0.0495,
+                  "DRAFT_STRONGER": 0.0572,
+                  "EXISTING_STRONGER": 0.055,
+                  "CONTRADICTS": 0.802
+                },
+                "existing_statement": "collect_provenance reads upstream Git HEAD/branch (including detached HEAD), lean-toolchain, Mathlib rev, both Comparator configs, sorted comparator/ and verification note SHA-256 digests, and optional ReplayPin read-only while failing closed with AuditInputError on missing or invalid inputs."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "RH-R06-Stage00-4",
+          "title": "Self-contained VerificationStatus and atomic audit artifact replacement",
+          "draft_statement": "build_verification_status assembles a self-contained VerificationStatus with build_status='unverified-locally' and paired-optional verification-note digests (both non-empty or both null), and write_audit_artifacts stages both temporary files in audit_dir before atomically replacing provenance.json and verification-status.json with cleanup on failure.",
+          "applicability": "Assembly of VerificationStatus and disk persistence of provenance.json and verification-status.json in src/rh_pipeline/audit/status.py.",
+          "touched_files": [
+            "src/rh_pipeline/audit/status.py",
+            "tests/unit/test_audit_cli.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-ZSMC71",
+            "pre_fams": [
+              "FAM-AWJSBW"
+            ],
+            "post_fams": [
+              "FAM-AWJSBW"
+            ],
+            "existing_target_fams": [
+              "FAM-AWJSBW"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "OVERLAP_VERIFY_DISPOSITION",
+            "guidance": "Strong overlap with INV-ZSMC71 (P(action)=0.94; tentative split: DRAFT_STRONGER=0.48 / EXISTING_STRONGER=0.23). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+            "latency_ms": {
+              "embed_hybrid": 26.1,
+              "family_router_v2": 10.0,
+              "spec_relation_v3": 26.2,
+              "total": 62.4
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 4
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-AWJSBW",
+                "title": "Phase 0 deterministic upstream audit pipeline",
+                "prob": 0.9723,
+                "cosine": 0.6796,
+                "shared_files": 2
+              },
+              "top3": [
+                {
+                  "id": "FAM-AWJSBW",
+                  "title": "Phase 0 deterministic upstream audit pipeline",
+                  "prob": 0.9723,
+                  "cosine": 0.6796,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.007,
+                  "cosine": 0.6324,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.007,
+                  "cosine": 0.6063,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-ZSMC71",
+                "families": [
+                  "FAM-AWJSBW"
+                ],
+                "relation": "DRAFT_STRONGER",
+                "tentative": true,
+                "confidence": 0.4808,
+                "p_action": 0.9403,
+                "cosine": 0.9894,
+                "shared_files": 2,
+                "probs": {
+                  "COEXISTS": 0.0597,
+                  "EQUIVALENT": 0.041,
+                  "DRAFT_STRONGER": 0.4808,
+                  "EXISTING_STRONGER": 0.226,
+                  "CONTRADICTS": 0.1925
+                },
+                "existing_statement": "build_verification_status assembles a self-contained VerificationStatus with build_status='unverified-locally', and write_audit_artifacts stages both temporary files in audit_dir before atomically replacing provenance.json and verification-status.json with cleanup on failure."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "RH-R06-Stage00-5",
+          "title": "Comment- and literal-aware Lean 4 static scan and challenge/solution split",
+          "draft_statement": "The Lean 4 lexical static scanner skips line comments, nested block comments, strings, raw strings, and char literals without desyncing on identifier primes, detects word-bounded forbidden tokens and extern/implemented_by attribute forms, raises AuditScanError on unclosed block comments, supports entry and full scopes across condensed (root Challenge.lean, optional comparator/) and legacy layouts (excluding scripts/), and routes challenge sorrys separately from non-sorry forbidden tokens.",
+          "applicability": "Lexical static scanning of Lean 4 source files for forbidden tokens and external-code attributes in src/rh_pipeline/audit/static_scan.py.",
+          "touched_files": [
+            "src/rh_pipeline/audit/static_scan.py",
+            "tests/unit/test_audit_static_scan.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-YAHFY5",
+            "pre_fams": [
+              "FAM-AWJSBW"
+            ],
+            "post_fams": [
+              "FAM-AWJSBW"
+            ],
+            "existing_target_fams": [
+              "FAM-AWJSBW"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "STRENGTHEN_EXISTING",
+            "guidance": "Draft strengthens INV-YAHFY5 (conf=0.76). Update INV-YAHFY5 with effect=strengthen.",
+            "latency_ms": {
+              "embed_hybrid": 32.8,
+              "family_router_v2": 10.9,
+              "spec_relation_v3": 22.8,
+              "total": 66.5
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 3
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-AWJSBW",
+                "title": "Phase 0 deterministic upstream audit pipeline",
+                "prob": 0.8938,
+                "cosine": 0.6104,
+                "shared_files": 2
+              },
+              "top3": [
+                {
+                  "id": "FAM-AWJSBW",
+                  "title": "Phase 0 deterministic upstream audit pipeline",
+                  "prob": 0.8938,
+                  "cosine": 0.6104,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, stage map and Stage 00 skeleton pipeline",
+                  "prob": 0.0355,
+                  "cosine": 0.6692,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.007,
+                  "cosine": 0.6261,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-YAHFY5",
+                "families": [
+                  "FAM-AWJSBW"
+                ],
+                "relation": "DRAFT_STRONGER",
+                "tentative": false,
+                "confidence": 0.7641,
+                "p_action": 0.9624,
+                "cosine": 0.9959,
+                "shared_files": 2,
+                "probs": {
+                  "COEXISTS": 0.0376,
+                  "EQUIVALENT": 0.0287,
+                  "DRAFT_STRONGER": 0.7641,
+                  "EXISTING_STRONGER": 0.1217,
+                  "CONTRADICTS": 0.0479
+                },
+                "existing_statement": "The Lean 4 lexical static scanner skips line comments, nested block comments, strings, raw strings, and char literals without desyncing on identifier primes, detects word-bounded forbidden tokens and extern/implemented_by attribute forms, raises AuditScanError on unclosed block comments, supports entry and full scopes (excluding scripts/), and routes challenge sorrys separately from non-sorry forbidden tokens."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "RH-R06-Stage00-6",
+          "title": "Immutable Phase 0 audit models and timestamp-free canonical JSON",
+          "draft_statement": "Phase 0 audit domain models are immutable frozen dataclasses with strict key-validated to_dict/from_dict deserialization (supporting optional condensed ComparatorSummary fields and nullable VerificationStatus verification-note digests) and deterministic sorted-key canonical JSON formatting without wall-clock timestamps.",
+          "applicability": "All Phase 0 audit domain dataclasses and canonical JSON serialization under src/rh_pipeline/models/audit.py.",
+          "touched_files": [
+            "src/rh_pipeline/models/audit.py",
+            "tests/unit/test_audit_cli.py",
+            "tests/unit/test_audit_provenance.py",
+            "tests/unit/test_audit_static_scan.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-VAZE4Y",
+            "pre_fams": [
+              "FAM-AWJSBW"
+            ],
+            "post_fams": [
+              "FAM-AWJSBW"
+            ],
+            "existing_target_fams": [
+              "FAM-AWJSBW"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "CONFLICT_OR_REPLACE",
+            "guidance": "Conflicts with INV-VAZE4Y (conf=0.80). Update INV-VAZE4Y with effect=replace or resolve.",
+            "latency_ms": {
+              "embed_hybrid": 24.3,
+              "family_router_v2": 9.6,
+              "spec_relation_v3": 32.1,
+              "total": 66.0
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 6
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-AWJSBW",
+                "title": "Phase 0 deterministic upstream audit pipeline",
+                "prob": 0.9897,
+                "cosine": 0.6896,
+                "shared_files": 4
+              },
+              "top3": [
+                {
+                  "id": "FAM-AWJSBW",
+                  "title": "Phase 0 deterministic upstream audit pipeline",
+                  "prob": 0.9897,
+                  "cosine": 0.6896,
+                  "shared_files": 4
+                },
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.16,
+                  "cosine": 0.585,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.034,
+                  "cosine": 0.6525,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-VAZE4Y",
+                "families": [
+                  "FAM-AWJSBW"
+                ],
+                "relation": "CONTRADICTS",
+                "tentative": false,
+                "confidence": 0.796,
+                "p_action": 0.966,
+                "cosine": 0.9845,
+                "shared_files": 4,
+                "probs": {
+                  "COEXISTS": 0.034,
+                  "EQUIVALENT": 0.0495,
+                  "DRAFT_STRONGER": 0.0649,
+                  "EXISTING_STRONGER": 0.0556,
+                  "CONTRADICTS": 0.796
+                },
+                "existing_statement": "Phase 0 audit domain models are immutable frozen dataclasses with strict exact-key to_dict/from_dict validation and deterministic sorted-key canonical JSON formatting without wall-clock timestamps."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "RH-R06-Stage00-7",
+          "title": "Editorial light VitePress shell, MathJax 3 SVG and script-off Vue components",
+          "draft_statement": "The VitePress site configures build-time MathJax 3 SVG math (markdown.math: true + markdown-it-mathjax3 + committed package-lock.json), configurable VITEPRESS_BASE defaulting to /ar-rh-proof-skeleton/, an editorial light palette, and accessible script-off-readable VerificationBanner (supporting condensed and legacy repoLayout links), ConceptReveal, ConceptHover, and ZoomTabs components.",
+          "applicability": "Static VitePress site configuration, package manifest, light-monograph CSS tokens and four globally registered Vue components under site/.",
+          "touched_files": [
+            "site/docs/.vitepress/config.mts",
+            "site/docs/.vitepress/theme/components/ConceptHover.vue",
+            "site/docs/.vitepress/theme/components/ConceptReveal.vue",
+            "site/docs/.vitepress/theme/components/VerificationBanner.vue",
+            "site/docs/.vitepress/theme/components/ZoomTabs.vue",
+            "site/docs/.vitepress/theme/tokens.css",
+            "site/package.json"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-VGNZKV",
+            "pre_fams": [
+              "FAM-033QTE"
+            ],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": [
+              "FAM-033QTE"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "OVERLAP_VERIFY_DISPOSITION",
+            "guidance": "Strong overlap with INV-VGNZKV (P(action)=0.93; tentative split: DRAFT_STRONGER=0.52 / EXISTING_STRONGER=0.27). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+            "latency_ms": {
+              "embed_hybrid": 32.6,
+              "family_router_v2": 9.8,
+              "spec_relation_v3": 21.7,
+              "total": 64.2
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 1
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-033QTE",
+                "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                "prob": 0.9765,
+                "cosine": 0.8185,
+                "shared_files": 7
+              },
+              "top3": [
+                {
+                  "id": "FAM-033QTE",
+                  "title": "Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI",
+                  "prob": 0.9765,
+                  "cosine": 0.8185,
+                  "shared_files": 7
+                },
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.0079,
+                  "cosine": 0.6251,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, stage map and Stage 00 skeleton pipeline",
+                  "prob": 0.007,
+                  "cosine": 0.5677,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-VGNZKV",
+                "families": [
+                  "FAM-033QTE"
+                ],
+                "relation": "DRAFT_STRONGER",
+                "tentative": true,
+                "confidence": 0.5195,
+                "p_action": 0.9321,
+                "cosine": 0.9932,
+                "shared_files": 7,
+                "probs": {
+                  "COEXISTS": 0.0679,
+                  "EQUIVALENT": 0.0315,
+                  "DRAFT_STRONGER": 0.5195,
+                  "EXISTING_STRONGER": 0.2654,
+                  "CONTRADICTS": 0.1157
+                },
+                "existing_statement": "The VitePress site configures build-time MathJax 3 SVG math (markdown.math: true + markdown-it-mathjax3 + committed package-lock.json), configurable VITEPRESS_BASE defaulting to /ar-rh-proof-skeleton/, an editorial light palette, and accessible script-off-readable VerificationBanner, ConceptReveal, ConceptHover, and ZoomTabs components."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "RH-R06-Stage00-8",
+          "title": "Read-only pre-leaf upstream freshness triage CLI (rh-check-upstream)",
+          "draft_statement": "The read-only pre-leaf upstream freshness triage module and rh-check-upstream CLI classify upstream commits into up-to-date (exit 0), unmapped-only (exit 0), mapped-drift (exit 10), history-switched (exit 11), and input/schema errors (exit 2), emit deterministic sorted-key JSON with --json, and report informational replay_status without mutating any checkout.",
+          "applicability": "Read-only upstream freshness triage in src/rh_pipeline/audit/triage.py, CLI wiring in src/rh_pipeline/cli/check_upstream.py and console-script registration in pyproject.toml.",
+          "touched_files": [
+            "pyproject.toml",
+            "src/rh_pipeline/audit/triage.py",
+            "src/rh_pipeline/cli/check_upstream.py",
+            "tests/unit/test_check_upstream.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-AXWQKZ",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-AWJSBW ('Phase 0 deterministic upstream audit pipeline', P=0.98).",
+            "latency_ms": {
+              "embed_hybrid": 31.8,
+              "family_router_v2": 9.3,
+              "spec_relation_v3": 26.2,
+              "total": 67.3
+            },
+            "candidates_scored": {
+              "families": 4,
+              "invariants": 5
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-AWJSBW",
+                "title": "Phase 0 deterministic upstream audit pipeline",
+                "prob": 0.9806,
+                "cosine": 0.7561,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-AWJSBW",
+                  "title": "Phase 0 deterministic upstream audit pipeline",
+                  "prob": 0.9806,
+                  "cosine": 0.7561,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-ZD4QRG",
+                  "title": "Phase 1 deterministic Lean 4 extractor, stage map and Stage 00 skeleton pipeline",
+                  "prob": 0.4822,
+                  "cosine": 0.7119,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-S1B3TM",
+                  "title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+                  "prob": 0.0131,
+                  "cosine": 0.7029,
+                  "shared_files": 1
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-7MVB06",
+              "families": [
+                "FAM-AWJSBW"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7729,
+              "p_action": 0.2271,
+              "cosine": 0.7711,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7729,
+                "EQUIVALENT": 0.0658,
+                "DRAFT_STRONGER": 0.0593,
+                "EXISTING_STRONGER": 0.0553,
+                "CONTRADICTS": 0.0467
+              },
+              "existing_statement": "The rh-audit CLI entry point wires --upstream, --out, --scope, and --replay with exit codes 0 (clean), 1 (solution forbidden tokens found, still writing honest JSON), and 2 (input/scan error without writing), and emits deterministic audit/provenance.json and audit/verification-status.json."
+            }
+          }
+        }
+      ]
+    }
+  }
+}

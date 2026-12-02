@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-FIRSTPRIN-1",
+      "reasoning": "INV-VGNZKV already owns the exact VitePress shell, MathJax 3 SVG, palette, and four-component contract across the identical 7 files under site/; RH-HO-FIRSTPRIN-1 strengthens it by specifying ZoomTabs' Level 1 default ('first-principles') and backward-compatible 'abitur' URL aliases. INV-VGNZKV belongs to live family FAM-033QTE, whose Phase 4 static-site and VitePress theme guarantee continues to cover it, and no other live invariant (including INV-HK005W, INV-V207JN, or INV-9NDAGK) conflicts or is rendered stale.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

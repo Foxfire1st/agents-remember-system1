@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b1-1",
+      "reasoning": "Live invariant INV-QDCDJD already owns the exact XML-parsed SVG quality gate and stale-checked temporary allowlist rule across src/rh_pipeline/validate/svg.py, cli/validate.py, and site/compiler.py. The draft strengthens INV-QDCDJD by narrowing SVG_ALLOWLIST from fifteen Stage 03-07 asset keys down to six Stage 06-07 asset keys, and keeps INV-QDCDJD in its existing live validator family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ]
+}

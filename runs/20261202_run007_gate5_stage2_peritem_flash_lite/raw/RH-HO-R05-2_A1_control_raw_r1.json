@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-2",
+  "reasoning": "No existing live invariant covers markdown transformations, concept directive expansion, or ZoomTabs/glossary compilation in src/rh_pipeline/site/markdown_transforms.py, requiring MINT_NEW. It forms a new family alongside sibling site-compilation and VitePress drafts under PROPOSE_NEW_FAMILY.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

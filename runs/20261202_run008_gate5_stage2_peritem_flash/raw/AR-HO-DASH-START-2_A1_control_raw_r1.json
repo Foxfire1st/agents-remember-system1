@@ -1,0 +1,12 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "replace",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-CR0HHJ",
+  "item_id": "AR-HO-DASH-START-2",
+  "reasoning": "INV-85VB61 already owns the exact core guarantee for unbound MCP role_start, the dashboard's parentless start selection, and unbound role_message refusal; AR-HO-DASH-START-2 replaces that dispatch behavior so unbound role_start refuses with caller-has-no-binding and points to the dashboard while every free seat including Bootstrap starts from the dashboard role launcher. Keeping INV-85VB61 in live family FAM-CR0HHJ remains appropriate because FAM-CR0HHJ governs keeping parentless starts on the host-owned path rather than a separate MCP dispatch plane. INV-RNPZRD is rendered stale/conflicting because a Bootstrap start no longer enters via unbound role_start with a caller-harness signal.",
+  "secondary_target_inv_ids": [
+    "INV-RNPZRD"
+  ],
+  "target_inv_id": "INV-85VB61"
+}

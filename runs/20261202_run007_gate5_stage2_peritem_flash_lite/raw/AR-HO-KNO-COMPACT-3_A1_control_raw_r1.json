@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "reasoning": "Live invariant INV-FM7P08 already guarantees that knowledge_read serves verbatim batch records within the 5,000-token bound (alongside impact, search, and compact dependent views), and INV-KTGZFV/INV-TT65V5 belong to live family FAM-ZPQR9K. Therefore, AR-HO-KNO-COMPACT-3 is an exact duplicate covered by existing live invariants.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-FM7P08"
+}

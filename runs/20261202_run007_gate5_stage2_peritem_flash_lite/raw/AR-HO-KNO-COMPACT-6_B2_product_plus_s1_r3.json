@@ -1,0 +1,12 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-TBXG7G",
+  "item_id": "AR-HO-KNO-COMPACT-6",
+  "reasoning": "The draft specifies memoryRoot resolution from contractPath or repo_id with a leaf-enclosure guard, which extends and strengthens the automatic code-tree pairing and working-tree propagation family (FAM-TBXG7G) and refines the core mechanism established by INV-4NNXH1.",
+  "secondary_target_inv_ids": [
+    "INV-4NNXH1"
+  ],
+  "target_inv_id": "INV-4NNXH1"
+}

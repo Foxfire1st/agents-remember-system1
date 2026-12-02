@@ -1,0 +1,13 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-4",
+  "reasoning": "INV-HFREW1 already owns this exact guarantee and applicability (role-start/leaf-seat-set secondCopyLoaded reporting and conditional two-server prompt sentence derived from the launch's exclusion record), and AR-HO-DASH-START-4 extends it to also derive from an ACP instruction that restricts the session to the request's servers alone. INV-HFREW1 belongs to live family FAM-QDEPNF, which still fits this expanded per-launch tool-policy boundary. Sibling live invariants INV-ZKEF8F and INV-EMEW6K in FAM-QDEPNF are rendered partially stale because they unconditionally assert that ACP/Hermes launches have no mechanism to exclude ambient servers.",
+  "secondary_target_inv_ids": [
+    "INV-ZKEF8F",
+    "INV-EMEW6K"
+  ],
+  "target_inv_id": "INV-HFREW1"
+}

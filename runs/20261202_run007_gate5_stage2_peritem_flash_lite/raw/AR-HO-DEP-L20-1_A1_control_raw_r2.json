@@ -1,0 +1,12 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DEP-L20-1",
+  "reasoning": "Verified live invariant INV-FRMTDQ owns the certification profile test consumer guarantee for leaf 261125-DEP-L26. Candidate draft AR-HO-DEP-L20-1 updates this core guarantee to 197 consumers after subsequent repair, superseding or updating INV-FRMTDQ.",
+  "secondary_target_inv_ids": [
+    "INV-FRMTDQ"
+  ],
+  "target_inv_id": "INV-FRMTDQ"
+}

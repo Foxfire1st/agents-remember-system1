@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "Live invariant INV-FRMTDQ already owns this exact core guarantee and applicability (\"Certification-profile consumers equal the source-observed set\"), and the draft clarifies the post-repair observed count and provenance from 196 to 197 (reflecting L10's mcp/tests/test_tool_progress.py declared in 9366a2c17). Companion guard invariant INV-W6KWXS remains consistent without stale numbers, and no live family (such as FAM-DBX1PN or FAM-Z69A94) covers this certification-profile consumer-declaration rule, matching INV-FRMTDQ's ungrouped status in history 261125-DEP-L26.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

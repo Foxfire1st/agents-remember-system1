@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-FIRSTPRIN-1",
+      "reasoning": "INV-VGNZKV already owns the editorial light VitePress shell, MathJax 3 SVG, and script-off Vue component guarantee with the identical title and applicability; the draft strengthens INV-VGNZKV by adding that ZoomTabs defaults Level 1 to 'first-principles' with legacy 'abitur' URL aliases. Keeping INV-VGNZKV in its live family FAM-033QTE remains accurate, and no other live invariant (including INV-HK005W or INV-9NDAGK) conflicts or becomes stale.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

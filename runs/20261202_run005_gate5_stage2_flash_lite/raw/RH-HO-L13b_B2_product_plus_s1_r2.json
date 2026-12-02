@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "No existing live invariant covers the post-13b corpus regression test suite (tests/unit/test_post_13b_corpus_invariants.py), Stage 05-07 thesis anchors and ledger tokens, and 56 Concept Card sidebar alignment, requiring a new invariant minted under FAM-S1B3TM. This integrates cleanly with FAM-S1B3TM and complements validator invariants INV-H9CTX9, INV-9NDAGK, and INV-ZN8F2W.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

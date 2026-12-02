@@ -1,0 +1,2678 @@
+[
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-POST-10",
+    "with_system1": false,
+    "repeat": 1,
+    "elapsed_sec": 132.02,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "BLIND-POST-10",
+      "items_total": 10,
+      "items_returned": 10,
+      "strict_action_target": 10,
+      "updates_strict": 0,
+      "updates_total": 0,
+      "mints_strict": 10,
+      "mints_total": 10,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 8,
+      "ungrouped_total": 10,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-POST-10-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-JFXH4G",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers certification profile digests over both runtime lockfiles across all rails. Verified against snapshot invariants where quality and profile families do not own lock digest synchronization."
+        },
+        {
+          "item_id": "BLIND-POST-10-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-G4CKZ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-8GST1A",
+          "strict_at_ok": true,
+          "reasoning": "Extends the live sidebar collapse guarantee in FAM-8GST1A by establishing that separator drag past the collapse threshold triggers the shared toggle hide without storing layout."
+        },
+        {
+          "item_id": "BLIND-POST-10-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-R5SYZY",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant or family covers Panda 2 configuration preset package naming requirements for dashboard code generation."
+        },
+        {
+          "item_id": "BLIND-POST-10-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-VGWQF7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-3FTGSA",
+          "strict_at_ok": true,
+          "reasoning": "Complements Python runtime state isolation in FAM-3FTGSA by enforcing Coverage.py's ctrace core selection for CPython 3.14 test compatibility."
+        },
+        {
+          "item_id": "BLIND-POST-10-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-GNEXD9",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant governs the exact stable build resolutions for the dashboard's six named Node dependencies within unchanged caret ranges."
+        },
+        {
+          "item_id": "BLIND-POST-10-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-1R7N0A",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers jsdom Storage restoration in dashboard Vitest test bootstrap under Node versions defining global storage."
+        },
+        {
+          "item_id": "BLIND-POST-10-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8SQBRK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant governs the single source derivation of the explainer's Playwright version from dashboard lock data."
+        },
+        {
+          "item_id": "BLIND-POST-10-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-A5SQPQ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant establishes host-neutral failure base catches and port unbound raising for adapters outside Paseo."
+        },
+        {
+          "item_id": "BLIND-POST-10-9",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MJD5ND",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant governs tool call log recording of ordered phase durations across completed progress phases."
+        },
+        {
+          "item_id": "BLIND-POST-10-10",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7509VZ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers fast hook checks and guard test failure on stale Playwright carriers."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-POST-10",
+    "with_system1": true,
+    "repeat": 1,
+    "elapsed_sec": 27.82,
+    "system1_preflight_ms": 1229.2,
+    "scored": {
+      "suite_key": "BLIND-POST-10",
+      "items_total": 10,
+      "items_returned": 10,
+      "strict_action_target": 7,
+      "updates_strict": 0,
+      "updates_total": 0,
+      "mints_strict": 7,
+      "mints_total": 10,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 7,
+      "ungrouped_total": 10,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 2,
+      "rows": [
+        {
+          "item_id": "BLIND-POST-10-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-JFXH4G",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant governs certification profile runtime lock digests across all rails. Verified against snapshot invariants in BLIND-POST-10."
+        },
+        {
+          "item_id": "BLIND-POST-10-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-G4CKZ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers separator drag past the collapse threshold as the sidebar hide action restoring pre-drag splits. Verified against snapshot invariants in BLIND-POST-10."
+        },
+        {
+          "item_id": "BLIND-POST-10-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-R5SYZY",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant dictates Panda 2 explicit preset package naming in dashboard config. Verified against snapshot invariants in BLIND-POST-10."
+        },
+        {
+          "item_id": "BLIND-POST-10-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-VGWQF7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant specifies selecting Coverage.py's ctrace core for Python test runs on CPython 3.14. Verified against snapshot invariants in BLIND-POST-10."
+        },
+        {
+          "item_id": "BLIND-POST-10-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-GNEXD9",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-8P577R",
+          "pred_family_id": "FAM-8P577R",
+          "strict_at_ok": false,
+          "reasoning": "Extends existing master order / dependency governance under FAM-8P577R by locking specific stable Node dependencies within unchanged caret ranges. Verified against snapshot invariants in BLIND-POST-10."
+        },
+        {
+          "item_id": "BLIND-POST-10-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-1R7N0A",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-98S8TF",
+          "pred_family_id": "FAM-98S8TF",
+          "strict_at_ok": false,
+          "reasoning": "Refines test observation bootstrapping under FAM-98S8TF by restoring jsdom Storage objects onto the test global when Node shadows them. Verified against snapshot invariants in BLIND-POST-10."
+        },
+        {
+          "item_id": "BLIND-POST-10-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8SQBRK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant specifies the single source package-data lock for explainer Playwright version. Verified against snapshot invariants in BLIND-POST-10."
+        },
+        {
+          "item_id": "BLIND-POST-10-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-A5SQPQ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant dictates catching host-neutral failure bases outside the Paseo adapter. Verified against snapshot invariants in BLIND-POST-10."
+        },
+        {
+          "item_id": "BLIND-POST-10-9",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MJD5ND",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-HPHVCN",
+          "pred_family_id": "FAM-AHHW29",
+          "strict_at_ok": false,
+          "reasoning": "Expands tool invocation and logging lifecycle details under FAM-AHHW29, complementing INV-HPHVCN without contradicting it. Verified against snapshot invariants in BLIND-POST-10."
+        },
+        {
+          "item_id": "BLIND-POST-10-10",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7509VZ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers fast hook and guard tests failing on stale Playwright carriers. Verified against snapshot invariants in BLIND-POST-10."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L77",
+    "with_system1": false,
+    "repeat": 1,
+    "elapsed_sec": 4.27,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "BLIND-BUG-L77",
+      "items_total": 5,
+      "items_returned": 5,
+      "strict_action_target": 3,
+      "updates_strict": 0,
+      "updates_total": 2,
+      "mints_strict": 3,
+      "mints_total": 3,
+      "existing_family_hit": 0,
+      "existing_family_total": 1,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 4,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 5,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L77-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-X3PCSC",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-6VTYRH-canonical-recurring-prose-with-historical-compatibility.json",
+          "strict_at_ok": true,
+          "reasoning": "Core acceptance relay paragraph and authority text governing parent-line rules are newly codified here, joining FAM-6VTYRH."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QN22D9",
+          "hist_existing_fams": [
+            "FAM-83BTBD"
+          ],
+          "hist_post_fams": [
+            "FAM-83BTBD"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-N6S3XT-a-started-seat-works-only-under-its-own-identity.json",
+          "strict_at_ok": true,
+          "reasoning": "Paseo plugin parent notification rules for specific turn-end types join FAM-N6S3XT."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-1ZKP4R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-Y44NA4-provider-limited-held-message-reset-delivery.json",
+          "strict_at_ok": false,
+          "reasoning": "Silent role-agent turn-end notification, provider limit holding, and reset scheduler rules join FAM-Y44NA4."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QJTQ98",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S140B6-native-held-delivery-order-recovery-and-bounded-rotation.json",
+          "strict_at_ok": true,
+          "reasoning": "Logging turn ends with parentLine 'none' when no line is owed joins FAM-S140B6."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-CAAWDR",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-QH2SJV-current-budget-declarations-and-screens-agree.json",
+          "strict_at_ok": false,
+          "reasoning": "Declared helper and background wait checks and their caps join FAM-QH2SJV."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L77",
+    "with_system1": true,
+    "repeat": 1,
+    "elapsed_sec": 22.19,
+    "system1_preflight_ms": 1100.1,
+    "scored": {
+      "suite_key": "BLIND-BUG-L77",
+      "items_total": 5,
+      "items_returned": 5,
+      "strict_action_target": 2,
+      "updates_strict": 2,
+      "updates_total": 2,
+      "mints_strict": 0,
+      "mints_total": 3,
+      "existing_family_hit": 1,
+      "existing_family_total": 1,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 4,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L77-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-X3PCSC",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-5TKYXM",
+          "pred_family_id": "FAM-83BTBD",
+          "strict_at_ok": false,
+          "reasoning": "The candidate updates the acceptance relay paragraph and authority text regarding turn ends and owner lines, extending INV-5TKYXM and joining live family FAM-83BTBD (The leaf's seats run their loop directly)."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QN22D9",
+          "hist_existing_fams": [
+            "FAM-83BTBD"
+          ],
+          "hist_post_fams": [
+            "FAM-83BTBD"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": "FAM-83BTBD",
+          "strict_at_ok": false,
+          "reasoning": "The candidate details parent turn-end notifications in the Paseo plugin, strengthening INV-1ZKP4R and joining live family FAM-83BTBD."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-1ZKP4R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": "FAM-83BTBD",
+          "strict_at_ok": true,
+          "reasoning": "The candidate updates silent role-agent turn-end notification and wake policy, updating existing invariant INV-1ZKP4R and joining live family FAM-83BTBD."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QJTQ98",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": "FAM-83BTBD",
+          "strict_at_ok": false,
+          "reasoning": "The candidate specifies that turn ends giving no parent line still write their row to turn-ends.jsonl, strengthening INV-1ZKP4R and joining live family FAM-83BTBD."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-CAAWDR",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-CAAWDR",
+          "pred_family_id": "FAM-83BTBD",
+          "strict_at_ok": true,
+          "reasoning": "The candidate updates declared helper and background wait checks and their cap, updating existing invariant INV-CAAWDR and joining live family FAM-83BTBD."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L32",
+    "with_system1": false,
+    "repeat": 1,
+    "elapsed_sec": 17.0,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "BLIND-BUG-L32",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 4,
+      "updates_strict": 1,
+      "updates_total": 2,
+      "mints_strict": 3,
+      "mints_total": 4,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 2,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L32-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-W48HES",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-6ZZXV3",
+          "pred_family_id": "FAM-3GN42V-bounded-source-listing-and-citation-verification.json",
+          "strict_at_ok": false,
+          "reasoning": "Covers the sweep bounds, cursor, queue bounds, and D987 reset delivery timing ceiling, extending the documented reference and store layout invariants (INV-6ZZXV3)."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-6NJ5ZH",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Establishes the bounded post-reset held-message delivery pass for expired resets, complementing INV-4DQMNE."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-1ZKP4R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": "FAM-7ZPFMC-consolidator-role-and-consolidation-pass-lifecycle.json",
+          "strict_at_ok": true,
+          "reasoning": "Refines the silent role-agent turn-end notification and wake policy, updating INV-1ZKP4R."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-0SSZQM",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Defines the durable reset index and independent wake scheduler for provider-limited messages, complementing INV-4DQMNE."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-GV3950",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Defines startup adoption of saved provider-limited held waits into the reset index, supplementing INV-4DQMNE."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-E27J2R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": false,
+          "reasoning": "Covers provider-limited held-message waiting and post-reset delivery via the independent reset scheduler, augmenting INV-4DQMNE."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L32",
+    "with_system1": true,
+    "repeat": 1,
+    "elapsed_sec": 50.24,
+    "system1_preflight_ms": 910.4,
+    "scored": {
+      "suite_key": "BLIND-BUG-L32",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 6,
+      "updates_strict": 2,
+      "updates_total": 2,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 1,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L32-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-W48HES",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-TE2628",
+          "strict_at_ok": true,
+          "reasoning": "Minted as a new invariant documenting held-queue bounds and D987 reset-delivery ceiling, joining live family FAM-TE2628."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-6NJ5ZH",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Minted as a new standalone invariant governing the bounded post-reset held-message delivery pass and physical witness ceiling."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-1ZKP4R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates and replaces live invariant INV-1ZKP4R to incorporate updated silent turn-end notification and provider-limited reset delivery rules."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-0SSZQM",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Minted as a new standalone invariant defining the durable reset index and independent wake scheduler."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-GV3950",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Minted as a new standalone invariant covering startup adoption of saved provider-limited held waits into the reset index."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-E27J2R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-E27J2R",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Strengthens existing live invariant INV-E27J2R with precise post-reset delivery timing and durable reset index mechanics."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L78",
+    "with_system1": false,
+    "repeat": 1,
+    "elapsed_sec": 127.8,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "BLIND-BUG-L78",
+      "items_total": 5,
+      "items_returned": 5,
+      "strict_action_target": 4,
+      "updates_strict": 0,
+      "updates_total": 1,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 4,
+      "existing_family_total": 4,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L78-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-ZZ9R1B",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-61DY2V",
+          "strict_at_ok": true,
+          "reasoning": "Commit-check isolation recovery takes back only its own run's gate entry, aligning with gated leaf publication and isolation invariants under FAM-61DY2V."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AADV7Q",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "Restore and cancel refuse recorded stashes not parked by the sync, supporting parked work restoration and cancellation under FAM-1SEJYW."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-70577K",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": false,
+          "reasoning": "Restoration is proven over the complete own-park recorded stash, consistent with INV-70577K under FAM-1SEJYW."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-83SQ72",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "A sync park records only the stash entry its own push created, fitting the parked work restoration family FAM-1SEJYW."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-2FMHMB",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "Stash entries are dropped by commit under a per-repository lock with robust retry handling, belonging to FAM-1SEJYW."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L78",
+    "with_system1": true,
+    "repeat": 1,
+    "elapsed_sec": 66.58,
+    "system1_preflight_ms": 645.8,
+    "scored": {
+      "suite_key": "BLIND-BUG-L78",
+      "items_total": 5,
+      "items_returned": 5,
+      "strict_action_target": 4,
+      "updates_strict": 1,
+      "updates_total": 1,
+      "mints_strict": 3,
+      "mints_total": 4,
+      "existing_family_hit": 3,
+      "existing_family_total": 4,
+      "ungrouped_kept": 1,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L78-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-ZZ9R1B",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers the precise isolation recovery mechanics of commit checks taking back exclusively their own run-proved stash entry. Minted as a standalone rule under UNGROUPED."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AADV7Q",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-T46B5W",
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": false,
+          "reasoning": "Refining and strengthening the pre-sync and cancel check rules governed by INV-T46B5W and INV-JZRBBJ within FAM-1SEJYW."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-70577K",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-70577K",
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "Extends and strengthens the restoration proof coverage defined in INV-70577K within live family FAM-1SEJYW."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-83SQ72",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "Establishes the precise ownership rules for sync park creation and ref-stack isolation, joining live family FAM-1SEJYW."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-2FMHMB",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Establishes repository-wide lock and drop safety rules for stash drops across worktrees, minted as a new standalone invariant under UNGROUPED."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-POST-10",
+    "with_system1": false,
+    "repeat": 2,
+    "elapsed_sec": 178.18,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "BLIND-POST-10",
+      "items_total": 10,
+      "items_returned": 10,
+      "strict_action_target": 10,
+      "updates_strict": 0,
+      "updates_total": 0,
+      "mints_strict": 10,
+      "mints_total": 10,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 10,
+      "ungrouped_total": 10,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-POST-10-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-JFXH4G",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant in the snapshot covers certification profile lock digests spanning both runtime lock files; verified against snapshot invariant set."
+        },
+        {
+          "item_id": "BLIND-POST-10-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-G4CKZ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant in the snapshot governs sidebar panel collapse via separator drag past the collapse threshold; verified against snapshot invariant set."
+        },
+        {
+          "item_id": "BLIND-POST-10-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-R5SYZY",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant in the snapshot mandates that Panda 2 configuration explicitly name both preset packages; verified against snapshot invariant set."
+        },
+        {
+          "item_id": "BLIND-POST-10-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-VGWQF7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant in the snapshot covers selecting Coverage.py ctrace core for Python test runs on CPython 3.14; verified against snapshot invariant set."
+        },
+        {
+          "item_id": "BLIND-POST-10-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-GNEXD9",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant in the snapshot specifies the precise version resolutions for the dashboard's six named Node dependencies; verified against snapshot invariant set."
+        },
+        {
+          "item_id": "BLIND-POST-10-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-1R7N0A",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant in the snapshot covers dashboard test bootstrap restoration of jsdom Storage when Node defines shadowing accessors; verified against snapshot invariant set."
+        },
+        {
+          "item_id": "BLIND-POST-10-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8SQBRK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant in the snapshot specifies reading the explainer Playwright version at import from a generated package-data lock; verified against snapshot invariant set."
+        },
+        {
+          "item_id": "BLIND-POST-10-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-A5SQPQ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant in the snapshot governs callers catching host-neutral failure bases rather than adapter-specific ones; verified against snapshot invariant set."
+        },
+        {
+          "item_id": "BLIND-POST-10-9",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MJD5ND",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant in the snapshot mandates that tool call log records carry ordered phase durations; verified against snapshot invariant set."
+        },
+        {
+          "item_id": "BLIND-POST-10-10",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7509VZ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant in the snapshot specifies fast hook and guard test failures on a stale Playwright carrier; verified against snapshot invariant set."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-POST-10",
+    "with_system1": true,
+    "repeat": 2,
+    "elapsed_sec": 13.97,
+    "system1_preflight_ms": 1229.2,
+    "scored": {
+      "suite_key": "BLIND-POST-10",
+      "items_total": 10,
+      "items_returned": 10,
+      "strict_action_target": 9,
+      "updates_strict": 0,
+      "updates_total": 0,
+      "mints_strict": 9,
+      "mints_total": 10,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 6,
+      "ungrouped_total": 10,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-POST-10-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-JFXH4G",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers certification profile lock digests covering both runtime locks across all rails and the profileDigest. Verified via snapshot search."
+        },
+        {
+          "item_id": "BLIND-POST-10-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-G4CKZ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers separator drag past the collapse threshold as sidebar hide restoring pre-drag split. Verified via snapshot search."
+        },
+        {
+          "item_id": "BLIND-POST-10-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-R5SYZY",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers Panda 2 configuration naming preset packages explicitly to avoid silent emission failure. Verified via snapshot search."
+        },
+        {
+          "item_id": "BLIND-POST-10-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-VGWQF7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers selecting Coverage.py ctrace core for Python test runs on CPython 3.14. Verified via snapshot search."
+        },
+        {
+          "item_id": "BLIND-POST-10-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-GNEXD9",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-8P577R",
+          "strict_at_ok": true,
+          "reasoning": "Minted as new invariant joining live family FAM-8P577R governing derived master order and dependency version specifications across authoring and readers. Verified via snapshot files."
+        },
+        {
+          "item_id": "BLIND-POST-10-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-1R7N0A",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-98S8TF",
+          "strict_at_ok": true,
+          "reasoning": "Minted as new invariant joining live family FAM-98S8TF governing test observations, environment guards, and storage setup. Verified via snapshot files."
+        },
+        {
+          "item_id": "BLIND-POST-10-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8SQBRK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers explainer Playwright version read at import from generated package-data lock. Verified via snapshot search."
+        },
+        {
+          "item_id": "BLIND-POST-10-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-A5SQPQ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers callers catching host-neutral failure bases subclassed by Paseo failures and HostPortUnbound. Verified via snapshot search."
+        },
+        {
+          "item_id": "BLIND-POST-10-9",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MJD5ND",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-HPHVCN",
+          "pred_family_id": "FAM-AHHW29",
+          "strict_at_ok": false,
+          "reasoning": "Updates INV-HPHVCN under family FAM-AHHW29 to ensure tool call log carries ordered phase durations upon completion or failure. Verified via snapshot files."
+        },
+        {
+          "item_id": "BLIND-POST-10-10",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7509VZ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-AHHW29",
+          "strict_at_ok": true,
+          "reasoning": "Minted as new invariant joining live family FAM-AHHW29 governing gate and hook validation of carrier versions and generated locks. Verified via snapshot files."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L77",
+    "with_system1": false,
+    "repeat": 2,
+    "elapsed_sec": 173.98,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "BLIND-BUG-L77",
+      "items_total": 5,
+      "items_returned": 5,
+      "strict_action_target": 2,
+      "updates_strict": 2,
+      "updates_total": 2,
+      "mints_strict": 0,
+      "mints_total": 3,
+      "existing_family_hit": 0,
+      "existing_family_total": 1,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 4,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L77-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-X3PCSC",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": "FAM-N6S3XT",
+          "strict_at_ok": false,
+          "reasoning": "The candidate draft elaborates the acceptance relay paragraph and authority text regarding turn-end lines and hand-off lines. This refines existing live invariant INV-1ZKP4R and belongs to family FAM-N6S3XT."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QN22D9",
+          "hist_existing_fams": [
+            "FAM-83BTBD"
+          ],
+          "hist_post_fams": [
+            "FAM-83BTBD"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": "FAM-N6S3XT",
+          "strict_at_ok": false,
+          "reasoning": "The draft specifies which parent-line conditions apply across the Paseo plugin's parent line policy. This clarifies INV-1ZKP4R within family FAM-N6S3XT."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-1ZKP4R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": "FAM-N6S3XT",
+          "strict_at_ok": true,
+          "reasoning": "The draft provides an exhaustive restatement of the silent role-agent turn-end notification and wake policy. This clarifies and updates live invariant INV-1ZKP4R."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QJTQ98",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": "FAM-N6S3XT",
+          "strict_at_ok": false,
+          "reasoning": "The draft specifies that turn ends giving the parent no line still write a left-alone row with parentLine 'none'. This clarifies INV-1ZKP4R and INV-CAAWDR."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-CAAWDR",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-CAAWDR",
+          "pred_family_id": "FAM-N6S3XT",
+          "strict_at_ok": true,
+          "reasoning": "The draft expands upon declared helper and background wait checks and their cap. This clarifies live invariant INV-CAAWDR."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L77",
+    "with_system1": true,
+    "repeat": 2,
+    "elapsed_sec": 50.43,
+    "system1_preflight_ms": 1100.1,
+    "scored": {
+      "suite_key": "BLIND-BUG-L77",
+      "items_total": 5,
+      "items_returned": 5,
+      "strict_action_target": 4,
+      "updates_strict": 1,
+      "updates_total": 2,
+      "mints_strict": 3,
+      "mints_total": 3,
+      "existing_family_hit": 0,
+      "existing_family_total": 1,
+      "ungrouped_kept": 3,
+      "ungrouped_total": 4,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L77-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-X3PCSC",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-83BTBD",
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant owns the acceptance and authority relay sentence distribution rules for turn ends. It joins FAM-83BTBD as part of the direct leaf coordination specifications."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QN22D9",
+          "hist_existing_fams": [
+            "FAM-83BTBD"
+          ],
+          "hist_post_fams": [
+            "FAM-83BTBD"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant governs the exact exhaustive list of conditions under which the Paseo plugin sends a parent a line about a child's turn end. Minted as a standalone invariant."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-1ZKP4R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": null,
+          "strict_at_ok": false,
+          "reasoning": "Existing live invariant INV-1ZKP4R already guarantees the exact same silent role-agent turn-end notification and wake policy rules. Skipped as duplicate."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QJTQ98",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant specifies that every turn end giving the parent no line writes its left-alone row to turn-ends.jsonl with parentLine 'none'. Minted as a new invariant."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-CAAWDR",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-CAAWDR",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Existing live invariant INV-CAAWDR covers declared helper and background wait checks and their cap, and this draft refines and strengthens its wording regarding declaring turns and hand-offs. Updated with effect strengthen."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L32",
+    "with_system1": false,
+    "repeat": 2,
+    "elapsed_sec": 86.77,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "BLIND-BUG-L32",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 4,
+      "updates_strict": 0,
+      "updates_total": 2,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 1,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L32-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-W48HES",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers the documented held-queue bounds and D987 reset-delivery ceiling. Minted as a new invariant and grouped in a new family governing durable reset delivery."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-6NJ5ZH",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers the bounded post-reset held-message delivery pass timings and throughput thresholds. Minted as a new invariant."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-1ZKP4R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": null,
+          "strict_at_ok": false,
+          "reasoning": "Existing live invariant INV-1ZKP4R fully guarantees the silent role-agent turn-end notification and wake policy. Skipped as duplicate."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-0SSZQM",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers the durable reset index and independent wake scheduler. Minted as a new invariant."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-GV3950",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers startup adoption of saved provider-limited held waits into the reset index. Minted as a new invariant."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-E27J2R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": false,
+          "reasoning": "No existing live invariant covers provider-limited held-message waiting and post-reset delivery via the durable reset index and scheduler. Minted as a new invariant."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L32",
+    "with_system1": true,
+    "repeat": 2,
+    "elapsed_sec": 46.51,
+    "system1_preflight_ms": 910.4,
+    "scored": {
+      "suite_key": "BLIND-BUG-L32",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 6,
+      "updates_strict": 2,
+      "updates_total": 2,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 1,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L32-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-W48HES",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-TE2628",
+          "strict_at_ok": true,
+          "reasoning": "Verified against snapshot; documents held-queue bounds and D987 reset-delivery ceiling, joining FAM-TE2628 (Closed-seat held-store fence and opt-in shared-store reconciliation)."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-6NJ5ZH",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Verified against snapshot; establishes the bounded post-reset held-message delivery pass for provider-limited recipients as a standalone invariant."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-1ZKP4R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates INV-1ZKP4R to incorporate the independent reset scheduler and durable reset index delivery mechanism for provider-limited role agent turn ends."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-0SSZQM",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Verified against snapshot; establishes the durable reset index and independent wake scheduler as a standalone invariant."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-GV3950",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Verified against snapshot; establishes startup adoption of saved provider-limited held waits into the reset index as a standalone invariant."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-E27J2R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-E27J2R",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Strengthens INV-E27J2R by detailing post-reset delivery timing through the durable reset index and independent 16-worker reset scheduler."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L78",
+    "with_system1": false,
+    "repeat": 2,
+    "elapsed_sec": 153.12,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "BLIND-BUG-L78",
+      "items_total": 5,
+      "items_returned": 5,
+      "strict_action_target": 5,
+      "updates_strict": 1,
+      "updates_total": 1,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 4,
+      "existing_family_total": 4,
+      "ungrouped_kept": 1,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L78-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-ZZ9R1B",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant governs commit-check isolation recovery in commit_check_isolation_stash.py. Verified against snapshot invariants in knowledge/invariants/."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AADV7Q",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers precheck rejection of a recorded stash not parked by this sync side. Verified against FAM-1SEJYW and snapshot invariants."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-70577K",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-70577K",
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "Extends INV-70577K by explicitly requiring the recorded stash to be proven the sync side own park before restoration proof runs. Verified against FAM-1SEJYW and INV-70577K."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-83SQ72",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant governs sync push-created stash ownership assertion during parking in sync_transaction_parking.py. Verified against FAM-1SEJYW."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-2FMHMB",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers repository-locked single-product stash drop with pre-drop stack verification in git_stash.py. Verified against FAM-1SEJYW."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L78",
+    "with_system1": true,
+    "repeat": 2,
+    "elapsed_sec": 32.05,
+    "system1_preflight_ms": 645.8,
+    "scored": {
+      "suite_key": "BLIND-BUG-L78",
+      "items_total": 5,
+      "items_returned": 5,
+      "strict_action_target": 5,
+      "updates_strict": 1,
+      "updates_total": 1,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 3,
+      "existing_family_total": 4,
+      "ungrouped_kept": 1,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L78-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-ZZ9R1B",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant governs commit check isolation stash ownership and recovery in commit_check_isolation_stash.py. Minted as a novel standalone invariant (MINT_NEW, UNGROUPED)."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AADV7Q",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "Introduces precheck ownership validation for parked stashes before sync re-apply or cancel, fitting the parked work restoration and cancellation guarantee of FAM-1SEJYW."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-70577K",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-70577K",
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "Strengthens existing invariant INV-70577K within FAM-1SEJYW by specifying that complete recorded stash restoration requires proving the entry is this sync side's own park first."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-83SQ72",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "Introduces the rule that a sync park records only stash entries provably created by its own push, aligning with the parked work and restoration guarantees of FAM-1SEJYW."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-2FMHMB",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Introduces a novel repository-locked concurrency protection and retry mechanism for git stash drops across shared worktree stacks in git_stash.py, minted as MINT_NEW and UNGROUPED."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-POST-10",
+    "with_system1": false,
+    "repeat": 3,
+    "elapsed_sec": 170.56,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "BLIND-POST-10",
+      "items_total": 10,
+      "items_returned": 10,
+      "strict_action_target": 10,
+      "updates_strict": 0,
+      "updates_total": 0,
+      "mints_strict": 10,
+      "mints_total": 10,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 8,
+      "ungrouped_total": 10,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-POST-10-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-JFXH4G",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers the dual runtime lock digest requirement across all certification profile rails. Verified live snapshot contains no duplicate invariant (INV-BXWQRD governs general profile digest freshness)."
+        },
+        {
+          "item_id": "BLIND-POST-10-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-G4CKZ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant specifies sidebar panel hiding behavior via separator drag past collapse threshold. Verified live snapshot has no duplicate for this UI gesture (INV-4S93MX governs iframe sidebar collapse)."
+        },
+        {
+          "item_id": "BLIND-POST-10-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-R5SYZY",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant enforces explicit preset package naming in Panda 2 dashboard codegen configuration. Verified live snapshot contains no duplicate rule."
+        },
+        {
+          "item_id": "BLIND-POST-10-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-VGWQF7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-3FTGSA",
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant selects Coverage.py's ctrace core for Python test execution under CPython 3.14. Joined FAM-3FTGSA as it pertains to test environment and resource isolation."
+        },
+        {
+          "item_id": "BLIND-POST-10-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-GNEXD9",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant tracks specific dashboard Node dependency caret range resolutions. Verified live snapshot contains no duplicate dependency resolution rule."
+        },
+        {
+          "item_id": "BLIND-POST-10-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-1R7N0A",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers jsdom localStorage and sessionStorage restoration in dashboard test bootstrap. Verified live snapshot contains no duplicate (INV-K5MG2M covers CSS.escape)."
+        },
+        {
+          "item_id": "BLIND-POST-10-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8SQBRK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant mandates package-data lock generation for explainer Playwright version retrieval. Verified live snapshot contains no duplicate."
+        },
+        {
+          "item_id": "BLIND-POST-10-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-A5SQPQ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant defines host-neutral failure base hierarchy and port unbound exceptions. Verified live snapshot contains no duplicate exception contracting rule."
+        },
+        {
+          "item_id": "BLIND-POST-10-9",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MJD5ND",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant requires ordered phase durations in tool call log records. Verified live snapshot contains no duplicate logging invariant."
+        },
+        {
+          "item_id": "BLIND-POST-10-10",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7509VZ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-23CS4N",
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant specifies fast hook checks and guard test failure on stale Playwright carrier locks. Joined FAM-23CS4N (Guarded tests and closed installation settings)."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-POST-10",
+    "with_system1": true,
+    "repeat": 3,
+    "elapsed_sec": 169.0,
+    "system1_preflight_ms": 1229.2,
+    "scored": {
+      "suite_key": "BLIND-POST-10",
+      "items_total": 10,
+      "items_returned": 10,
+      "strict_action_target": 10,
+      "updates_strict": 0,
+      "updates_total": 0,
+      "mints_strict": 10,
+      "mints_total": 10,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 9,
+      "ungrouped_total": 10,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-POST-10-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-JFXH4G",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers the content digest across both runtime lockfiles in certification profiles. Verified as a standalone rule in the snapshot."
+        },
+        {
+          "item_id": "BLIND-POST-10-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-G4CKZ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant governs sidebar panel collapse via separator drag past the threshold. Verified against live invariants as standalone."
+        },
+        {
+          "item_id": "BLIND-POST-10-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-R5SYZY",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant specifies explicit preset configuration for Panda 2 codegen. Verified as a standalone rule."
+        },
+        {
+          "item_id": "BLIND-POST-10-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-VGWQF7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant defines Python test execution selecting Coverage.py ctrace core. Verified as standalone."
+        },
+        {
+          "item_id": "BLIND-POST-10-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-GNEXD9",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant covers the exact set of six Node dependencies resolved within unchanged caret ranges. Verified as a standalone invariant."
+        },
+        {
+          "item_id": "BLIND-POST-10-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-1R7N0A",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-98S8TF",
+          "strict_at_ok": true,
+          "reasoning": "Restoring jsdom Storage in test setup aligns with test environment configuration under FAM-98S8TF ('Test observations use guards, controlled time and real producer opportunities')."
+        },
+        {
+          "item_id": "BLIND-POST-10-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8SQBRK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant enforces a single Playwright version source derived from the dashboard lock. Verified as standalone."
+        },
+        {
+          "item_id": "BLIND-POST-10-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-A5SQPQ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant governs host-neutral failure catch bases outside the Paseo adapter. Verified as standalone."
+        },
+        {
+          "item_id": "BLIND-POST-10-9",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MJD5ND",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "INV-HPHVCN governs request-owned computation lifecycle completion, but logging ordered phase durations is a distinct logging guarantee minted as MINT_NEW."
+        },
+        {
+          "item_id": "BLIND-POST-10-10",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7509VZ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant covers fast hook and guard test failures on stale Playwright carriers. Verified as standalone."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L77",
+    "with_system1": false,
+    "repeat": 3,
+    "elapsed_sec": 51.21,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "BLIND-BUG-L77",
+      "items_total": 5,
+      "items_returned": 5,
+      "strict_action_target": 2,
+      "updates_strict": 0,
+      "updates_total": 2,
+      "mints_strict": 2,
+      "mints_total": 3,
+      "existing_family_hit": 0,
+      "existing_family_total": 1,
+      "ungrouped_kept": 4,
+      "ungrouped_total": 4,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L77-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-X3PCSC",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers the acceptance relay paragraph rules for notifying the waiting owner, so this rule is minted as a new invariant."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QN22D9",
+          "hist_existing_fams": [
+            "FAM-83BTBD"
+          ],
+          "hist_post_fams": [
+            "FAM-83BTBD"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": null,
+          "strict_at_ok": false,
+          "reasoning": "Clarifies existing live invariant INV-1ZKP4R by detailing the exact conditions under which the Paseo plugin sends a parent a line about a child'\\''s turn end."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-1ZKP4R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": null,
+          "strict_at_ok": false,
+          "reasoning": "Existing live invariant INV-1ZKP4R already fully guarantees the silent role-agent turn-end notification and wake policy."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QJTQ98",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant governs the logging requirement that turn ends yielding no parent line still write a row to turn-ends.jsonl with parentLine 'none', requiring a new invariant."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-CAAWDR",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-CAAWDR",
+          "pred_family_id": null,
+          "strict_at_ok": false,
+          "reasoning": "Existing live invariant INV-CAAWDR already fully covers declared helper and background wait checks and their cap."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L77",
+    "with_system1": true,
+    "repeat": 3,
+    "elapsed_sec": 22.02,
+    "system1_preflight_ms": 1100.1,
+    "scored": {
+      "suite_key": "BLIND-BUG-L77",
+      "items_total": 5,
+      "items_returned": 5,
+      "strict_action_target": 5,
+      "updates_strict": 2,
+      "updates_total": 2,
+      "mints_strict": 3,
+      "mints_total": 3,
+      "existing_family_hit": 0,
+      "existing_family_total": 1,
+      "ungrouped_kept": 3,
+      "ungrouped_total": 4,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L77-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-X3PCSC",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-83BTBD",
+          "strict_at_ok": true,
+          "reasoning": "Verified against core/acceptance.md and core/authority.md. No existing invariant governs the specific relay paragraph text; minting as new and joining live family FAM-83BTBD."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QN22D9",
+          "hist_existing_fams": [
+            "FAM-83BTBD"
+          ],
+          "hist_post_fams": [
+            "FAM-83BTBD"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Verified across Paseo plugin turn-ended modules. No existing invariant covers this exact subset of parent line triggers; minting as a new standalone invariant (UNGROUPED)."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-1ZKP4R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Refines and updates live invariant INV-1ZKP4R covering silent role-agent turn-end notification and wake policies in Paseo plugin files."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QJTQ98",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Verified in turn_ended.ts and turn_log.ts. No existing invariant specifically requires writing a parentLine 'none' row for turn ends giving no line; minting as UNGROUPED."
+        },
+        {
+          "item_id": "BLIND-BUG-L77-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-CAAWDR",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-CAAWDR",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Refines and updates live invariant INV-CAAWDR regarding declared helper and background wait checks and their caps."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L32",
+    "with_system1": false,
+    "repeat": 3,
+    "elapsed_sec": 27.37,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "BLIND-BUG-L32",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 4,
+      "updates_strict": 2,
+      "updates_total": 2,
+      "mints_strict": 2,
+      "mints_total": 4,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 6,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L32-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-W48HES",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-XZYGEB",
+          "pred_family_id": "FAM-0TR1G5-file-knowledge-through-briefs-and-start-notices.json",
+          "strict_at_ok": false,
+          "reasoning": "The items match existing invariant INV-XZYGEB and file documentation invariants, updating the documentation bounds under FAM-0TR1G5."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-6NJ5ZH",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-4DQMNE",
+          "pred_family_id": "FAM-FD58VB-an-early-limit-reset-reaches-the-seats.json",
+          "strict_at_ok": false,
+          "reasoning": "Extends INV-4DQMNE and INV-E27J2R regarding bounded post-reset held delivery passes within FAM-FD58VB."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-1ZKP4R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": "FAM-FD58VB-an-early-limit-reset-reaches-the-seats.json",
+          "strict_at_ok": true,
+          "reasoning": "Refines the silent role-agent turn end policy established in INV-1ZKP4R within family FAM-FD58VB."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-0SSZQM",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-FD58VB-an-early-limit-reset-reaches-the-seats.json",
+          "strict_at_ok": true,
+          "reasoning": "Introduces a new durable control-plane index and independent scheduler guarantee under FAM-FD58VB."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-GV3950",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-FD58VB-an-early-limit-reset-reaches-the-seats.json",
+          "strict_at_ok": true,
+          "reasoning": "Minting new invariant for startup adoption of provider-limited held waits under FAM-FD58VB."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-E27J2R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-E27J2R",
+          "pred_family_id": "FAM-FD58VB-an-early-limit-reset-reaches-the-seats.json",
+          "strict_at_ok": true,
+          "reasoning": "Updates provider-limited waiting and delivery guarantees corresponding to INV-E27J2R within FAM-FD58VB."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L32",
+    "with_system1": true,
+    "repeat": 3,
+    "elapsed_sec": 112.81,
+    "system1_preflight_ms": 910.4,
+    "scored": {
+      "suite_key": "BLIND-BUG-L32",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 6,
+      "updates_strict": 2,
+      "updates_total": 2,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 1,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L32-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-W48HES",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S140B6",
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers the documented held-queue bounds and D987 reset delivery ceiling, making this a new invariant minted under FAM-S140B6."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-6NJ5ZH",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-FD58VB",
+          "strict_at_ok": true,
+          "reasoning": "Introduces the dedicated bounded post-reset held-message delivery pass complementing limit resets in FAM-FD58VB."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-1ZKP4R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-1ZKP4R",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates the post-reset delivery mechanism in live invariant INV-1ZKP4R to integrate the durable reset index and independent 16-worker reset scheduler."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-0SSZQM",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-FD58VB",
+          "strict_at_ok": true,
+          "reasoning": "Establishes the durable reset index and independent wake scheduler for provider-limited held messages within FAM-FD58VB."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-GV3950",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-FD58VB",
+          "strict_at_ok": true,
+          "reasoning": "Defines dashboard startup enrollment of provider-limited holds into the reset index, aligning with FAM-FD58VB."
+        },
+        {
+          "item_id": "BLIND-BUG-L32-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-E27J2R",
+          "hist_existing_fams": [],
+          "hist_post_fams": [
+            "FAM-Y44NA4"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-E27J2R",
+          "pred_family_id": "FAM-FD58VB",
+          "strict_at_ok": true,
+          "reasoning": "Replaces and strengthens live invariant INV-E27J2R by integrating the durable reset index and 16-worker reset scheduler into provider-limited post-reset delivery within FAM-FD58VB."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L78",
+    "with_system1": false,
+    "repeat": 3,
+    "elapsed_sec": 49.33,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "BLIND-BUG-L78",
+      "items_total": 5,
+      "items_returned": 5,
+      "strict_action_target": 4,
+      "updates_strict": 0,
+      "updates_total": 1,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 4,
+      "existing_family_total": 4,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L78-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-ZZ9R1B",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-61DY2V",
+          "strict_at_ok": true,
+          "reasoning": "Introduces commit-check isolation recovery taking back only its own hook run's gate entry, verified against FAM-61DY2V for gated leaf publication."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AADV7Q",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "Introduces restoration and cancel precheck refusal of a recorded stash not parked by the current sync side, extending FAM-1SEJYW."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-70577K",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": false,
+          "reasoning": "Introduces complete own-park recorded stash restoration proof comparison against computable native reapply results, aligning with FAM-1SEJYW."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-83SQ72",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "Introduces sync push parking recording rules ensuring only the push's created stash entry is recorded, fitting FAM-1SEJYW."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-2FMHMB",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "Introduces repository-locked single-product stash drop execution by commit with stack consistency retries, supported by FAM-1SEJYW."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "BLIND-BUG-L78",
+    "with_system1": true,
+    "repeat": 3,
+    "elapsed_sec": 11.34,
+    "system1_preflight_ms": 645.8,
+    "scored": {
+      "suite_key": "BLIND-BUG-L78",
+      "items_total": 5,
+      "items_returned": 5,
+      "strict_action_target": 4,
+      "updates_strict": 1,
+      "updates_total": 1,
+      "mints_strict": 3,
+      "mints_total": 4,
+      "existing_family_hit": 3,
+      "existing_family_total": 4,
+      "ungrouped_kept": 1,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "BLIND-BUG-L78-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-ZZ9R1B",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers commit-check isolation stash recovery rules; minting as a new invariant in a new family."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AADV7Q",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-70577K",
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": false,
+          "reasoning": "Revises and narrows sync restore/cancel recorded stash checking under FAM-1SEJYW, complementing INV-70577K."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-70577K",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-70577K",
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "Directly strengthens existing invariant INV-70577K under family FAM-1SEJYW regarding complete recorded stash restoration proof."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-83SQ72",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-1SEJYW",
+          "strict_at_ok": true,
+          "reasoning": "Establishes specific sync park recording invariants, joining family FAM-1SEJYW for parked work management."
+        },
+        {
+          "item_id": "BLIND-BUG-L78-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-2FMHMB",
+          "hist_existing_fams": [
+            "FAM-1SEJYW"
+          ],
+          "hist_post_fams": [
+            "FAM-1SEJYW"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers repository-locked git stash drop serialization and retries; minting as a new invariant in a new family."
+        }
+      ]
+    }
+  }
+]

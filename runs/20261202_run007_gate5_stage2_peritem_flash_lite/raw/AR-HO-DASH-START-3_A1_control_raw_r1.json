@@ -1,0 +1,12 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-3",
+  "reasoning": "The rule regarding the second-copy warning derived from the launch receipt for a role seat with a task server is already fully owned by live invariant INV-HFREW1 within family FAM-QDEPNF. Therefore, this draft is skipped as a duplicate.",
+  "secondary_target_inv_ids": [
+    "INV-HFREW1"
+  ],
+  "target_inv_id": "INV-HFREW1"
+}

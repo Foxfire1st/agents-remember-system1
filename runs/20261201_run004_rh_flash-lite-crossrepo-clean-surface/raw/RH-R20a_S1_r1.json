@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-R20a-1",
+      "reasoning": "No existing live invariant governs DESIGN.md academic tokens or site/docs/.vitepress/theme/tokens.css callout and diagram scroll styling, making this a novel standalone design specification.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-2",
+      "reasoning": "No existing live invariant governs conditional base-safe landing flagship rendering and Concept Index deduplication in src/rh_pipeline/site/compiler.py, belonging to static-site pipeline family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-3",
+      "reasoning": "Extends live invariant INV-V207JN under static-site family FAM-033QTE to incorporate XML-parsed SVG validation, conditional flagship diagrams, decluttered Concept Index summaries, and base-rewritten index assets.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-V207JN"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R20a-4",
+      "reasoning": "Introduces shared visual_alt and SVG title alt-text resolution across Concept Cards and hover popovers in models/concepts.py and site/renderers.py, joining validator suite family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R20a-5",
+      "reasoning": "Establishes XML-parsed SVG quality gate and stale-checked temporary allowlists under src/rh_pipeline/validate/svg.py, joining validator suite family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-6",
+      "reasoning": "Updates and strengthens live invariant INV-VGNZKV under static-site family FAM-033QTE to capture editorial light VitePress shell, MathJax 3 configuration, and Vue component behaviors.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

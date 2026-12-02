@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-4",
+  "reasoning": "No live invariant in the snapshot owns the knowledge-index cache total, active-master guarantee, and ceiling budget or its validation refusals: INV-AYMK61 governs index reuse identity, INV-5SX7YZ and INV-2B865P govern cache locking and temporary-file pruning, and INV-PHS9T7 governs the unrelated workspace river 16 MiB ceiling. Neither live knowledge_index family (FAM-ZPQR9K for knowledge_read queries and FAM-4ZNEN9 for live reviewer reuse) covers cache capacity budgets, while siblings AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 jointly define the new master-aware cache budget mechanism and belong together in a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

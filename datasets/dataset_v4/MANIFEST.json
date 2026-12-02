@@ -1,0 +1,201 @@
+{
+  "schema": "ar-spec-relation-v4-binary/v4-final",
+  "cutoff": {
+    "repo": "ar-agents-remember",
+    "commit_sha": "efc680322",
+    "commit_date": "2026-11-28 22:38:17 +0100",
+    "post_cutoff_excluded_transitions": 27,
+    "post_cutoff_excluded_live_pairs": 5,
+    "rh_proof_skeleton_records": 0,
+    "blind_holdout_policy": "All ar-agents-remember commits strictly after efc680322 (2026-11-29 onward) AND all ar-rh-proof-skeleton commits are 100% excluded from dataset_v4."
+  },
+  "rubric": {
+    "1": "SAME_GUARANTEE_TARGET \u2014 same subject, trigger, outcome (even with differing detail), mechanism replacement for the same promise, or full subsumption where one rule's whole obligation lies inside the other.",
+    "0": "DISTINCT_COEXISTS \u2014 different config key, tool/parameter, actor/role, lifecycle phase/branch, or two bundles sharing only one secondary clause while owning distinct primary obligations.",
+    "-1": "AMBIGUOUS_DROP \u2014 excluded from train/val (saved transparently in dropped_records.json)."
+  },
+  "id_disjoint_pools": {
+    "record_ids_train": 333,
+    "record_ids_val_hist": 101,
+    "record_ids_val_live": 202,
+    "overlap_train_val_hist": 0,
+    "overlap_train_val_live": 0,
+    "overlap_val_hist_val_live": 0,
+    "overlap_leaf_train_val_hist": 0,
+    "overlap_exact_text_val_hist_val_live": 0
+  },
+  "round1_hygiene": {
+    "val_live_leak_transitions_dropped": 90,
+    "r1_transition_drops": 4,
+    "live_ambiguous_or_disagree_dropped": 39,
+    "transitivity_conflicts_resolved": 4,
+    "easy_synthetic_dropped": 106,
+    "new_v4_hard_synthetic_added": 24,
+    "uniform_cosine_metric": "BAAI/bge-large-en-v1.5 raw statement cosine (matches curator_preflight_v2.py 1:1)"
+  },
+  "total_records": 958,
+  "counts_by_split": {
+    "train": {
+      "SAME_GUARANTEE_TARGET": 424,
+      "DISTINCT_COEXISTS": 268
+    },
+    "val_hist": {
+      "SAME_GUARANTEE_TARGET": 54,
+      "DISTINCT_COEXISTS": 48
+    },
+    "val_live": {
+      "SAME_GUARANTEE_TARGET": 42,
+      "DISTINCT_COEXISTS": 122
+    }
+  },
+  "counts_by_stratum": {
+    "contrastive_v3": {
+      "DISTINCT_COEXISTS": 38,
+      "SAME_GUARANTEE_TARGET": 77
+    },
+    "contrastive_v31": {
+      "DISTINCT_COEXISTS": 61,
+      "SAME_GUARANTEE_TARGET": 38
+    },
+    "contrastive_v4_hard": {
+      "SAME_GUARANTEE_TARGET": 12,
+      "DISTINCT_COEXISTS": 12
+    },
+    "hist_transition": {
+      "SAME_GUARANTEE_TARGET": 333
+    },
+    "retriever_adjudicated_neg": {
+      "DISTINCT_COEXISTS": 118
+    },
+    "retriever_adjudicated_pos": {
+      "SAME_GUARANTEE_TARGET": 13
+    },
+    "retriever_lower_adjudicated_neg": {
+      "DISTINCT_COEXISTS": 87
+    },
+    "retriever_lower_adjudicated_pos": {
+      "SAME_GUARANTEE_TARGET": 5
+    },
+    "val_live_adjudicated": {
+      "SAME_GUARANTEE_TARGET": 42,
+      "DISTINCT_COEXISTS": 122
+    }
+  },
+  "negative_stratum_audit_rates": {
+    "overall": {
+      "neg_count": 438,
+      "audited_count": 438,
+      "audited_pct": 100.0
+    },
+    "by_stratum": {
+      "contrastive_v3": {
+        "neg_count": 38,
+        "audited_count": 38,
+        "audited_pct": 100.0
+      },
+      "contrastive_v31": {
+        "neg_count": 61,
+        "audited_count": 61,
+        "audited_pct": 100.0
+      },
+      "contrastive_v4_hard": {
+        "neg_count": 12,
+        "audited_count": 12,
+        "audited_pct": 100.0
+      },
+      "retriever_adjudicated_neg": {
+        "neg_count": 118,
+        "audited_count": 118,
+        "audited_pct": 100.0
+      },
+      "retriever_lower_adjudicated_neg": {
+        "neg_count": 87,
+        "audited_count": 87,
+        "audited_pct": 100.0
+      },
+      "val_live_adjudicated": {
+        "neg_count": 122,
+        "audited_count": 122,
+        "audited_pct": 100.0
+      }
+    },
+    "note": "Audited means multi-pass adjudicated or Architect-reviewed (not claimed 100% error-free; developer spot-check HTML follows)."
+  },
+  "baselines": {
+    "train": {
+      "n": 692,
+      "pos": 424,
+      "neg": 268,
+      "all_zero_acc": 0.3873,
+      "all_one_acc": 0.6127,
+      "best_cosine_only_acc": 0.8338,
+      "best_cosine_only_thr": 0.8,
+      "best_cosine_only_f1": 0.8575,
+      "median_cos_pos": 0.8808,
+      "median_cos_neg": 0.7538,
+      "neg_pct_ge_080": 0.1381
+    },
+    "val_hist": {
+      "n": 102,
+      "pos": 54,
+      "neg": 48,
+      "all_zero_acc": 0.4706,
+      "all_one_acc": 0.5294,
+      "best_cosine_only_acc": 0.8333,
+      "best_cosine_only_thr": 0.805,
+      "best_cosine_only_f1": 0.8247,
+      "median_cos_pos": 0.8936,
+      "median_cos_neg": 0.7528,
+      "neg_pct_ge_080": 0.0833
+    },
+    "val_live": {
+      "n": 164,
+      "pos": 42,
+      "neg": 122,
+      "all_zero_acc": 0.7439,
+      "all_one_acc": 0.2561,
+      "best_cosine_only_acc": 0.7683,
+      "best_cosine_only_thr": 0.805,
+      "best_cosine_only_f1": 0.5133,
+      "median_cos_pos": 0.7917,
+      "median_cos_neg": 0.7641,
+      "neg_pct_ge_080": 0.1393
+    }
+  },
+  "audit_slices_round2": {
+    "01_expanded_val_live.json": 169,
+    "02_new_2pass_adjudicated_audit.json": 51,
+    "03_lower_band_neg_sample30.json": 30,
+    "04_new_v4_hard_synthetic24.json": 24
+  },
+  "review_status": {
+    "round": 3,
+    "unanimous_signoff": "3/3 SATISFIED",
+    "riemann_architect": "SATISFIED (reviews/datasets/dataset_v4/round3/riemann.md)",
+    "opus_architect": "SATISFIED (C1 applied; reviews/datasets/dataset_v4/round3/opus.md)",
+    "deepseek_architect": "SATISFIED (reviews/datasets/dataset_v4/round3/deepseek_final.md)",
+    "developer_html_controls": "ready (datasets/dataset_v4/review_controls.html)"
+  },
+  "round3_delta_summary": {
+    "r1_transition_drops_verified": 4,
+    "r1_transition_unmatched_keys": 0,
+    "rh_mirror_synthetics_reskinned": 2,
+    "v4_hard_neg_prefixes_stripped": 12,
+    "opus_r2b1_disagreements_restored": 11,
+    "opus_r2b1_cross_split_excluded": 0,
+    "lower_100_negatives_2pass_adjudicated": 100,
+    "cluster_consistency_conflicts_resolved": 1,
+    "split_exclusions_ledger_rows": 94,
+    "total_delta_changes": 61
+  },
+  "dropped_records_count": 54,
+  "adjudication_rule": "Disputes are resolved identically for 1 and 0 by clear majority (e.g., 5:1 or 4:1 across Architect + 2-pass + 3rd-judge panel); only ties or splits without clear majority are dropped to -1. Active pairs carrying a lone-seat dissent are tagged architect_dissent=true and surfaced first in the developer's browser HTML controls.",
+  "round3_c1_final_polish": {
+    "dropped_tie_pair": "V4R3-RPO-2008 (INV-1ZKP4R__INV-CAAWDR, 2-vs-2 tie -> -1)",
+    "restored_val_live_supermajority_0": 10,
+    "kept_ambiguous_val_live": "V4R2-LIV-0382 (-1)",
+    "restored_lower_band_supermajority_0": 7,
+    "tagged_architect_dissent_count": 17,
+    "cluster_conflicts_after_c1": 0
+  }
+}

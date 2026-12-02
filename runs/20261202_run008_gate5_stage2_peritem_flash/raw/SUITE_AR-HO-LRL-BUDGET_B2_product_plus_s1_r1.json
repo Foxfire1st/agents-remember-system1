@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-1",
+      "reasoning": "No live invariant owns master-scoped byte-budget eviction for the derived knowledge-index cache (`INV-2B865P` prunes build temps, `INV-AYMK61` governs index reuse identity, `INV-5SX7YZ` covers build locks/directory guard, `INV-6WXVEA` covers OSError tolerance on concurrent deletion, and `INV-ANKVYJ` governs transcript log budgets), and none conflict with this rule. No live family covers knowledge-index cache budgeting (`FAM-K65H24` governs task-review settings budgets, `FAM-EASWS6` excludes eviction, and `FAM-1ZDJXHP4` covers disposable generated projections), while `AR-HO-LRL-BUDGET-1` forms a joint master-scoped cache-budget guarantee with its leaf siblings (`AR-HO-LRL-BUDGET-2` through `AR-HO-LRL-BUDGET-7`), warranting `PROPOSE_NEW_FAMILY`.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-2",
+      "reasoning": "No live invariant covers the knowledge-index cache's read-only working-set budget report or per-eviction-pass structured log line: INV-AYMK61, INV-5SX7YZ, INV-8SMQAE, and INV-2B865P govern index reuse identity, build/eviction locks, in-process build sharing, and temp-file cleanup, while INV-1VRJ6K and INV-GESG7R cover Intent review stage tables and routes rather than cache budget reporting. Neither high-ranked family candidate covers this mechanism (FAM-CAG581 governs dashboard background healing, FAM-K65H24 governs review settings budgets, and FAM-4ZNEN9 governs live reviewer reuse), and AR-HO-LRL-BUDGET-2 belongs together with sibling drafts AR-HO-LRL-BUDGET-1 and AR-HO-LRL-BUDGET-3 through AR-HO-LRL-BUDGET-7 in a new knowledge-index cache working-set budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-3",
+      "reasoning": "No live invariant in the snapshot governs re-deriving an attributed master's state from its task document during knowledge-index eviction planning or budget reporting; existing cache invariants INV-AYMK61, INV-2B865P, INV-5SX7YZ, INV-8SMQAE, and INV-6WXVEA cover reuse keys, temp-file pruning, build/evict locks, and OSError tolerance without overlapping or conflicting with this rule. Despite System-1 routing to FAM-CAG581, neither FAM-CAG581 (dashboard background healing) nor FAM-4ZNEN9 (live reviewer reuse) nor FAM-K65H24 (task review turn budgets) covers master-attributed knowledge-index cache budgeting. Because AR-HO-LRL-BUDGET-3 works jointly with sibling drafts AR-HO-LRL-BUDGET-1, -2, -4, -5, -6, and -7 to establish one coherent master-attributed cache budget mechanism, it should be minted as a new invariant proposing a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-4",
+      "reasoning": "No existing live invariant owns the knowledge-index cache's 16 GiB total, 2 GiB active-master guarantee, 4 GiB per-master ceiling, or budget validation rules: INV-PHS9T7 (in FAM-V8AH28) governs the observer event river's 16 MiB ceiling, while existing knowledge_index/cache.py invariants (INV-AYMK61, INV-2B865P, INV-5SX7YZ, INV-8SMQAE) govern key reuse, temp-file pruning, build locks, and miss joining without conflicting with this budget. No live family covers knowledge-index cache budgeting (FAM-ZPQR9K covers knowledge_read query views, and FAM-K65H24/FAM-QH2SJV govern review/test budgets), and AR-HO-LRL-BUDGET-4 belongs with its sibling AR-HO-LRL-BUDGET-1..7 drafts in a new cache-budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-5",
+      "reasoning": "No live invariant owns per-master attribution sidecars for shared knowledge-index cache budgeting: INV-AYMK61 governs index reuse identity and age/size eviction, INV-5SX7YZ and INV-8SMQAE govern build locks and in-process build joining, and INV-1VRJ6K and INV-8JNQJQ govern review-open stage tables and cold pair child builds without tracking served masters. None of those invariants conflict with or are rendered stale by recording masters in a bounded sidecar on reuse and build. Because no live family (including FAM-4ZNEN9 for live reviewer reuse and FAM-QWVGDSYX for landing provenance) covers shared cache master budgeting, while AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 jointly specify it, PROPOSE_NEW_FAMILY applies.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-6",
+      "reasoning": "No live invariant owns master-claim attribution across review opens and cold side builds: INV-8JNQJQ covers child-process cold side builds, INV-AYMK61 covers index reuse identity, INV-1VRJ6K covers stage-table observability, and INV-NW4H6C/INV-9NCBGQSY/INV-9ECAFVTQ cover delivered comparison, historical reopen, and realization-link semantics without attributing cached indexes to a master's working set. No live family covers this guarantee (FAM-2HBJREC2 covers unchanged realization context, FAM-XZ5BR65G covers reproducible review history, and FAM-K65H24 covers task review round limits rather than cache budgets). Mint as MINT_NEW and propose a new family alongside the AR-HO-LRL-BUDGET sibling drafts (AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7) governing the master-scoped memory-index cache budget.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-7",
+      "reasoning": "Mint as a new invariant because while INV-5SX7YZ owns per-destination build locks and the directory guard and INV-AYMK61 owns memory-tree-key reuse and the no-digest private namespace (alongside INV-2B865P and INV-8SMQAE), no existing live invariant owns the zero-byte usage marker behavior or keeping the just-built/opened file from eviction, nor the joint non-regression boundary of the cache budget change; existing invariants remain valid and unconflicted. No live family (including FAM-4ZNEN9, FAM-ZPQR9K, and FAM-EASWS6) covers KnowledgeIndexCache budget/eviction/lock/marker behavior, and this preservation rule belongs with the sibling AR-HO-LRL-BUDGET drafts in a proposed new cache-budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

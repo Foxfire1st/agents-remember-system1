@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-2",
+  "reasoning": "No live invariant covers the knowledge-index cache's read-only working-set budget report or per-eviction-pass structured log line: INV-AYMK61, INV-5SX7YZ, INV-8SMQAE, and INV-2B865P govern index reuse identity, build/eviction locks, in-process build sharing, and temp-file cleanup, while INV-1VRJ6K and INV-GESG7R cover Intent review stage tables and routes rather than cache budget reporting. Neither high-ranked family candidate covers this mechanism (FAM-CAG581 governs dashboard background healing, FAM-K65H24 governs review settings budgets, and FAM-4ZNEN9 governs live reviewer reuse), and AR-HO-LRL-BUDGET-2 belongs together with sibling drafts AR-HO-LRL-BUDGET-1 and AR-HO-LRL-BUDGET-3 through AR-HO-LRL-BUDGET-7 in a new knowledge-index cache working-set budget family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

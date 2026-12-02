@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "No existing live invariant owns this paired-memory live explainer corpus regression guarantee combining cli/validate.py::run_memory_checks zero-finding validation, Stage 05-07 thesis anchors and exact Level-1 ledger tokens, and VitePress sidebar 56-card alignment: INV-H9CTX9 owns rh-validate CLI packaging/wiring/diagnostics, INV-ZN8F2W/INV-T2XTNN/INV-9NDAGK own generic validator rules, and INV-VGNZKV owns the VitePress shell and 56 sidebar slugs. Because this standalone live-corpus check spans FAM-S1B3TM (validator suite) and FAM-033QTE (VitePress site) plus Stage 05-07 authored content outside either family's guarantee, it should be minted via MINT_NEW as UNGROUPED with no conflicting or stale secondary invariants.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

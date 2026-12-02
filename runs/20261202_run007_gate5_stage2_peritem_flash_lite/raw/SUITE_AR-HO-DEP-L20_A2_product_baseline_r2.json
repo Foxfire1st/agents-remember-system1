@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "Candidate draft AR-HO-DEP-L20-1 updates the certification-profile test consumer count from 196 to 197 to reflect the addition and declaration of mcp/tests/test_tool_progress.py, revising existing live invariant INV-FRMTDQ. It remains ungrouped as INV-FRMTDQ belongs to no live family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

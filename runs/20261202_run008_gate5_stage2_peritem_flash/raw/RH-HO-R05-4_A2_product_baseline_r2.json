@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-4",
+  "reasoning": "No existing invariant in the snapshot covers VitePress site configuration, MathJax 3 SVG rendering, light-monograph CSS tokens, or the script-off Vue components under site/ (existing invariants cover Phase 0 audit, Phase 1 Lean extraction, rh-validate checks such as INV-9NDAGK and INV-H9CTX9, Python file sizes INV-SVRW7Z, and src/rh_pipeline ownership INV-N55EQ7), so RH-HO-R05-4 must be minted as MINT_NEW with no secondary targets. None of the three live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) covers static VitePress site building and publishing, whereas RH-HO-R05-4 belongs together with leaf RH-HO-R05 siblings RH-HO-R05-1, RH-HO-R05-2, and RH-HO-R05-3 in a new site-build and publishing family (PROPOSE_NEW_FAMILY).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

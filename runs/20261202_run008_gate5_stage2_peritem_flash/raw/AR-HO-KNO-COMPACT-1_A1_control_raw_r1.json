@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "reasoning": "No existing live invariant owns the ReadToolRequest.compact default-resolution rule (effective_compact making impact and dependent default to compact=true while explicit compact=false returns full shape and impact continuation digests bind the resolved boolean): INV-FM7P08 governs the view response contracts/token budgets, INV-KTGZFV governs minimal selector registration and the 5,000-token bound, and INV-DGH0R7 governs DependentRead.include_moving_commit defaulting True without conflicting with or being made stale by this rule. Joining live family FAM-ZPQR9K fits its guarantee covering bounded knowledge_read impact, search, records, and compact dependent queries alongside INV-FM7P08 and INV-KTGZFV.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

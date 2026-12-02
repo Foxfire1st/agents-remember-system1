@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DEP-L25-1",
+  "reasoning": "Existing live invariant INV-QBWBNV already guarantees that the serving layer declares required ports and imports no upward bridge modules, as asserted by test_provider_limit_layering.py. Therefore, candidate draft AR-HO-DEP-L25-1 is a duplicate of INV-QBWBNV and should be skipped.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-QBWBNV"
+}

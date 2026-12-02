@@ -1,0 +1,38 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "weaken",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "INV-0GPNBS already owns the registered Bootstrap success-response identity and continuation guarantee across the same applicability and touched files. AR-HO-DASH-START-1 narrows/weakens INV-0GPNBS by scoping continuation to dashboardAddress (reporting a non-answering dashboard instead of publishing it) rather than both dashboardAddress and chatAddress. Verified in knowledge/history/260928-MIK-L188.json and knowledge/families/ that INV-0GPNBS is ungrouped and no live family (e.g. FAM-RT2XDA, FAM-8SX6BT, FAM-VDDPC6) covers this rule.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "INV-85VB61 (member of live FAM-CR0HHJ) owns unbound MCP role_start and parentless start selection. AR-HO-DASH-START-2 replaces INV-85VB61's delegation of unbound role_start to the dashboard start function with refusing unbound role_start (caller-has-no-binding pointing to the dashboard), starting every free seat including Bootstrap from the dashboard role launcher, and keeping unbound role_message refused; this also renders INV-RNPZRD (Bootstrap model-only override bound via caller MCP harness) stale. Kept existing live family FAM-CR0HHJ as it governs keeping one host launch plane without unbound dispatch.",
+      "secondary_target_inv_ids": [
+        "INV-RNPZRD"
+      ],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "INV-HFREW1 (member of live FAM-QDEPNF) owns the receipt-derived second-copy warning on host-started role seats. AR-HO-DASH-START-3 clarifies INV-HFREW1 by gating the warning on seats started with a task server and allowing either the launch's exclusion record or an ACP instruction to keep the second copy out, which conflicts with INV-ZKEF8F's unconditional statement that ACP launches always report a second copy loaded. Kept existing live family FAM-QDEPNF as it governs truthful per-launch product-tool policy and second-copy reporting.",
+      "secondary_target_inv_ids": [
+        "INV-ZKEF8F"
+      ],
+      "target_inv_id": "INV-HFREW1"
+    }
+  ]
+}

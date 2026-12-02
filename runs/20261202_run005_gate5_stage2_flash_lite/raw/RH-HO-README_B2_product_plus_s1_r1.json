@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-README-1",
+      "reasoning": "Candidate RH-HO-README-1 clarifies and extends live invariant INV-VGNZKV by detailing the compact navbar siteTitle and 272px sidebar header framing while retaining the core guarantees of FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

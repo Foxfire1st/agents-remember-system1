@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-033QTE",
+  "item_id": "RH-HO-README-1",
+  "reasoning": "Candidate draft RH-HO-README-1 is identical in substance and scope to existing live invariant INV-VGNZKV, which is already a member of live family FAM-033QTE. Therefore, SKIP_DUPLICATE and JOIN_EXISTING with FAM-033QTE are appropriate.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-VGNZKV"
+}

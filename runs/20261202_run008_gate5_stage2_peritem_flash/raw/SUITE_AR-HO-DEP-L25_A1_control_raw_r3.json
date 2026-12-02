@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "Live invariant INV-QBWBNV already owns the serving layer's no-upward-import injected-port guarantee for serving/_app_lifespan.py and mcp/tests/test_provider_limit_layering.py, and AR-HO-DEP-L25-1 strengthens that guarantee by explicitly covering both usage reads and turn ends through the injected host with no bridge module import and asserting both in test_provider_limit_layering.py. No other live invariant (including INV-4DQMNE, INV-2PVK9H, INV-4T6KSE, INV-795NRN, or INV-YYFPVG) conflicts or is rendered stale. INV-QBWBNV is ungrouped and no live family (such as FAM-FD58VB, FAM-S140B6, FAM-Y44NA4, or FAM-CAG581) covers the layering/import-boundary rule, so it remains UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ]
+}

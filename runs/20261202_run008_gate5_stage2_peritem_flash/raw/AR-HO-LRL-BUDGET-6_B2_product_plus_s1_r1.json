@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-6",
+  "reasoning": "No live invariant owns master-claim attribution across review opens and cold side builds: INV-8JNQJQ covers child-process cold side builds, INV-AYMK61 covers index reuse identity, INV-1VRJ6K covers stage-table observability, and INV-NW4H6C/INV-9NCBGQSY/INV-9ECAFVTQ cover delivered comparison, historical reopen, and realization-link semantics without attributing cached indexes to a master's working set. No live family covers this guarantee (FAM-2HBJREC2 covers unchanged realization context, FAM-XZ5BR65G covers reproducible review history, and FAM-K65H24 covers task review round limits rather than cache budgets). Mint as MINT_NEW and propose a new family alongside the AR-HO-LRL-BUDGET sibling drafts (AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7) governing the master-scoped memory-index cache budget.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-6",
+  "reasoning": "No live invariant owns offering Bootstrap as a free parentless role in the dashboard role launcher and starting it through the first-run dispatch: INV-85VB61 governs unbound MCP role_start sharing the parentless table, INV-AJ0X9B governs standalone-master launcher fields, and INV-RNPZRD and INV-D3VXYX govern model-only provider binding and cold scaffold preparation. Existing launcher families (FAM-AW30YS, FAM-N17BB4, FAM-RT2XDA) cover compact styling/hover, catalog resolution, and strip layout/Result identity rather than dashboard Bootstrap admission, and no live invariant is contradicted or rendered stale (INV-VTGJJK and INV-RG14R7 already include bootstrap). Because AR-HO-DASH-START-6 works jointly with sibling drafts AR-HO-DASH-START-2, AR-HO-DASH-START-5, and AR-HO-DASH-START-1 to establish dashboard-owned Bootstrap launching, it should be minted as a new invariant proposing a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

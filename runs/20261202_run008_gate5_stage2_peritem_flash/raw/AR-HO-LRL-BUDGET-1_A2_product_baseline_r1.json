@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "reasoning": "No live invariant owns master-scoped byte-budget eviction ordering or shortfall reporting for the persistent knowledge-index cache: INV-2B865P covers build temporary file cleanup (explicitly excluding SQLite eviction), INV-5SX7YZ covers build locks and the directory guard, INV-8SMQAE covers in-process cold-miss build sharing, INV-AYMK61 covers index reuse identity across serving builds, and INV-6WXVEA covers converted-base cache OSError tolerance. No live family (including FAM-4ZNEN9, FAM-61DY2V, FAM-ZPQR9K, and FAM-7ZPFMC) covers knowledge-index cache budget governance, while AR-HO-LRL-BUDGET-1 belongs together with its leaf siblings (AR-HO-LRL-BUDGET-2 through AR-HO-LRL-BUDGET-7) as a cohesive new family for master-aware knowledge-index cache budgeting and eviction.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

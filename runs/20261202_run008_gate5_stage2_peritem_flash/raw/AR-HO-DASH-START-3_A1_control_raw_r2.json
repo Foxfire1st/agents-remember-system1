@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-3",
+  "reasoning": "No live invariant in the snapshot owns the receipt-derived second-copy warning rule for a role seat started with a task server (or the no-warning rule when no task server is present); INV-HFREW1 governs the separate secondCopyLoaded finding in role-start/leaf-seat-set answers and the first-message server-choice sentence (matching sibling AR-HO-DASH-START-4), while INV-ZKEF8F and INV-EMEW6K cover pinned-host provider exclusions. This new warning rule belongs in live family FAM-QDEPNF alongside INV-HFREW1, INV-ZKEF8F, and INV-EMEW6K under its per-launch tool-policy guarantee.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

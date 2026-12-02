@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-4",
+  "reasoning": "No live invariant owns the knowledge-index cache's 16 GiB total / 2 GiB per-active-master guarantee / 4 GiB ceiling budget or its negative/ordering validation: INV-AYMK61 governs reuse keying and metadata, INV-5SX7YZ governs build/evict locks, and INV-2B865P governs dead-owner temp-file pruning, with none rendered stale. None of the live families routing through knowledge_index (FAM-4ZNEN9, FAM-61DY2V, FAM-7ZPFMC, FAM-ZPQR9K) cover cache storage budgeting, while AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 jointly define and enforce master-scoped cache budgeting and eviction and belong together in a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

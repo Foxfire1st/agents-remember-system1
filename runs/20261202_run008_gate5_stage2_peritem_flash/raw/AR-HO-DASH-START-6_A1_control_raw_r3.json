@@ -1,0 +1,12 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-6",
+  "reasoning": "No live invariant owns offering Bootstrap in the dashboard role launcher (`RoleLauncher.tsx`, `roleLaunchModel.ts`); existing Bootstrap/launcher invariants cover distinct contracts (`INV-0GPNBS` covers the start response, `INV-D3VXYX` cold scaffold setup, `INV-RNPZRD` model-only overrides, `INV-MGQ6ES` request/lineage validation, `INV-85VB61` unbound MCP `role_start`, and `INV-AJ0X9B`/`INV-HPD40B` standalone masters and Consolidator). Adding Bootstrap as a ninth launcher role renders `INV-3ZXAD9`'s \"(8 launcher roles)\" declaration stale. None of `FAM-CR0HHJ`, `FAM-RT2XDA`, `FAM-N17BB4`, or `FAM-GDXSJG` covers dashboard launcher role-roster admission for Bootstrap, so this standalone rule stays `UNGROUPED`.",
+  "secondary_target_inv_ids": [
+    "INV-3ZXAD9"
+  ],
+  "target_inv_id": null
+}

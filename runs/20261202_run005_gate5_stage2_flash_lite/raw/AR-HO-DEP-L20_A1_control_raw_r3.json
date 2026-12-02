@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "Updates live invariant INV-FRMTDQ to reflect the revised test consumer count (197 after adding mcp/tests/test_tool_progress.py and commit 9366a2c17), ensuring dependency ownership resolution aligns with the updated source-observed set.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

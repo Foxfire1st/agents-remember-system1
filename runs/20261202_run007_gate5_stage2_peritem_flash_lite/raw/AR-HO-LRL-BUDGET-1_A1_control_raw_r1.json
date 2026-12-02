@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "reasoning": "No existing invariant covers multi-tier knowledge-index budget cache eviction prioritizing retired masters, active ceiling LRU, active global LRU, guarantee bounds, and shortfall reporting; minted as MINT_NEW and proposed as a new family alongside leaf sibling drafts under AR-HO-LRL-BUDGET.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

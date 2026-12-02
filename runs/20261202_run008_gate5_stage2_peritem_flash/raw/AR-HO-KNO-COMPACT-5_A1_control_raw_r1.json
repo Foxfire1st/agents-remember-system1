@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-5",
+  "reasoning": "Live invariant INV-KTGZFV already owns the exact core guarantee that knowledge_read remains one read-only MCP tool with minimal selectors (KNO-L5's masterId and KNO-R07's eight selectors) within CAP-L4 role schema byte budgets, the 500-character raw description ceiling, and the 5,000-token tool-answer exception. AR-HO-KNO-COMPACT-5 clarifies INV-KTGZFV's parameter signature to place view before optional memoryRoot (resolved from contractPath or repo_id) and type compact as nullable bool | None = None with zero added parameters, while remaining in live family FAM-ZPQR9K.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-KTGZFV"
+}

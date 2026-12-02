@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-7",
+  "reasoning": "INV-YSQJ5K already governs the exact same Tier-2 corpus (commands.md, use.md, plan-review.md, family-obligations.md, and impact/manager/curator brief templates) for documenting all eleven knowledge_read views, anti-overreach boundaries, and the rule that retrieved claims never replace reading code or running tests. AR-HO-KNO-COMPACT-7 strengthens INV-YSQJ5K by adding documentation requirements for optional memoryRoot (contractPath or repo_id), default compact=true on impact and dependent (with explicit compact=false), bounded record(compact=true), single impact sweeps, and batched recordIds (up to 25). INV-YSQJ5K has no existing family, and live runtime families FAM-ZPQR9K, FAM-C20KNR, FAM-TBXG7G, and FAM-0TR1G5 do not cover Tier-2 Markdown documentation, so it remains UNGROUPED with no secondary targets.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-YSQJ5K"
+}

@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-5",
+  "reasoning": "Candidate draft AR-HO-DASH-START-5 details cold bootstrap host provisioning, model/effort catalog answers, and bridge failure handling, which directly strengthens and extends the existing live invariant INV-D3VXYX (A cold Bootstrap launch prepares the retained runtime scaffold without requiring an installed skills directory). No live family currently covers this specific host-catalog bootstrapping rule, so family_action is UNGROUPED.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-D3VXYX"
+}

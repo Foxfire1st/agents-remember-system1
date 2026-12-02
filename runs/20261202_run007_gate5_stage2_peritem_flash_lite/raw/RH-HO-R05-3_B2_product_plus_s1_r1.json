@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "RH-HO-R05-3",
+  "reasoning": "No existing live invariant in the snapshot covers end-to-end static-site compilation, rendering, and stale file pruning across src/rh_pipeline/site/ and rh-build-site, so RH-HO-R05-3 is minted as MINT_NEW. It operates as a standalone compilation and rendering pipeline distinct from validation (FAM-S1B3TM), audit (FAM-AWJSBW), and extraction (FAM-ZD4QRG), remaining UNGROUPED with family_id: null and secondary_target_inv_ids: [].",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

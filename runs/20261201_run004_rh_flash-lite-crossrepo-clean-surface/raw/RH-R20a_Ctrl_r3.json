@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-1",
+      "reasoning": "Introduces DESIGN.md typographic tokens, border/surface callout styling, and mobile scrollable diagram framing not covered by existing invariants, joining FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-2",
+      "reasoning": "Introduces landing page flagship asset embedding, base-URL rewriting for landing and Concept Index, and Concept Index deduplication/fallback, joining FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-3",
+      "reasoning": "Expands INV-V207JN to include XML-parsed SVG asset validation, conditional flagship diagram rendering, decluttered Concept Index summaries, and base-rewritten index assets.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-V207JN"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R20a-4",
+      "reasoning": "Introduces shared alt-text resolution for Concept Card figures and hover popovers via visual_alt, SVG title, and fallback, joining FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R20a-5",
+      "reasoning": "Introduces strict XML-parsed SVG quality validation and stale allowlist checking in src/rh_pipeline/validate/svg.py, joining FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-6",
+      "reasoning": "Strengthens INV-VGNZKV with router prefetch disabling, multi-sidebar configuration, editorial measure, and mobile diagram scrolling.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

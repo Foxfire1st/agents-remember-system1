@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-1",
+      "reasoning": "No existing live invariant governs total-budget eviction taking retired masters first and preserving active guarantees. Verified against knowledge/invariants/ and cache/budget codebase structure.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-2",
+      "reasoning": "No existing invariant defines read-only reporting of cache usage, guarantees, ceilings, and decision lines. Verified against knowledge/invariants/.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-3",
+      "reasoning": "No existing live invariant mandates re-deriving master state from task documents prior to eviction planning or reporting. Verified against knowledge/invariants/.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-4",
+      "reasoning": "No existing live invariant defines the 16 GiB total, 2 GiB guarantee, and 4 GiB ceiling budget constants and validation rules. Verified against knowledge/invariants/.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-5",
+      "reasoning": "No existing live invariant defines sidecar recording of serving masters per cached index. Verified against knowledge/invariants/.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-6",
+      "reasoning": "No existing live invariant requires every review open route to state the serving master and attribute builds consistently. Verified against knowledge/invariants/.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-7",
+      "reasoning": "No existing live invariant specifies the preservation of cache locks, directory guards, reuse keys, and unevictability of just-built files under the budget change. Verified against knowledge/invariants/.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

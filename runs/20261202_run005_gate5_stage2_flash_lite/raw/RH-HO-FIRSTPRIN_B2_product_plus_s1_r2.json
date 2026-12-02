@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-FIRSTPRIN-1",
+      "reasoning": "RH-HO-FIRSTPRIN-1 clarifies INV-VGNZKV by explicitly documenting ZoomTabs Level-1 defaulting to 'first-principles' alongside legacy 'abitur' URL aliases. It correctly joins live family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

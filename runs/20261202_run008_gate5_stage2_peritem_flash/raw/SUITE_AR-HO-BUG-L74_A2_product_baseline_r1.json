@@ -1,0 +1,24 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-BUG-L74-1",
+      "reasoning": "No live invariant owns the native stdio memory test server child's exit-path cleanup: INV-FZY2XS covers only the stress test's three-cycle workload and memory limits, and INV-HHZP57 covers the dashboard's reviewer worklist child rather than the test-spawned stdio server. None of the live families (FAM-3FTGSA, FAM-TYKA3T, FAM-TG3WK0, FAM-98S8TF) cover this test server child's termination guarantee, and AR-HO-BUG-L74-1 belongs with its sibling AR-HO-BUG-L74-2 in a new family jointly bounding the native stdio memory test's session/calls and server process lifetime.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-BUG-L74-2",
+      "reasoning": "No existing live invariant owns the native stdio memory test's 1800s session, 300s call, and 60s initialize timeout bounds or its stage-named expiry failures: INV-FZY2XS only verifies workload completion and memory/growth limits, INV-HYYYX5 governs tree_read token budgets, and INV-W4XGR4 governs the separate tool entry-point sweep. Existing live family FAM-TG3WK0 covers only the reader exchange (INV-2S0FEY), tool sweep (INV-W4XGR4), and test-owned selector loops (INV-0ZEX0D), not the native stdio bounded-memory driver, while INV-FZY2XS is ungrouped. Together with sibling draft AR-HO-BUG-L74-1 (ensuring the native test's server terminates on every exit path including outside kills), AR-HO-BUG-L74-2 forms a joint bounded-execution and teardown guarantee for the native stdio memory regression, so we mint a new invariant and propose a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-DBX1PN",
+  "item_id": "AR-HO-DEP-L20-1",
+  "reasoning": "Updates existing live invariant INV-FRMTDQ by updating consumer count from 196 to 197 as observed after the repair, matching the revised test declaration in tip maintenance commit 9366a2c17 and L10 addition. It joins live family FAM-DBX1PN (Shared test catalogs merge without conflict and without an unchecked result) which owns the test catalog and ownership declarations.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-FRMTDQ"
+}

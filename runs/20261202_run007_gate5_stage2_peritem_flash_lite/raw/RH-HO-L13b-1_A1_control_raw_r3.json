@@ -1,0 +1,13 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-S1B3TM",
+  "item_id": "RH-HO-L13b-1",
+  "reasoning": "The candidate draft restates live validation checks over explainer corpus, concept cards, level-1 ledger tokens, and VitePress sidebar alignment that are already fully guaranteed by INV-9NDAGK, INV-ZN8F2W, and INV-VGNZKV under FAM-S1B3TM and FAM-033QTE. Therefore, it is SKIP_DUPLICATE belonging to FAM-S1B3TM.",
+  "secondary_target_inv_ids": [
+    "INV-ZN8F2W",
+    "INV-VGNZKV"
+  ],
+  "target_inv_id": "INV-9NDAGK"
+}

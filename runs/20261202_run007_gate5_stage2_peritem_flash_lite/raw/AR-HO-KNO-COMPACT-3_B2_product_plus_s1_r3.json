@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "reasoning": "AR-HO-KNO-COMPACT-3 introduces the record(compact=true) guarantee bounding large records inside the 5,000-token answer bound within the knowledge tool layer, joining live family FAM-ZPQR9K alongside INV-FM7P08.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "reasoning": "No existing live invariant in FAM-ZPQR9K owns the specific record(compact=true) large-record bounding rule inside the 5,000-token tool layer. Candidate AR-HO-KNO-COMPACT-3 is minted as a new invariant (MINT_NEW, introduce) and grouped via PROPOSE_NEW_FAMILY with its leaf sibling drafts.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

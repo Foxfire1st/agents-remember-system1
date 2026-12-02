@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "RH-HO-R05-1",
+  "reasoning": "Candidate draft RH-HO-R05-1 introduces a novel dual-repo CI site-build check, gitignored outputs, and Pages deployment split configuration across .github/workflows/quality.yml and .gitignore that is not owned by any existing live invariant. Therefore, it must be minted as MINT_NEW and left UNGROUPED since no live family genuinely covers dual-repo GitHub Pages and VitePress site build verification.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

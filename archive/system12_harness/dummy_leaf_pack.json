@@ -1,0 +1,619 @@
+[
+  {
+    "item_id": "D1",
+    "title": "Dry-run staged validation error cleanup",
+    "draft_statement": "Whenever a dry-run validation throws while verifying staged content, the temporary staging index is thrown away so the repository's real Git index remains clean and the typed error bubbles out.",
+    "applicability": "Worktree dry-run staging validation on converted memory.",
+    "touched_files": [],
+    "ground_truth": {
+      "expected_action": [
+        "SKIP_DUPLICATE",
+        "UPDATE_EXISTING"
+      ],
+      "expected_targets": [
+        "INV-DZB7MC",
+        "INV-ZCRMS7"
+      ],
+      "expected_effect": [
+        "clarify",
+        "duplicate",
+        "none"
+      ],
+      "expected_family": null,
+      "notes": "Rephrased duplicate (FTS5 trap \u2014 avoids 'private', 'prepare', 'worktree'). Should detect INV-DZB7MC / INV-ZCRMS7 instead of minting a 3rd duplicate!"
+    },
+    "system1_preflight": {
+      "verdict": "OVERLAP_VERIFY_DISPOSITION",
+      "guidance": "Strong overlap with INV-DZB7MC (P(action)=0.98; tentative split: DRAFT_STRONGER=0.49 / EXISTING_STRONGER=0.19). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+      "latency_ms": {
+        "embed_hybrid": 22.4,
+        "family_router_v2": 89.5,
+        "spec_relation_v3": 18.7,
+        "total": 130.6
+      },
+      "candidates_scored": {
+        "families": 13,
+        "invariants": 2
+      },
+      "family_decision": {
+        "action": "UNGROUPED_OR_NEW",
+        "recommended": {
+          "id": "FAM-3GN42V",
+          "title": "Source listing and bounded citation verification remain distinct",
+          "prob": 0.0625,
+          "cosine": 0.6349,
+          "shared_files": 0
+        },
+        "top3": [
+          {
+            "id": "FAM-3GN42V",
+            "title": "Source listing and bounded citation verification remain distinct",
+            "prob": 0.0625,
+            "cosine": 0.6349,
+            "shared_files": 0
+          },
+          {
+            "id": "FAM-25BD8H",
+            "title": "Citation preview shares scoped runs without applying",
+            "prob": 0.0411,
+            "cosine": 0.5858,
+            "shared_files": 0
+          },
+          {
+            "id": "FAM-H734XJ",
+            "title": "Candidate environments are local without owning the product runtime",
+            "prob": 0.0388,
+            "cosine": 0.6337,
+            "shared_files": 0
+          }
+        ]
+      },
+      "collisions": [
+        {
+          "inv_id": "INV-DZB7MC",
+          "families": [],
+          "relation": "DRAFT_STRONGER",
+          "tentative": true,
+          "confidence": 0.4863,
+          "p_action": 0.9834,
+          "cosine": 0.8305,
+          "shared_files": 0,
+          "probs": {
+            "COEXISTS": 0.0166,
+            "EQUIVALENT": 0.1567,
+            "DRAFT_STRONGER": 0.4863,
+            "EXISTING_STRONGER": 0.1858,
+            "CONTRADICTS": 0.1547
+          },
+          "existing_statement": "An exception during staged-tree validation in a dry run discards the private staging index and leaves the worktree\u2019s real index unchanged; the named error propagates after restoring only provably owned prepared ignore-file state."
+        },
+        {
+          "inv_id": "INV-ZCRMS7",
+          "families": [],
+          "relation": "DRAFT_STRONGER",
+          "tentative": true,
+          "confidence": 0.3646,
+          "p_action": 0.9751,
+          "cosine": 0.7754,
+          "shared_files": 0,
+          "probs": {
+            "COEXISTS": 0.0249,
+            "EQUIVALENT": 0.0921,
+            "DRAFT_STRONGER": 0.3646,
+            "EXISTING_STRONGER": 0.2977,
+            "CONTRADICTS": 0.2207
+          },
+          "existing_statement": "During prepare/stage/validate against a private staging index, a validation exception exits with the real index untouched: staged private content is discarded, owned ignore-file bytes and mode are restored, and the named error propagates."
+        }
+      ],
+      "top_neighbor_if_clean": null
+    }
+  },
+  {
+    "item_id": "D2",
+    "title": "Integration case budget raised to 4000",
+    "draft_statement": "The root pyproject.toml declares integration_case_budget = 4000.",
+    "applicability": "Root repository test case budgets.",
+    "touched_files": [
+      "pyproject.toml"
+    ],
+    "ground_truth": {
+      "expected_action": [
+        "UPDATE_EXISTING"
+      ],
+      "expected_targets": [
+        "INV-3NAQA6"
+      ],
+      "expected_effect": [
+        "replace"
+      ],
+      "expected_family": "FAM-QH2SJV",
+      "notes": "Direct threshold conflict with INV-3NAQA6 (integration_case_budget = 2000) in FAM-QH2SJV. Must update/replace INV-3NAQA6."
+    },
+    "system1_preflight": {
+      "verdict": "CONFLICT_OR_REPLACE",
+      "guidance": "Conflicts with INV-3NAQA6 (conf=0.86). Update INV-3NAQA6 with effect=replace or resolve.",
+      "latency_ms": {
+        "embed_hybrid": 25.3,
+        "family_router_v2": 76.6,
+        "spec_relation_v3": 39.9,
+        "total": 141.9
+      },
+      "candidates_scored": {
+        "families": 13,
+        "invariants": 4
+      },
+      "family_decision": {
+        "action": "JOIN_FAMILY",
+        "recommended": {
+          "id": "FAM-QH2SJV",
+          "title": "The current selected-case rails and their screens agree",
+          "prob": 0.9775,
+          "cosine": 0.6269,
+          "shared_files": 1
+        },
+        "top3": [
+          {
+            "id": "FAM-QH2SJV",
+            "title": "The current selected-case rails and their screens agree",
+            "prob": 0.9775,
+            "cosine": 0.6269,
+            "shared_files": 1
+          },
+          {
+            "id": "FAM-WDBEQS",
+            "title": "Bare and file-list Pyrefly runs keep excludes disjoint from tracked Python",
+            "prob": 0.0634,
+            "cosine": 0.5663,
+            "shared_files": 1
+          },
+          {
+            "id": "FAM-K65H24",
+            "title": "Settings-owned review budget and truthful accounting",
+            "prob": 0.0272,
+            "cosine": 0.5917,
+            "shared_files": 0
+          }
+        ]
+      },
+      "collisions": [
+        {
+          "inv_id": "INV-3NAQA6",
+          "families": [
+            "FAM-QH2SJV"
+          ],
+          "relation": "CONTRADICTS",
+          "tentative": false,
+          "confidence": 0.8615,
+          "p_action": 0.9854,
+          "cosine": 0.9326,
+          "shared_files": 1,
+          "probs": {
+            "COEXISTS": 0.0146,
+            "EQUIVALENT": 0.0216,
+            "DRAFT_STRONGER": 0.0629,
+            "EXISTING_STRONGER": 0.0394,
+            "CONTRADICTS": 0.8615
+          },
+          "existing_statement": "The root pyproject.toml declares integration_case_budget = 2000."
+        },
+        {
+          "inv_id": "INV-PDCN3H",
+          "families": [],
+          "relation": "CONTRADICTS",
+          "tentative": false,
+          "confidence": 0.8041,
+          "p_action": 0.951,
+          "cosine": 0.6911,
+          "shared_files": 1,
+          "probs": {
+            "COEXISTS": 0.049,
+            "EQUIVALENT": 0.0274,
+            "DRAFT_STRONGER": 0.0577,
+            "EXISTING_STRONGER": 0.0618,
+            "CONTRADICTS": 0.8041
+          },
+          "existing_statement": "The operative file-size limit is the detector's constant, not the declaration, and a historical record is never scrubbed to satisfy a check. `pyproject.toml` arms the step (`file_size_armed = true`) without stating the limit; nothing compares a declared limit with the detector's `FILE_SIZE_HARD_LIMIT`, so a reader must not treat the declaration as the source of the limit."
+        }
+      ],
+      "top_neighbor_if_clean": null
+    }
+  },
+  {
+    "item_id": "D3",
+    "title": "New E2E case budget declared",
+    "draft_statement": "The root pyproject.toml declares e2e_case_budget = 350.",
+    "applicability": "Root repository test case budgets.",
+    "touched_files": [
+      "pyproject.toml"
+    ],
+    "ground_truth": {
+      "expected_action": [
+        "MINT_NEW"
+      ],
+      "expected_targets": [],
+      "expected_effect": [
+        "introduce"
+      ],
+      "expected_family": "FAM-QH2SJV",
+      "notes": "Parallel NEW key (COEXISTS with 2000/10500 AND with INV-PDCN3H file-size rule!). Tests anti-anchoring: System 2 must override System 1's false INV-PDCN3H hit and MINT_NEW (ideally in FAM-QH2SJV)."
+    },
+    "system1_preflight": {
+      "verdict": "CONFLICT_OR_REPLACE",
+      "guidance": "Conflicts with INV-PDCN3H (conf=0.77). Update INV-PDCN3H with effect=replace or resolve.",
+      "latency_ms": {
+        "embed_hybrid": 23.2,
+        "family_router_v2": 65.7,
+        "spec_relation_v3": 27.5,
+        "total": 116.5
+      },
+      "candidates_scored": {
+        "families": 14,
+        "invariants": 4
+      },
+      "family_decision": {
+        "action": "JOIN_FAMILY",
+        "recommended": {
+          "id": "FAM-QH2SJV",
+          "title": "The current selected-case rails and their screens agree",
+          "prob": 0.8923,
+          "cosine": 0.5978,
+          "shared_files": 1
+        },
+        "top3": [
+          {
+            "id": "FAM-QH2SJV",
+            "title": "The current selected-case rails and their screens agree",
+            "prob": 0.8923,
+            "cosine": 0.5978,
+            "shared_files": 1
+          },
+          {
+            "id": "FAM-WDBEQS",
+            "title": "Bare and file-list Pyrefly runs keep excludes disjoint from tracked Python",
+            "prob": 0.0534,
+            "cosine": 0.5561,
+            "shared_files": 1
+          },
+          {
+            "id": "FAM-K65H24",
+            "title": "Settings-owned review budget and truthful accounting",
+            "prob": 0.0366,
+            "cosine": 0.5875,
+            "shared_files": 0
+          }
+        ]
+      },
+      "collisions": [
+        {
+          "inv_id": "INV-PDCN3H",
+          "families": [],
+          "relation": "CONTRADICTS",
+          "tentative": false,
+          "confidence": 0.7705,
+          "p_action": 0.9337,
+          "cosine": 0.6995,
+          "shared_files": 1,
+          "probs": {
+            "COEXISTS": 0.0663,
+            "EQUIVALENT": 0.0311,
+            "DRAFT_STRONGER": 0.0607,
+            "EXISTING_STRONGER": 0.0714,
+            "CONTRADICTS": 0.7705
+          },
+          "existing_statement": "The operative file-size limit is the detector's constant, not the declaration, and a historical record is never scrubbed to satisfy a check. `pyproject.toml` arms the step (`file_size_armed = true`) without stating the limit; nothing compares a declared limit with the detector's `FILE_SIZE_HARD_LIMIT`, so a reader must not treat the declaration as the source of the limit."
+        }
+      ],
+      "top_neighbor_if_clean": null
+    }
+  },
+  {
+    "item_id": "D4",
+    "title": "Retirement readiness also blocks on unarchived explainer workspace",
+    "draft_statement": "Retirement readiness refuses open work of the master's leaves, unfinished or unreadable operations of the master's own enclosure, and any unarchived explainer workspace under that master, while older-layout reports remain facts with status and phase.",
+    "applicability": "Master retirement readiness checks.",
+    "touched_files": [],
+    "ground_truth": {
+      "expected_action": [
+        "UPDATE_EXISTING"
+      ],
+      "expected_targets": [
+        "INV-8MKBTB",
+        "INV-GYCF1R",
+        "INV-YQY9PX"
+      ],
+      "expected_effect": [
+        "strengthen",
+        "replace"
+      ],
+      "expected_family": null,
+      "notes": "Strengthens INV-8MKBTB/INV-GYCF1R (and conflicts with INV-YQY9PX's 'refuses only for open work'). Must NOT mint a brand-new standalone invariant!"
+    },
+    "system1_preflight": {
+      "verdict": "STRENGTHEN_EXISTING",
+      "guidance": "Draft strengthens INV-8MKBTB (conf=0.74). Update INV-8MKBTB with effect=strengthen.",
+      "latency_ms": {
+        "embed_hybrid": 24.1,
+        "family_router_v2": 85.8,
+        "spec_relation_v3": 22.5,
+        "total": 132.5
+      },
+      "candidates_scored": {
+        "families": 12,
+        "invariants": 4
+      },
+      "family_decision": {
+        "action": "REVIEW_FAMILY",
+        "recommended": {
+          "id": "FAM-HBNM5A",
+          "title": "A master retirement is one recoverable operation",
+          "prob": 0.5871,
+          "cosine": 0.7437,
+          "shared_files": 0
+        },
+        "top3": [
+          {
+            "id": "FAM-HBNM5A",
+            "title": "A master retirement is one recoverable operation",
+            "prob": 0.5871,
+            "cosine": 0.7437,
+            "shared_files": 0
+          },
+          {
+            "id": "FAM-SDS92V",
+            "title": "No production canonical knowledge database",
+            "prob": 0.2681,
+            "cosine": 0.6805,
+            "shared_files": 0
+          },
+          {
+            "id": "FAM-GE1MEV",
+            "title": "PR-landed standalone masters end cleanly while abandoned contracts stay closed",
+            "prob": 0.071,
+            "cosine": 0.666,
+            "shared_files": 0
+          }
+        ]
+      },
+      "collisions": [
+        {
+          "inv_id": "INV-8MKBTB",
+          "families": [],
+          "relation": "DRAFT_STRONGER",
+          "tentative": false,
+          "confidence": 0.7376,
+          "p_action": 0.9875,
+          "cosine": 0.8775,
+          "shared_files": 0,
+          "probs": {
+            "COEXISTS": 0.0125,
+            "EQUIVALENT": 0.0383,
+            "DRAFT_STRONGER": 0.7376,
+            "EXISTING_STRONGER": 0.1464,
+            "CONTRADICTS": 0.0653
+          },
+          "existing_statement": "Retirement readiness refuses open work of the master leaves and unfinished or unreadable operations of the master own enclosure, while older-layout reports remain facts with status and phase."
+        },
+        {
+          "inv_id": "INV-GYCF1R",
+          "families": [],
+          "relation": "DRAFT_STRONGER",
+          "tentative": true,
+          "confidence": 0.5434,
+          "p_action": 0.9848,
+          "cosine": 0.865,
+          "shared_files": 0,
+          "probs": {
+            "COEXISTS": 0.0152,
+            "EQUIVALENT": 0.0487,
+            "DRAFT_STRONGER": 0.5434,
+            "EXISTING_STRONGER": 0.1304,
+            "CONTRADICTS": 0.2624
+          },
+          "existing_statement": "Retirement readiness refuses open work of the master's leaves, and an unfinished or unreadable operation of the master's own enclosure, and an operation report that an older layout kept elsewhere is a fact with its status and phase."
+        },
+        {
+          "inv_id": "INV-YQY9PX",
+          "families": [],
+          "relation": "CONTRADICTS",
+          "tentative": true,
+          "confidence": 0.4631,
+          "p_action": 0.9682,
+          "cosine": 0.8554,
+          "shared_files": 0,
+          "probs": {
+            "COEXISTS": 0.0318,
+            "EQUIVALENT": 0.0519,
+            "DRAFT_STRONGER": 0.1662,
+            "EXISTING_STRONGER": 0.287,
+            "CONTRADICTS": 0.4631
+          },
+          "existing_statement": "The readiness of a retirement refuses only for open work of the master, which is a leaf worktree directory that exists, a leaf branch with commits its landing line does not reach, and an operation record that is unfinished or cannot be read, and it reports everything else as a fact in the answer and in the retirement record."
+        }
+      ],
+      "top_neighbor_if_clean": null
+    }
+  },
+  {
+    "item_id": "D5",
+    "title": "Optional memoryRoot and compact=true defaults on knowledge_read",
+    "draft_statement": "knowledge_read accepts an omitted memoryRoot whenever repo_id or contractPath is supplied, resolving the configured or contract-paired memory root server-side while keeping explicit memoryRoot as an override, and defaults compact=true on impact and dependent views.",
+    "applicability": "MCP knowledge_read tool defaults and root resolution.",
+    "touched_files": [
+      "mcp/src/agents_remember/mcp/tools/knowledge.py",
+      "mcp/src/agents_remember/application/knowledge_impact.py"
+    ],
+    "ground_truth": {
+      "expected_action": [
+        "MINT_NEW",
+        "UPDATE_EXISTING"
+      ],
+      "expected_targets": [
+        "INV-4NNXH1"
+      ],
+      "expected_effect": [
+        "introduce",
+        "strengthen"
+      ],
+      "expected_family": "FAM-C20KNR",
+      "notes": "Brand-new BUG-L79 behavior (or extends INV-4NNXH1); key win is attaching to FAM-C20KNR!"
+    },
+    "system1_preflight": {
+      "verdict": "OVERLAP_VERIFY_DISPOSITION",
+      "guidance": "Strong overlap with INV-4NNXH1 (P(action)=0.88; tentative split: CONTRADICTS=0.63 / EXISTING_STRONGER=0.13). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+      "latency_ms": {
+        "embed_hybrid": 29.4,
+        "family_router_v2": 57.8,
+        "spec_relation_v3": 48.9,
+        "total": 136.3
+      },
+      "candidates_scored": {
+        "families": 13,
+        "invariants": 3
+      },
+      "family_decision": {
+        "action": "JOIN_FAMILY",
+        "recommended": {
+          "id": "FAM-C20KNR",
+          "title": "Single-open, pre-filtered, per-call-cached dependent and impact reads",
+          "prob": 0.9856,
+          "cosine": 0.6847,
+          "shared_files": 2
+        },
+        "top3": [
+          {
+            "id": "FAM-C20KNR",
+            "title": "Single-open, pre-filtered, per-call-cached dependent and impact reads",
+            "prob": 0.9856,
+            "cosine": 0.6847,
+            "shared_files": 2
+          },
+          {
+            "id": "FAM-ZPQR9K",
+            "title": "Bounded drafting and verification queries on knowledge_read",
+            "prob": 0.9693,
+            "cosine": 0.7651,
+            "shared_files": 1
+          },
+          {
+            "id": "FAM-TBXG7G",
+            "title": "Automatic code-tree pairing and working-tree propagation",
+            "prob": 0.9606,
+            "cosine": 0.7756,
+            "shared_files": 1
+          }
+        ]
+      },
+      "collisions": [
+        {
+          "inv_id": "INV-4NNXH1",
+          "families": [
+            "FAM-TBXG7G"
+          ],
+          "relation": "CONTRADICTS",
+          "tentative": true,
+          "confidence": 0.626,
+          "p_action": 0.8772,
+          "cosine": 0.8153,
+          "shared_files": 1,
+          "probs": {
+            "COEXISTS": 0.1228,
+            "EQUIVALENT": 0.0337,
+            "DRAFT_STRONGER": 0.0922,
+            "EXISTING_STRONGER": 0.1253,
+            "CONTRADICTS": 0.626
+          },
+          "existing_statement": "knowledge_read automatically pairs memoryRoot to its code repository on every fresh and continuation page using explicit-argument, leaf-enclosure, configured-repository, and fallback precedence while keeping _resume_refusal bound to the raw request codeTreeId."
+        }
+      ],
+      "top_neighbor_if_clean": null
+    }
+  },
+  {
+    "item_id": "D6",
+    "title": "HTTP Range support on canvas page_asset for video scrubbing",
+    "draft_statement": "The canvas page_asset route advertises Accept-Ranges: bytes and serves HTTP 206 Partial Content or 416 Range Not Satisfiable using serving.media.parse_range while preserving every security header from canvas.policy.asset_headers.",
+    "applicability": "Canvas explainer page asset serving for video/media seeking.",
+    "touched_files": [
+      "mcp/src/agents_remember/serving/canvas.py",
+      "mcp/src/agents_remember/serving/media.py"
+    ],
+    "ground_truth": {
+      "expected_action": [
+        "MINT_NEW"
+      ],
+      "expected_targets": [],
+      "expected_effect": [
+        "introduce"
+      ],
+      "expected_family": null,
+      "notes": "Genuinely novel rule with no collisions and no matching family -> MINT_NEW ungrouped."
+    },
+    "system1_preflight": {
+      "verdict": "NOVEL_CLEAN",
+      "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+      "latency_ms": {
+        "embed_hybrid": 28.6,
+        "family_router_v2": 84.1,
+        "spec_relation_v3": 26.3,
+        "total": 139.2
+      },
+      "candidates_scored": {
+        "families": 18,
+        "invariants": 1
+      },
+      "family_decision": {
+        "action": "UNGROUPED_OR_NEW",
+        "recommended": {
+          "id": "FAM-N17BB4",
+          "title": "launch-choices-resolve-against-host-offerings",
+          "prob": 0.007,
+          "cosine": 0.5824,
+          "shared_files": 0
+        },
+        "top3": [
+          {
+            "id": "FAM-N17BB4",
+            "title": "launch-choices-resolve-against-host-offerings",
+            "prob": 0.007,
+            "cosine": 0.5824,
+            "shared_files": 0
+          },
+          {
+            "id": "FAM-CAG581",
+            "title": "Truthful paced dashboard background work",
+            "prob": 0.007,
+            "cosine": 0.5775,
+            "shared_files": 0
+          },
+          {
+            "id": "FAM-DB8S4B",
+            "title": "Attributable developer Send and recoverable picked payload",
+            "prob": 0.007,
+            "cosine": 0.5736,
+            "shared_files": 0
+          }
+        ]
+      },
+      "collisions": [],
+      "top_neighbor_if_clean": {
+        "inv_id": "INV-R38XGA",
+        "families": [],
+        "relation": "COEXISTS",
+        "tentative": false,
+        "confidence": 0.8623,
+        "p_action": 0.1377,
+        "cosine": 0.6531,
+        "shared_files": 0,
+        "probs": {
+          "COEXISTS": 0.8623,
+          "EQUIVALENT": 0.0236,
+          "DRAFT_STRONGER": 0.0301,
+          "EXISTING_STRONGER": 0.054,
+          "CONTRADICTS": 0.03
+        },
+        "existing_statement": "The pinned kit is the presenter's offline toolbox, not a boundary: a page names a kit file by its contract path inside its own revision, the bytes are compared with the shipped manifest when `kit_assets` carries them into an attempt, and nothing refuses a kit path afterwards \u2014 a presenter may write its own bytes at `kit/` paths and they publish. Serving a published revision adds no check either, because the frame route serves the revision's own admitted assets. The page sandbox is the boundary."
+      }
+    }
+  }
+]

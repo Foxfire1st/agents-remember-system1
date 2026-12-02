@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-3",
+  "reasoning": "No live invariant owns re-deriving each master's active or completed state from its own task document before planning knowledge-index cache eviction or reading attribution reports: existing cache invariants such as INV-AYMK61, INV-2B865P, INV-5SX7YZ, INV-8SMQAE, and INV-6WXVEA govern reuse identity, temp-file pruning, locking, in-process build deduplication, and OSError-tolerant eviction, while INV-AK4QYH and INV-G5APSX govern task review scope and wave ordering rather than cache eviction attribution. None of the live families (including FAM-CAG581, FAM-8P577R, and FAM-14NZRC, while FAM-A43781 is retired) cover master-attributed knowledge-index budgeting; instead, AR-HO-LRL-BUDGET-3 belongs together with its leaf siblings (AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7) in a new family for master-attributed cache budgeting and eviction.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

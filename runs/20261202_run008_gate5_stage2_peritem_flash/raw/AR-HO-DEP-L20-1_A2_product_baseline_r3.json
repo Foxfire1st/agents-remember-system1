@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DEP-L20-1",
+  "reasoning": "Live invariant INV-FRMTDQ already owns the exact same guarantee and applicability for the certification-profile entry of DependencyOwnershipGraph's repository-input consumer declaration, while the draft updates the observed/declared consumer count from 196 to 197 (adding mcp/tests/test_tool_progress.py from L10 / commit 9366a2c17). Complementary guard INV-W6KWXS and sibling layers.toml rule INV-YYFPVG remain valid without conflict, and INV-FRMTDQ belongs to no family because no live family (including FAM-DBX1PN and FAM-Z69A94) covers the certification-profile consumer declaration.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-FRMTDQ"
+}

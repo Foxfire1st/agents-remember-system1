@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-BUG-L74-1",
+  "reasoning": "No existing live invariant owns the core guarantee that the native test server ends cleanly on every exit path including client shutdown, group kill, and outside parent-death signal. It is a standalone invariant in this leaf, so it is minted as MINT_NEW and UNGROUPED.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

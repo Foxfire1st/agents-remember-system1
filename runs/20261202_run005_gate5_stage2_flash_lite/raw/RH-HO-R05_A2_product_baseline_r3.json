@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-1",
+      "reasoning": "No existing live invariant covers CI site build checks, gitignore exclusions, or the split of GitHub Pages deployment across repositories. Verified against snapshot invariants and families.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-2",
+      "reasoning": "No existing live invariant covers concept directive expansion, code/math protection, or fail-closed SiteDirectiveError handling in markdown transforms. Verified against snapshot invariants and families.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-3",
+      "reasoning": "No existing live invariant covers atomic site compilation validation of verification status, DAG, concepts, jargon, and SVG assets with stale file pruning. Verified against snapshot invariants and families.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-4",
+      "reasoning": "No existing live invariant covers VitePress MathJax 3 SVG math configuration, base path defaults, editorial light theme tokens, or accessible script-off Vue components. Verified against snapshot invariants and families.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

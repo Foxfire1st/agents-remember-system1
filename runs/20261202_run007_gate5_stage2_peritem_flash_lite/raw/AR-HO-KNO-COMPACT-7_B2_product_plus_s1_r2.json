@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-7",
+  "reasoning": "The draft revises and expands existing live invariant INV-YSQJ5K, which already owns the guarantee that Tier-2 references and templates document knowledge_read defaults and views. It joins live family FAM-ZPQR9K, which covers knowledge_read query views and reference documentation.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-YSQJ5K"
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-4",
+  "reasoning": "No existing live invariant in the snapshot covers the VitePress static site configuration, MathJax 3 SVG setup, CSS tokens, or Vue components under site/ (the 17 existing invariants cover only src/rh_pipeline module ownership and file-size gates in INV-N55EQ7/INV-SVRW7Z, Phase 0 audit in FAM-AWJSBW, Phase 1 extraction in FAM-ZD4QRG, and rh-validate checks in FAM-S1B3TM), and none are conflicted or rendered stale. None of the three live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) govern the static site build and presentation layer, whereas RH-HO-R05-4 belongs together with its Leaf RH-HO-R05 siblings (RH-HO-R05-1, RH-HO-R05-2, RH-HO-R05-3) in a new site-build and publishing family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

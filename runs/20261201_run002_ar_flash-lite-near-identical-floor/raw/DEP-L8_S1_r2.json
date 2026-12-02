@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-1",
+      "reasoning": "Hooks, quality planning modules, certification profile rails, replay scenarios, tests, and documentation execute Pyrefly instead of Pyright, joining family FAM-WDBEQS.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-2",
+      "reasoning": "Replaces INV-EQMWCB by configuring root pyproject.toml [tool.pyrefly] excludes to match zero tracked Python files (including .dagger/), joining family FAM-WDBEQS.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-EQMWCB"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-3",
+      "reasoning": "Replaces INV-45HR10 by ensuring Pyrefly CLI file lists with --force-exclude filter paths against [tool.pyrefly] excludes without dropping tracked Python files, joining family FAM-WDBEQS.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-45HR10"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "DEP-L8-4",
+      "reasoning": "Establishes that the entire tracked Python tree checks at zero Pyrefly errors with strict configuration and bounded suppressions as a standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-5",
+      "reasoning": "Introduces repository-wide Pyrefly configuration in root pyproject.toml under [tool.pyrefly] replacing Pyright with specified analysis settings, joining family FAM-WDBEQS.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "DEP-L8-6",
+      "reasoning": "Updates INV-AFVK1G to specify that the repository hook invokes Pyrefly with --min-severity error --force-exclude --python-interpreter-path across the xargs batch.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-AFVK1G"
+    }
+  ]
+}

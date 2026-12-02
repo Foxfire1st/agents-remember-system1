@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-6",
+  "reasoning": "No existing live invariant owns resolving an omitted memoryRoot from contractPath or repo_id with a bare-repo_id leaf-enclosure refusal: INV-4NNXH1 pairs an already-selected memoryRoot to its code tree, INV-KTGZFV governs the MCP selector surface and ceilings, and INV-753SKJFF governs published-intent selection. None of the live families (FAM-TBXG7G for code-tree pairing, FAM-ZPQR9K for FTS5/bounded query views, or FAM-7B6N3Y4Q for authored writes and published intent) has a guarantee covering memoryRoot defaulting and enclosure refusal, and this rule is standalone rather than sharing a joint guarantee with the sibling compact-default drafts.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

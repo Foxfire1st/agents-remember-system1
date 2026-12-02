@@ -1,0 +1,15 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-S1B3TM",
+  "item_id": "RH-HO-L13b-1",
+  "reasoning": "The candidate draft 'RH-HO-L13b-1' repeats guarantees already fully covered by existing live invariants such as INV-9NDAGK, INV-H9CTX9, INV-T2XTNN, and INV-ZN8F2W within family FAM-S1B3TM, which enforce concept schema validation, term/alias collisions, Level-1 jargon order, and CLI execution. Thus, it is a duplicate of the existing live knowledge base.",
+  "secondary_target_inv_ids": [
+    "INV-9NDAGK",
+    "INV-H9CTX9",
+    "INV-T2XTNN",
+    "INV-ZN8F2W"
+  ],
+  "target_inv_id": "INV-9NDAGK"
+}

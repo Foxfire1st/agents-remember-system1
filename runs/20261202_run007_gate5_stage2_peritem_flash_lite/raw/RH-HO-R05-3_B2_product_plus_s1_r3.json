@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-3",
+  "reasoning": "No existing invariant in the snapshot covers the fail-closed atomic compilation, rendering, and stale file pruning of VitePress static site generation in src/rh_pipeline/site/ and src/rh_pipeline/cli/build_site.py. Therefore, this candidate must be minted as a new invariant (MINT_NEW) and proposed as a new family (PROPOSE_NEW_FAMILY) alongside its leaf sibling drafts.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

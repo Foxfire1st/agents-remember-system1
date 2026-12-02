@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "reasoning": "No existing live invariant owns the master-aware byte-budget eviction order or active-master guarantee floor for KnowledgeIndexCache: INV-AYMK61 governs reuse keying, digest metadata, private namespaces, and general age/size coverage, INV-2B865P covers build temp-file pruning (explicitly excluding SQLite eviction), INV-5SX7YZ covers build/evict locks, and INV-6WXVEA covers concurrent-deletion OSError tolerance. None of the existing live families (including FAM-ZPQR9K and FAM-4ZNEN9, which reference knowledge_index for query views and reviewer reuse) cover cache budget eviction, while the seven AR-HO-LRL-BUDGET sibling drafts jointly specify this cohesive cache-budget mechanism and belong together in a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

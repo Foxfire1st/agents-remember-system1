@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-3",
+  "reasoning": "No existing live invariant owns the receipt-derived second-copy warning rule for launched role seats: INV-HFREW1 governs the per-agent secondCopyLoaded finding and the compiled first-message server-choice sentence, INV-ZKEF8F and INV-EMEW6K govern provider exclusion capability exceptions, and INV-1N75CV governs missing-requirement warning prefix priority. Because this rule governs a distinct warning output conditioned on task-server presence, exclusion record, and ACP instruction without rendering existing invariants stale, it should be minted as MINT_NEW and join live family FAM-QDEPNF alongside INV-HFREW1, INV-ZKEF8F, and INV-EMEW6K.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

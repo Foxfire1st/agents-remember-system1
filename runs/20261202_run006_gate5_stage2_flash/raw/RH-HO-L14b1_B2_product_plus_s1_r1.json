@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b1-1",
+      "reasoning": "INV-QDCDJD already owns this exact XML-parsed SVG quality gate and stale-checked temporary allowlist guarantee with matching title and applicability; the draft strengthens the gate by shrinking the temporary font-size exemption from fifteen Stage 03-07 asset keys to six Stage 06-07 asset keys. No other live invariant in knowledge/invariants/ conflicts or becomes stale, and INV-QDCDJD remains covered by live family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ]
+}

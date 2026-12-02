@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-3",
+  "reasoning": "No existing invariant in the snapshot covers static site compilation, rendering, and stale pruning for rh-build-site across FAM-AWJSBW, FAM-S1B3TM, and FAM-ZD4QRG. Because multiple new sibling drafts in leaf RH-HO-R05 form the new site pipeline, this invariant is minted as MINT_NEW and proposes a new family (PROPOSE_NEW_FAMILY).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

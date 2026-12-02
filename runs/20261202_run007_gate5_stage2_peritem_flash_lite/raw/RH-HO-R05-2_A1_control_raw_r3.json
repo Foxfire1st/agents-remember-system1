@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-S1B3TM",
+  "item_id": "RH-HO-R05-2",
+  "reasoning": "No existing invariant governs the pure Markdown transformation functions for concept directives, ZoomTabs, and page glossaries in markdown_transforms.py; it belongs to the deterministic explainer and validator family FAM-S1B3TM.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

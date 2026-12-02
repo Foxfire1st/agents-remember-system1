@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-033QTE",
+  "item_id": "RH-HO-L13a-1",
+  "reasoning": "Candidate draft RH-HO-L13a-1 expands existing live invariant INV-VGNZKV by incorporating 1:1 Foundational Concepts sidebar links aligned with live docs/concepts/*.md and corpus alignment tests. It correctly remains within live family FAM-033QTE.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-VGNZKV"
+}

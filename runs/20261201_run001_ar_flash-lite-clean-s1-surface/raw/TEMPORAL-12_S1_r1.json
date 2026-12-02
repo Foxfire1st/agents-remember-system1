@@ -1,0 +1,126 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-1",
+      "reasoning": "No existing live invariant governs declared dependency version ranges and weekly Renovate refresh automation. (Verified against snapshot invariants).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-2",
+      "reasoning": "No existing invariant covers test bootstrap replacement of URL.createObjectURL and URL.revokeObjectURL with counting blob URLs in jsdom. (Verified against snapshot invariants).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-3",
+      "reasoning": "No existing live invariant specifies the react-resizable-panels v4 Group/Panel/Separator persistence contract across dashboard panel groups. (Verified against snapshot invariants).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-4",
+      "reasoning": "No existing live invariant documents the specific generated-lock mechanism and shipped canvas-kit byte totals across policy and starter documentation. (Verified against snapshot invariants).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-5",
+      "reasoning": "No existing invariant requires all agent host access through the typed HostPort and Paseo adapter process binding. (Verified against snapshot invariants).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-6",
+      "reasoning": "Updates bundled Paseo host version pin from 0.16.2 to 0.17.4, superseding INV-JS6GJ7 and aligning host release contracts across carriers. (Verified against snapshot INV-JS6GJ7 and INV-2MWAYK).",
+      "secondary_target_inv_ids": [
+        "INV-2MWAYK"
+      ],
+      "target_inv_id": "INV-JS6GJ7"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-7",
+      "reasoning": "No existing invariant specifies that tool call progress phases are advisory and that sender failures or heartbeats do not alter the call answer. (Verified against snapshot invariants).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-8",
+      "reasoning": "No existing live invariant specifies byte-identical lock persistence for excluded dependency families (@pandacss/*, motion, vitest, etc.). (Verified against snapshot invariants).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-9",
+      "reasoning": "Updates INV-C9JJFK to reflect TypeScript 7 compilation via compilerProgram.ts and full removal of the retired typescript-compiler-api alias. (Verified against snapshot INV-C9JJFK).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-C9JJFK"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-10",
+      "reasoning": "No existing live invariant specifies in-place mounted panel hiding, aria-hidden state, and width release via the shared sidebar toggle across dashboard panels. (Verified against snapshot invariants).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-11",
+      "reasoning": "Strengthens existing invariant INV-K5MG2M by incorporating native jsdom 31 CSS.escape guard behavior and test observation details. (Verified against snapshot INV-K5MG2M).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-K5MG2M"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-12",
+      "reasoning": "Updates invariant INV-QQ8TQ7 to reflect the tree-sitter pin upgrade from 0.26.1 to 0.27.0. (Verified against snapshot INV-QQ8TQ7).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QQ8TQ7"
+    }
+  ]
+}

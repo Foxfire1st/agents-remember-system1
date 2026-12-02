@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-RT2XDA",
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "Existing live invariant INV-0GPNBS already guarantees that the registered Bootstrap success response preserves its actual seat identity and dashboard/chat continuation, covering the exact same rule verbatim. It belongs to live family FAM-RT2XDA.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "Candidate draft AR-HO-DASH-START-2 replaces existing live invariant INV-85VB61 regarding unbound tool server role_start behavior, updating it to refuse with caller-has-no-binding and a dashboard pointer while retaining family membership in live family FAM-CR0HHJ.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "No existing live invariant in the snapshot covers the specific second-copy warning rule on launch receipts for task-server-bound role seats versus taskless seats, verified across live invariants and touched files role_launch_second_copy.py and role_launch_outcome.py.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-4",
+      "reasoning": "Candidate AR-HO-DASH-START-4 is fully covered verbatim by existing live invariant INV-HFREW1, which belongs to live family FAM-QDEPNF.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-HFREW1"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N17BB4",
+      "item_id": "AR-HO-DASH-START-5",
+      "reasoning": "Candidate draft AR-HO-DASH-START-5 introduces a new rule for Bootstrap's first launcher view provisioning on an absent or unreachable host, returning the host's real catalog. It is minted as MINT_NEW and joins live family FAM-N17BB4, complementing INV-D3VXYX.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AW30YS",
+      "item_id": "AR-HO-DASH-START-6",
+      "reasoning": "The candidate invariant introduces a new rule regarding Bootstrap starting from the dashboard role launcher as a free agent with matching choice composition and selector behavior, which is not owned by any existing invariant. It joins the existing family FAM-AW30YS covering compact launcher controls and preserves information. Verified via live snapshot invariants INV-63Z0MN, INV-3DKC7T, and family FAM-AW30YS.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

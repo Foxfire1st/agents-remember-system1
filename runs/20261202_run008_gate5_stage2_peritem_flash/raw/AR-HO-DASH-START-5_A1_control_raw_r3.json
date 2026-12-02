@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-5",
+  "reasoning": "No live invariant owns cold first-run host provisioning from Bootstrap's launcher options view: INV-D3VXYX governs a cold Bootstrap role start rather than launcher metadata/options requests, and INV-RQ2ZB8 governs reading and caching choices from an already-configured Paseo runtime. Neither FAM-N17BB4 (choice resolution against host offerings), FAM-QDY93G (CLI/build-owned host install and dashboard start lifecycle), nor FAM-RT2XDA (launcher strip UI layout) covers this guarantee; instead, this draft belongs with siblings AR-HO-DASH-START-2 and AR-HO-DASH-START-6 in a new dashboard-owned Bootstrap launch family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

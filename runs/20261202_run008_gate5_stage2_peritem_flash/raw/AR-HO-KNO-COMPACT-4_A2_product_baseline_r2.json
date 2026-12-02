@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-4",
+  "reasoning": "INV-FM7P08 already owns the exact bounded query-views guarantee for knowledge_read across knowledge_impact.py, knowledge_queries.py, marks_compact.py, records_batch.py, knowledge_search.py, and test_kno_r07_knowledge_queries.py, and AR-HO-KNO-COMPACT-4 strengthens it to reflect compact-by-default impact/dependent views (preserving compact=false) and bounded record(compact=true). Keeping INV-FM7P08 in its existing live family FAM-ZPQR9K remains appropriate, and no other live invariants conflict or become stale.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-FM7P08"
+}

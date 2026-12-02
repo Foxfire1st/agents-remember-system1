@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-2",
+  "reasoning": "Candidate AR-HO-KNO-COMPACT-2 updates existing live invariant INV-4BJMGY to explicitly incorporate role-appropriate views for Reviewer and Curator (batched recordIds up to 25 and impact sweeps). Since INV-4BJMGY is ungrouped in the snapshot, the updated invariant remains UNGROUPED.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-4BJMGY"
+}

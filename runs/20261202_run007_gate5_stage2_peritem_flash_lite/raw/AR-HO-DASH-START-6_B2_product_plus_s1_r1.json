@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-6",
+  "reasoning": "No existing live invariant owns the guarantee that the dashboard role launcher offers Bootstrap as a free agent with standard choices, parentless selection, and no bound task document, requiring a new invariant (minted as MINT_NEW, UNGROUPED alongside INV-0GPNBS and INV-RNPZRD).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

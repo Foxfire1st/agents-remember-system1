@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "reasoning": "No existing live invariant covers the hierarchical cache eviction policy across total budgets (removing retired or completed masters first, then active masters above ceiling, then LRU across active masters while respecting individual guarantees and reporting shortfalls). Therefore, AR-HO-LRL-BUDGET-1 is minted as a new invariant (MINT_NEW) and grouped with its leaf sibling drafts under PROPOSE_NEW_FAMILY.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

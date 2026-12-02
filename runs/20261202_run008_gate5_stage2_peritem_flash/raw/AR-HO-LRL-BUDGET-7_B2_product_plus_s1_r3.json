@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "reasoning": "No single existing live invariant owns this composite preservation guarantee: INV-5SX7YZ covers only per-destination build locks and the directory guard, INV-AYMK61 covers only format/record-model/tree-key reuse, digest metadata, and private unknown-build files, INV-2B865P covers temporary-file pruning, and INV-8SMQAE covers in-process cold-build coalescing, while none covers the zero-byte usage marker or never evicting the just-built/opened file; all four remain valid and non-conflicting (`secondary_target_inv_ids = []`). No existing live family (including FAM-4ZNEN9 for live reviewer reuse, FAM-EASWS6 for generation-qualified dashboard/browser reuse, and FAM-ZPQR9K for knowledge_read queries) covers KnowledgeIndexCache eviction/lock/marker preservation, whereas AR-HO-LRL-BUDGET-7 belongs with sibling drafts AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-6 in a new master-aware cache budget family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

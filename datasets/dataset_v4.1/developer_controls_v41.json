@@ -1,0 +1,336 @@
+{
+  "dataset_schema": "ar-spec-relation-v4-binary/v4.1",
+  "all_records_sha256": "d161c9b8b5d56e2510fd7907289ca8dd8584e328deac508aef76d20db95757eb",
+  "exported_at": "2026-12-02T01:39:43.785Z",
+  "summary": {
+    "total_judged": 31,
+    "matched_dataset": 29,
+    "overrode_dataset": 2,
+    "dissent_17": {
+      "judged": 17,
+      "total": 17,
+      "agreed_with_majority_0": 15,
+      "agreed_with_deepseek_1": 0,
+      "dropped_minus1": 2
+    },
+    "spot_check_100": {
+      "judged": 14,
+      "total": 100,
+      "agreed_with_dataset": 14,
+      "overrode_dataset": 0,
+      "agreement_rate": 1
+    }
+  },
+  "verdicts": [
+    {
+      "pair_id": "V4R2-LIV-0346",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LIV-0354",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LIV-0369",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LIV-0372",
+      "chosen_label": -1,
+      "orig_label": 0,
+      "agreed_with_dataset": false,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LIV-0373",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LIV-0403",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LIV-0407",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LIV-0411",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LIV-0412",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LIV-0428",
+      "chosen_label": -1,
+      "orig_label": 0,
+      "agreed_with_dataset": false,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LOW-0688",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LOW-0690",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LOW-0713",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LOW-0731",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LOW-0716",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LOW-0677",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LOW-0684",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": false,
+      "in_dissent_17": true,
+      "in_spot_check_100": false,
+      "spot_check_bucket": null
+    },
+    {
+      "pair_id": "V4R2-LIV-0557",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": true,
+      "in_dissent_17": false,
+      "in_spot_check_100": true,
+      "spot_check_bucket": "val_live_neg"
+    },
+    {
+      "pair_id": "V4R2-LIV-0438",
+      "chosen_label": 1,
+      "orig_label": 1,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": true,
+      "in_dissent_17": false,
+      "in_spot_check_100": true,
+      "spot_check_bucket": "val_live_pos"
+    },
+    {
+      "pair_id": "V41-XID-0014",
+      "chosen_label": 1,
+      "orig_label": 1,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": true,
+      "in_dissent_17": false,
+      "in_spot_check_100": true,
+      "spot_check_bucket": "mined_cross_id"
+    },
+    {
+      "pair_id": "V4R2-LIV-0481",
+      "chosen_label": 1,
+      "orig_label": 1,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": true,
+      "in_dissent_17": false,
+      "in_spot_check_100": true,
+      "spot_check_bucket": "val_live_pos"
+    },
+    {
+      "pair_id": "V41-XID-0017",
+      "chosen_label": 1,
+      "orig_label": 1,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": true,
+      "in_dissent_17": false,
+      "in_spot_check_100": true,
+      "spot_check_bucket": "mined_cross_id"
+    },
+    {
+      "pair_id": "V4R2-LIV-0376",
+      "chosen_label": 1,
+      "orig_label": 1,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": true,
+      "in_dissent_17": false,
+      "in_spot_check_100": true,
+      "spot_check_bucket": "val_live_pos"
+    },
+    {
+      "pair_id": "V4R2-RPO-0581",
+      "chosen_label": 1,
+      "orig_label": 1,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": true,
+      "in_dissent_17": false,
+      "in_spot_check_100": true,
+      "spot_check_bucket": "retriever_pos"
+    },
+    {
+      "pair_id": "V41-XID-0006",
+      "chosen_label": 1,
+      "orig_label": 1,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": true,
+      "in_dissent_17": false,
+      "in_spot_check_100": true,
+      "spot_check_bucket": "mined_cross_id"
+    },
+    {
+      "pair_id": "V4R2-RNG-0534",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": true,
+      "in_dissent_17": false,
+      "in_spot_check_100": true,
+      "spot_check_bucket": "retriever_neg"
+    },
+    {
+      "pair_id": "V4R2-TRN-0089",
+      "chosen_label": 1,
+      "orig_label": 1,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": true,
+      "in_dissent_17": false,
+      "in_spot_check_100": true,
+      "spot_check_bucket": "hist_rev_audited"
+    },
+    {
+      "pair_id": "V4R2-LIV-0357",
+      "chosen_label": 1,
+      "orig_label": 1,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": true,
+      "in_dissent_17": false,
+      "in_spot_check_100": true,
+      "spot_check_bucket": "val_live_pos"
+    },
+    {
+      "pair_id": "V4R2-LIV-0371",
+      "chosen_label": 1,
+      "orig_label": 1,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": true,
+      "in_dissent_17": false,
+      "in_spot_check_100": true,
+      "spot_check_bucket": "val_live_pos"
+    },
+    {
+      "pair_id": "V4R2-TRN-0132",
+      "chosen_label": 1,
+      "orig_label": 1,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": true,
+      "in_dissent_17": false,
+      "in_spot_check_100": true,
+      "spot_check_bucket": "hist_rev_audited"
+    },
+    {
+      "pair_id": "V4R2-RNG-0563",
+      "chosen_label": 0,
+      "orig_label": 0,
+      "agreed_with_dataset": true,
+      "judged_in_blind_mode": true,
+      "in_dissent_17": false,
+      "in_spot_check_100": true,
+      "spot_check_bucket": "retriever_neg"
+    }
+  ]
+}

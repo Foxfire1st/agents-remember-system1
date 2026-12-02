@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "replace",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-CR0HHJ",
+  "item_id": "AR-HO-DASH-START-2",
+  "reasoning": "Live invariant INV-85VB61 already governs unbound MCP role_start, the dashboard's parentless start selection, and keeping unbound role_message refused, and this draft replaces its rule that unbound role_start delegates to the dashboard's start function with refusing unbound role_start using caller-has-no-binding and a dashboard pointer while routing all free seats (including Bootstrap) through the dashboard launcher. INV-85VB61 belongs to live family FAM-CR0HHJ, whose joint guarantee of keeping a single host-owned parentless-launch authority without restoring a separate dispatch plane continues to cover the updated invariant.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-85VB61"
+}

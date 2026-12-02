@@ -1,0 +1,78 @@
+{
+  "head": "071b9d0b744be0802ab3afee65764baab6159547",
+  "train_sec": 147.22,
+  "temperature": 2.0541,
+  "v2_seen_hyb": {
+    "n_invs": 127,
+    "avg_cands": 14.622047244094489,
+    "stage1_ceiling": 0.9921259842519685,
+    "top1_acc": 0.8188976377952756,
+    "top3_acc": 0.937007874015748,
+    "mrr": 0.8860106429004068,
+    "roc_auc": 0.969601936672994,
+    "pr_auc": 0.8145803583006963,
+    "best_f1": 0.7540983606557377,
+    "best_thr": 0.6599999999999999,
+    "ece": 0.02105669347658617,
+    "ms_per_pair": 1.9382247318251395
+  },
+  "v2_unseen_hyb": {
+    "n_invs": 140,
+    "avg_cands": 14.67142857142857,
+    "stage1_ceiling": 0.9857142857142858,
+    "top1_acc": 0.6928571428571428,
+    "top3_acc": 0.8928571428571429,
+    "mrr": 0.800339699982557,
+    "roc_auc": 0.920954620092551,
+    "pr_auc": 0.6994926516579011,
+    "best_f1": 0.675,
+    "best_thr": 0.59,
+    "ece": 0.014397278732775248,
+    "ms_per_pair": 1.8490010666971104
+  },
+  "v2_seen_text": {
+    "n_invs": 127,
+    "avg_cands": 10.0,
+    "stage1_ceiling": 0.8740157480314961,
+    "top1_acc": 0.7401574803149606,
+    "top3_acc": 0.8503937007874016,
+    "mrr": 0.7981189851268592,
+    "roc_auc": 0.9711812761855901,
+    "pr_auc": 0.8291320875313275,
+    "best_f1": 0.7657657657657657,
+    "best_thr": 0.4499999999999999,
+    "ece": 0.014718705128262361,
+    "ms_per_pair": 1.7479573125771328
+  },
+  "v2_unseen_text": {
+    "n_invs": 140,
+    "avg_cands": 10.0,
+    "stage1_ceiling": 0.9357142857142857,
+    "top1_acc": 0.7071428571428572,
+    "top3_acc": 0.8571428571428571,
+    "mrr": 0.7929166666666665,
+    "roc_auc": 0.9229575517325279,
+    "pr_auc": 0.7361082077392618,
+    "best_f1": 0.680327868852459,
+    "best_thr": 0.41999999999999993,
+    "ece": 0.023693227674812082,
+    "ms_per_pair": 1.7385439471399877
+  },
+  "nvwe26_top3": [
+    [
+      0.958275318145752,
+      "FAM-V8AH28",
+      "Completed host-path tool calls land one bounded, attributed river row; failed writes are counted and restarts promise nothing"
+    ],
+    [
+      0.0671079009771347,
+      "FAM-26BYAY",
+      "Bounded state and executable addressed recovery"
+    ],
+    [
+      0.059027429670095444,
+      "FAM-57TZPE",
+      "Operations presents attention without losing task truth or reach"
+    ]
+  ]
+}

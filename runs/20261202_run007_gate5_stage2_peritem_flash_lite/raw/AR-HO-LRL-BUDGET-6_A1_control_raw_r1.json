@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-6",
+  "reasoning": "No existing live invariant in the snapshot covers the guarantee that every review open states the master it serves across live, drafted, reopened, comparison, range, and realization routes with cold side build attribution, so AR-HO-LRL-BUDGET-6 is minted as new. It belongs with its AR-HO-LRL-BUDGET leaf sibling drafts under a proposed new family (PROPOSE_NEW_FAMILY).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

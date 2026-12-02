@@ -1,0 +1,119 @@
+{
+  "arm_id": "CAP-L1_armB_system1",
+  "suite_key": "CAP-L1",
+  "with_system1": true,
+  "model": "opencode-go:deepseek-v4.1-flash",
+  "reasoning": "high",
+  "returncode": 0,
+  "elapsed_sec": 218.08,
+  "system1_preflight_ms": 952.6,
+  "tool_calls": 0,
+  "usage": {},
+  "scored": {
+    "suite": "CAP-L1",
+    "items_returned": 7,
+    "updates_exact_id": "1/1",
+    "updates_action": "1/1",
+    "mints_match": "5/6",
+    "existing_family_match": "0/1",
+    "caught_z17ehy": true,
+    "bug_l62_stale_caught": [],
+    "bug_l62_orphans_grouped": 0,
+    "rows": [
+      {
+        "item_id": "CAP-L1-1",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-N9D91D",
+        "hist_fams": [
+          "FAM-N17BB4"
+        ],
+        "action": "UPDATE_EXISTING",
+        "target": "INV-N9D91D",
+        "secondary": [
+          "INV-Z17EHY"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-QDEPNF",
+        "reasoning": "INV-N9D91D (rev 3) still says the launch grants Codex 'the full starting public roster', so the role's ordered allowlist replaces it; INV-Z17EHY independently asserts approval for 'every tool its starting build offers'. The bound-definition and supplied-map boundary already lives in FAM-QDEPNF (INV-XJJ3NX, INV-C9SY1X), while FAM-N17BB4's guarantee embeds the stale full-roster sentence."
+      },
+      {
+        "item_id": "CAP-L1-2",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-DWNKBC",
+        "hist_fams": [],
+        "action": "UPDATE_EXISTING",
+        "target": "INV-Z17EHY",
+        "secondary": [
+          "INV-N9D91D"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-QDEPNF",
+        "reasoning": "INV-Z17EHY states a new Codex seat is approved for every tool its starting build offers, which the recorded role allowlist replaces while its roleless-explainer condition (public roster plus four) survives. INV-N9D91D carries the same full-roster claim, and FAM-QDEPNF is the live per-launch tool-policy family (INV-XJJ3NX); the router's FAM-GJYFFP is leaf publication, not tool policy."
+      },
+      {
+        "item_id": "CAP-L1-3",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-KYKYPR",
+        "hist_fams": [],
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [],
+        "family_action": "PROPOSE_NEW_FAMILY",
+        "family": null,
+        "reasoning": "No live invariant names role_tool_scope or a per-role entry list; nearest neighbours INV-N9D91D and INV-48203N govern launch grants and explainer registration, not the canonical table. It belongs with CAP-L1-4..7, which jointly guarantee the role-scoped task-server surface."
+      },
+      {
+        "item_id": "CAP-L1-4",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-B06F1V",
+        "hist_fams": [],
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [
+          "INV-48203N"
+        ],
+        "family_action": "PROPOSE_NEW_FAMILY",
+        "family": null,
+        "reasoning": "The unbound 44 and the valid-explainer case match existing behaviour, but the new malformed-role branch serving only server_info (alone or mixed) renders INV-48203N's unconditional 'a valid launch-owned explainer binding adds the four tools' stale. FAM-MS7NC5 is comparison-scoped explainer authoring, not server binding precedence, so the router's suggestion does not fit."
+      },
+      {
+        "item_id": "CAP-L1-5",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-4ZA9SH",
+        "hist_fams": [],
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [],
+        "family_action": "PROPOSE_NEW_FAMILY",
+        "family": null,
+        "reasoning": "INV-QCMCJX requires central read-only classification after registration and INV-48203N covers explainer registration, but neither states the sequence of classifying all tools first and then removing non-allowlisted ones while keeping PUBLIC_TOOLS order, schemas and annotations. FAM-SDS92V concerns canonical-database retirement and does not fit."
+      },
+      {
+        "item_id": "CAP-L1-6",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-SJKVE0",
+        "hist_fams": [],
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [],
+        "family_action": "PROPOSE_NEW_FAMILY",
+        "family": null,
+        "reasoning": "INV-8NDEQB covers cancellation before a handler starts, not a call to a tool the role narrowing removed, so the unknown-tool failure with one raised-call row is unowned. FAM-8SX6BT is answer bounding and record placement, not dispatch refusal."
+      },
+      {
+        "item_id": "CAP-L1-7",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-TPVGJK",
+        "hist_fams": [],
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [
+          "INV-48203N"
+        ],
+        "family_action": "PROPOSE_NEW_FAMILY",
+        "family": null,
+        "reasoning": "INV-48203N scopes the seat check to calls on the four explainer tools without addressing tools the narrowing pruned, so the unknown-tool path is a new boundary that makes its retained-tool wording conditional. FAM-71PC5P governs mechanical knowledge_diff scope and is unrelated."
+      }
+    ]
+  }
+}

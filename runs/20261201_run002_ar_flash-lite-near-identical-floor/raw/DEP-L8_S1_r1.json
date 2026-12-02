@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "DEP-L8-1",
+      "reasoning": "No existing invariant covers Pyrefly execution across hooks, quality wrapper, certification profiles, and replay scenarios, establishing a new operational rule. Verified against snapshot invariants where prior rules governed Pyright.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-2",
+      "reasoning": "Replaces the Pyright-specific root configuration invariant INV-EQMWCB with Pyrefly [tool.pyrefly] settings while maintaining inclusion/exclusion guarantees in family FAM-WDBEQS.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-EQMWCB"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-3",
+      "reasoning": "Replaces the Pyright CLI file-list invariant INV-45HR10 with Pyrefly file-list execution behavior using --force-exclude within family FAM-WDBEQS.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-45HR10"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "DEP-L8-4",
+      "reasoning": "Introduces a new verification invariant for zero-error Pyrefly checks across the tracked Python tree with bounded suppressions, as no prior invariant specified Pyrefly error thresholds.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "DEP-L8-5",
+      "reasoning": "Introduces the comprehensive root [tool.pyrefly] and dev extra configuration parameters across the tracked tree, which is distinct from legacy Pyright configuration.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "DEP-L8-6",
+      "reasoning": "Updates existing hook execution invariant INV-AFVK1G to replace pyright wrapper notice silencing with Pyrefly invocation options (--min-severity error --force-exclude --python-interpreter-path) while preserving concurrency and caching.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-AFVK1G"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QH2SJV",
+  "item_id": "AR-HO-LRL-BUDGET-5",
+  "reasoning": "No existing invariant owns the rule that each cached index records the masters it serves in a bounded sidecar on reuse and build; it joins FAM-QH2SJV as a valid live family governing budget and record alignment.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-1",
+      "reasoning": "No existing live invariant covers the documented held-queue bounds and D987 reset-delivery ceiling. Minted as a new invariant and grouped in a new family governing durable reset delivery.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-2",
+      "reasoning": "No existing live invariant covers the bounded post-reset held-message delivery pass timings and throughput thresholds. Minted as a new invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-3",
+      "reasoning": "Existing live invariant INV-1ZKP4R fully guarantees the silent role-agent turn-end notification and wake policy. Skipped as duplicate.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-4",
+      "reasoning": "No existing live invariant covers the durable reset index and independent wake scheduler. Minted as a new invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-5",
+      "reasoning": "No existing live invariant covers startup adoption of saved provider-limited held waits into the reset index. Minted as a new invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-6",
+      "reasoning": "No existing live invariant covers provider-limited held-message waiting and post-reset delivery via the durable reset index and scheduler. Minted as a new invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

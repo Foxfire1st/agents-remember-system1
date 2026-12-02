@@ -1,0 +1,17 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "Live explainer corpus validation, Stage 05-07 ledger tokens, and 56-card VitePress sidebar alignment are already fully guaranteed by live invariants INV-VGNZKV, INV-H9CTX9, and INV-9NDAGK under families FAM-033QTE and FAM-S1B3TM.",
+      "secondary_target_inv_ids": [
+        "INV-H9CTX9",
+        "INV-9NDAGK"
+      ],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

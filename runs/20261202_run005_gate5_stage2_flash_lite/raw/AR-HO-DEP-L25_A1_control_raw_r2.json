@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "Existing live invariant INV-QBWBNV already guarantees that the serving layer never imports upward and reaches operations through injected ports as verified by mcp/tests/test_provider_limit_layering.py.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ]
+}

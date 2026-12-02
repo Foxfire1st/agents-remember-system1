@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-2",
+  "reasoning": "No existing live invariant in the snapshot covers the cache working-set report and structured eviction pass logging; AR-HO-LRL-BUDGET-2 is minted as a new invariant and proposed as part of a new family alongside its AR-HO-LRL-BUDGET sibling drafts.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

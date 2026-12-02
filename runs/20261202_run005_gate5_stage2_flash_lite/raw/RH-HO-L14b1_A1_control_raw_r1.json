@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b1-1",
+      "reasoning": "Updates INV-QDCDJD under FAM-S1B3TM by narrowing the temporary SVG allowlist down to six Stage 06-07 asset keys as quality requirements advance in Leaf 14b1.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ]
+}

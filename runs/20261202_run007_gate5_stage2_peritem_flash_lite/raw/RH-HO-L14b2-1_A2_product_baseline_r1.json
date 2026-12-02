@@ -1,0 +1,12 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-S1B3TM",
+  "item_id": "RH-HO-L14b2-1",
+  "reasoning": "INV-QDCDJD already owns the exact XML-parsed SVG quality gate guarantee under FAM-S1B3TM. Draft RH-HO-L14b2-1 revises this by removing the temporary six-file allowlist (permanent 100% enforcement), making it an UPDATE_EXISTING with effect strengthen against INV-QDCDJD, joining live family FAM-S1B3TM.",
+  "secondary_target_inv_ids": [
+    "INV-QDCDJD"
+  ],
+  "target_inv_id": "INV-QDCDJD"
+}

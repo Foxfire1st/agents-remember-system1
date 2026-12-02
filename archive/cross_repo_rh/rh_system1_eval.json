@@ -1,0 +1,51 @@
+{
+  "loo_family": {
+    "top1": "24/27",
+    "top2": "26/27",
+    "high_conf_join": "16/27"
+  },
+  "live_all_pairs": {
+    "total_pairs": 465,
+    "scored_pairs": 121,
+    "flagged": [
+      {
+        "inv_a": "INV-EWYG1N",
+        "inv_b": "INV-GXDXCT",
+        "relation": "CONTRADICTS",
+        "confidence": 0.589,
+        "p_action": 0.842,
+        "cosine": 0.653,
+        "shared_files": 0,
+        "stmt_a": "validate_repo_artifacts strictly validates audit/provenance.json, audit/verification-status.json, dag/stage-map.json, and dag/dag.json again",
+        "stmt_b": "rh-proof-skeleton carries no GitHub Pages deployment workflow of its own, ignores generated site/docs outputs in .gitignore, and verifies st"
+      },
+      {
+        "inv_a": "INV-6RS2X5",
+        "inv_b": "INV-GXDXCT",
+        "relation": "CONTRADICTS",
+        "confidence": 0.6,
+        "p_action": 0.83,
+        "cosine": 0.653,
+        "shared_files": 0,
+        "stmt_a": "Low-level Markdown code, math, and directive masking primitives live in neutral rh_pipeline.markdown_mask below both validate and site, pres",
+        "stmt_b": "rh-proof-skeleton carries no GitHub Pages deployment workflow of its own, ignores generated site/docs outputs in .gitignore, and verifies st"
+      },
+      {
+        "inv_a": "INV-0SYK8A",
+        "inv_b": "INV-GXDXCT",
+        "relation": "CONTRADICTS",
+        "confidence": 0.552,
+        "p_action": 0.812,
+        "cosine": 0.676,
+        "shared_files": 0,
+        "stmt_a": "render_skeleton_file emits deterministic provenance-annotated Lean skeleton files with provenance headers, preserving structure/inductive/cl",
+        "stmt_b": "rh-proof-skeleton carries no GitHub Pages deployment workflow of its own, ignores generated site/docs outputs in .gitignore, and verifies st"
+      }
+    ]
+  },
+  "replay_summary": {
+    "updates_top1": "17/17",
+    "mints_clean": "9/9",
+    "existing_family_top1": "19/24"
+  }
+}

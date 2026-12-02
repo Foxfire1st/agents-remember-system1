@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "reasoning": "Candidate draft AR-HO-KNO-COMPACT-1 clarifies default compact behavior for impact and dependent knowledge_read views under live invariant INV-FM7P08 within family FAM-ZPQR9K, specifying that impact and dependent answer compact by default unless explicit compact=false is passed.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-FM7P08"
+}

@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-4",
+  "reasoning": "Live invariant INV-HFREW1 already owns this exact guarantee (deriving per-agent secondCopyLoaded from the launch record and keeping the first-message server-selection sentence only when the second copy is not kept out), and AR-HO-DASH-START-4 expands its derivation source to include the launch's ACP instruction alongside its exclusion record. No other live invariant (including host-0.11.1-scoped INV-ZKEF8F and INV-EMEW6K) conflicts with or is rendered stale by this update, and INV-HFREW1 should remain in its live family FAM-QDEPNF.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-HFREW1"
+}

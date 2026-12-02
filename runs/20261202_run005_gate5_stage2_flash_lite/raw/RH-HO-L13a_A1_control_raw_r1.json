@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-L13a-1",
+      "reasoning": "The candidate draft for RH-HO-L13a-1 matches the existing live invariant INV-VGNZKV which already guarantees the exact same editorial light VitePress shell, MathJax 3 SVG, and script-off Vue components. It correctly belongs to the live family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

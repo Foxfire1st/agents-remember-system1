@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-6",
+  "reasoning": "No existing invariant guarantees that every review open states its served master across live, drafted, recorded reopen, delivered, legacy, and realization routes, nor that cold side builds inherit this claim. Therefore, AR-HO-LRL-BUDGET-6 is minted as a new ungrouped invariant.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-6",
+  "reasoning": "No live invariant owns resolving an omitted memoryRoot from contractPath or repo_id or refusing a bare repo_id inside a leaf enclosure: INV-KTGZFV governs MCP selector registration and token/description ceilings, INV-4NNXH1 pairs a given memoryRoot to its code repository, and INV-YHCVE3 governs task-scoped versus unscoped registered paired reads. Neither live family FAM-ZPQR9K (bounded FTS5/query views and tool ceilings) nor FAM-TBXG7G (code-tree pairing from memoryRoot and working-tree propagation) covers memoryRoot defaulting or leaf-enclosure isolation, and no other draft in this leaf shares that guarantee, so this rule should be minted as a standalone UNGROUPED invariant.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

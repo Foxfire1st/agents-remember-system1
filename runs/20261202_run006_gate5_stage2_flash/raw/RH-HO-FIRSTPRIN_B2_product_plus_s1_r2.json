@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-FIRSTPRIN-1",
+      "reasoning": "INV-VGNZKV already owns the exact VitePress site configuration, editorial light tokens, and four script-off Vue components guarantee across the same 7 files, and this draft revises it to require ZoomTabs to default Level 1 to 'first-principles' while preserving legacy 'abitur' URL aliases. No other live invariant (such as INV-HK005W or INV-9NDAGK) conflicts or becomes stale, and INV-VGNZKV remains a member of live family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

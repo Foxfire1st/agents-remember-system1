@@ -1,0 +1,14 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-S1B3TM",
+  "item_id": "RH-HO-L13b-1",
+  "reasoning": "Candidate draft RH-HO-L13b-1 describes live explainer corpus memory validation, Stage 05-07 validation, and sidebar alignment, which are fully owned and guaranteed by existing live invariant INV-H9CTX9 (validate CLI & pyproject wiring), INV-9NDAGK (explainer directive and Level-1 jargon validation), INV-ZN8F2W (concept corpus validation), and family FAM-S1B3TM. Therefore, this draft is a duplicate (SKIP_DUPLICATE) of the existing rule set in family FAM-S1B3TM without introducing a new guarantee.",
+  "secondary_target_inv_ids": [
+    "INV-H9CTX9",
+    "INV-9NDAGK",
+    "INV-ZN8F2W"
+  ],
+  "target_inv_id": "INV-H9CTX9"
+}

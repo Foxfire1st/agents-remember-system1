@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-README-1",
+      "reasoning": "Candidate draft RH-HO-README-1 strengthens existing live invariant INV-VGNZKV by detailing the compact navbar siteTitle and 272px sidebar header configuration while retaining the full HTML title. Both remain within live family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

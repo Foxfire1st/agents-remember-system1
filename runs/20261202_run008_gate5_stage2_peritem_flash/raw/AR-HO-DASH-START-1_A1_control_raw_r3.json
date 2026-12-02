@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-1",
+  "reasoning": "Live invariant INV-0GPNBS already owns this exact rule and applicability (\"The success answer of a registered Bootstrap role start, whether the host was already running or was prepared by this call\"), explicitly guaranteeing preservation of the started seat identity and publication of dashboardAddress only when the dashboard origin actually answers and the owner action has not failed (alongside chatAddress derivation and same-request retry reconciliation). Because INV-0GPNBS already covers the draft without meaningful change and does not belong to any live family (unrelated answer/seat families such as FAM-8SX6BT and FAM-N6S3XT govern overflow/logging bounds and peer-server binding rather than Bootstrap continuation addresses), this draft is a duplicate and remains UNGROUPED.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-0GPNBS"
+}

@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "INV-QBWBNV already owns the serving-layer no-upward-import and injected-port guarantee anchored on mcp/src/agents_remember/serving/_app_lifespan.py and mcp/tests/test_provider_limit_layering.py, where condition 3 previously allowed an injected port or an existing import and the test proved only usage reads through the port. This draft strengthens INV-QBWBNV so the serving lifespan reaches both per-tick usage reads and turn-end reads through the injected host port with no bridge import and both verified by test_provider_limit_layering.py. INV-QBWBNV is standalone in the snapshot and neither FAM-FD58VB nor FAM-Y44NA4 covers serving-layer import/port architecture, so it remains UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ]
+}

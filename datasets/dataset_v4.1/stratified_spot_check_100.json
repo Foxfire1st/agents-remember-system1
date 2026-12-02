@@ -1,0 +1,902 @@
+[
+  {
+    "pair_id": "V4R2-LIV-0557",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7515,
+    "spot_check_order": 1
+  },
+  {
+    "pair_id": "V4R2-LIV-0438",
+    "bucket": "val_live_pos",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 1,
+    "cosine": 0.781,
+    "spot_check_order": 2
+  },
+  {
+    "pair_id": "V41-XID-0014",
+    "bucket": "mined_cross_id",
+    "split": "train",
+    "stratum": "mined_cross_id_supersedes_or_merge",
+    "label": 1,
+    "cosine": 0.7157,
+    "spot_check_order": 3
+  },
+  {
+    "pair_id": "V4R2-LIV-0481",
+    "bucket": "val_live_pos",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 1,
+    "cosine": 0.7698,
+    "spot_check_order": 4
+  },
+  {
+    "pair_id": "V41-XID-0017",
+    "bucket": "mined_cross_id",
+    "split": "train",
+    "stratum": "mined_cross_id_supersedes_or_merge",
+    "label": 1,
+    "cosine": 0.7727,
+    "spot_check_order": 5
+  },
+  {
+    "pair_id": "V4R2-LIV-0376",
+    "bucket": "val_live_pos",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 1,
+    "cosine": 0.8113,
+    "spot_check_order": 6
+  },
+  {
+    "pair_id": "V4R2-RPO-0581",
+    "bucket": "retriever_pos",
+    "split": "train",
+    "stratum": "retriever_adjudicated_pos",
+    "label": 1,
+    "cosine": 0.7469,
+    "spot_check_order": 7
+  },
+  {
+    "pair_id": "V41-XID-0006",
+    "bucket": "mined_cross_id",
+    "split": "train",
+    "stratum": "mined_cross_id_supersedes_or_merge",
+    "label": 1,
+    "cosine": 0.8382,
+    "spot_check_order": 8
+  },
+  {
+    "pair_id": "V4R2-RNG-0534",
+    "bucket": "retriever_neg",
+    "split": "val_hist",
+    "stratum": "retriever_adjudicated_neg",
+    "label": 0,
+    "cosine": 0.7557,
+    "spot_check_order": 9
+  },
+  {
+    "pair_id": "V4R2-TRN-0089",
+    "bucket": "hist_rev_audited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.8842,
+    "spot_check_order": 10
+  },
+  {
+    "pair_id": "V4R2-LIV-0357",
+    "bucket": "val_live_pos",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 1,
+    "cosine": 0.8339,
+    "spot_check_order": 11
+  },
+  {
+    "pair_id": "V4R2-LIV-0371",
+    "bucket": "val_live_pos",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 1,
+    "cosine": 0.8165,
+    "spot_check_order": 12
+  },
+  {
+    "pair_id": "V4R2-TRN-0132",
+    "bucket": "hist_rev_audited",
+    "split": "val_hist",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.6729,
+    "spot_check_order": 13
+  },
+  {
+    "pair_id": "V4R2-RNG-0563",
+    "bucket": "retriever_neg",
+    "split": "train",
+    "stratum": "retriever_adjudicated_neg",
+    "label": 0,
+    "cosine": 0.7504,
+    "spot_check_order": 14
+  },
+  {
+    "pair_id": "V4R2-LIV-0580",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7474,
+    "spot_check_order": 15
+  },
+  {
+    "pair_id": "V4R2-LIV-0418",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7897,
+    "spot_check_order": 16
+  },
+  {
+    "pair_id": "V4R2-TRN-0070",
+    "bucket": "hist_rev_audited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.9896,
+    "spot_check_order": 17
+  },
+  {
+    "pair_id": "V4R2-LIV-0616",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7368,
+    "spot_check_order": 18
+  },
+  {
+    "pair_id": "V4R2-RPO-0459",
+    "bucket": "retriever_pos",
+    "split": "train",
+    "stratum": "retriever_adjudicated_pos",
+    "label": 1,
+    "cosine": 0.7753,
+    "spot_check_order": 19
+  },
+  {
+    "pair_id": "V4R2-TRN-0134",
+    "bucket": "hist_rev_unaudited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.7532,
+    "spot_check_order": 20
+  },
+  {
+    "pair_id": "V4R2-TRN-0164",
+    "bucket": "hist_rev_unaudited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.8044,
+    "spot_check_order": 21
+  },
+  {
+    "pair_id": "V4R2-LOW-0663",
+    "bucket": "retriever_pos",
+    "split": "train",
+    "stratum": "retriever_lower_adjudicated_pos",
+    "label": 1,
+    "cosine": 0.7303,
+    "spot_check_order": 22
+  },
+  {
+    "pair_id": "V4R2-RNG-0494",
+    "bucket": "retriever_neg",
+    "split": "val_hist",
+    "stratum": "retriever_adjudicated_neg",
+    "label": 0,
+    "cosine": 0.766,
+    "spot_check_order": 23
+  },
+  {
+    "pair_id": "V4R2-LIV-0561",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7505,
+    "spot_check_order": 24
+  },
+  {
+    "pair_id": "V4R3-LIV-2010",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7533,
+    "spot_check_order": 25
+  },
+  {
+    "pair_id": "V4R2-TRN-0263",
+    "bucket": "hist_rev_audited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.8846,
+    "spot_check_order": 26
+  },
+  {
+    "pair_id": "V4R2-TRN-0218",
+    "bucket": "hist_rev_unaudited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.9842,
+    "spot_check_order": 27
+  },
+  {
+    "pair_id": "V4R2-LOW-0660",
+    "bucket": "retriever_neg",
+    "split": "train",
+    "stratum": "retriever_lower_adjudicated_neg",
+    "label": 0,
+    "cosine": 0.7316,
+    "spot_check_order": 28
+  },
+  {
+    "pair_id": "V4R2-RNG-0595",
+    "bucket": "retriever_neg",
+    "split": "train",
+    "stratum": "retriever_adjudicated_neg",
+    "label": 0,
+    "cosine": 0.7446,
+    "spot_check_order": 29
+  },
+  {
+    "pair_id": "V4R2-TRN-0289",
+    "bucket": "hist_rev_audited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.8946,
+    "spot_check_order": 30
+  },
+  {
+    "pair_id": "V4R2-LIV-0550",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7525,
+    "spot_check_order": 31
+  },
+  {
+    "pair_id": "V4R2-TRN-0083",
+    "bucket": "hist_rev_audited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.8864,
+    "spot_check_order": 32
+  },
+  {
+    "pair_id": "V41-XID-0002",
+    "bucket": "mined_cross_id",
+    "split": "train",
+    "stratum": "mined_cross_id_supersedes_or_merge",
+    "label": 1,
+    "cosine": 0.8912,
+    "spot_check_order": 33
+  },
+  {
+    "pair_id": "V4R2-LIV-0356",
+    "bucket": "val_live_pos",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 1,
+    "cosine": 0.8398,
+    "spot_check_order": 34
+  },
+  {
+    "pair_id": "V4R2-LIV-0629",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.6536,
+    "spot_check_order": 35
+  },
+  {
+    "pair_id": "V4R2-TRN-0301",
+    "bucket": "hist_rev_unaudited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.9557,
+    "spot_check_order": 36
+  },
+  {
+    "pair_id": "V4R2-LIV-0626",
+    "bucket": "val_live_pos",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 1,
+    "cosine": 0.6726,
+    "spot_check_order": 37
+  },
+  {
+    "pair_id": "V4R2-LIV-0488",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7684,
+    "spot_check_order": 38
+  },
+  {
+    "pair_id": "V4R2-LIV-0387",
+    "bucket": "val_live_pos",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 1,
+    "cosine": 0.8059,
+    "spot_check_order": 39
+  },
+  {
+    "pair_id": "V4R2-SYN-0956",
+    "bucket": "synthetic",
+    "split": "train",
+    "stratum": "contrastive_v4_hard",
+    "label": 1,
+    "cosine": 0.866,
+    "spot_check_order": 40
+  },
+  {
+    "pair_id": "V4R2-TRN-0084",
+    "bucket": "hist_rev_unaudited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.7772,
+    "spot_check_order": 41
+  },
+  {
+    "pair_id": "V4R2-SYN-0765",
+    "bucket": "synthetic",
+    "split": "train",
+    "stratum": "contrastive_v3",
+    "label": 1,
+    "cosine": 0.866,
+    "spot_check_order": 42
+  },
+  {
+    "pair_id": "V4R2-LIV-0502",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7633,
+    "spot_check_order": 43
+  },
+  {
+    "pair_id": "V4R2-LIV-0593",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7451,
+    "spot_check_order": 44
+  },
+  {
+    "pair_id": "V4R2-TRN-0136",
+    "bucket": "hist_rev_unaudited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.9118,
+    "spot_check_order": 45
+  },
+  {
+    "pair_id": "V41-XID-0003",
+    "bucket": "mined_cross_id",
+    "split": "train",
+    "stratum": "mined_cross_id_supersedes_or_merge",
+    "label": 1,
+    "cosine": 0.6359,
+    "spot_check_order": 46
+  },
+  {
+    "pair_id": "V4R2-LOW-0722",
+    "bucket": "retriever_neg",
+    "split": "val_hist",
+    "stratum": "retriever_lower_adjudicated_neg",
+    "label": 0,
+    "cosine": 0.7155,
+    "spot_check_order": 47
+  },
+  {
+    "pair_id": "V4R2-TRN-0145",
+    "bucket": "hist_rev_unaudited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.8662,
+    "spot_check_order": 48
+  },
+  {
+    "pair_id": "V4R2-LIV-0419",
+    "bucket": "val_live_pos",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 1,
+    "cosine": 0.7892,
+    "spot_check_order": 49
+  },
+  {
+    "pair_id": "V4R2-SYN-0855",
+    "bucket": "synthetic",
+    "split": "train",
+    "stratum": "contrastive_v31",
+    "label": 0,
+    "cosine": 0.7165,
+    "spot_check_order": 50
+  },
+  {
+    "pair_id": "V4R2-SYN-0903",
+    "bucket": "synthetic",
+    "split": "train",
+    "stratum": "contrastive_v31",
+    "label": 0,
+    "cosine": 0.6918,
+    "spot_check_order": 51
+  },
+  {
+    "pair_id": "V41-XID-0015",
+    "bucket": "mined_cross_id",
+    "split": "train",
+    "stratum": "mined_cross_id_supersedes_or_merge",
+    "label": 1,
+    "cosine": 0.6096,
+    "spot_check_order": 52
+  },
+  {
+    "pair_id": "V41-XID-0005",
+    "bucket": "mined_cross_id",
+    "split": "train",
+    "stratum": "mined_cross_id_supersedes_or_merge",
+    "label": 1,
+    "cosine": 0.7964,
+    "spot_check_order": 53
+  },
+  {
+    "pair_id": "V4R2-TRN-0317",
+    "bucket": "hist_rev_audited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.7621,
+    "spot_check_order": 54
+  },
+  {
+    "pair_id": "V4R2-SYN-0973",
+    "bucket": "synthetic",
+    "split": "train",
+    "stratum": "contrastive_v4_hard",
+    "label": 0,
+    "cosine": 0.6186,
+    "spot_check_order": 55
+  },
+  {
+    "pair_id": "V4R2-SYN-0926",
+    "bucket": "synthetic",
+    "split": "train",
+    "stratum": "contrastive_v31",
+    "label": 1,
+    "cosine": 0.8261,
+    "spot_check_order": 56
+  },
+  {
+    "pair_id": "V4R2-TRN-0008",
+    "bucket": "hist_rev_unaudited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.7868,
+    "spot_check_order": 57
+  },
+  {
+    "pair_id": "V4R2-TRN-0025",
+    "bucket": "hist_rev_unaudited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.956,
+    "spot_check_order": 58
+  },
+  {
+    "pair_id": "V4R2-LIV-0574",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7494,
+    "spot_check_order": 59
+  },
+  {
+    "pair_id": "V4R2-TRN-0239",
+    "bucket": "hist_rev_unaudited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.8508,
+    "spot_check_order": 60
+  },
+  {
+    "pair_id": "V4R2-RNG-0541",
+    "bucket": "retriever_neg",
+    "split": "val_hist",
+    "stratum": "retriever_adjudicated_neg",
+    "label": 0,
+    "cosine": 0.7543,
+    "spot_check_order": 61
+  },
+  {
+    "pair_id": "V4R2-SYN-0875",
+    "bucket": "synthetic",
+    "split": "train",
+    "stratum": "contrastive_v31",
+    "label": 0,
+    "cosine": 0.7603,
+    "spot_check_order": 62
+  },
+  {
+    "pair_id": "V4R2-TRN-0168",
+    "bucket": "hist_rev_audited",
+    "split": "val_hist",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.9137,
+    "spot_check_order": 63
+  },
+  {
+    "pair_id": "V4R2-TRN-0014",
+    "bucket": "hist_rev_audited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.8498,
+    "spot_check_order": 64
+  },
+  {
+    "pair_id": "V4R2-TRN-0297",
+    "bucket": "hist_rev_audited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.9782,
+    "spot_check_order": 65
+  },
+  {
+    "pair_id": "V4R2-TRN-0207",
+    "bucket": "hist_rev_audited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.9501,
+    "spot_check_order": 66
+  },
+  {
+    "pair_id": "V41-XID-0008",
+    "bucket": "mined_cross_id",
+    "split": "train",
+    "stratum": "mined_cross_id_supersedes_or_merge",
+    "label": 1,
+    "cosine": 0.5404,
+    "spot_check_order": 67
+  },
+  {
+    "pair_id": "V4R2-TRN-0229",
+    "bucket": "hist_rev_unaudited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.7558,
+    "spot_check_order": 68
+  },
+  {
+    "pair_id": "V41-XID-0013",
+    "bucket": "mined_cross_id",
+    "split": "train",
+    "stratum": "mined_cross_id_supersedes_or_merge",
+    "label": 1,
+    "cosine": 0.6563,
+    "spot_check_order": 69
+  },
+  {
+    "pair_id": "V4R2-RNG-0585",
+    "bucket": "retriever_neg",
+    "split": "train",
+    "stratum": "retriever_adjudicated_neg",
+    "label": 0,
+    "cosine": 0.7468,
+    "spot_check_order": 70
+  },
+  {
+    "pair_id": "V41-XID-0001",
+    "bucket": "mined_cross_id",
+    "split": "train",
+    "stratum": "mined_cross_id_supersedes_or_merge",
+    "label": 1,
+    "cosine": 0.8162,
+    "spot_check_order": 71
+  },
+  {
+    "pair_id": "V4R2-LIV-0596",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7446,
+    "spot_check_order": 72
+  },
+  {
+    "pair_id": "V4R2-LOW-0668",
+    "bucket": "retriever_neg",
+    "split": "train",
+    "stratum": "retriever_lower_adjudicated_neg",
+    "label": 0,
+    "cosine": 0.7291,
+    "spot_check_order": 73
+  },
+  {
+    "pair_id": "V4R2-LIV-0533",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7558,
+    "spot_check_order": 74
+  },
+  {
+    "pair_id": "V4R2-RNG-0504",
+    "bucket": "retriever_neg",
+    "split": "train",
+    "stratum": "retriever_adjudicated_neg",
+    "label": 0,
+    "cosine": 0.7618,
+    "spot_check_order": 75
+  },
+  {
+    "pair_id": "V4R2-RPO-0347",
+    "bucket": "retriever_pos",
+    "split": "train",
+    "stratum": "retriever_adjudicated_pos",
+    "label": 1,
+    "cosine": 0.8707,
+    "spot_check_order": 76
+  },
+  {
+    "pair_id": "V4R2-TRN-0322",
+    "bucket": "hist_rev_unaudited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.8038,
+    "spot_check_order": 77
+  },
+  {
+    "pair_id": "V4R2-TRN-0292",
+    "bucket": "hist_rev_audited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.9238,
+    "spot_check_order": 78
+  },
+  {
+    "pair_id": "V4R2-LIV-0508",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7607,
+    "spot_check_order": 79
+  },
+  {
+    "pair_id": "V4R2-RNG-0462",
+    "bucket": "retriever_neg",
+    "split": "train",
+    "stratum": "retriever_adjudicated_neg",
+    "label": 0,
+    "cosine": 0.7744,
+    "spot_check_order": 80
+  },
+  {
+    "pair_id": "V4R2-LIV-0619",
+    "bucket": "val_live_pos",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 1,
+    "cosine": 0.7287,
+    "spot_check_order": 81
+  },
+  {
+    "pair_id": "V4R2-SYN-0806",
+    "bucket": "synthetic",
+    "split": "train",
+    "stratum": "contrastive_v3",
+    "label": 1,
+    "cosine": 0.8785,
+    "spot_check_order": 82
+  },
+  {
+    "pair_id": "V4R3-RPO-2007",
+    "bucket": "retriever_pos",
+    "split": "train",
+    "stratum": "retriever_adjudicated_pos",
+    "label": 1,
+    "cosine": 0.7673,
+    "spot_check_order": 83
+  },
+  {
+    "pair_id": "V4R2-RNG-0375",
+    "bucket": "retriever_neg",
+    "split": "train",
+    "stratum": "retriever_adjudicated_neg",
+    "label": 0,
+    "cosine": 0.8123,
+    "spot_check_order": 84
+  },
+  {
+    "pair_id": "V4R2-LIV-0381",
+    "bucket": "val_live_pos",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 1,
+    "cosine": 0.809,
+    "spot_check_order": 85
+  },
+  {
+    "pair_id": "V4R2-LIV-0436",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7823,
+    "spot_check_order": 86
+  },
+  {
+    "pair_id": "V4R2-RNG-0476",
+    "bucket": "retriever_neg",
+    "split": "train",
+    "stratum": "retriever_adjudicated_neg",
+    "label": 0,
+    "cosine": 0.7715,
+    "spot_check_order": 87
+  },
+  {
+    "pair_id": "V4R2-TRN-0001",
+    "bucket": "hist_rev_unaudited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.947,
+    "spot_check_order": 88
+  },
+  {
+    "pair_id": "V4R2-LIV-0471",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.773,
+    "spot_check_order": 89
+  },
+  {
+    "pair_id": "V4R2-RNG-0537",
+    "bucket": "retriever_neg",
+    "split": "train",
+    "stratum": "retriever_adjudicated_neg",
+    "label": 0,
+    "cosine": 0.7552,
+    "spot_check_order": 90
+  },
+  {
+    "pair_id": "V4R2-LIV-0451",
+    "bucket": "val_live_pos",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 1,
+    "cosine": 0.778,
+    "spot_check_order": 91
+  },
+  {
+    "pair_id": "V4R2-TRN-0238",
+    "bucket": "hist_rev_unaudited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.892,
+    "spot_check_order": 92
+  },
+  {
+    "pair_id": "V4R2-TRN-0042",
+    "bucket": "hist_rev_audited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.9746,
+    "spot_check_order": 93
+  },
+  {
+    "pair_id": "V4R2-TRN-0202",
+    "bucket": "hist_rev_audited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.6846,
+    "spot_check_order": 94
+  },
+  {
+    "pair_id": "V4R2-LIV-0535",
+    "bucket": "val_live_neg",
+    "split": "val_live",
+    "stratum": "val_live_adjudicated",
+    "label": 0,
+    "cosine": 0.7557,
+    "spot_check_order": 95
+  },
+  {
+    "pair_id": "V4R2-SYN-0886",
+    "bucket": "synthetic",
+    "split": "train",
+    "stratum": "contrastive_v31",
+    "label": 1,
+    "cosine": 0.8055,
+    "spot_check_order": 96
+  },
+  {
+    "pair_id": "V4R2-TRN-0076",
+    "bucket": "hist_rev_unaudited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.8012,
+    "spot_check_order": 97
+  },
+  {
+    "pair_id": "V4R2-SYN-0866",
+    "bucket": "synthetic",
+    "split": "train",
+    "stratum": "contrastive_v31",
+    "label": 0,
+    "cosine": 0.8039,
+    "spot_check_order": 98
+  },
+  {
+    "pair_id": "V4R2-TRN-0044",
+    "bucket": "hist_rev_audited",
+    "split": "train",
+    "stratum": "hist_transition",
+    "label": 1,
+    "cosine": 0.6281,
+    "spot_check_order": 99
+  },
+  {
+    "pair_id": "V4R2-LOW-0725",
+    "bucket": "retriever_pos",
+    "split": "val_hist",
+    "stratum": "retriever_lower_adjudicated_pos",
+    "label": 1,
+    "cosine": 0.7037,
+    "spot_check_order": 100
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "reasoning": "The core guarantees regarding per-destination build locks and eviction directory guards are already owned by live invariant INV-5SX7YZ, making this draft a duplicate (SKIP_DUPLICATE). Reuse and private namespace behaviors are similarly governed by INV-AYMK61, ensuring no new rule is introduced.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-5SX7YZ"
+}

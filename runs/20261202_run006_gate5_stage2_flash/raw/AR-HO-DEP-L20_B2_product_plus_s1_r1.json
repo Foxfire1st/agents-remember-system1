@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "INV-FRMTDQ already owns this exact core guarantee (certification-profile declared test consumers equal the source-observed set so DependencyOwnershipGraph resolves without lifecycle-consumer-mismatch), and the draft updates the observed consumer count from 196 to 197 following L10 and commit 9366a2c17. INV-W6KWXS (integration guard behavior) and INV-YYFPVG (layers.toml entry) remain distinct and valid, so secondary_target_inv_ids is empty. INV-FRMTDQ is not in any family, and no live family (including FAM-DBX1PN, which governs the two TOML test catalogs' union-merge and canonical formatting) covers DependencyOwnershipGraph's certification-profile declaration, so it remains UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "reasoning": "AR-HO-KNO-COMPACT-3 introduces record(compact=true) bounding large records' timeline and list sections inside the 5,000-token limit while preserving identities, paths, locators, and currentness. No existing invariant owns this specific compact record view contract, so it is minted as a new invariant and joined to FAM-ZPQR9K ('Bounded drafting and verification queries on knowledge_read').",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

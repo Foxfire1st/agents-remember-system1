@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-2",
+  "reasoning": "No existing live invariant owns the knowledge-index cache's read-only working-set budget report or eviction-pass structured logging: INV-AYMK61, INV-5SX7YZ, INV-2B865P, and INV-QQGSAN govern index keying/reuse, build locks, temp-file pruning, and enumeration completeness, while INV-1VRJ6K and INV-GESG7R govern Intent review stage tables rather than cache working-set budgets. It introduces a distinct coexisting rule without rendering any existing invariant stale, and belongs in a proposed new family alongside the sibling AR-HO-LRL-BUDGET drafts (AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7) since neither FAM-4ZNEN9 nor FAM-K65H24 covers knowledge-index cache working-set budgeting.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

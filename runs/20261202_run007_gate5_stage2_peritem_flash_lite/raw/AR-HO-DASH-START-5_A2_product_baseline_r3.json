@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDY93G",
+  "item_id": "AR-HO-DASH-START-5",
+  "reasoning": "No existing live invariant owns the cold bootstrap provision flow combined with host catalog answering and bridge failure handling; it joins FAM-QDY93G (one-build-owned host lifecycle) as a distinct new component rule.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

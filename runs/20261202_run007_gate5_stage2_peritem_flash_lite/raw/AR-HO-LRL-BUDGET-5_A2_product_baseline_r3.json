@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-5",
+  "reasoning": "No existing live invariant in the snapshot owns the guarantee that every cached knowledge index record records the master it serves in a bounded sidecar during reuse or build. Therefore, AR-HO-LRL-BUDGET-5 is minted as MINT_NEW and categorized as UNGROUPED with no secondary target invariants affected.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

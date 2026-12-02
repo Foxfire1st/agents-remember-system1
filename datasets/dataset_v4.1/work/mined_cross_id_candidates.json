@@ -1,0 +1,547 @@
+[
+  {
+    "key": "INV-0JMW0S__INV-ZGFZXT",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-0JMW0S",
+    "inv_b": "INV-ZGFZXT",
+    "mining_source": "hist_retire",
+    "mining_reason": "260928-MIK-L26.json (retire): Duplicate of INV-ZGFZXT: same unpublished-refusal/plain-retry obligation; the worker record names the enforcing owners and carries the proof.",
+    "shared_files_count": 1,
+    "shared_files": [
+      "mcp/src/agents_remember/worktrees/direct_landing.py"
+    ],
+    "word_overlap_ratio": 0.1379,
+    "text_a": "A plain retry lands after any number of unpublished direct refusals.",
+    "text_b": "Repeated refused publications of the same direct-landing request cancel unpublished generations and the next plain retry can land.",
+    "diff_only_a": "A ; lands after any number of unpublished direct refusals.",
+    "diff_only_b": "Repeated refused publications of the same direct-landing request cancel unpublished generations and the next ; can land.",
+    "cosine": 0.8162
+  },
+  {
+    "key": "INV-0RA5RQ__INV-C5TQ6Z",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-0RA5RQ",
+    "inv_b": "INV-C5TQ6Z",
+    "mining_source": "hist_retire",
+    "mining_reason": "260928-MIK-L26.json (retire): Duplicate of INV-C5TQ6Z: same teardown hook restoration in the same guard.",
+    "shared_files_count": 1,
+    "shared_files": [
+      "mcp/test_support/agents_remember_test_support/testing/database_retirement_guard.py"
+    ],
+    "word_overlap_ratio": 0.5,
+    "text_a": "Teardown detects a removed APSW hook, restores it, and keeps the drain private.",
+    "text_b": "Each test teardown detects and restores a removed APSW hook, and the violation drain is private to the guard and its own tests.",
+    "diff_only_a": "restores it, ; keeps ; private.",
+    "diff_only_b": "Each test ; and restores ; violation ; is private to the guard and its own tests.",
+    "cosine": 0.8912
+  },
+  {
+    "key": "INV-14MXY5__INV-468X0P",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-14MXY5",
+    "inv_b": "INV-468X0P",
+    "mining_source": "explicit_supersedes",
+    "mining_reason": "INV-14MXY5 explicitly supersedes INV-468X0P at efc680322.",
+    "shared_files_count": 2,
+    "shared_files": [
+      "mcp/src/agents_remember/application/dataset_copy_survey.py",
+      "mcp/tests/test_knowledge_copy_cleanup.py"
+    ],
+    "word_overlap_ratio": 0.0976,
+    "text_a": "A tracked sibling refuses the whole comparison-generation release; a wholly eligible generation releases with truthful history.",
+    "text_b": "Releasing one eligible comparison snapshot through its generation owner can delete its Git-tracked sibling even though that sibling is excluded from the reviewed deletion list.",
+    "diff_only_a": "A tracked ; refuses ; whole comparison-generation release; a wholly eligible generation releases with truthful history.",
+    "diff_only_b": "Releasing one eligible comparison snapshot through its generation owner can delete its Git-tracked ; even though that sibling is excluded from ; reviewed deletion list.",
+    "cosine": 0.6359
+  },
+  {
+    "key": "INV-1V9ARB__INV-95NQR7",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-1V9ARB",
+    "inv_b": "INV-95NQR7",
+    "mining_source": "hist_note",
+    "mining_reason": "260928-MIK-L56.json (note): Composition cleanup after sync onto code base ea3a4d3f18469d4f5b820d106f354ea3489facac and memory base 1515a836436f863a10e4c0b05af357ee3d205169: renew every existing co-cover at the current source; retain the earlier disposition and invaria",
+    "shared_files_count": 0,
+    "shared_files": [],
+    "word_overlap_ratio": 0.0882,
+    "text_a": "Memory-tool status projections preserve outcome, whole-population counts, bounded actionable entries and available corpus locations while keeping the full result for logging; a failed quality takeover retains its owner code and recovery action.",
+    "text_b": "Lifecycle landing, gate and closeout routes refuse a contract carrying a non-external mode once the caller passes its explicit calling-route operation; the five retained external-leg gate tests pin the explicit-operation caller shape the R6 fix proved.",
+    "diff_only_a": "Memory-tool status projections preserve outcome, whole-population counts, bounded actionable entries ; available corpus locations while keeping ; full result for logging; a failed quality takeover retains ; owner code and recovery action.",
+    "diff_only_b": "Lifecycle landing, gate ; closeout routes refuse a contract carrying a non-external mode once ; caller passes ; explicit calling-route operation; the five retained external-leg gate tests pin the explicit-operation caller shape the R6 fix proved.",
+    "cosine": 0.5483
+  },
+  {
+    "key": "INV-1V9ARB__INV-JT28KJ",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-1V9ARB",
+    "inv_b": "INV-JT28KJ",
+    "mining_source": "hist_note",
+    "mining_reason": "260928-MIK-L56.json (note): Composition cleanup after sync onto code base ea3a4d3f18469d4f5b820d106f354ea3489facac and memory base 1515a836436f863a10e4c0b05af357ee3d205169: renew every existing co-cover at the current source; retain the earlier disposition and invaria",
+    "shared_files_count": 2,
+    "shared_files": [
+      "mcp/src/agents_remember/application/memory_tools.py",
+      "mcp/src/agents_remember/mcp/tools/memory.py"
+    ],
+    "word_overlap_ratio": 0.0513,
+    "text_a": "Memory-tool status projections preserve outcome, whole-population counts, bounded actionable entries and available corpus locations while keeping the full result for logging; a failed quality takeover retains its owner code and recovery action.",
+    "text_b": "Every ordinary check, write, managed memory sync, closeout or landing with legacy memory input refuses with the central legacy-format conversion message whether or not converted memory exists elsewhere; named probe failures are never classified as legacy, and converted or converting candidates retain their validator and gate.",
+    "diff_only_a": "Memory-tool status projections preserve outcome, whole-population counts, bounded actionable entries ; available corpus locations while keeping the full result for logging; a failed quality takeover retains its owner code ; recovery action.",
+    "diff_only_b": "Every ordinary check, write, managed memory sync, closeout or landing with legacy memory input refuses with the central legacy-format conversion message whether or not converted memory exists elsewhere; named probe failures are never classified as legacy, ; converted or converting candidates retain their validator ; gate.",
+    "cosine": 0.5087
+  },
+  {
+    "key": "INV-1V9ARB__INV-MGGEBY",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-1V9ARB",
+    "inv_b": "INV-MGGEBY",
+    "mining_source": "hist_note",
+    "mining_reason": "260928-MIK-L56.json (note): Composition cleanup after sync onto code base ea3a4d3f18469d4f5b820d106f354ea3489facac and memory base 1515a836436f863a10e4c0b05af357ee3d205169: renew every existing co-cover at the current source; retain the earlier disposition and invaria",
+    "shared_files_count": 0,
+    "shared_files": [],
+    "word_overlap_ratio": 0.0784,
+    "text_a": "Memory-tool status projections preserve outcome, whole-population counts, bounded actionable entries and available corpus locations while keeping the full result for logging; a failed quality takeover retains its owner code and recovery action.",
+    "text_b": "A single server-built TaskEntry replaces the separate lifecycle, task-document and series task collections, while independent operational facts remain visible.",
+    "diff_only_a": "Memory-tool status projections preserve outcome, whole-population counts, bounded actionable entries ; available corpus locations ; keeping the full result for logging; a failed quality takeover retains its owner code and recovery action.",
+    "diff_only_b": "A single server-built TaskEntry replaces the separate lifecycle, task-document ; series task collections, ; independent operational facts remain visible.",
+    "cosine": 0.6018
+  },
+  {
+    "key": "INV-25AJSA__INV-YQPQ1M",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-25AJSA",
+    "inv_b": "INV-YQPQ1M",
+    "mining_source": "explicit_supersedes",
+    "mining_reason": "INV-25AJSA explicitly supersedes INV-YQPQ1M at efc680322.",
+    "shared_files_count": 4,
+    "shared_files": [
+      "mcp/src/agents_remember/application/review_artifact_cleanup.py",
+      "mcp/src/agents_remember/application/review_artifact_receipts.py",
+      "mcp/src/agents_remember/application/task_docs/task_retirement_shared.py",
+      "mcp/tests/test_review_artifact_cleanup.py"
+    ],
+    "word_overlap_ratio": 0.1429,
+    "text_a": "Every deletion class including arCaches is planned, receipted, replayed as attributed absence, remainder-counted and preview-accounted through the shared artifact keys.",
+    "text_b": "The new arCaches deletion class is omitted from shared receipt planning, remainder and deleted-name consumers, so an interrupted cache deletion loses its recovery history and an archived dry run can falsely report that nothing would change.",
+    "diff_only_a": "Every ; including arCaches ; planned, receipted, replayed as attributed absence, remainder-counted ; preview-accounted through the shared artifact keys.",
+    "diff_only_b": "The new arCaches ; omitted from shared receipt planning, remainder ; deleted-name consumers, so an interrupted cache deletion loses its recovery history and an archived dry run can falsely report that nothing would change.",
+    "cosine": 0.6937
+  },
+  {
+    "key": "INV-49BQPT__INV-W2HVAT",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-49BQPT",
+    "inv_b": "INV-W2HVAT",
+    "mining_source": "explicit_supersedes",
+    "mining_reason": "INV-W2HVAT explicitly supersedes INV-49BQPT at efc680322.",
+    "shared_files_count": 2,
+    "shared_files": [
+      "mcp/src/agents_remember/application/dataset_copy_survey.py",
+      "mcp/tests/test_knowledge_copy_cleanup.py"
+    ],
+    "word_overlap_ratio": 0.1569,
+    "text_a": "The copies command suppresses a snapshot-owner history-write failure when the snapshots have already been removed, reporting an empty failure list although the generation lacks its deletion explanation.",
+    "text_b": "A snapshot-owner history-write failure after removal is retained as failure, transient failures are repaired in-request, and silent skips are caught \u2014 never reported clean.",
+    "diff_only_a": "The copies command suppresses ; when the snapshots have already been removed, reporting an empty failure list although the generation lacks its deletion explanation.",
+    "diff_only_b": "after removal is retained as failure, transient failures are repaired in-request, and silent skips are caught \u2014 never reported clean.",
+    "cosine": 0.7964
+  },
+  {
+    "key": "INV-4DVNECH3__INV-DYDMDD",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-4DVNECH3",
+    "inv_b": "INV-DYDMDD",
+    "mining_source": "hist_retire",
+    "mining_reason": "260928-MIK-L86.json (retire): L86 A2 repair under the admitted MEMORY R1 findings: retire obsolete lane-bucket attribution ownership; comparison-viewer reachability survives under existing INV-DYDMDD and INV-J1DFZS. Actual current source witnesses and exact field delta ",
+    "shared_files_count": 0,
+    "shared_files": [],
+    "word_overlap_ratio": 0.0615,
+    "text_a": "The complete changed-file inventory remains reachable independently of semantic selection, with mapped, unmapped and unknown attribution stated from the backend's classification: the mapped and unmapped partitions of a dataset review, and the unexplained-changes lane's per-file bucket of a tree comparison.",
+    "text_b": "All changes and non-card path links open the comparison viewer on the chosen comparison; cards have no separate Full file control or whole-file source-content view.",
+    "diff_only_a": "complete changed-file inventory remains reachable independently of semantic selection, with mapped, unmapped and unknown attribution stated from ; backend's classification: the mapped and unmapped partitions of a dataset review, and the unexplained-changes lane's per-file bucket of a tree comparison.",
+    "diff_only_b": "All changes and non-card path links open ; comparison viewer on ; chosen comparison; cards have no separate Full file control or whole-file source-content view.",
+    "cosine": 0.6162
+  },
+  {
+    "key": "INV-4DVNECH3__INV-J1DFZS",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-4DVNECH3",
+    "inv_b": "INV-J1DFZS",
+    "mining_source": "hist_retire",
+    "mining_reason": "260928-MIK-L86.json (retire): L86 A2 repair under the admitted MEMORY R1 findings: retire obsolete lane-bucket attribution ownership; comparison-viewer reachability survives under existing INV-DYDMDD and INV-J1DFZS. Actual current source witnesses and exact field delta ",
+    "shared_files_count": 0,
+    "shared_files": [],
+    "word_overlap_ratio": 0.0635,
+    "text_a": "The complete changed-file inventory remains reachable independently of semantic selection, with mapped, unmapped and unknown attribution stated from the backend's classification: the mapped and unmapped partitions of a dataset review, and the unexplained-changes lane's per-file bucket of a tree comparison.",
+    "text_b": "The comparison page reuses ChangeSetViewer, its lists, diff panes and partner column and opens the first or named file with visible refusal handling.",
+    "diff_only_a": "complete changed-file inventory remains reachable independently of semantic selection, ; mapped, unmapped and unknown attribution stated from the backend's classification: the mapped and unmapped partitions of a dataset review, and the unexplained-changes lane's per-file bucket of a tree comparison.",
+    "diff_only_b": "comparison page reuses ChangeSetViewer, its lists, diff panes and partner column and opens the first or named file ; visible refusal handling.",
+    "cosine": 0.5788
+  },
+  {
+    "key": "INV-4RTF8V__INV-G4ED1Q",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-4RTF8V",
+    "inv_b": "INV-G4ED1Q",
+    "mining_source": "explicit_supersedes",
+    "mining_reason": "INV-G4ED1Q explicitly supersedes INV-4RTF8V at efc680322.",
+    "shared_files_count": 4,
+    "shared_files": [
+      "mcp/src/agents_remember/application/task_docs/task_sprint_archive.py",
+      "mcp/src/agents_remember/application/task_docs/task_sprint_archive_moves.py",
+      "mcp/src/agents_remember/application/task_docs/task_sprint_archive_records.py",
+      "mcp/tests/test_sprint_archive_custody.py"
+    ],
+    "word_overlap_ratio": 0.5079,
+    "text_a": "A same-request archive retry can report completion with missing master custody or changed archived sprint bytes, and a caught resumed move failure can claim restoration while earlier moves remain archived.",
+    "text_b": "A same-request archive retry compares against its recorded reason and selection: it refuses on missing master custody or changed archived bytes, and a resumed move failure restores every folder and removes the record.",
+    "diff_only_a": "can report completion with ; sprint ; caught ; can claim restoration while earlier moves remain archived.",
+    "diff_only_b": "compares against its recorded reason and selection: it refuses on ; restores every folder and removes the record.",
+    "cosine": 0.8382
+  },
+  {
+    "key": "INV-4ST2K1__INV-NY15B8",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-4ST2K1",
+    "inv_b": "INV-NY15B8",
+    "mining_source": "explicit_supersedes",
+    "mining_reason": "INV-4ST2K1 explicitly supersedes INV-NY15B8 at efc680322.",
+    "shared_files_count": 1,
+    "shared_files": [
+      "mcp/tests/test_enclosure_doctrine_parity.py"
+    ],
+    "word_overlap_ratio": 0.1224,
+    "text_a": "The MCP tool reference's worktree_cleanup and worktree_abandon rows state the bounded pre-locator (no-remains) exception and that it records the why in the surviving contract.",
+    "text_b": "The unchanged c-12 skill still says only retire_master archives a master, while scoped c-09 and MCP reference text omit the newly admitted no-remains terminal exception.",
+    "diff_only_a": "tool reference's worktree_cleanup and worktree_abandon rows state ; bounded pre-locator (no-remains) exception and that it records the why in the surviving contract.",
+    "diff_only_b": "unchanged c-12 skill still says only retire_master archives a master, while scoped c-09 and ; reference text omit ; newly admitted no-remains terminal exception.",
+    "cosine": 0.6037
+  },
+  {
+    "key": "INV-54J62R__INV-SY5Z3P",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-54J62R",
+    "inv_b": "INV-SY5Z3P",
+    "mining_source": "hist_retire",
+    "mining_reason": "260928-MIK-L26.json (retire): Duplicate of INV-54J62R: same frameless-event refusal in the same guard.",
+    "shared_files_count": 1,
+    "shared_files": [
+      "mcp/test_support/agents_remember_test_support/testing/database_retirement_guard.py"
+    ],
+    "word_overlap_ratio": 0.0,
+    "text_a": "A database event with no repository frame is refused under its own name except for the standard-library connections coverage creates.",
+    "text_b": "Frameless APSW and database-file operations are charged and fail teardown.",
+    "diff_only_a": "A database event with no repository frame is refused under its own name except for the standard-library connections coverage creates.",
+    "diff_only_b": "Frameless APSW and database-file operations are charged and fail teardown.",
+    "cosine": 0.6526
+  },
+  {
+    "key": "INV-765TQN__INV-N5RBFK",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-765TQN",
+    "inv_b": "INV-N5RBFK",
+    "mining_source": "hist_retire",
+    "mining_reason": "260928-MIK-L26.json (retire): Duplicate of INV-N5RBFK: same pre-publication restoration obligation; the worker record names the restoring block and carries the proof.",
+    "shared_files_count": 1,
+    "shared_files": [
+      "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+    ],
+    "word_overlap_ratio": 0.3478,
+    "text_a": "Unpublished preparation failures restore history and ignore content.",
+    "text_b": "Every failure before memory publication restores route-owned history and ignore preparations while preserving concurrent content.",
+    "diff_only_a": "Unpublished preparation failures restore",
+    "diff_only_b": "Every failure before memory publication restores route-owned ; preparations while preserving concurrent",
+    "cosine": 0.8057
+  },
+  {
+    "key": "INV-7XBR6C__INV-BPW763",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-7XBR6C",
+    "inv_b": "INV-BPW763",
+    "mining_source": "hist_retire",
+    "mining_reason": "261125-DEP-L2.json (retire): 261125-DEP-L2 deleted providers-remove, the providers package, and install/provider_watchers.py; legacy key reporting and leftover-store reporting belong to INV-7SARPM and INV-7XBR6C.",
+    "shared_files_count": 0,
+    "shared_files": [],
+    "word_overlap_ratio": 0.1132,
+    "text_a": "The stores the removed parts wrote under a coordination root are no longer read and no install deletes them; the install's result names them with count, size, every store and the two sentences, its answer carries all but the list, and only `agents-remember removed-stores` removes them, naming what it cannot read or remove and ending 1 then.",
+    "text_b": "R112's old-install protections survive intact: legacy keys still parse and report once as unused, the retired providers stay never-enabled, the old-watcher stop still runs and records a failure, leftover folders are reported by size and removed only on explicit consent, and the busy-process, stop-failure and containment refusals still refuse.",
+    "diff_only_a": "stores ; parts wrote under a coordination root are no longer read and no install deletes them; the install's result names them with count, size, every store ; two sentences, its answer carries all but the list, ; only `agents-remember removed-stores` removes them, naming what it cannot read or remove and ending 1 then.",
+    "diff_only_b": "R112's old-install protections survive intact: legacy keys still parse and report once as unused, ; retired providers stay never-enabled, ; old-watcher stop still runs and records a failure, leftover folders are reported by size and ; only on explicit consent, ; busy-process, stop-failure ; containment refusals still refuse.",
+    "cosine": 0.6705
+  },
+  {
+    "key": "INV-8FSQZJ__INV-YETAXG",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-8FSQZJ",
+    "inv_b": "INV-YETAXG",
+    "mining_source": "explicit_supersedes",
+    "mining_reason": "INV-YETAXG explicitly supersedes INV-8FSQZJ at efc680322.",
+    "shared_files_count": 4,
+    "shared_files": [
+      "mcp/src/agents_remember/application/dataset_copy_survey.py",
+      "mcp/src/agents_remember/application/task_docs/task_sprint_archive_moves.py",
+      "mcp/src/agents_remember/application/task_docs/task_sprint_archive_records.py",
+      "mcp/src/agents_remember/worktrees/modules/terminal_branch_retirement.py"
+    ],
+    "word_overlap_ratio": 0.25,
+    "text_a": "The new sprint archive module and expanded cleanup module exceed the armed twelve-hundred-line hard limit, while feature logic is also added to the copies module beyond the extraction-required soft limit.",
+    "text_b": "Archive, copies and cleanup owners stay within the armed hard and soft size rails through extraction before addition.",
+    "diff_only_a": "The new sprint archive module ; expanded ; module exceed ; twelve-hundred-line ; limit, while feature logic is also added to the copies module beyond the extraction-required ; limit.",
+    "diff_only_b": "Archive, copies ; owners stay within ; and ; size rails through extraction before addition.",
+    "cosine": 0.5404
+  },
+  {
+    "key": "INV-9ZBTVA__INV-PNXKPR",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-9ZBTVA",
+    "inv_b": "INV-PNXKPR",
+    "mining_source": "hist_retire",
+    "mining_reason": "260928-MIK-L26.json (retire): Duplicate of INV-9ZBTVA: same provably-unpublished direct-failure obligation in the same owner.",
+    "shared_files_count": 1,
+    "shared_files": [
+      "mcp/src/agents_remember/worktrees/integration/direct_landing/direct_landing_execution.py"
+    ],
+    "word_overlap_ratio": 0.2143,
+    "text_a": "An unpublished direct-landing refusal restores preparation and cancels its generation, while an irreversible publication retains recovery.",
+    "text_b": "A provably unpublished direct failure restores and cancels; published evidence stays recoverable.",
+    "diff_only_a": "An ; direct-landing refusal ; preparation ; cancels its generation, while an irreversible publication retains recovery.",
+    "diff_only_b": "A provably ; direct failure ; cancels; published evidence stays recoverable.",
+    "cosine": 0.7787
+  },
+  {
+    "key": "INV-A704ST__INV-VH9J71",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-A704ST",
+    "inv_b": "INV-VH9J71",
+    "mining_source": "explicit_supersedes",
+    "mining_reason": "INV-A704ST explicitly supersedes INV-VH9J71 at efc680322.",
+    "shared_files_count": 2,
+    "shared_files": [
+      "mcp/src/agents_remember/application/task_docs/task_sprint_archive.py",
+      "mcp/tests/test_sprint_archive_custody.py"
+    ],
+    "word_overlap_ratio": 0.0488,
+    "text_a": "Whole-sprint previews stay bounded and exact at any master count, including keeper and hook-failure previews.",
+    "text_b": "A dry run for a valid sprint with fifteen masters raises response validation errors because the archive preview exceeds the inherited sixteen-item wouldChange and wouldWrite limits.",
+    "diff_only_a": "Whole-sprint previews stay bounded ; exact at any master count, including keeper and hook-failure previews.",
+    "diff_only_b": "A dry run for a valid sprint with fifteen masters raises response validation errors because the archive preview exceeds the inherited sixteen-item wouldChange ; wouldWrite limits.",
+    "cosine": 0.5923
+  },
+  {
+    "key": "INV-AXWPVF__INV-R6DNZB",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-AXWPVF",
+    "inv_b": "INV-R6DNZB",
+    "mining_source": "explicit_supersedes",
+    "mining_reason": "INV-AXWPVF explicitly supersedes INV-R6DNZB at efc680322.",
+    "shared_files_count": 4,
+    "shared_files": [
+      "mcp/src/agents_remember/worktrees/modules/abandon.py",
+      "mcp/src/agents_remember/worktrees/modules/cleanup.py",
+      "mcp/src/agents_remember/worktrees/modules/terminal_inventory.py",
+      "mcp/tests/test_enclosure_without_remains.py"
+    ],
+    "word_overlap_ratio": 0.4324,
+    "text_a": "Locator-less no-remains abandon and cleanup persist their terminal reason in the surviving contract.",
+    "text_b": "The locator-less no-remains abandon and cleanup routes return a reason but persist only the cleanup state, leaving the surviving contract without the required explanation.",
+    "diff_only_a": "their terminal reason in ; contract.",
+    "diff_only_b": "The ; routes return a reason but ; only the cleanup state, leaving ; contract without the required explanation.",
+    "cosine": 0.8799
+  },
+  {
+    "key": "INV-CKY44N__INV-QB6EZ0",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-CKY44N",
+    "inv_b": "INV-QB6EZ0",
+    "mining_source": "hist_retire",
+    "mining_reason": "260928-MIK-L26.json (retire): Duplicate of INV-CKY44N: same protected-cleanup-companion obligation in the same owner.",
+    "shared_files_count": 1,
+    "shared_files": [
+      "mcp/src/agents_remember/application/legacy_dataset_copies.py"
+    ],
+    "word_overlap_ratio": 0.0714,
+    "text_a": "Cleanup treats a companion its reviewed plan keeps as successful preservation rather than a failed deletion.",
+    "text_b": "Reviewed protected cleanup companions remain kept and do not cause exit 1.",
+    "diff_only_a": "treats a companion its reviewed plan keeps as successful preservation rather than a failed deletion.",
+    "diff_only_b": "Reviewed protected ; companions remain kept and do not cause exit 1.",
+    "cosine": 0.7105
+  },
+  {
+    "key": "INV-DYDMDD__INV-Z385RTQS",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-DYDMDD",
+    "inv_b": "INV-Z385RTQS",
+    "mining_source": "hist_replace",
+    "mining_reason": "260928-MIK-L89.json (replace): The workspace no longer owns diff layout or full-file disclosure. A remembered Changes only/Full context preference controls the recorded range, layout derives from1080px reading-content width, and group openings remain page-local. Remove t",
+    "shared_files_count": 1,
+    "shared_files": [
+      "dashboard/src/panels/review/ExpressionCards.tsx"
+    ],
+    "word_overlap_ratio": 0.0984,
+    "text_a": "All changes and non-card path links open the comparison viewer on the chosen comparison; cards have no separate Full file control or whole-file source-content view.",
+    "text_b": "Changes only is the default recorded-range view; the one Changes only/Full context control is remembered across review openings and reloads. Diff layout follows the reading column's content width, while opened location groups remain local workspace state.",
+    "diff_only_a": "All ; non-card path links open ; comparison viewer on the chosen comparison; cards have no separate Full file control or whole-file source-content view.",
+    "diff_only_b": "only is the default recorded-range view; the one Changes only/Full context control is remembered across review openings ; reloads. Diff layout follows ; reading column's content width, while opened location groups remain local workspace state.",
+    "cosine": 0.6218
+  },
+  {
+    "key": "INV-EYMRKQ__INV-ZX8QN1",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-EYMRKQ",
+    "inv_b": "INV-ZX8QN1",
+    "mining_source": "explicit_supersedes",
+    "mining_reason": "INV-ZX8QN1 explicitly supersedes INV-EYMRKQ at efc680322.",
+    "shared_files_count": 2,
+    "shared_files": [
+      "mcp/src/agents_remember/application/citation_cache_census.py",
+      "mcp/tests/test_knowledge_copy_cleanup.py"
+    ],
+    "word_overlap_ratio": 0.2083,
+    "text_a": "The citation-index rule scans only temp/citation-source-index and leaves publisher-shaped unmanaged slots under task notes or enclosure cache roots outside the managed subtree unlisted and undeleted.",
+    "text_b": "Citation slots are found wherever publishers root them outside the managed namespace, applies bind to the review, and protections hold at every placement.",
+    "diff_only_a": "The citation-index rule scans only temp/citation-source-index and leaves publisher-shaped unmanaged ; under task notes or enclosure cache roots ; subtree unlisted ; undeleted.",
+    "diff_only_b": "Citation ; are found wherever publishers root them ; namespace, applies bind to the review, ; protections hold at every placement.",
+    "cosine": 0.6563
+  },
+  {
+    "key": "INV-FQ2447__INV-N5RBFK",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-FQ2447",
+    "inv_b": "INV-N5RBFK",
+    "mining_source": "hist_retire",
+    "mining_reason": "260928-MIK-L26.json (retire): Duplicate of INV-N5RBFK: same ordinary-memory restoration obligation observed in the same enforcing owner.",
+    "shared_files_count": 1,
+    "shared_files": [
+      "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+    ],
+    "word_overlap_ratio": 0.25,
+    "text_a": "Every remaining unpublished ordinary-memory failure restores its own preparations.",
+    "text_b": "Every failure before memory publication restores route-owned history and ignore preparations while preserving concurrent content.",
+    "diff_only_a": "remaining unpublished ordinary-memory ; its own preparations.",
+    "diff_only_b": "before memory publication ; route-owned history and ignore preparations while preserving concurrent content.",
+    "cosine": 0.7157
+  },
+  {
+    "key": "INV-G3VPMZ__INV-S2SR50",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-G3VPMZ",
+    "inv_b": "INV-S2SR50",
+    "mining_source": "hist_retire",
+    "mining_reason": "260928-MIK-L84.json (retire): The only realization was reference/rulings.md, which is deleted at C. MIK-R84 v9 (D684) rules that instruction texts carry no history and that a rule's history belongs in requirement packets, decisions, Git and the memory's invariant histor",
+    "shared_files_count": 0,
+    "shared_files": [],
+    "word_overlap_ratio": 0.1455,
+    "text_a": "Active source names Investigator and the exact earlier-ID reads remain, while historical rulings keep their words with the canonical successor path beside them.",
+    "text_b": "The one earlier system-specialist spelling reads as Investigator with the required notice; original stored identities, labels, settings, receipts and report paths remain where they are while new outputs use the canonical name.",
+    "diff_only_a": "Active source names ; and the exact earlier-ID reads remain, while historical rulings keep their words ; successor path beside them.",
+    "diff_only_b": "The one earlier system-specialist spelling reads as ; required notice; original stored identities, labels, settings, receipts and report paths remain where they are while new outputs use the ; name.",
+    "cosine": 0.6985
+  },
+  {
+    "key": "INV-GBH3RH__INV-MB73DH",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-GBH3RH",
+    "inv_b": "INV-MB73DH",
+    "mining_source": "hist_retire",
+    "mining_reason": "260928-MIK-L26.json (retire): Duplicate of INV-GBH3RH: same index-module/helper-caller guard obligation.",
+    "shared_files_count": 1,
+    "shared_files": [
+      "mcp/test_support/agents_remember_test_support/testing/database_retirement_guard.py"
+    ],
+    "word_overlap_ratio": 0.1053,
+    "text_a": "Derived-index modules cannot touch retired dataset names, helper callers are pinned and only the citation package is exempt from static other-store source rules.",
+    "text_b": "The guard states its limits, refuses retired names in index modules and pins helper callers.",
+    "diff_only_a": "Derived-index ; cannot touch retired dataset names, ; callers are pinned and only the citation package is exempt from static other-store source rules.",
+    "diff_only_b": "The guard states its limits, refuses retired names in index ; and pins ; callers.",
+    "cosine": 0.6625
+  },
+  {
+    "key": "INV-H97F8K__INV-HSEKYE",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-H97F8K",
+    "inv_b": "INV-HSEKYE",
+    "mining_source": "explicit_supersedes",
+    "mining_reason": "INV-HSEKYE explicitly supersedes INV-H97F8K at efc680322.",
+    "shared_files_count": 2,
+    "shared_files": [
+      "mcp/src/agents_remember/application/dataset_copy_survey.py",
+      "mcp/tests/test_knowledge_copy_cleanup.py"
+    ],
+    "word_overlap_ratio": 0.2,
+    "text_a": "The copies scan silently treats unreadable task or generation documents as absent metadata, allowing deletion to continue and comparison snapshots to fall back to ordinary unlinking.",
+    "text_b": "Unreadable or missing control documents fail admission with no deletions and no unlink fallthrough.",
+    "diff_only_a": "The copies scan silently treats ; task ; generation ; as absent metadata, allowing deletion to continue ; comparison snapshots to fall back to ordinary unlinking.",
+    "diff_only_b": "missing control ; fail admission with no deletions ; no unlink fallthrough.",
+    "cosine": 0.6096
+  },
+  {
+    "key": "INV-HDV88M__INV-KTMBMN",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-HDV88M",
+    "inv_b": "INV-KTMBMN",
+    "mining_source": "hist_retire",
+    "mining_reason": "260928-MIK-L26.json (retire): Duplicate of INV-KTMBMN: same publication branch/head binding in the same owners.",
+    "shared_files_count": 1,
+    "shared_files": [
+      "mcp/src/agents_remember/worktrees/queue/closeout_recovery.py"
+    ],
+    "word_overlap_ratio": 0.4138,
+    "text_a": "Publication binds the contract branch and the head observed before judgment.",
+    "text_b": "Closeout publishes only on the contract work branch with the parent observed before the admitted tree was captured.",
+    "diff_only_a": "Publication binds ; and ; head ; judgment.",
+    "diff_only_b": "Closeout publishes only on ; work ; with ; parent ; the admitted tree was captured.",
+    "cosine": 0.6235
+  },
+  {
+    "key": "INV-ME6CA1__INV-PH90HV",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-ME6CA1",
+    "inv_b": "INV-PH90HV",
+    "mining_source": "hist_replace",
+    "mining_reason": "260928-MIK-L168.json (replace): Architect-authorized memory-only wording clarification relayed by Manager to this Curator in notes/messages/20261015T204554Z_manager-1110e042_to_curator-c79b8c58.md, with family scope/quiet-window follow-up 20261015T215723Z. The old uncondi",
+    "shared_files_count": 2,
+    "shared_files": [
+      "dashboard/src/panels/lifecycle-list/LifecycleList.tsx",
+      "dashboard/src/panels/lifecycle-list/hierarchy.test.tsx"
+    ],
+    "word_overlap_ratio": 0.097,
+    "text_a": "Under an admitted parent, Operations orders rows by each entry\u2019s own need band and, inside the started band, by the host\u2019s own event time newest first where the host recorded one, keeping stable supplied tree order for the rows it did not time and for every other band. Terminal rows sit behind an in-place fold that is not the chosen task. Selection automatically reveals ancestors and a containing fold until an explicit disclosure click or an existing plain parent arrow that changes state releases that hold; release ends with the current selection episode, including while the list is hidden. Cycle/seen guards still list an entry once.",
+    "text_b": "On a focused Operations parent row, plain right opens it and plain left closes it, including a selected ancestor held open for the chosen document when the arrow changes state. Task rows and completed-fold lines gain no left/right action. Alt, Ctrl, Shift and Meta chords stay with the browser; up, down, Enter and visible-text typeahead keep their existing reach.",
+    "diff_only_a": "Under an admitted parent, ; orders rows by each entry\u2019s own need band and, inside the started band, by the host\u2019s own event time newest first where the host recorded one, keeping stable supplied tree order ; it did not time ; for every other band. Terminal rows sit behind an in-place fold that is not the chosen task. Selection automatically reveals ancestors ; a containing fold until an explicit disclosure click or an existing plain parent arrow that changes...",
+    "diff_only_b": "On a focused ; parent row, plain right opens it and plain left closes it, including a selected ancestor held open ; chosen document when the arrow changes state. Task ; completed-fold lines gain no left/right action. Alt, Ctrl, Shift ; Meta chords stay ; browser; up, down, Enter and visible-text typeahead keep their existing reach.",
+    "cosine": 0.7218
+  },
+  {
+    "key": "INV-MFQW2H__INV-QQ6F52",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-MFQW2H",
+    "inv_b": "INV-QQ6F52",
+    "mining_source": "hist_retire",
+    "mining_reason": "260928-MIK-L26.json (retire): Duplicate of INV-MFQW2H: same static SQL-spelling coverage in the same reader.",
+    "shared_files_count": 1,
+    "shared_files": [
+      "mcp/test_support/agents_remember_test_support/testing/database_source_reading.py"
+    ],
+    "word_overlap_ratio": 0.1333,
+    "text_a": "The static retirement check detects attached expressions and row writes using qualified, quoted or aliased tables and WITH prefixes.",
+    "text_b": "The SQL reader recognizes attach expressions, qualified writes and WITH-prefixed writes.",
+    "diff_only_a": "static retirement check detects attached expressions ; row writes using qualified, quoted or aliased tables and WITH prefixes.",
+    "diff_only_b": "SQL reader recognizes attach expressions, qualified writes ; WITH-prefixed writes.",
+    "cosine": 0.7727
+  },
+  {
+    "key": "INV-V9A68X__INV-ZAFMH5",
+    "kind": "mined_cross_id",
+    "inv_a": "INV-V9A68X",
+    "inv_b": "INV-ZAFMH5",
+    "mining_source": "hist_retire",
+    "mining_reason": "260928-MIK-L48.json (retire): Retired per L48-M1-03: the assertion adaptation stays in the task-local repair report; the reusable two-case remedy is expressed by INV-V9A68X and as prose in the worklist-leaf card.",
+    "shared_files_count": 0,
+    "shared_files": [],
+    "word_overlap_ratio": 0.037,
+    "text_a": "Family refusal text names the row or family and gives the applicable re-authoring action, including reopening a hand-closed file that no base holds closed.",
+    "text_b": "The carry test frozen-text assertion does not hold for hand-closed files under R48 rule 6; one assertion pair now asserts the reopen way out while byte and refusal checks stand.",
+    "diff_only_a": "Family ; text names the row or family and gives the applicable re-authoring action, including reopening a hand-closed file that no base holds closed.",
+    "diff_only_b": "The carry test frozen-text assertion does not hold for hand-closed files under R48 rule 6; one assertion pair now asserts the reopen way out while byte and ; checks stand.",
+    "cosine": 0.6378
+  }
+]

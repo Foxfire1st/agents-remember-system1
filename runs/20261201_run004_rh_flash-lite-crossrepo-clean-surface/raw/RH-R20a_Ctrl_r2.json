@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-1",
+      "reasoning": "No existing invariant covers DESIGN.md typography tokens and mobile diagram scrolling. Minted as a new invariant within live family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-2",
+      "reasoning": "No existing invariant specifically governs conditional landing flagship embedding and Concept Index fallback grouping. Minted under live family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-3",
+      "reasoning": "Updates existing live invariant INV-V207JN under FAM-033QTE by incorporating XML-parsed SVG validation, conditional flagship diagrams, and decluttered Concept Index rendering into the compile_site pipeline.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-V207JN"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R20a-4",
+      "reasoning": "Establishes shared visual_alt and SVG title alt-text resolution across concept cards and hovers, complementing INV-ZN8F2W within live family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R20a-5",
+      "reasoning": "Establishes the XML-parsed SVG quality gate and stale-checked temporary allowlist across validation and build suites, associated with live family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-6",
+      "reasoning": "Strengthens existing live invariant INV-VGNZKV under FAM-033QTE with router prefetch disabling, path-keyed multi-sidebar organization, layout measures, and script-off component hardening.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

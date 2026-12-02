@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "No existing live invariant owns this paired-memory corpus regression guarantee: INV-H9CTX9, INV-9NDAGK, INV-ZN8F2W, and INV-T2XTNN govern validator and CLI rules rather than live corpus state, while INV-VGNZKV covers the VitePress shell and 56-card sidebar without covering run_memory_checks zero-findings validation or Stage 05-07 thesis anchors and exact Level-1 ledger tokens. No live invariant is contradicted or made stale. Because the draft combines run_memory_checks validation (FAM-S1B3TM), Stage 05-07 thesis-anchor and Level-1 ledger token invariants, and VitePress config.mts sidebar alignment (FAM-033QTE), neither FAM-S1B3TM nor FAM-033QTE genuinely covers the full invariant, so it should be minted as UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

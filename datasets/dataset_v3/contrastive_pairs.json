@@ -1,0 +1,1202 @@
+[
+  {
+    "rule_a": "Before enqueuing a new job record into `dispatch-queue.jsonl`, the Scheduler appends a monotonically increasing sequence ID and marks the entry state as `PENDING`, never modifying records already claimed by downstream consumers.",
+    "rule_b": "Upon leasing a `PENDING` entry from `dispatch-queue.jsonl`, the Worker writes its lease expiry and host identifier into the companion `claims/` sidecar directory while leaving the append-only queue file untouched.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:queue-scheduling"
+  },
+  {
+    "rule_a": "After validating commit signatures and test attestations, the Reviewer populates the `verdicts` array inside `release-gate.yaml` with a signed approval token and timestamp, without touching any field under the `publication` stanza.",
+    "rule_b": "Once `release-gate.yaml` carries at least two valid reviewer tokens in `verdicts`, the Publisher writes the artifact digest and rollout channel into the `publication` stanza while treating the `verdicts` array as strictly read-only.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:release-gating"
+  },
+  {
+    "rule_a": "Every MCP Client request targeting `tools/call` must supply a UUIDv4 `request_id` and explicit deadline milliseconds in the metadata header so retries can be correlated across transient transport disconnects.",
+    "rule_b": "When forwarding a `tools/call` envelope, the MCP Gateway records the inbound `request_id` in `session-state.json`, injects server-side trace headers, and enforces the declared deadline by cancelling stalled downstream handlers.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:mcp-protocol"
+  },
+  {
+    "rule_a": "During an emergency worktree recovery, the Operator may invoke `worktree reset --hard` on an orphaned checkout only after supplying a ticket reference that gets echoed into `audit-trail.log`.",
+    "rule_b": "The Auditor continuously tails `audit-trail.log` through a read-only file descriptor, verifying cryptographic hash chains across entries and flagging missing ticket references without blocking or mutating active Operator recovery commands.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:audit-compliance"
+  },
+  {
+    "rule_a": "An Admin updating `repo-policy.toml` must commit changes through a signed tag and bump the `policy_revision` integer so all worktree hooks can detect fresh branch protection rules deterministically.",
+    "rule_b": "A Read-only Viewer querying `repo-policy.toml` via the inspection endpoint receives the currently active `policy_revision` and redacted rule summary, and is prohibited from issuing write, lock, or reload mutations.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:access-control"
+  },
+  {
+    "rule_a": "When delegating a scoped refactor, the Coordinator writes the permitted file glob list, base commit SHA, and acceptance checklist into `handoff-envelope.json` prior to spawning the child session.",
+    "rule_b": "At completion, the Subagent reads `handoff-envelope.json` to verify its allowed scope and appends its diff summary and verification command logs to `handoff-results.json` without rewriting the original envelope.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:agent-handoff"
+  },
+  {
+    "rule_a": "The Branch Protector evaluates every incoming push to `refs/heads/main` against required status checks listed in `merge-plan.json` and rejects updates lacking a green CI attestation.",
+    "rule_b": "After CI reports green status for a queued branch, the Merge Bot fast-forwards the candidate commit onto `refs/heads/main` and records the resulting merge SHA inside `merge-history.jsonl`.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:git-integration"
+  },
+  {
+    "rule_a": "Immediately after a local commit succeeds, the Post-Commit Hook writes the changed file paths and new `HEAD` OID into `.git/index-triggers/pending.queue` without blocking the developer's shell prompt.",
+    "rule_b": "The Background Indexer consumes entries from `.git/index-triggers/pending.queue` in FIFO order, refreshes affected entries inside `symbol-cache.db`, and compacts processed queue lines only after the SQLite transaction commits.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:code-indexing"
+  },
+  {
+    "rule_a": "Whenever a session checks out a linked worktree, the Lease Manager registers an ownership record containing the session UUID and TTL inside `worktrees/leases.json` and refreshes it on every heartbeat.",
+    "rule_b": "On its five-minute sweep, the Garbage Collector reads `worktrees/leases.json` and prunes only those worktree directories whose recorded TTL has been expired for at least ten minutes, skipping all active leases.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:worktree-lifecycle"
+  },
+  {
+    "rule_a": "Prior to staging an external patch, the Secret Scanner inspects `staging/diff.patch` for credential signatures and emits a detached `staging/diff.scan.json` verdict without altering a single byte of the patch file.",
+    "rule_b": "The Patch Applier refuses to apply `staging/diff.patch` until `staging/diff.scan.json` reports `status: clean` for the exact SHA-256 digest of the patch, after which it applies hunks to the target worktree.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:patch-security"
+  },
+  {
+    "rule_a": "During each MCP invocation, the Tool Runner emits structured start and finish spans containing latency and exit status to `mcp-trace.ndjson` using non-blocking buffered writes.",
+    "rule_b": "The Telemetry Collector periodically rotates completed segments of `mcp-trace.ndjson`, ships compressed batches to the remote collector endpoint, and deletes local rotated segments only after receiving an acknowledgment.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:observability"
+  },
+  {
+    "rule_a": "Before launching an untrusted test script, the Snapshotter captures a content-addressed manifest of the worktree into `workspace-snapshot.idx` so clean rollback points remain reproducible.",
+    "rule_b": "While executing commands inside the chroot, the Sandbox Executor mounts `workspace-snapshot.idx` read-only and restricts all write operations to the ephemeral overlay layer assigned to that task.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:sandbox-isolation"
+  },
+  {
+    "rule_a": "The Quota Enforcer decrements per-tenant token buckets stored in `rate-budget.json` at request admission time and attaches the remaining balance and reset epoch to every outbound response header.",
+    "rule_b": "Reading the remaining balance header returned on each call, the Batch Dispatcher pauses non-urgent tool invocations whenever the tenant budget drops below ten percent until the announced reset epoch arrives.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:rate-limiting"
+  },
+  {
+    "rule_a": "Whenever a new tool version is onboarded, the Registry Maintainer updates `mcp-tools.schema.json` via pull request and signs the updated descriptor bundle with the platform release key.",
+    "rule_b": "At runtime, the Schema Validator loads the signed `mcp-tools.schema.json` into memory and validates every incoming tool payload against the pinned JSON Schema without ever modifying the descriptor file on disk.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:mcp-registry"
+  },
+  {
+    "rule_a": "The Watcher Daemon listens to kernel `inotify` events across the worktree and records modified relative paths with nanosecond timestamps inside `dirty-files.manifest` while ignoring the `.git` metadata directory.",
+    "rule_b": "Before synthesizing a patch, the Editor Agent reads `dirty-files.manifest` to discover externally modified files and refreshes its in-memory buffers from disk before writing new edits to source files.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:workspace-sync"
+  },
+  {
+    "rule_a": "When an automated rebase hits overlapping hunks, the Rebase Driver halts replay, persists the remaining commit list and conflicting paths into `rebase-state.json`, and hands control to interactive resolution.",
+    "rule_b": "The Conflict Resolver parses `rebase-state.json` to locate conflicting files, writes reconciled content to the working tree, stages resolved paths, and sets `resolution_ready: true` so replay can resume.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:git-rebase"
+  },
+  {
+    "rule_a": "At each milestone boundary, the Task Runner flushes intermediate artifacts to the staging directory and emits a `checkpoint.requested` event naming the artifact directory and step identifier.",
+    "rule_b": "Upon receiving `checkpoint.requested`, the Checkpoint Archiver hashes the staged artifacts, copies them into immutable cold storage, and appends an indexed pointer row to `checkpoint-index.yaml`.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:checkpointing"
+  },
+  {
+    "rule_a": "The Auth Proxy exchanges long-lived workspace credentials stored in `oauth-grants.json` for five-minute scoped bearer tokens before forwarding any request to an upstream MCP provider.",
+    "rule_b": "The Upstream MCP Server validates the short-lived bearer token signature and scope claims on every incoming request, remaining completely unaware of the long-lived grant records held in `oauth-grants.json`.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:auth-delegation"
+  },
+  {
+    "rule_a": "Whenever `package.json` changes, the Dependency Resolver computes a deterministic transitive dependency graph and writes exact tarball checksums into `lockfile-pin.json` prior to build scheduling.",
+    "rule_b": "The Build Worker runs in offline mode, verifying every fetched package archive against the checksums recorded in `lockfile-pin.json` and failing immediately if any archive differs from the pinned digest.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:dependency-management"
+  },
+  {
+    "rule_a": "Whenever a nightly worktree test suite fails twice consecutively, the Triage Bot appends a structured failure entry with commit range and log link to the `Open` section of `incident-queue.md`.",
+    "rule_b": "After diagnosing a regression, the Maintainer moves the corresponding entry in `incident-queue.md` from `Open` to `Mitigated` and links the fixing pull request without deleting historical failure timestamps.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:incident-triage"
+  },
+  {
+    "rule_a": "The Replication Agent periodically mirrors newly generated `.pack` and `.idx` files to secondary storage and updates the `last_mirrored_oid` cursor inside `packfile-sync.state` once remote verification succeeds.",
+    "rule_b": "While serving local fetches, the Local Git Daemon reads `packfile-sync.state` only to expose replication lag metrics on its status socket, continuing to serve objects directly from the primary object store.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:git-replication"
+  },
+  {
+    "rule_a": "When operators edit human-authored rule files, the Policy Compiler validates syntax, resolves inheritance hierarchies, and atomically publishes the flattened bytecode into `allowlist.compiled.json`.",
+    "rule_b": "Before executing any shell command requested by an agent, the Enforcement Hook memory-maps `allowlist.compiled.json` in read-only mode and evaluates the command path against the precompiled matcher.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:policy-enforcement"
+  },
+  {
+    "rule_a": "Each time an agent session closes, the Session Broker appends one immutable summary line containing token counts and compute seconds to `usage-ledger.jsonl`.",
+    "rule_b": "At hourly boundaries, the Billing Meter reads newly appended lines from `usage-ledger.jsonl` starting at its saved byte offset, aggregates per-organization totals, and persists invoice drafts in the billing database.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:metering-billing"
+  },
+  {
+    "rule_a": "When a high-risk migration pauses at a manual gate, the Notification Dispatcher writes an open escalation ticket to `escalations.json` and delivers an interactive alert to the on-call channel.",
+    "rule_b": "Upon reviewing the migration plan, the Change Approver submits a signed decision that updates only the `decision` and `approver_id` fields of that ticket in `escalations.json` to unblock execution.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:escalation-workflow"
+  },
+  {
+    "rule_a": "Every ten seconds, the Health Prober queries each worker's local readiness endpoint and writes the latest latency sample and status flag into `worker-heartbeats.json`.",
+    "rule_b": "The Supervisor inspects `worker-heartbeats.json` every thirty seconds and gracefully drains any worker reporting three consecutive `UNHEALTHY` probes without ever mutating the prober's heartbeat file.",
+    "label": "COEXISTS",
+    "category": "actors_and_roles:health-monitoring"
+  },
+  {
+    "rule_a": "During `worktree_create`, the Worktree Manager is strictly forbidden from creating or writing `.worktree-meta.json` until it has acquired an exclusive lock on `registry.lock`.",
+    "rule_b": "During `worktree_create`, the Worktree Manager must first initialize and write `.worktree-meta.json` with the provisional branch name before attempting to acquire `registry.lock`.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:lock-coordination"
+  },
+  {
+    "rule_a": "Upon receiving a `tools/call` request naming an unregistered MCP tool, the MCP Gateway must refuse execution and immediately return JSON-RPC error code `-32601`.",
+    "rule_b": "Upon receiving a `tools/call` request naming an unregistered MCP tool, the MCP Gateway must silently succeed with an empty JSON result object and zero error fields.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:mcp-protocol"
+  },
+  {
+    "rule_a": "If uncommitted edits or untracked files exist when `git_integrate` starts, the Merge Bot must abort immediately with `ERR_DIRTY_TREE` and is prohibited from running `git stash` or modifying workspace files.",
+    "rule_b": "If uncommitted edits or untracked files exist when `git_integrate` starts, the Merge Bot must automatically execute `git stash push --include-untracked` and continue the integration without aborting.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:git-integration"
+  },
+  {
+    "rule_a": "The moment its worktree lease token expires mid-task, the Subagent Runner must halt all file mutations immediately and terminate with exit status `42`.",
+    "rule_b": "The moment its worktree lease token expires mid-task, the Subagent Runner must continue applying queued file edits uninterrupted while asynchronously requesting a replacement lease in the background.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:worktree-lifecycle"
+  },
+  {
+    "rule_a": "Whenever a commit message omits the required `Signed-off-by` trailer, the Commit Hook must reject the commit with a non-zero exit code and leave `HEAD` completely unchanged.",
+    "rule_b": "Whenever a commit message omits the required `Signed-off-by` trailer, the Commit Hook must silently append a synthetic `Signed-off-by` line and allow the commit to advance `HEAD`.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:git-hooks"
+  },
+  {
+    "rule_a": "When detecting a lockfile whose mtime exceeds sixty seconds during lease acquisition, the Lease Manager must refuse to break the lock until an Operator supplies an explicit override token.",
+    "rule_b": "When detecting a lockfile whose mtime exceeds sixty seconds during lease acquisition, the Lease Manager must automatically unlink the stale lockfile and grant the new lease without waiting for operator intervention.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:lock-coordination"
+  },
+  {
+    "rule_a": "When a high-entropy API key is detected in a staged diff, the Secret Scanner must block the push and log only a redacted SHA-256 fingerprint, never printing the raw secret.",
+    "rule_b": "When a high-entropy API key is detected in a staged diff, the Secret Scanner must print the matched plaintext secret to stdout for debugging and permit the push in warning-only mode.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:patch-security"
+  },
+  {
+    "rule_a": "If an incoming `tools/call` payload omits a schema-required parameter, the MCP Tool Dispatcher must reject the call before invoking the handler and return a structured `INVALID_PARAMS` fault.",
+    "rule_b": "If an incoming `tools/call` payload omits a schema-required parameter, the MCP Tool Dispatcher must coerce the missing field to `null` and invoke the underlying tool handler normally.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:mcp-protocol"
+  },
+  {
+    "rule_a": "During scheduled cleanup, the Garbage Collector is forbidden from deleting any worktree directory whose owning PID still appears in `active-sessions.json`, regardless of the directory's age.",
+    "rule_b": "During scheduled cleanup, the Garbage Collector must unconditionally delete every worktree directory older than twenty-four hours, even when its owning PID is still listed in `active-sessions.json`.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:worktree-lifecycle"
+  },
+  {
+    "rule_a": "On encountering a merge conflict inside `CHANGELOG.md` during an automated rebase, the Rebase Driver must preserve standard conflict markers in the working tree and pause in `REBASE_CONFLICT` state.",
+    "rule_b": "On encountering a merge conflict inside `CHANGELOG.md` during an automated rebase, the Rebase Driver must automatically resolve every conflict using `--theirs` and finish the rebase without pausing.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:git-rebase"
+  },
+  {
+    "rule_a": "If appending an event to `audit-trail.log` fails with `ENOSPC`, the Audit Logger must fail closed and abort the triggering privileged action so no unaudited mutation can succeed.",
+    "rule_b": "If appending an event to `audit-trail.log` fails with `ENOSPC`, the Audit Logger must suppress the disk error, discard the log record, and allow the triggering privileged action to complete.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:audit-compliance"
+  },
+  {
+    "rule_a": "When a client reuses an existing `idempotency_key` with different tool arguments, the Session Broker must reject the request with `409 Conflict` and must not replay the cached response.",
+    "rule_b": "When a client reuses an existing `idempotency_key` with different tool arguments, the Session Broker must ignore the argument mismatch and return the previously cached response with `200 OK`.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:idempotency"
+  },
+  {
+    "rule_a": "Upon receiving an unsigned release bundle for publication, the Artifact Publisher must move the archive into quarantine, emit a verification error, and refuse to update `latest-manifest.json`.",
+    "rule_b": "Upon receiving an unsigned release bundle for publication, the Artifact Publisher must publish the archive to the release bucket immediately and update `latest-manifest.json` with `signature: null`.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:release-gating"
+  },
+  {
+    "rule_a": "Immediately after receiving a refresh-token revocation webhook, the Auth Proxy must purge the session from its cache and reject all subsequent tool calls for that session with `401 Unauthorized`.",
+    "rule_b": "Immediately after receiving a refresh-token revocation webhook, the Auth Proxy must keep the cached short-lived access token active and continue forwarding tool calls until the access token's original expiry timestamp.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:auth-delegation"
+  },
+  {
+    "rule_a": "On any non-fast-forward push targeting `refs/heads/release/*`, the Branch Protector must unconditionally reject the ref update with zero exemptions for commit message flags or user roles.",
+    "rule_b": "On any non-fast-forward push targeting `refs/heads/release/*`, the Branch Protector must accept the ref update whenever the head commit message includes the `[force-ok]` directive.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:branch-protection"
+  },
+  {
+    "rule_a": "When persisting an updated `checkpoint-index.yaml`, the Checkpoint Archiver must write the complete document to a sibling temporary file, call `fsync`, and atomically rename it into place.",
+    "rule_b": "When persisting an updated `checkpoint-index.yaml`, the Checkpoint Archiver must truncate `checkpoint-index.yaml` in place and stream entries directly without creating temporary files or invoking `fsync`.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:checkpointing"
+  },
+  {
+    "rule_a": "Once a tenant exceeds its per-minute tool invocation ceiling, the Quota Enforcer must immediately reject additional calls with `429 Too Many Requests` and is prohibited from buffering them.",
+    "rule_b": "Once a tenant exceeds its per-minute tool invocation ceiling, the Quota Enforcer must accept additional calls into an unbounded in-memory queue and dispatch them automatically when the next minute begins.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:rate-limiting"
+  },
+  {
+    "rule_a": "When a job terminates with `ERR_POLICY_DENIED`, the Scheduler must transition the job directly to terminal `FAILED` status and never schedule an automatic retry.",
+    "rule_b": "When a job terminates with `ERR_POLICY_DENIED`, the Scheduler must automatically requeue the job up to three times with exponential backoff before marking it `FAILED`.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:queue-scheduling"
+  },
+  {
+    "rule_a": "When a worker process attempts an outbound TCP connection inside the sandbox, the Sandbox Executor must block every unapproved destination socket by default and return `EACCES`.",
+    "rule_b": "When a worker process attempts an outbound TCP connection inside the sandbox, the Sandbox Executor must permit all outbound HTTPS traffic on port `443` to public hosts without prior allowlisting.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:sandbox-isolation"
+  },
+  {
+    "rule_a": "While applying a unified diff to a worktree, the Patch Applier must enforce zero-fuzz context matching (`--fuzz=0`) and fail the operation if any hunk requires line-offset adjustment.",
+    "rule_b": "While applying a unified diff to a worktree, the Patch Applier must automatically accept shifted hunks with up to three lines of fuzz and report clean success.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:patch-application"
+  },
+  {
+    "rule_a": "Upon receiving `SIGTERM`, the Indexer Daemon must stop accepting new queue entries, flush all in-memory index segments to disk, and exit cleanly once persistence completes.",
+    "rule_b": "Upon receiving `SIGTERM`, the Indexer Daemon must invoke `_exit(0)` immediately without flushing buffered index segments to disk so shutdown finishes in under one millisecond.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:code-indexing"
+  },
+  {
+    "rule_a": "If a child subagent exceeds its execution timeout, the Coordinator must send `SIGKILL` to the child process group and discard every unverified partial artifact produced by that run.",
+    "rule_b": "If a child subagent exceeds its execution timeout, the Coordinator must preserve the child's partial artifacts and promote them directly into the parent task's verified output directory.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:agent-handoff"
+  },
+  {
+    "rule_a": "When a server attempts to register an MCP tool whose name already exists in the active registry, the Registry Maintainer must reject the registration with `ERR_DUPLICATE_TOOL` and keep the original descriptor intact.",
+    "rule_b": "When a server attempts to register an MCP tool whose name already exists in the active registry, the Registry Maintainer must silently replace the existing descriptor with the newly submitted definition.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:mcp-registry"
+  },
+  {
+    "rule_a": "When executing scheduled `git gc` on a shared repository, the Local Git Daemon must check for `.git/worktrees/*/locked` files and abort object pruning whenever any linked worktree is locked.",
+    "rule_b": "When executing scheduled `git gc` on a shared repository, the Local Git Daemon must run `git gc --prune=now` unconditionally, purging unreferenced loose objects even while `.git/worktrees/*/locked` files are present.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:git-maintenance"
+  },
+  {
+    "rule_a": "If a critical escalation remains unacknowledged for five minutes, the Escalation Handler must page the secondary on-call rotation and keep the ticket state set to `OPEN`.",
+    "rule_b": "If a critical escalation remains unacknowledged for five minutes, the Escalation Handler must automatically close the ticket as `RESOLVED_TIMEOUT` without notifying any secondary on-call rotation.",
+    "label": "CONTRADICTS",
+    "category": "actors_and_roles:escalation-workflow"
+  },
+  {
+    "rule_a": "When an established RPC WebSocket connection drops mid-session due to a transient transport error or idle timeout, the client daemon must automatically reconnect with exponential backoff and replay unacknowledged idempotent requests without restarting the user session.",
+    "rule_b": "When the server rejects an RPC handshake with a protocol version mismatch frame, the client daemon must abort reconnection, clear cached capability descriptors, and prompt a full binary reload instead of retrying the incompatible session.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:exception_vs_normal_branch"
+  },
+  {
+    "rule_a": "On a remote build cache read that completes with HTTP 200 within the configured 500ms deadline, the worker must validate the SHA-256 digest of the fetched artifact blob before extracting it into the local action sandbox.",
+    "rule_b": "When the remote build cache endpoint returns HTTP 503 or exceeds the 500ms read deadline, the worker must log a single degraded-mode warning and execute the build action locally rather than failing the pipeline.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:exception_vs_normal_branch"
+  },
+  {
+    "rule_a": "During a `git-upload-pack` negotiation where at least one client-advertised `have` OID matches a valid local commit, the server must generate a thin delta-compressed packfile containing only objects unreachable from the negotiated common ancestor set.",
+    "rule_b": "If none of the client's advertised `have` OIDs can be resolved in the repository object database, the server must discard those unknown OIDs and fall back to sending a complete object closure for the requested `want` tips.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:exception_vs_normal_branch"
+  },
+  {
+    "rule_a": "For backend pools with at least one healthy upstream member passing consecutive HTTP `/healthz` probes, the reverse proxy must route incoming GET requests using least-outstanding-requests load balancing while preserving persistent HTTP/2 upstream streams.",
+    "rule_b": "When every upstream member in a backend pool is marked unhealthy and the route defines a `stale-if-error` directive, the reverse proxy must serve the expired cached response body with a `Warning: 110` header instead of returning HTTP 502.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:exception_vs_normal_branch"
+  },
+  {
+    "rule_a": "When multiple concurrent readers miss the same hot cache key and the leader's origin request succeeds normally, only the leader goroutine queries the origin while coalesced followers block and share the resulting deserialized payload.",
+    "rule_b": "If the leader goroutine panics or its caller context is cancelled before the origin response arrives, the singleflight coordinator must detach the failed waiter and promote the next waiting caller to issue a fresh origin fetch.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:exception_vs_normal_branch"
+  },
+  {
+    "rule_a": "Under normal Linux operation where the `inotify` descriptor initializes cleanly for all tracked directories, the workspace daemon must subscribe to kernel directory events and debounce file-change notifications over a 75ms sliding window before triggering incremental rebuilds.",
+    "rule_b": "When `inotify_add_watch` fails with `ENOSPC` due to exhausted system watch limits, the workspace daemon must fall back to periodic stat-based directory polling every 2 seconds and emit an actionable remediation hint to stderr.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:exception_vs_normal_branch"
+  },
+  {
+    "rule_a": "When creating `.git/index.lock` with `O_CREAT | O_EXCL` succeeds, the staging engine must write the updated index entries completely, fsync the file descriptor, and atomically rename the lockfile over `.git/index`.",
+    "rule_b": "If creating `.git/index.lock` fails with `EEXIST`, the staging engine must immediately abort the write without modifying `.git/index`, leave the existing lockfile untouched, and return exit code 128 naming the conflicting lock path.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:exception_vs_normal_branch"
+  },
+  {
+    "rule_a": "When a TLS client offers `h2` in its ALPN extension and presents a cipher suite permitted by the HTTP/2 profile, the HTTP server must negotiate HTTP/2 and send an initial `SETTINGS` frame before dispatching application handlers.",
+    "rule_b": "When a TLS client omits ALPN or negotiates a TLS 1.2 cipher suite blacklisted by RFC 9113, the HTTP server must decline `h2` and downgrade the connection to HTTP/1.1 rather than terminating the handshake with `INADEQUATE_SECURITY`.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:exception_vs_normal_branch"
+  },
+  {
+    "rule_a": "When the primary shard owning a key's consistent-hash slot is reachable, write operations must route directly to that primary node and wait for synchronous replication to one in-sync replica before acknowledging success.",
+    "rule_b": "If the primary shard for a slot is unreachable due to a network partition or crash, write operations must route to the next clockwise healthy node as a hinted-handoff buffer with a 60-second TTL until primary recovery.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:exception_vs_normal_branch"
+  },
+  {
+    "rule_a": "Newly written cache index entries created under format version 3 must store 32-byte BLAKE3 content digests alongside explicit compression codec tags in every record header.",
+    "rule_b": "Legacy format version 2 index entries migrated from prior releases that carry 20-byte SHA-1 digests and omit codec tags must still be readable as zlib-compressed records until overwritten by compaction.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:legacy_vs_new_records"
+  },
+  {
+    "rule_a": "All workspace manifest files newly generated by the CLI must serialize dependency paths as workspace-relative POSIX strings and include a mandatory `schemaVersion: 4` top-level field.",
+    "rule_b": "Migrated workspace manifests loaded from schema versions 2 and 3 that contain absolute OS-native dependency paths must be normalized in memory on read without automatically rewriting the on-disk manifest file.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:legacy_vs_new_records"
+  },
+  {
+    "rule_a": "Newly issued HTTP session records persisted to the shared Redis cluster must be encrypted with AES-256-GCM using the active key identifier and stored with a sliding 24-hour TTL.",
+    "rule_b": "Legacy session records written before key rotation using AES-128-CBC without a key-ID prefix must remain verifiable during the 7-day migration window and be re-encrypted on the next authenticated mutation.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:legacy_vs_new_records"
+  },
+  {
+    "rule_a": "In repositories initialized with the reftable backend, newly appended ref updates must write binary log blocks directly to `.git/reftable/` and never create loose files under `.git/logs/refs/`.",
+    "rule_b": "During reads on repositories migrated from loose refs before full compaction completes, the ref resolver must still parse preserved legacy `.git/logs/HEAD` text entries that predate the migration cutover timestamp.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:legacy_vs_new_records"
+  },
+  {
+    "rule_a": "Every newly cached HTTP response written by edge nodes must populate the `vary_hash` and `surrogate_keys` binary fields in the object metadata envelope before committing to disk storage.",
+    "rule_b": "Pre-existing cached objects migrated from version 1 disk slabs whose metadata envelopes lack a `surrogate_keys` section must default to an empty tag set and remain eligible for URL-based invalidation until TTL expiry.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:legacy_vs_new_records"
+  },
+  {
+    "rule_a": "Newly persisted task execution records in the coordinator SQLite ledger must populate `started_at_ns` and `finished_at_ns` as 64-bit monotonic-adjusted Unix nanosecond integers and reject null timestamps.",
+    "rule_b": "Historical task records imported from legacy JSONL ledgers where only second-precision RFC 3339 strings were recorded must be served with sub-second fields zero-padded and marked `precision: \"legacy_seconds\"` in query responses.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:legacy_vs_new_records"
+  },
+  {
+    "rule_a": "Newly provisioned API credentials created through the admin endpoint must store Argon2id key hashes with unique 16-byte salts and enforce a minimum 32-byte raw token entropy.",
+    "rule_b": "Legacy API credentials migrated from the v1 credential table that use unsalted SHA-256 digests must continue authenticating requests when marked `legacy_compat: true` until their scheduled deprecation date passes.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:legacy_vs_new_records"
+  },
+  {
+    "rule_a": "Newly added submodule entries created by `workspace submodule add` must store their repository metadata under `.git/modules/<encoded-name>/` and reference it via a relative `gitdir:` pointer file in the working tree.",
+    "rule_b": "Legacy submodules migrated from older checkouts that still contain an embedded `.git` directory directly inside the submodule path must remain readable by status and diff commands without forcing automatic relocation.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:legacy_vs_new_records"
+  },
+  {
+    "rule_a": "During the `dry-run` phase of a cache shard rebalance, the coordinator must compute the target slot assignment table, verify replica disk headroom, and exit without mutating cluster routing metadata or moving keys.",
+    "rule_b": "During the `commit` phase of a cache shard rebalance, the coordinator must acquire the cluster epoch lease, stream affected key ranges to destination nodes, and atomically publish the incremented routing epoch.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:distinct_lifecycle_phases"
+  },
+  {
+    "rule_a": "During server initialization before opening the listening TCP socket, the HTTP server must load TLS certificates, warm the routing trie, and fail fast with exit code 2 if any configured middleware fails validation.",
+    "rule_b": "During graceful teardown after receiving `SIGTERM`, the HTTP server must stop accepting new connections, send HTTP/2 `GOAWAY` frames, and wait up to 30 seconds for in-flight handlers to finish before closing sockets.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:distinct_lifecycle_phases"
+  },
+  {
+    "rule_a": "In `preview` mode, the worktree synchronization command must compute merge-base conflicts in an in-memory index and print a structured diff summary without touching the working tree, refs, or `.git/worktrees` metadata.",
+    "rule_b": "In `apply` mode, the worktree synchronization command must update the target branch ref via compare-and-swap, materialize resolved blobs into the worktree checkout, and record a reflog entry describing the sync operation.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:distinct_lifecycle_phases"
+  },
+  {
+    "rule_a": "During the startup warm-up phase before joining the active consistent-hash ring, a cache node must replay its local snapshot file and respond to `/readyz` probes with HTTP 503 so load balancers withhold live traffic.",
+    "rule_b": "Once the cache node enters steady-state serving after snapshot replay finishes, it must answer `/readyz` with HTTP 200 and enforce its configured LRU memory ceiling by evicting least-recently-used entries on write pressure.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:distinct_lifecycle_phases"
+  },
+  {
+    "rule_a": "During the `prepare` phase of repository garbage collection, the pack writer must build new `.pack` and `.idx` files under temporary names without deleting or unlinking any existing loose objects or active packfiles.",
+    "rule_b": "During the `prune` phase executed after the new packfile index is atomically registered and the grace period expires, garbage collection must unlink superseded packfiles and loose objects older than `gc.pruneExpire`.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:distinct_lifecycle_phases"
+  },
+  {
+    "rule_a": "During the DAG planning phase, the task runner must expand glob targets, detect dependency cycles, and hash all declared inputs without spawning subprocesses or creating output directories on disk.",
+    "rule_b": "During the task execution phase, the task runner must spawn worker subprocesses in topological order up to `--max-concurrency`, stream stdout and stderr to per-task log files, and write output artifacts upon exit code 0.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:distinct_lifecycle_phases"
+  },
+  {
+    "rule_a": "During the `pre-receive` hook phase on the Git server, policy validators may reject the entire push atomically by exiting non-zero before any branch ref in the repository is updated.",
+    "rule_b": "During the `post-receive` hook phase invoked after refs have already been updated, notification webhooks must run asynchronously and any non-zero hook exit status must not roll back the accepted push.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:distinct_lifecycle_phases"
+  },
+  {
+    "rule_a": "During the initial client handshake phase, the RPC broker must authenticate the bearer token, negotiate compression codecs, and assign a monotonically increasing session identifier before allowing any topic subscriptions.",
+    "rule_b": "During the client disconnect cleanup phase after the transport socket closes, the RPC broker must remove all ephemeral topic subscriptions owned by that session and release its held distributed advisory locks.",
+    "label": "COEXISTS",
+    "category": "branches_and_lifecycles:distinct_lifecycle_phases"
+  },
+  {
+    "rule_a": "When a client sends a `POST /v1/jobs` request reusing an active `Idempotency-Key` with a different JSON request body hash, the HTTP server must reject the request with status `422 Unprocessable Entity` and an `IDEMPOTENCY_PAYLOAD_MISMATCH` error code.",
+    "rule_b": "When a client sends a `POST /v1/jobs` request reusing an active `Idempotency-Key` with a different JSON request body hash, the HTTP server must ignore the new payload and return `200 OK` with the originally cached job response.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_return_code_conflict"
+  },
+  {
+    "rule_a": "When an authenticated client exceeds its per-minute token bucket quota on `/api/v2/search`, the edge gateway must immediately return `429 Too Many Requests` with a `Retry-After` header indicating seconds until the next token refill.",
+    "rule_b": "When an authenticated client exceeds its per-minute token bucket quota on `/api/v2/search`, the edge gateway must return `503 Service Unavailable` without a `Retry-After` header to avoid leaking tenant quota boundaries.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_return_code_conflict"
+  },
+  {
+    "rule_a": "When `repo-sync verify` completes with zero fatal errors but detects one or more unstaged drift warnings in tracked files, the CLI must exit with code 0 and print warnings to stderr.",
+    "rule_b": "When `repo-sync verify` completes with zero fatal errors but detects one or more unstaged drift warnings in tracked files, the CLI must exit with non-zero code 3 so CI pipelines treat drift as a failure.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_return_code_conflict"
+  },
+  {
+    "rule_a": "When an HTTP GET request to `/v1/artifacts/{id}` includes an `If-None-Match` header matching the current strong ETag of the artifact, the server must return `304 Not Modified` with an empty response body.",
+    "rule_b": "When an HTTP GET request to `/v1/artifacts/{id}` includes an `If-None-Match` header matching the current strong ETag of the artifact, the server must return `200 OK` with the full artifact body to guarantee deterministic proxy logging.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_return_code_conflict"
+  },
+  {
+    "rule_a": "When a cache client executes a conditional `PUT` whose `If-Match` version token is older than the key's current version, the cache node must return `412 Precondition Failed` without modifying the stored value.",
+    "rule_b": "When a cache client executes a conditional `PUT` whose `If-Match` version token is older than the key's current version, the cache node must return `409 Conflict` along with the latest version payload in the response body.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_return_code_conflict"
+  },
+  {
+    "rule_a": "When a non-maintainer pushes a force-update to a protected branch over Git Smart HTTP, the server must reject the HTTP POST with status `403 Forbidden` before invoking `git-receive-pack`.",
+    "rule_b": "When a non-maintainer pushes a force-update to a protected branch over Git Smart HTTP, the server must return HTTP `200 OK` and report the branch rejection exclusively inside the pkt-line `report-status` payload emitted by `git-receive-pack`.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_return_code_conflict"
+  },
+  {
+    "rule_a": "When a leased build task misses three consecutive 10-second worker heartbeats, the coordinator must transition the task directly to terminal state `FAILED` and require manual user intervention to re-enqueue it.",
+    "rule_b": "When a leased build task misses three consecutive 10-second worker heartbeats, the coordinator must release the lease, transition the task back to `QUEUED`, and automatically reschedule it on another healthy worker.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_state_transition_conflict"
+  },
+  {
+    "rule_a": "When a probe request sent in the `HALF_OPEN` circuit-breaker state fails with an upstream timeout, the proxy must immediately transition the breaker back to `OPEN` and reset the full cooldown timer.",
+    "rule_b": "When a probe request sent in the `HALF_OPEN` circuit-breaker state fails with an upstream timeout, the proxy must keep the breaker in `HALF_OPEN` until five consecutive probe failures occur before reopening the circuit.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_state_transition_conflict"
+  },
+  {
+    "rule_a": "When a user runs `git-flow-helper rebase --abort` during a conflicted merge step, the controller must reset `HEAD` and the index to `orig-head` and transition the workspace state machine from `REBASING` to `CLEAN`.",
+    "rule_b": "When a user runs `git-flow-helper rebase --abort` during a conflicted merge step, the controller must preserve the partially resolved index entries and transition the workspace state machine from `REBASING` to `DIRTY_STAGED`.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_state_transition_conflict"
+  },
+  {
+    "rule_a": "When a cache shard replica loses connectivity to a majority of cluster peers for more than 15 seconds, it must transition to `READ_ONLY` state and reject all local mutation commands until quorum is restored.",
+    "rule_b": "When a cache shard replica loses connectivity to a majority of cluster peers for more than 15 seconds, it must remain in `READ_WRITE` state and continue accepting local mutations under last-write-wins conflict resolution.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_state_transition_conflict"
+  },
+  {
+    "rule_a": "When an active distributed lock lease expires without renewal, the lock manager must immediately transition the lock record to `RELEASED` and increment the fencing token so another client can acquire it without delay.",
+    "rule_b": "When an active distributed lock lease expires without renewal, the lock manager must transition the lock record into a 30-second `QUARANTINE` state during which no client may acquire the lock until the prior holder confirms release.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_state_transition_conflict"
+  },
+  {
+    "rule_a": "When the canary instance error rate exceeds 2% over a 60-second window during progressive rollout, the orchestrator must immediately transition the rollout to `ROLLING_BACK` and drain all traffic away from the canary revision.",
+    "rule_b": "When the canary instance error rate exceeds 2% over a 60-second window during progressive rollout, the orchestrator must transition the rollout to `PAUSED` while keeping the current 10% canary traffic split active for operator inspection.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_state_transition_conflict"
+  },
+  {
+    "rule_a": "On a `SET` operation for a durable namespace, the cache server must synchronously write the mutation to the backing SQL store and wait for commit confirmation before sending the success acknowledgment to the client.",
+    "rule_b": "On a `SET` operation for a durable namespace, the cache server must update only in-memory slabs before acknowledging the client and flush the mutation asynchronously to the backing SQL store in a background batch.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_side_effect_conflict"
+  },
+  {
+    "rule_a": "When `worktree remove` is invoked without `--force` on a linked worktree containing untracked files, the command must abort before deleting any directory contents and leave all files on disk untouched.",
+    "rule_b": "When `worktree remove` is invoked without `--force` on a linked worktree containing untracked files, the command must recursively delete the worktree directory including untracked files and unregister its administrative entry under `.git/worktrees/`.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_side_effect_conflict"
+  },
+  {
+    "rule_a": "When an authorized `DELETE /v1/cache/keys/{key}` request deletes an existing key, the edge server must broadcast a synchronous purge RPC to every peer region before returning HTTP 204 to the caller.",
+    "rule_b": "When an authorized `DELETE /v1/cache/keys/{key}` request deletes an existing key, the edge server must purge only the local region's cache and rely exclusively on natural TTL expiration in remote regions without sending cross-region purge RPCs.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_side_effect_conflict"
+  },
+  {
+    "rule_a": "When a sandboxed build action exits with a non-zero status code, the task runner must immediately delete the action's temporary working directory to reclaim disk space before reporting the error.",
+    "rule_b": "When a sandboxed build action exits with a non-zero status code, the task runner must preserve the action's temporary working directory intact on disk and print its path so developers can inspect failed build outputs.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_side_effect_conflict"
+  },
+  {
+    "rule_a": "When an upstream origin returns a response containing `Cache-Control: no-store`, the reverse proxy must never persist any portion of the headers or payload to memory or disk cache tiers.",
+    "rule_b": "When an upstream origin returns a response containing `Cache-Control: no-store`, the reverse proxy must still cache the response body in ephemeral RAM for 5 seconds to absorb microbursts from concurrent clients.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_side_effect_conflict"
+  },
+  {
+    "rule_a": "When `git-maint gc --aggressive` runs on a bare mirror repository, it must preserve all existing reflog entries unchanged so operational audit trails remain intact across maintenance windows.",
+    "rule_b": "When `git-maint gc --aggressive` runs on a bare mirror repository, it must immediately expire and delete all reflog entries regardless of age before repacking reachable objects.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_side_effect_conflict"
+  },
+  {
+    "rule_a": "When a cache shard reaches its configured `maxmemory` ceiling and receives a new `PUT` command, it must reject the write with an `OOM` error and leave all existing cached keys untouched.",
+    "rule_b": "When a cache shard reaches its configured `maxmemory` ceiling and receives a new `PUT` command, it must evict the least-recently-used keys until sufficient slab space is freed and accept the new write.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_behavior_conflict"
+  },
+  {
+    "rule_a": "When an upstream backend closes the TCP connection mid-response during a proxied `POST /v1/payments` request, the reverse proxy must never retry automatically and must immediately return `502 Bad Gateway` to the client.",
+    "rule_b": "When an upstream backend closes the TCP connection mid-response during a proxied `POST /v1/payments` request, the reverse proxy must automatically retry the request up to two times against different healthy backend instances before returning an error.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_behavior_conflict"
+  },
+  {
+    "rule_a": "When `merge-service` detects overlapping edits to the same line range during an automated pull-request rebase, it must abort the rebase and report the exact conflicting file paths and hunk line numbers.",
+    "rule_b": "When `merge-service` detects overlapping edits to the same line range during an automated pull-request rebase, it must automatically resolve every conflict in favor of the replayed commit's changes (`-X theirs`) and complete the rebase without error.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_behavior_conflict"
+  },
+  {
+    "rule_a": "When an incoming `POST /v1/uploads` request uses `Transfer-Encoding: chunked` and its streamed body exceeds the 10 MiB limit, the HTTP server must immediately abort reading, respond with `413 Payload Too Large`, and close the connection.",
+    "rule_b": "When an incoming `POST /v1/uploads` request uses `Transfer-Encoding: chunked` and its streamed body exceeds the 10 MiB limit, the HTTP server must truncate the payload at 10 MiB and forward the truncated stream to the application handler.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_behavior_conflict"
+  },
+  {
+    "rule_a": "When the backing datastore confirms that a requested user profile ID does not exist, the cache middleware must write a 60-second negative-cache sentinel entry so repeated lookups for the missing ID do not hit the datastore.",
+    "rule_b": "When the backing datastore confirms that a requested user profile ID does not exist, the cache middleware must bypass cache insertion completely so every subsequent lookup queries the backing datastore directly for newly created profiles.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_behavior_conflict"
+  },
+  {
+    "rule_a": "When the workspace daemon receives `SIGHUP` and the updated `daemon.toml` file contains a syntax error, it must keep running with the previously loaded valid configuration and log a structured reload-error event.",
+    "rule_b": "When the workspace daemon receives `SIGHUP` and the updated `daemon.toml` file contains a syntax error, it must immediately terminate the process with exit code 1 rather than continuing with stale configuration.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_behavior_conflict"
+  },
+  {
+    "rule_a": "When an HTTP/2 client sends a `HEADERS` frame containing an uppercase header field name such as `X-Trace-Id`, the server must treat the stream as malformed and immediately reset it with `PROTOCOL_ERROR`.",
+    "rule_b": "When an HTTP/2 client sends a `HEADERS` frame containing an uppercase header field name such as `X-Trace-Id`, the server must silently lowercase the header name and process the request normally for compatibility.",
+    "label": "CONTRADICTS",
+    "category": "branches_and_lifecycles:same_branch_behavior_conflict"
+  },
+  {
+    "rule_a": "Every MCP tool invocation received over stdio or Streamable HTTP must be validated against the tool's registered JSON Schema before dispatch, returning JSON-RPC error `-32602` on schema mismatch or when the serialized UTF-8 argument payload exceeds 256 KiB, and must additionally verify that every file-path argument resolves canonically inside the session's permitted workspace roots.",
+    "rule_b": "Prior to running any registered tool handler, the MCP server must validate incoming call arguments against that tool's JSON Schema and reject the request with JSON-RPC error `-32602` if validation fails or if the serialized UTF-8 payload is larger than 1 MiB.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:mcp-tool-dispatch"
+  },
+  {
+    "rule_a": "The in-memory L1 LRU cache must cap its resident entry heap usage at 128 MiB across all key namespaces combined, evicting the least-recently-used entries synchronously before admitting a new value whenever inserting that entry would breach the cap, and must refuse to cache any single item larger than 2 MiB.",
+    "rule_b": "To bound memory consumption, the L1 cache must keep total resident entry storage at or below 256 MiB by evicting least-recently-used keys before inserting new records whenever an insertion would otherwise push total usage past that ceiling.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:cache-eviction"
+  },
+  {
+    "rule_a": "Whenever the storage engine rotates to a new write-ahead log segment, it must write and flush the segment header with a CRC32C checksum, call `fsync` on the newly created segment file, and subsequently `fsync` the containing WAL directory before acknowledging any commit written to that segment.",
+    "rule_b": "Before confirming any committed transaction that lands in a freshly rolled write-ahead log segment, the database engine must ensure the new WAL segment file itself has been flushed to durable storage via `fsync`.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:database-wal"
+  },
+  {
+    "rule_a": "Whenever the CLI reads from or writes to a disk-backed credentials file, it must enforce strict `0600` permissions by rejecting any file with group, world, or execute bits set, verify that the file is owned by the current effective UID, and prohibit opening or creating the credentials file through symbolic links.",
+    "rule_b": "Before loading credentials from a local disk file, the CLI must verify that no group or world permission bits are set on the file and abort with a security error if the permissions are looser than `0600`.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:cli-auth"
+  },
+  {
+    "rule_a": "Every schema migration executed by the CLI runner must acquire the advisory migration lock, run inside an explicit transaction whenever the SQL dialect permits transactional DDL, and record its SHA-256 checksum in `_schema_migrations` prior to releasing the lock.",
+    "rule_b": "For staging and production databases, the migration runner must hold the advisory migration lock across each migration step and persist the migration's SHA-256 checksum in `_schema_migrations` before unlocking; local developer sandboxes and ephemeral CI scratch databases are exempt from this locking and ledger requirement to speed up local iteration.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:database-migrations"
+  },
+  {
+    "rule_a": "An MCP HTTP server bound to a local interface must validate both the `Origin` and `Host` headers on every incoming request, rejecting any request whose `Host` is not `localhost` or `127.0.0.1` or whose `Origin` does not match an explicit allowlist, and must terminate SSE streams that remain idle for more than 60 seconds.",
+    "rule_b": "Local MCP HTTP servers must inspect the `Host` header of incoming requests to ensure DNS rebinding cannot target non-loopback hostnames (`localhost` or `127.0.0.1`), and must close idle Server-Sent Events streams after no more than 300 seconds of inactivity.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:mcp-transport"
+  },
+  {
+    "rule_a": "Upon committing a write to a primary configuration record, the cache coordinator must synchronously purge the affected key from all local shard caches and publish an invalidation broadcast that is acknowledged by every healthy read replica before returning success, capping stale-read windows at 500 milliseconds under normal operation.",
+    "rule_b": "Whenever a configuration record is updated, the service must purge the corresponding entry from the local cache and emit an invalidation event to peer nodes so that cached copies do not remain stale for longer than 5 seconds under normal operation.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:cache-invalidation"
+  },
+  {
+    "rule_a": "When invoked with `--format json`, every CLI subcommand\u2014including interactive helpers and diagnostic utilities\u2014must write exclusively a single valid JSON document to `stdout`, emit all human-readable progress logs and warnings strictly to `stderr`, and include a top-level `schema_version` integer field in every emitted JSON envelope.",
+    "rule_b": "For non-interactive data-query subcommands invoked with `--format json`, the CLI must keep `stdout` free of progress text or warning banners so that `stdout` parses cleanly as a single valid JSON document, routing diagnostic messages to `stderr` instead.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:cli-output"
+  },
+  {
+    "rule_a": "Each worker process's database connection pool must cap open connections at 16, fail any connection checkout that waits longer than 2 seconds with a typed pool-exhaustion error, and run a lightweight `SELECT 1` liveness probe before handing out any idle connection that has been parked for more than 30 seconds.",
+    "rule_b": "Worker processes must bound their database pool to at most 64 concurrent open connections and must fail pending checkout requests with a pool-exhaustion error if no connection becomes available within 10 seconds.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:database-connections"
+  },
+  {
+    "rule_a": "Workspace index writers must obtain an exclusive lock using atomic `O_CREAT | O_EXCL` lockfile creation populated with the writer's PID, hostname, and monotonic start timestamp, must never forcibly break an existing lock without confirming the owning PID is no longer alive on the same host, and must time out and abort with exit code 75 if acquisition takes more than 5 seconds.",
+    "rule_b": "Before mutating the workspace index, a writer must acquire an exclusive lockfile and must not block for more than 30 seconds waiting on contention, aborting with exit code 75 whenever the lock acquisition times out.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:fs-locking"
+  },
+  {
+    "rule_a": "Prior to writing structured logs or exporting OpenTelemetry spans, the telemetry pipeline must scrub all authorization headers, bearer tokens, API keys, database connection strings, and email addresses across request headers, query parameters, and serialized payloads, and must drop the entire event if redaction encounters an unexpected parser error.",
+    "rule_b": "Before emitting structured log records or trace spans, the telemetry exporter must redact authorization headers, bearer tokens, and API keys wherever they appear in HTTP headers or query strings so raw credentials never leave the process.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:telemetry-redaction"
+  },
+  {
+    "rule_a": "Whenever the CLI loads a `.toolrc.toml` file, it must reject unrecognized keys, invalid field types, and any hook path resolving outside the repository root with a nonzero exit code, while ignoring shell-interpolation directives across all configuration fields.",
+    "rule_b": "During parsing of a repository-local `.toolrc.toml` configuration file, the CLI must validate known fields against their expected schema types and exit with a nonzero status code on type mismatches or hook paths escaping the repository root; unknown extension keys may be ignored with a warning to preserve forward compatibility with newer CLI versions.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:cli-config"
+  },
+  {
+    "rule_a": "Adding a secondary index to any table exceeding 10,000 rows must use concurrent non-blocking index construction with `lock_timeout` set to at most 2 seconds, must abort cleanly on lock contention without leaving an invalid index behind, and must run `ANALYZE` on the table immediately after index completion.",
+    "rule_b": "On tables containing more than 100,000 rows, secondary index creation must run using the database's concurrent non-blocking mode with a `lock_timeout` no higher than 10 seconds so active reads and writes are not stalled indefinitely.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:database-indexing"
+  },
+  {
+    "rule_a": "The JSON-RPC stdio transport must frame every message with a valid `Content-Length` header in ASCII decimal, reject any frame declaring a body larger than 4 MiB before allocating the full buffer, validate that the received body is well-formed UTF-8 without NUL bytes, and discard malformed frames with a protocol error rather than desynchronizing the stream.",
+    "rule_b": "Incoming JSON-RPC messages over stdio must carry a `Content-Length` header and be rejected prior to full buffer allocation whenever the declared payload size exceeds 16 MiB, preventing unbounded memory growth from oversized frames.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:rpc-framing"
+  },
+  {
+    "rule_a": "Every value persisted to the disk-backed build cache must be serialized in deterministic canonical CBOR prefixed with an explicit format-version byte and suffixed with a BLAKE3 integrity digest, and cache readers must treat any version mismatch or digest failure as a cache miss and unlink the corrupt entry.",
+    "rule_b": "Disk-backed build cache entries must embed a format-version identifier alongside the serialized payload, and readers encountering an unrecognized format version must treat the lookup as a cache miss rather than attempting to deserialize incompatible bytes.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:cache-serialization"
+  },
+  {
+    "rule_a": "Outbound HTTP calls from the CLI sync engine may retry only idempotent operations (`GET`, `HEAD`, `PUT`, `DELETE`, or `POST` bearing an `Idempotency-Key` header) upon transient 429/502/503/504 responses or socket resets, performing at most 3 retries with full-jitter exponential backoff, honoring any server-supplied `Retry-After` delay, and immediately giving up without retrying if `Retry-After` exceeds 30 seconds.",
+    "rule_b": "The CLI sync engine must limit automatic retries for failed outbound HTTP requests to at most 5 attempts, must refrain from retrying `POST` calls that lack an `Idempotency-Key`, and must observe any `Retry-After` delay returned by the server whenever it retries a rate-limited request.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:retry-policy"
+  },
+  {
+    "rule_a": "Every third-party WebAssembly plugin must run inside a capability-restricted sandbox with zero network access, strictly read-only filesystem mounts limited to declared inputs, a hard 64 MiB linear-memory cap, and forced termination after at most 5 seconds of wall-clock execution time.",
+    "rule_b": "Untrusted WebAssembly plugins executed by the runner must be constrained to at most 256 MiB of linear memory, prevented from writing outside designated output directories, and terminated if wall-clock runtime exceeds 30 seconds; plugins signed by verified organization publishers are permitted to request outbound HTTPS access or extended memory budgets via manifest capabilities.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:plugin-sandbox"
+  },
+  {
+    "rule_a": "Every ledger balance-transfer transaction must execute at `SERIALIZABLE` isolation with a per-statement timeout of at most 3 seconds, must acquire account rows in ascending `account_id` order to avoid deadlocks, and must fail the transfer immediately if any participating account's post-transfer balance would become negative.",
+    "rule_b": "Ledger balance-transfer transactions must run with at least `REPEATABLE READ` isolation, enforce a statement timeout no greater than 15 seconds, and reject any transfer that would leave a participating account with a negative balance.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:database-transactions"
+  },
+  {
+    "rule_a": "Every file read, write, rename, and delete requested by an agent tool must resolve all symbolic links along both the source and destination paths via `realpath`, reject any resolved path falling outside the canonical workspace root or targeting the `.git/hooks` directory, and open descriptors with `O_NOFOLLOW` to prevent TOCTOU races.",
+    "rule_b": "File write and delete operations executed on behalf of agent tools must canonicalize target paths after resolving symbolic links and block any operation whose resolved target lies outside the active workspace root directory.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:workspace-isolation"
+  },
+  {
+    "rule_a": "Automated database snapshots must be encrypted at rest with AES-256-GCM using a KMS-managed data key, accompanied by a signed SHA-256 chunk manifest covering every snapshot file, and verified via an automated checksum-and-header integrity pass before the backup job marks the snapshot as `READY`.",
+    "rule_b": "Before transitioning an automated database snapshot to the `READY` state, the backup controller must encrypt snapshot artifacts at rest and generate a SHA-256 checksum manifest covering all files included in the snapshot.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:backup-snapshot"
+  },
+  {
+    "rule_a": "Whenever a CLI command fails due to invalid user arguments, it must emit a usage hint to `stderr` and terminate with exit code `2`; authentication failures must terminate with exit code `3`; network or upstream timeouts must terminate with exit code `4`; and no unhandled exception may ever exit with code `0`.",
+    "rule_b": "The CLI must exit with code `2` whenever argument parsing or flag validation fails, and must guarantee that any unhandled runtime error terminates the process with a nonzero exit status rather than returning `0`.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:cli-exit-codes"
+  },
+  {
+    "rule_a": "Before publishing a new Protobuf or JSON Schema revision to the registry, the schema gate must verify both backward and forward compatibility against the immediately preceding active revision as well as every active revision from the past 90 days, forbid any field removal or type narrowing, and ensure every new field is optional or carries an explicit default.",
+    "rule_b": "Prior to accepting a schema publication into the registry, the compatibility checker must verify backward compatibility against the immediately preceding active version and reject changes that narrow an existing field's data type.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:schema-validation"
+  },
+  {
+    "rule_a": "The MCP gateway must enforce a sliding-window rate limit of at most 60 tool calls per minute per API token and 600 calls per minute globally across the tenant, returning HTTP `429` with `Retry-After`, `X-RateLimit-Limit`, and `X-RateLimit-Remaining` headers whenever either threshold is exceeded.",
+    "rule_b": "To protect backend tools from traffic spikes, the MCP gateway must cap each API token at no more than 120 tool calls per minute and respond with HTTP `429` including a `Retry-After` header when a caller breaches that quota.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:rate-limiting"
+  },
+  {
+    "rule_a": "The artifact store must address every uploaded build blob by its SHA-256 digest, stream-verify the digest before committing the object into the immutable store, reject uploads larger than 100 MiB with HTTP `413`, and refuse to overwrite an existing digest key whose stored bytes differ from the incoming payload.",
+    "rule_b": "Build artifacts uploaded to the object store must be indexed by their SHA-256 content digest, verified against the declared digest prior to publication, and rejected with HTTP `413` if the upload exceeds 512 MiB.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:artifact-storage"
+  },
+  {
+    "rule_a": "Before the client completes the MCP handshake with `notifications/initialized`, the server must reject every non-`initialize` request with JSON-RPC error `-32002` and must negotiate protocol versions strictly against its exact supported list without ever falling back silently to an older revision.",
+    "rule_b": "Until an MCP client finishes the initial handshake, the server must reject `tools/call` and `resources/read` requests with JSON-RPC error `-32002` and decline unsupported protocol revisions rather than downgrading silently; lightweight diagnostic methods such as `ping` or metadata probes may optionally be answered prior to initialization to assist health checks during startup.",
+    "label": "A_STRONGER",
+    "category": "directional_strengthen_weaken:mcp-protocol"
+  },
+  {
+    "rule_a": "Cached DNS and service-discovery records stored in the local resolver cache must never be retained beyond a maximum TTL of 300 seconds, regardless of whether the upstream DNS response advertises a longer expiry.",
+    "rule_b": "Every entry placed in the local service-discovery cache must carry an explicit finite TTL capped at 60 seconds\u2014clamping any longer upstream TTL down to 60 seconds\u2014and the cache must additionally purge entries immediately upon receiving a health-check failure signal for the target endpoint.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:cache-ttl"
+  },
+  {
+    "rule_a": "Database queries executed inside external HTTP API handlers must supply all caller-provided filter values and identifiers through bound SQL parameters or allowlisted enums rather than concatenating untrusted request strings directly into SQL text.",
+    "rule_b": "Across the entire codebase\u2014including external API handlers, background workers, and internal admin CLI commands\u2014all SQL queries must use bound parameters for dynamic values, static allowlists for dynamic column or sort identifiers, and an enforced result-set cap of at most 10,000 rows per query unless explicitly streamed via a server-side cursor.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:database-query-safety"
+  },
+  {
+    "rule_a": "In release builds distributed to end users, the CLI must refuse plaintext API keys and database passwords supplied via positional arguments or `--token`/`--password` command-line flags so secrets do not leak into process tables; local debug and integration-test binaries are exempt from this restriction to simplify scripted smoke tests during development.",
+    "rule_b": "Across every build profile without exception, the CLI must reject plaintext secrets passed via command-line flags, positional arguments, or environment variables, accepting credentials exclusively from stdin or a `0600` file descriptor and zeroing secret buffers before exiting.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:cli-flags"
+  },
+  {
+    "rule_a": "When servicing an MCP `resources/read` request for a text document, the server must cap the returned content size at 4 MiB and return a JSON-RPC error if the target resource exceeds that limit.",
+    "rule_b": "Every MCP `resources/read` handler\u2014for both text and binary resources\u2014must enforce a hard payload ceiling of 1 MiB before reading the entire resource into memory, verify that declared `text/*` resources contain valid UTF-8 without embedded NUL bytes, and reject oversized or malformed resources with a structured JSON-RPC error.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:mcp-resources"
+  },
+  {
+    "rule_a": "Production transactional database backups must be retained for at least 14 days in durable storage isolated from the primary database host's failure domain so a single-node outage cannot destroy live data and backups together; non-production staging snapshots are exempt from the 14-day minimum and may be pruned after 48 hours to save storage costs.",
+    "rule_b": "Every transactional database backup across all environments must be retained for at least 35 days under WORM object-lock immutability and synchronously replicated to a secondary geographic region isolated from the primary host before reporting backup completion.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:database-backups-retention"
+  },
+  {
+    "rule_a": "When a cache key misses under concurrent load, the cache proxy must coalesce simultaneous lookups for the same key within each process so no more than one origin fetch runs per key per node, enforcing a timeout of at most 10 seconds on each origin request.",
+    "rule_b": "To eliminate cache stampedes across concurrent callers, the cache layer must deduplicate in-flight origin fetches per key both within each process and across cluster peers via distributed lease locking, bound every origin fetch to a 2-second timeout, and cap concurrent origin fetches per upstream service at 32 requests.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:cache-stampede"
+  },
+  {
+    "rule_a": "Before replacing the installed executable during a self-update, the CLI updater must download the release archive exclusively over HTTPS with TLS certificate verification enabled and confirm that its SHA-256 hash matches the published checksum manifest.",
+    "rule_b": "The CLI self-updater must fetch release artifacts and manifests exclusively over TLS 1.3 with strict certificate validation, verify both the artifact's SHA-256 digest and an Ed25519 cryptographic signature against a pinned release public key, and install the new binary via an atomic rename on the same filesystem so partial upgrades never leave a broken executable.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:cli-upgrades"
+  },
+  {
+    "rule_a": "Any database service querying tables tagged as containing personally identifiable information must connect over TLS with server certificate verification and must never emit raw PII column values into application error messages or query logs.",
+    "rule_b": "Every service accessing PII-tagged database tables must connect over mutual TLS with strict certificate validation, encrypt sensitive PII columns at the application layer before write using per-tenant envelope keys, suppress all raw PII values from logs, error traces, and metrics labels, and write an immutable audit entry recording the caller identity and row count for each read.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:database-schema-pii"
+  },
+  {
+    "rule_a": "An MCP server handling asynchronous tool calls must cap the number of concurrently executing tool invocations per client session at 32 and reject excess requests with JSON-RPC error `-32005` rather than queuing them unboundedly in memory.",
+    "rule_b": "Each MCP client session must be limited to at most 8 concurrently active tool executions\u2014immediately rejecting any overflow request with JSON-RPC error `-32005`\u2014and the server must propagate `notifications/cancelled` signals to abort running tool contexts within 250 milliseconds while enforcing a hard 60-second execution deadline per invocation.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:mcp-concurrency"
+  },
+  {
+    "rule_a": "Whenever the CLI updates its persistent workspace state file, it must write the complete payload to a temporary sibling file in the same directory and move it into place with an atomic `rename` so readers never observe a half-written file.",
+    "rule_b": "All mutations to persistent workspace state and configuration files must stream the serialized payload to a freshly created temporary file in the target directory with `0600` permissions, invoke `fsync` on the temporary descriptor before closing, replace the destination via atomic `rename`, and `fsync` the parent directory to guarantee crash durability.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:fs-atomic-writes"
+  },
+  {
+    "rule_a": "Public list endpoints backed by the relational database must enforce an upper bound of at most 200 items per page and include a deterministic tie-breaker column (such as primary key `id`) in every `ORDER BY` clause so pages do not drift or duplicate rows.",
+    "rule_b": "Every relational list query exposed by the API must use opaque keyset-cursor pagination rather than SQL `OFFSET`, include the unique primary key as the final tie-breaker in the `ORDER BY` clause, cap requested page sizes at 50 rows, and reject malformed or tampered cursor tokens with HTTP `400`.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:database-pagination"
+  },
+  {
+    "rule_a": "In multi-tenant deployments, every Redis cache key holding customer-scoped data must begin with the authenticated `tenant_id` namespace prefix so requests from one tenant can never collide with or read another tenant's cached records.",
+    "rule_b": "Every key stored in shared Redis clusters\u2014both customer-scoped records and tenant-derived metadata\u2014must begin with the structured prefix `<tenant_id>:<env>:<schema_ver>:<namespace>:`, restrict key bytes to printable non-whitespace ASCII, and hash suffixes whenever total key length would exceed 256 bytes while keeping the leading `<tenant_id>:` prefix unaltered.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:cache-key-namespacing"
+  },
+  {
+    "rule_a": "When the user passes `--dry-run` to a deployment or cleanup subcommand, the CLI must avoid issuing any mutating HTTP or RPC requests to remote APIs and must report the planned actions before exiting.",
+    "rule_b": "Across every subcommand supporting `--dry-run`, the CLI must guarantee complete side-effect isolation\u2014performing zero mutating remote API/RPC calls, zero database writes, and zero modifications to local workspace or cache files\u2014while printing a deterministic machine-parseable plan diff of every action that would have occurred.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:cli-dry-run"
+  },
+  {
+    "rule_a": "Standard read queries against soft-deletable domain tables must filter out rows where `deleted_at IS NOT NULL` unless an authorized administrative caller explicitly opts in via an `include_deleted` query parameter, ensuring archived records do not leak into regular application views.",
+    "rule_b": "All ORM and repository queries targeting soft-deletable tables must automatically inject `deleted_at IS NULL` at the query-builder layer\u2014permitting bypass only on audit-logged admin endpoints with explicit `include_deleted` authorization\u2014must back unique constraints with partial indexes scoped to `WHERE deleted_at IS NULL`, and must permanently purge soft-deleted rows once their 30-day recovery window expires.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:database-soft-delete"
+  },
+  {
+    "rule_a": "An MCP server running over the stdio transport must never write diagnostic log lines or stack traces to `stdout`, because `stdout` is reserved exclusively for framed JSON-RPC protocol messages; all diagnostics must go to `stderr` or a configured log file.",
+    "rule_b": "Regardless of transport mode, the MCP server must keep `stdout` strictly reserved for JSON-RPC protocol traffic, route all diagnostic output to `stderr` as newline-delimited JSON objects carrying `timestamp`, `level`, and `request_id` fields, and suppress `debug`-level records unless `--verbose` is explicitly enabled.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:mcp-logging"
+  },
+  {
+    "rule_a": "Downstream RPC clients must wrap calls in a circuit breaker that opens whenever the rolling 60-second error rate exceeds 50% across at least 20 requests, failing subsequent calls fast until a cooldown interval elapses.",
+    "rule_b": "Every downstream RPC client must run behind a per-dependency circuit breaker that trips open as soon as the rolling 60-second failure rate exceeds 25% across at least 10 requests or whenever 5 consecutive timeouts occur, failing calls fast during a 30-second cooldown and permitting only a single half-open probe request at a time before closing again.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:retry-circuit-breaker"
+  },
+  {
+    "rule_a": "When a database transaction fails with a serialization or deadlock error (`SQLSTATE 40001` or `40P01`), the transaction wrapper may retry only after rolling back the aborted transaction and must stop after at most 5 retry attempts.",
+    "rule_b": "On `SQLSTATE 40001` or `40P01` failures, the transaction wrapper must explicitly issue `ROLLBACK` before re-entering the closure, verify that the transaction callback is marked side-effect-free with respect to external APIs, cap retries at 3 attempts with randomized exponential backoff, and attach the retry count to the emitted failure metric if all attempts fail.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:database-deadlock-retry"
+  },
+  {
+    "rule_a": "Whenever the user sets the `DO_NOT_TRACK=1` environment variable or passes `--no-telemetry`, the CLI must immediately disable usage analytics and crash-report uploads so that zero telemetry beacons are sent over the network.",
+    "rule_b": "Usage telemetry and crash reporting must be disabled by default until the user explicitly opts in via `cli telemetry enable`, must remain unconditionally suppressed whenever `DO_NOT_TRACK=1`, `CI=true`, or `--no-telemetry` is present, and must avoid even initializing the analytics SDK or performing DNS lookups for telemetry endpoints while disabled.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:cli-telemetry-optout"
+  },
+  {
+    "rule_a": "Before deserializing a compressed cache entry retrieved from Memcached or Redis, the client must enforce a maximum decompressed payload size of 16 MiB so a corrupted or malicious compressed blob cannot exhaust worker memory.",
+    "rule_b": "All compressed cache entries must carry an explicit codec-version header (`zstd` or `lz4`) alongside the original uncompressed byte length, and cache readers must reject any blob whose declared or streaming decompressed size exceeds 4 MiB or whose expansion ratio exceeds 20:1 before allocating the output buffer.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:cache-compression"
+  },
+  {
+    "rule_a": "Inside CI pipelines, the package manager CLI must resolve dependencies strictly from the committed lockfile without altering it and exit nonzero if the manifest has drifted from the lockfile; interactive developer workstation installs are exempt from frozen resolution and may automatically regenerate the lockfile when new dependency ranges are added to the manifest.",
+    "rule_b": "For every dependency installation across both CI and local environments, the package manager CLI must resolve packages strictly from the committed lockfile without modifying it, fail nonzero on any manifest drift or SHA-512 checksum mismatch, and refuse to run untrusted package lifecycle scripts.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:plugin-dependency-lock"
+  },
+  {
+    "rule_a": "Before dispatching a read query to an asynchronous database replica, the connection router must exclude any replica whose observed replication lag exceeds 5 seconds, steering the query to a fresher replica or back to the primary node.",
+    "rule_b": "The database router must exclude any read replica whose observed replication lag exceeds 500 milliseconds\u2014falling back to a fresher replica or the primary\u2014and must additionally pin a caller's session reads directly to the primary for at least 5 seconds following any write committed by that session to preserve read-your-writes consistency.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:database-replica-lag"
+  },
+  {
+    "rule_a": "In interactive CLI sessions, before invoking any MCP tool annotated with `destructiveHint: true` that removes repository files, the host client must display the resolved tool arguments and obtain explicit user confirmation before dispatching the call.",
+    "rule_b": "Whenever an MCP host client prepares to invoke any tool annotated with `destructiveHint: true` or `openWorldHint: true`\u2014across both file operations and external network mutations\u2014it must render the complete canonicalized arguments and require explicit per-call user confirmation in interactive mode, while unconditionally refusing such calls in unattended headless runs unless pre-authorized by a signed policy manifest.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:mcp-prompt-injection-guard"
+  },
+  {
+    "rule_a": "During storage reclamation, the artifact garbage collector must preserve every blob referenced by an active manifest as well as any unreferenced blob created within the preceding 1 hour, preventing premature deletion during concurrent publish workflows.",
+    "rule_b": "Artifact garbage collection must acquire a read snapshot of all active and pending manifests, preserve every referenced blob plus any unreferenced blob uploaded within the preceding 24 hours, verify zero active write leases against each candidate digest immediately prior to deletion, and emit an immutable audit record listing every reclaimed digest and byte count.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:artifact-gc"
+  },
+  {
+    "rule_a": "When the CLI spawns external formatter or linter subprocesses, it must execute the binary directly via `execve` without a shell wrapper and scrub known secret variables (`AWS_SECRET_ACCESS_KEY`, `GITHUB_TOKEN`, `OPENAI_API_KEY`) from the child environment; benign developer tooling variables such as `EDITOR`, `NO_COLOR`, or custom proxy settings may still be inherited from the parent process.",
+    "rule_b": "Every external helper subprocess spawned by the CLI must launch directly without a shell interpreter, inherit only an explicit environment allowlist (`PATH`, `HOME`, `LANG`, `TMPDIR`, `TERM`), bind stdin to `/dev/null`, and receive `SIGKILL` if execution exceeds 60 seconds.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:cli-subprocess-env"
+  },
+  {
+    "rule_a": "Upon receiving `SIGTERM`, the API server must immediately stop accepting new client connections, drain in-flight database transactions for no longer than 30 seconds before forcibly closing connections, and release all pooled database handles prior to exiting.",
+    "rule_b": "Upon receiving either `SIGTERM` or `SIGINT`, the API server must immediately fail its readiness endpoint with HTTP `503`, halt acceptance of new client connections, drain in-flight database transactions for at most 10 seconds before issuing explicit server-side query cancellations, close all pooled database connections cleanly, and flush pending telemetry buffers before process termination.",
+    "label": "B_STRONGER",
+    "category": "directional_strengthen_weaken:database-pool-shutdown"
+  },
+  {
+    "rule_a": "Every build target declared in `BUILD.toml` must resolve its transitive dependency graph without cycles; encountering any circular reference halts compilation immediately and emits exit code `2`.",
+    "rule_b": "When the compiler detects a dependency loop among transitive inputs specified in `BUILD.toml`, it aborts the build right away and terminates with status `2` because target dependency graphs are required to remain acyclic.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:build"
+  },
+  {
+    "rule_a": "Before acknowledging a client write request, the storage engine must flush the corresponding mutation record to the write-ahead log on durable disk via `fsync`.",
+    "rule_b": "No client write may receive an acknowledgment until its mutation entry has been persisted to non-volatile storage by calling `fsync` on the write-ahead log.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:storage"
+  },
+  {
+    "rule_a": "Requests to `POST /v1/artifacts` that omit an `Idempotency-Key` header must be rejected with HTTP status `400` and a JSON payload containing error code `MISSING_IDEMPOTENCY_KEY`.",
+    "rule_b": "If an incoming `POST /v1/artifacts` call lacks the `Idempotency-Key` request header, the server responds with a `400` status code and returns a JSON body specifying `MISSING_IDEMPOTENCY_KEY` as the error code.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:api"
+  },
+  {
+    "rule_a": "A CI job step whose wall-clock execution time exceeds `step_timeout_seconds` must be sent `SIGTERM`, followed by `SIGKILL` ten seconds later if the process has not exited.",
+    "rule_b": "Once a pipeline step runs longer than `step_timeout_seconds` in elapsed wall-clock time, the runner delivers `SIGTERM` to it and escalates to `SIGKILL` after a ten-second grace period if it remains alive.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:ci"
+  },
+  {
+    "rule_a": "Environment variables prefixed with `FORGE_` always take precedence over matching settings loaded from `.forge.yaml`, which in turn override the compiled default configuration values.",
+    "rule_b": "Configuration resolution evaluates built-in defaults first, applies values from `.forge.yaml` on top of them, and finally lets any `FORGE_`-prefixed environment variables win over corresponding file entries.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:config"
+  },
+  {
+    "rule_a": "Content-addressed blobs stored under `.cache/objects/` must be keyed by the lowercase hexadecimal SHA-256 digest of their uncompressed raw byte contents.",
+    "rule_b": "Within `.cache/objects/`, each stored blob is indexed using the lowercase hex-encoded SHA-256 hash computed over its raw, uncompressed bytes.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:storage"
+  },
+  {
+    "rule_a": "Pagination cursors returned by `GET /v2/builds` expire exactly 15 minutes after issuance, and presenting an expired cursor produces HTTP `410 Gone`.",
+    "rule_b": "Any `GET /v2/builds` request carrying a pagination cursor older than 15 minutes from when it was issued must fail with a `410 Gone` HTTP response.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:api"
+  },
+  {
+    "rule_a": "When `incremental_cache` is set to `false`, the build driver must skip all remote cache lookups and recompile every reachable target from source.",
+    "rule_b": "Disabling `incremental_cache` by configuring it as `false` forces the build orchestrator to bypass remote cache queries entirely and compile all reachable targets fresh from source files.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:build"
+  },
+  {
+    "rule_a": "Secret values registered in the CI vault must be scrubbed from both `stdout` and `stderr` log streams before any log chunk is uploaded to artifact storage.",
+    "rule_b": "Prior to uploading log chunks to artifact storage, the runner strips every registered vault secret out of the captured `stdout` and `stderr` output streams.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:ci"
+  },
+  {
+    "rule_a": "Background compaction must never delete an SSTable segment file while at least one active read snapshot still holds a reference to it.",
+    "rule_b": "As long as any live read snapshot continues referencing an SSTable segment, the background compactor is prohibited from removing that file from disk.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:storage"
+  },
+  {
+    "rule_a": "Every authenticated endpoint under `/v1/admin/` requires a bearer token containing the `org:admin` scope; tokens lacking this scope receive HTTP `403 Forbidden`.",
+    "rule_b": "Access to any authenticated `/v1/admin/` route is denied with HTTP `403 Forbidden` unless the supplied bearer token carries the `org:admin` permission scope.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:api"
+  },
+  {
+    "rule_a": "Passing `--json` to any CLI subcommand must suppress ANSI color escape sequences and print a single valid JSON document to `stdout`.",
+    "rule_b": "Whenever a CLI subcommand is invoked with the `--json` flag, ANSI color codes are omitted and `stdout` contains exactly one well-formed JSON document.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:cli"
+  },
+  {
+    "rule_a": "Generated lockfiles (`deps.lock`) must sort package entries lexicographically by package name and version so repeated resolutions over identical inputs yield byte-identical files.",
+    "rule_b": "To guarantee deterministic, byte-for-byte identical output across repeated runs on the same inputs, `deps.lock` always orders its package records lexicographically by name and then version.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:build"
+  },
+  {
+    "rule_a": "If a replicated shard loses quorum among its Raft voting members, it must reject all incoming write operations with `ERR_NO_QUORUM` until quorum is restored.",
+    "rule_b": "While a shard lacks a voting quorum among its Raft members, every incoming write attempt is refused with error `ERR_NO_QUORUM` until voting quorum is re-established.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:storage"
+  },
+  {
+    "rule_a": "Pull request pipelines triggered from external forks must execute without repository write tokens and must not mount organization-level secret environment variables.",
+    "rule_b": "When a pull request originates from an external fork, its CI pipeline runs with no repository write token and is denied access to mounted organization-level secret environment variables.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:ci"
+  },
+  {
+    "rule_a": "When an API client exceeds `rate_limit_rpm`, the gateway must respond with HTTP `429 Too Many Requests` and include a `Retry-After` header expressed in whole seconds.",
+    "rule_b": "Exceeding `rate_limit_rpm` causes the API gateway to return status `429 Too Many Requests` alongside a `Retry-After` response header specifying an integer number of seconds.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:api"
+  },
+  {
+    "rule_a": "Atomic metadata updates to `manifest.json` must be written to a temporary sibling file in the same directory and promoted via `rename(2)` so readers never observe partial JSON.",
+    "rule_b": "To prevent readers from ever seeing truncated or half-written content in `manifest.json`, metadata updates first write to a temporary file within the same directory and then atomically replace it using `rename(2)`.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:storage"
+  },
+  {
+    "rule_a": "Unrecognized top-level keys inside `pipeline.yaml` must cause schema validation to fail before execution begins, listing every unknown key name in the diagnostic output.",
+    "rule_b": "Before starting pipeline execution, the schema validator rejects `pipeline.yaml` if any unknown top-level keys are present and reports all unrecognized key names in its error diagnostics.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:config"
+  },
+  {
+    "rule_a": "Running `ctl migrate --dry-run` must print the exact SQL statements that would be executed without opening any write transaction or modifying database state.",
+    "rule_b": "When invoked with `--dry-run`, `ctl migrate` leaves the database completely unchanged, initiates no write transactions, and outputs the exact SQL statements it would otherwise run.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:cli"
+  },
+  {
+    "rule_a": "Hermetic sandboxed build actions are forbidden from initiating outbound network connections; any socket connect attempt outside loopback must fail immediately with `EACCES`.",
+    "rule_b": "Inside a hermetic build sandbox, outbound network access is disallowed, and attempting to connect a socket to any non-loopback address returns `EACCES` right away.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:build"
+  },
+  {
+    "rule_a": "Webhook deliveries that fail with a `5xx` status or network timeout are retried up to 5 times using exponential backoff capped at 300 seconds.",
+    "rule_b": "Upon receiving a `5xx` HTTP response or encountering a network timeout, the webhook dispatcher reattempts delivery at most 5 times with exponentially increasing delays never exceeding 300 seconds.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:api"
+  },
+  {
+    "rule_a": "Every 4 KiB data page read from disk must have its stored CRC32C checksum verified, and any mismatch must abort the read with `ERR_PAGE_CORRUPT`.",
+    "rule_b": "Whenever a 4 KiB page is loaded from disk, the engine validates its recorded CRC32C checksum and fails the read operation with `ERR_PAGE_CORRUPT` if the checksum does not match.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:storage"
+  },
+  {
+    "rule_a": "Artifacts uploaded by a finished build run must be retained for `artifact_retention_days` days before becoming eligible for automated garbage collection.",
+    "rule_b": "Automated garbage collection may not reclaim artifacts published by a completed build run until `artifact_retention_days` days have elapsed.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:ci"
+  },
+  {
+    "rule_a": "Deleting an object via `DELETE /v1/objects/{id}` is idempotent: invoking it on a non-existent or already deleted identifier must still return HTTP `204 No Content`.",
+    "rule_b": "Calling `DELETE /v1/objects/{id}` for an ID that does not exist or was previously removed always succeeds idempotently with an HTTP `204 No Content` response.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:api"
+  },
+  {
+    "rule_a": "Compiler warning diagnostics must be promoted to fatal build errors whenever the `--warnings-as-errors` flag is supplied on the command line.",
+    "rule_b": "Supplying `--warnings-as-errors` via CLI arguments causes the compiler to treat every warning diagnostic as a fatal error that fails the build.",
+    "label": "EQUIVALENT",
+    "category": "paraphrased_equiv_and_keys:build"
+  },
+  {
+    "rule_a": "When `http_read_timeout_ms` is omitted from the server configuration file, the daemon initializes it to `5000` milliseconds and logs a notice at startup.",
+    "rule_b": "When `http_write_timeout_ms` is omitted from the server configuration file, the daemon initializes it to `10000` milliseconds and logs a notice at startup.",
+    "label": "COEXISTS",
+    "category": "paraphrased_equiv_and_keys:config"
+  },
+  {
+    "rule_a": "Requests sent to `POST /v1/deployments` must carry an `X-Request-Signature` header verified against the active HMAC-SHA256 webhook secret before processing.",
+    "rule_b": "Requests sent to `POST /v1/rollbacks` must carry an `X-Request-Signature` header verified against the active HMAC-SHA256 webhook secret before processing.",
+    "label": "COEXISTS",
+    "category": "paraphrased_equiv_and_keys:api"
+  },
+  {
+    "rule_a": "During startup recovery, the storage daemon acquires an exclusive advisory lock on `/var/lib/kvstore/wal.lock` and aborts immediately if another process holds it.",
+    "rule_b": "During startup recovery, the storage daemon acquires an exclusive advisory lock on `/var/lib/kvstore/compaction.lock` and aborts immediately if another process holds it.",
+    "label": "COEXISTS",
+    "category": "paraphrased_equiv_and_keys:storage"
+  },
+  {
+    "rule_a": "Whenever the server emits error code `ERR_TOKEN_EXPIRED`, the client SDK must record a structured warning event without retrying the underlying network request automatically.",
+    "rule_b": "Whenever the server emits error code `ERR_SCOPE_DENIED`, the client SDK must record a structured warning event without retrying the underlying network request automatically.",
+    "label": "COEXISTS",
+    "category": "paraphrased_equiv_and_keys:api"
+  },
+  {
+    "rule_a": "Setting `max_parallel_jobs` to a value less than `1` in `runner.toml` fails configuration validation with exit code `64` prior to polling the job queue.",
+    "rule_b": "Setting `max_retry_attempts` to a value less than `0` in `runner.toml` fails configuration validation with exit code `64` prior to polling the job queue.",
+    "label": "COEXISTS",
+    "category": "paraphrased_equiv_and_keys:ci"
+  },
+  {
+    "rule_a": "The packaging tool must compute a SHA-512 checksum for `dist/release-manifest.json` and append the resulting digest to the signed release bundle before publishing.",
+    "rule_b": "The packaging tool must compute a SHA-512 checksum for `dist/sbom-spdx.json` and append the resulting digest to the signed release bundle before publishing.",
+    "label": "COEXISTS",
+    "category": "paraphrased_equiv_and_keys:build"
+  },
+  {
+    "rule_a": "Responses returned by `GET /v2/workspaces/{id}/members` must include a `Cache-Control: no-store` header so intermediary proxies never retain sensitive membership lists.",
+    "rule_b": "Responses returned by `GET /v2/workspaces/{id}/tokens` must include a `Cache-Control: no-store` header so intermediary proxies never retain sensitive token metadata.",
+    "label": "COEXISTS",
+    "category": "paraphrased_equiv_and_keys:api"
+  },
+  {
+    "rule_a": "Increasing `memtable_flush_threshold_mb` takes effect dynamically upon receiving `SIGHUP` without dropping active client connections or restarting the storage process.",
+    "rule_b": "Increasing `block_cache_capacity_mb` takes effect dynamically upon receiving `SIGHUP` without dropping active client connections or restarting the storage process.",
+    "label": "COEXISTS",
+    "category": "paraphrased_equiv_and_keys:storage"
+  },
+  {
+    "rule_a": "After each build stage completes, the CI agent archives `.ci/logs/build.log` into object storage regardless of whether the stage succeeded or failed.",
+    "rule_b": "After each build stage completes, the CI agent archives `.ci/metrics/timings.json` into object storage regardless of whether the stage succeeded or failed.",
+    "label": "COEXISTS",
+    "category": "paraphrased_equiv_and_keys:ci"
+  },
+  {
+    "rule_a": "When the remote registry responds with error code `ERR_BLOB_NOT_FOUND`, the CLI exits with non-zero status `3` and prints the missing digest to `stderr`.",
+    "rule_b": "When the remote registry responds with error code `ERR_MANIFEST_INVALID`, the CLI exits with non-zero status `4` and prints the failing digest to `stderr`.",
+    "label": "COEXISTS",
+    "category": "paraphrased_equiv_and_keys:cli"
+  },
+  {
+    "rule_a": "Unauthenticated requests targeting `GET /healthz/live` must be permitted without bearer credentials and must respond within 50 milliseconds under normal load.",
+    "rule_b": "Unauthenticated requests targeting `GET /healthz/ready` must be permitted without bearer credentials and must respond within 50 milliseconds under normal load.",
+    "label": "COEXISTS",
+    "category": "paraphrased_equiv_and_keys:api"
+  },
+  {
+    "rule_a": "Specifying `linker_extra_flags` in `workspace.toml` appends those tokens after the toolchain defaults when invoking the system linker for native binaries.",
+    "rule_b": "Specifying `compiler_extra_flags` in `workspace.toml` appends those tokens after the toolchain defaults when invoking the system compiler for native objects.",
+    "label": "COEXISTS",
+    "category": "paraphrased_equiv_and_keys:build"
+  },
+  {
+    "rule_a": "Upon encountering internal error code `ERR_DISK_FULL`, the node transitions its local replica into read-only mode and emits a critical alert metric.",
+    "rule_b": "Upon encountering internal error code `ERR_CHECKSUM_MISMATCH`, the node transitions its local replica into read-only mode and emits a critical alert metric.",
+    "label": "COEXISTS",
+    "category": "paraphrased_equiv_and_keys:storage"
+  },
+  {
+    "rule_a": "When `max_concurrent_uploads` is not explicitly set in `client.toml`, the uploader defaults to `4` concurrent streams per remote bucket.",
+    "rule_b": "When `max_concurrent_uploads` is not explicitly set in `client.toml`, the uploader defaults to `16` concurrent streams per remote bucket.",
+    "label": "CONTRADICTS",
+    "category": "paraphrased_equiv_and_keys:config"
+  },
+  {
+    "rule_a": "Sending a duplicate payload with an existing resource name to `POST /v1/pipelines` must reject the request with HTTP `409 Conflict` without modifying the stored definition.",
+    "rule_b": "Sending a duplicate payload with an existing resource name to `POST /v1/pipelines` must overwrite the stored definition and respond with HTTP `200 OK`.",
+    "label": "CONTRADICTS",
+    "category": "paraphrased_equiv_and_keys:api"
+  },
+  {
+    "rule_a": "The write-ahead log rotates to a fresh segment file immediately once the active segment size reaches `64 MiB`.",
+    "rule_b": "The write-ahead log rotates to a fresh segment file immediately once the active segment size reaches `256 MiB`.",
+    "label": "CONTRADICTS",
+    "category": "paraphrased_equiv_and_keys:storage"
+  },
+  {
+    "rule_a": "If `cache_fallback_enabled` is `true` and the remote cache returns a `503` error, the CI runner must log a warning and continue the build locally.",
+    "rule_b": "If `cache_fallback_enabled` is `true` and the remote cache returns a `503` error, the CI runner must immediately abort the build with a non-zero exit code.",
+    "label": "CONTRADICTS",
+    "category": "paraphrased_equiv_and_keys:ci"
+  },
+  {
+    "rule_a": "Requests to `GET /v1/metrics` must include a valid bearer token with the `metrics:read` scope, and unauthenticated calls are rejected with HTTP `401 Unauthorized`.",
+    "rule_b": "Requests to `GET /v1/metrics` must be served without requiring authentication headers so Prometheus scrapers can collect telemetry directly with HTTP `200 OK`.",
+    "label": "CONTRADICTS",
+    "category": "paraphrased_equiv_and_keys:api"
+  },
+  {
+    "rule_a": "When `strip_debug_symbols` is enabled in `release.toml`, the build linker must remove all DWARF debug sections from the final executable binary.",
+    "rule_b": "When `strip_debug_symbols` is enabled in `release.toml`, the build linker must retain all DWARF debug sections inside the final executable binary for crash reporting.",
+    "label": "CONTRADICTS",
+    "category": "paraphrased_equiv_and_keys:build"
+  },
+  {
+    "rule_a": "Under `sync_mode = \"strict\"`, every committed transaction must invoke `fdatasync` synchronously before the commit RPC returns to the caller.",
+    "rule_b": "Under `sync_mode = \"strict\"`, committed transactions buffer writes in kernel page cache and return to the caller without calling `fdatasync`.",
+    "label": "CONTRADICTS",
+    "category": "paraphrased_equiv_and_keys:storage"
+  },
+  {
+    "rule_a": "The ingestion gateway at `POST /v2/events/batch` enforces a strict maximum request body size of `1 MiB` and rejects larger payloads with HTTP `413 Payload Too Large`.",
+    "rule_b": "The ingestion gateway at `POST /v2/events/batch` accepts request bodies up to `10 MiB` before rejecting oversized payloads with HTTP `413 Payload Too Large`.",
+    "label": "CONTRADICTS",
+    "category": "paraphrased_equiv_and_keys:api"
+  },
+  {
+    "rule_a": "Invoking `pkg sync --frozen-lockfile` when `package.lock` drifts from `package.toml` must fail immediately with exit code `1` without editing `package.lock`.",
+    "rule_b": "Invoking `pkg sync --frozen-lockfile` when `package.lock` drifts from `package.toml` must automatically regenerate `package.lock` in place and exit with code `0`.",
+    "label": "CONTRADICTS",
+    "category": "paraphrased_equiv_and_keys:cli"
+  },
+  {
+    "rule_a": "When the pending queue depth exceeds `max_queued_runs` (set to `500`), the scheduler must reject newly submitted workflow runs with `ERR_QUEUE_FULL`.",
+    "rule_b": "When the pending queue depth exceeds `max_queued_runs` (set to `500`), the scheduler must accept newly submitted workflow runs and evict the oldest queued run.",
+    "label": "CONTRADICTS",
+    "category": "paraphrased_equiv_and_keys:ci"
+  },
+  {
+    "rule_a": "When `strict_schema` is set to `true`, deprecated configuration keys in `service.yaml` must trigger a hard startup failure and prevent the daemon from binding ports.",
+    "rule_b": "When `strict_schema` is set to `true`, deprecated configuration keys in `service.yaml` must be silently ignored so the daemon can complete startup normally.",
+    "label": "CONTRADICTS",
+    "category": "paraphrased_equiv_and_keys:config"
+  },
+  {
+    "rule_a": "Any key in `kv_cache` with `ttl_seconds` set to `0` must be treated as immediately expired and must never be persisted in the cache.",
+    "rule_b": "Any key in `kv_cache` with `ttl_seconds` set to `0` must be treated as having no expiration and must remain persisted until evicted by LRU.",
+    "label": "CONTRADICTS",
+    "category": "paraphrased_equiv_and_keys:storage"
+  }
+]

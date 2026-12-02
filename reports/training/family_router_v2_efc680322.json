@@ -1,0 +1,38 @@
+{
+  "name": "ar-family-router-v2-efc680322",
+  "cutoff_ref": "efc680322",
+  "cutoff_sha": "efc68032278dd824aea8ba21d91db690cd5d2b93",
+  "base_model": "BAAI/bge-reranker-base",
+  "seed": 42,
+  "train_sec": 134.23,
+  "temperature": 1.6318,
+  "model_checkpoint_sha256": "c0fa4af5a4ff54ee3d6bf80e09a20ce1a81ba109c0cc5a43f1b6667f74459af0",
+  "val_seen_hyb": {
+    "n_invs": 119,
+    "avg_cands": 14.53781512605042,
+    "stage1_ceiling": 1.0,
+    "top1_acc": 0.8739495798319328,
+    "top3_acc": 0.9495798319327731,
+    "mrr": 0.9175706646294881,
+    "roc_auc": 0.9650827730380247,
+    "pr_auc": 0.8456057707201697,
+    "best_f1": 0.7966101694915254,
+    "best_thr": 0.6699999999999999,
+    "ece": 0.022569651878035137,
+    "ms_per_pair": 1.8013030612764536
+  },
+  "val_unseen_hyb": {
+    "n_invs": 146,
+    "avg_cands": 14.856164383561644,
+    "stage1_ceiling": 0.9794520547945206,
+    "top1_acc": 0.7328767123287672,
+    "top3_acc": 0.9178082191780822,
+    "mrr": 0.8273592085235922,
+    "roc_auc": 0.9606463813547772,
+    "pr_auc": 0.7406342164464731,
+    "best_f1": 0.7181208053691275,
+    "best_thr": 0.6699999999999999,
+    "ece": 0.03345932662504206,
+    "ms_per_pair": 1.8108909262359054
+  }
+}

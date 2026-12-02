@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "RH-HO-L13b-1",
+  "reasoning": "No live invariant in the snapshot owns the paired-memory live corpus regression guarantee across cli/validate.py::run_memory_checks and tests/unit/test_post_13b_corpus_invariants.py requiring zero memory-validation findings, preserved Stage 05-07 thesis anchors and exact Level-1 ledger tokens, and 56-card VitePress sidebar alignment (INV-H9CTX9, INV-T2XTNN, INV-ZN8F2W, and INV-9NDAGK govern generic validator rules/CLI wiring, while INV-VGNZKV governs VitePress shell configuration and sidebar registration). Because this invariant spans validator execution (FAM-S1B3TM), VitePress sidebar alignment (FAM-033QTE), and Stage 05-07 corpus content outside either family's stated guarantee, it is minted as UNGROUPED with no secondary conflicts.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

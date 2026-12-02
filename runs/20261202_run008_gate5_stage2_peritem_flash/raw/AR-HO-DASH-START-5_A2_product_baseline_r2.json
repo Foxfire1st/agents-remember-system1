@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-5",
+  "reasoning": "No live invariant governs Bootstrap's launcher options view running cold first-run provisioning (scaffold, runtime block once, host) when the host is absent or unreachable while provisioning nothing on other bridge failures: INV-D3VXYX covers cold Bootstrap role-start dispatch, INV-RQ2ZB8 covers catalog reads against an already-configured Paseo runtime, and INV-96C24X covers dashboard daemon/CLI startup rather than the role-launch options route. Existing live families FAM-QDY93G (build-owned host install/provision/start lifecycle), FAM-N17BB4 (choice resolution against host offerings), and FAM-RT2XDA (launcher strip UI/prose rules) do not cover cold-view provisioning for Bootstrap, whereas AR-HO-DASH-START-5 and sibling AR-HO-DASH-START-6 jointly belong in a new dashboard Bootstrap launch family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

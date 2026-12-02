@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "No existing live invariant owns this paired-memory live corpus regression guarantee: INV-H9CTX9, INV-ZN8F2W, INV-9NDAGK, and INV-T2XTNN govern the generic rh-validate CLI and validator mechanics, while INV-VGNZKV governs the VitePress shell configuration (including 56 unique sidebar links) without covering cli/validate.py::run_memory_checks zero-finding corpus validation or Stages 05-07 thesis anchors and exact Level-1 ledger tokens. Because this cross-cutting live-corpus invariant spans validator checks (FAM-S1B3TM), VitePress sidebar alignment (FAM-033QTE), and specific Stages 05-07 prose anchors and ledger tokens outside any single live family's guarantee, it must be minted as MINT_NEW and kept UNGROUPED with no conflicting or stale invariants.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

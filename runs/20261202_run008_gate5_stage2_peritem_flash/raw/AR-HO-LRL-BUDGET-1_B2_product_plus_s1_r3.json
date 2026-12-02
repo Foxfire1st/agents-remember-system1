@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "reasoning": "No live invariant in the snapshot owns master-aware byte-budget eviction of cached knowledge indexes: INV-2B865P only prunes dead-builder temporary files (explicitly excluding SQLite eviction), INV-AYMK61 governs index-reuse identity keys and private unknown-build isolation, INV-5SX7YZ covers build/evict locks, and INV-6WXVEA, INV-Q021G3, and INV-ANKVYJ belong to unrelated caches or tolerance rules. None of these conflict with or are invalidated by the new tiered eviction, active-master guarantee, and shortfall-reporting rule, so AR-HO-LRL-BUDGET-1 should be minted as MINT_NEW with no secondary targets. Because no live family (including FAM-4ZNEN9 or FAM-8SX6BT) covers knowledge-index cache budgeting, and AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 jointly define this cohesive master-budgeted cache mechanism, propose a new family (PROPOSE_NEW_FAMILY).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

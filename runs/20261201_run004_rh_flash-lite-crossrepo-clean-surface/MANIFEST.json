@@ -1,0 +1,60 @@
+{
+  "run_id": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+  "created_at": "2026-12-01T21:53:43.908116+00:00",
+  "repo_key": "rh",
+  "repo_path": "/home/firefox/projects/ar-coordination/memory-repos/ar-rh-proof-skeleton",
+  "repo_head_at_creation": "fbdfbeee2dcfa403991d731760ac0f64470c20f2",
+  "split": "DEV",
+  "hypothesis": "Frozen run002 System-1 (clean surface + cos>=0.90 floor) transfers zero-shot to flash_lite (n=3) across 21 Lean/RH items (RH-R20a, RH-R18, RH-R06-Stage00) without small-repo family regressions",
+  "protocol": "protocols/protocol_rh.md",
+  "system1_artifacts": {
+    "preflight_script_sha16": "dd30444f6b6512cb",
+    "family_router_cal_sha16": "bde6715f9fa0c662",
+    "spec_relation_cal_sha16": "f64e03c07a4b9fd4"
+  },
+  "status": "completed",
+  "suites": {
+    "RH-R20a": {
+      "base_ref": "f998b22~1",
+      "target_ref": "f998b22",
+      "items": 6,
+      "s1_only_updates_top1": "2/2",
+      "s1_only_mints_clean": "4/4"
+    },
+    "RH-R18": {
+      "base_ref": "02aeddc~1",
+      "target_ref": "02aeddc",
+      "items": 7,
+      "s1_only_updates_top1": "3/3",
+      "s1_only_mints_clean": "4/4"
+    },
+    "RH-R06-Stage00": {
+      "base_ref": "9becc52~1",
+      "target_ref": "9becc52",
+      "items": 8,
+      "s1_only_updates_top1": "7/7",
+      "s1_only_mints_clean": "1/1"
+    }
+  },
+  "pack_sha16": "d32e4b2672546876",
+  "prompt_hashes": {
+    "RH-R20a": {
+      "control_sha16": "7c8c5f394610ba9c",
+      "system1_sha16": "6e7fc05de90134ae"
+    },
+    "RH-R18": {
+      "control_sha16": "311a1cc1344a6a50",
+      "system1_sha16": "25c32f7db15f7f32"
+    },
+    "RH-R06-Stage00": {
+      "control_sha16": "34bf3ad6fd2f561b",
+      "system1_sha16": "a1df7a4290f9c2e8"
+    }
+  },
+  "model": "flash_lite",
+  "repeats": 3,
+  "surface_config": {
+    "suppress_nearest_neighbor_when_clean": true,
+    "fam_show_threshold": 0.85
+  }
+}

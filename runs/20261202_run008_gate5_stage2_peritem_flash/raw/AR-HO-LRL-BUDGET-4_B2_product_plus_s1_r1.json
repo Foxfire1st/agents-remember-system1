@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-4",
+  "reasoning": "No existing live invariant owns the knowledge-index cache's 16 GiB total, 2 GiB active-master guarantee, 4 GiB per-master ceiling, or budget validation rules: INV-PHS9T7 (in FAM-V8AH28) governs the observer event river's 16 MiB ceiling, while existing knowledge_index/cache.py invariants (INV-AYMK61, INV-2B865P, INV-5SX7YZ, INV-8SMQAE) govern key reuse, temp-file pruning, build locks, and miss joining without conflicting with this budget. No live family covers knowledge-index cache budgeting (FAM-ZPQR9K covers knowledge_read query views, and FAM-K65H24/FAM-QH2SJV govern review/test budgets), and AR-HO-LRL-BUDGET-4 belongs with its sibling AR-HO-LRL-BUDGET-1..7 drafts in a new cache-budget family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

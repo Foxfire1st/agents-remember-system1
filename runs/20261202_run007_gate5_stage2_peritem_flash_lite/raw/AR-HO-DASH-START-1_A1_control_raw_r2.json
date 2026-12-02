@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-NQQP2T",
+  "item_id": "AR-HO-DASH-START-1",
+  "reasoning": "Existing invariant INV-0GPNBS already guarantees that the registered Bootstrap success response preserves its actual seat identity and dashboard/chat continuation. Candidate draft AR-HO-DASH-START-1 clarifies this rule regarding the dashboard address behavior when the dashboard does not answer, so UPDATE_EXISTING is appropriate, joined to family FAM-NQQP2T.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-0GPNBS"
+}

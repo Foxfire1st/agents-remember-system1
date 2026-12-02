@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "No existing live invariant owns this paired-memory live-corpus regression guarantee: INV-H9CTX9 covers the rh-validate CLI and check-quality.sh parity, INV-ZN8F2W, INV-T2XTNN, and INV-9NDAGK cover the generic Concept Card, collision, and Level-1 jargon validators, and INV-VGNZKV covers the VitePress site shell (already aligning 56 sidebar slugs without conflict or staleness), while RH-HO-L13b-1 uniquely pins zero-finding run_memory_checks validation on the live corpus together with Stages 05-07 thesis anchors, exact Level-1 ledger tokens, and 56-card sidebar alignment via test_post_13b_corpus_invariants.py. It should be minted via MINT_NEW (with no conflicting secondary targets) and join live family FAM-S1B3TM, which owns cli/validate.py and deterministic memory validation across <memory>/docs/{concepts,stages}/.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

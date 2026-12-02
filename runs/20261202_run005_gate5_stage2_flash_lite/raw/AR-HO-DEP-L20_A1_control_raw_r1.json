@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "Updates existing invariant INV-FRMTDQ to reflect the 197 source-observed test consumers after the repair and tip maintenance commit 9366a2c17, keeping it ungrouped.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

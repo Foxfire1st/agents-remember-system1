@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-033QTE",
+  "item_id": "RH-HO-FIRSTPRIN-1",
+  "reasoning": "INV-VGNZKV already owns the VitePress shell, MathJax 3 SVG configuration, editorial light palette, and the four script-off Vue components (VerificationBanner, ConceptReveal, ConceptHover, ZoomTabs) across site/. Candidate RH-HO-FIRSTPRIN-1 strengthens INV-VGNZKV by specifying that ZoomTabs defaults Level 1 to 'first-principles' while preserving legacy 'abitur' URL aliases, without conflicting with or invalidating INV-HK005W, INV-V207JN, INV-GXDXCT, or INV-9NDAGK. Because INV-VGNZKV already belongs to live family FAM-033QTE and continues to fit its Phase 4 static-site guarantee, it remains in FAM-033QTE.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-VGNZKV"
+}

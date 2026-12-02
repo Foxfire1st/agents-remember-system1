@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "reasoning": "Candidate draft AR-HO-LRL-BUDGET-7 introduces a new invariant establishing that per-destination build locks, eviction directory guard, memory-tree reuse, private namespace, usage marker behavior, and non-eviction of the just-built or opened file remain unchanged; established live invariants INV-5SX7YZ and INV-AYMK61 govern related cache locking and reuse mechanisms but do not cover this combined guarantee.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "Clarifies INV-0GPNBS by specifying that the registered Bootstrap success response preserves seat identity and names the dashboard and chat continuation addresses.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "Clarifies INV-85VB61 (FAM-CR0HHJ) regarding unbound tool server role_start refusal with dashboard pointer and kept role_message refusal.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "Clarifies INV-HFREW1 (FAM-QDEPNF) on receipt-derived second-copy warnings for tool-server role starts.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-HFREW1"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-4",
+      "reasoning": "Duplicates the exact guarantee of INV-HFREW1 (FAM-QDEPNF) that role-start answers indicate second-copy loading from exclusion records.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-HFREW1"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-5",
+      "reasoning": "Clarifies INV-D3VXYX on cold bootstrap launch provisioning and runtime catalog retrieval.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-D3VXYX"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-6",
+      "reasoning": "Clarifies INV-85VB61 (FAM-CR0HHJ) regarding dashboard role launcher offering Bootstrap as a free agent without a task document.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-85VB61"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-5",
+  "reasoning": "INV-KTGZFV already owns the exact core guarantee that knowledge_read remains one read-only MCP tool with minimal selector parameters within CAP-L4 role byte budgets, the 500-character raw description ceiling, and the 5,000-token tool-answer exception; AR-HO-KNO-COMPACT-5 clarifies its selector signature to place view before optional memoryRoot (resolved from contractPath or repo_id) and make compact nullable (bool | None = None) with zero added parameters. INV-KTGZFV belongs to the live family FAM-ZPQR9K, whose guarantee still directly covers this updated registration and token-bound contract, and no other live invariant conflicts or is rendered stale.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-KTGZFV"
+}

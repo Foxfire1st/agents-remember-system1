@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-4ZNEN9-exact-live-reviewer-reuse.json",
+  "item_id": "AR-HO-LRL-BUDGET-6",
+  "reasoning": "No existing live invariant guarantees that every review open states the master it serves across all specified review routes and side builds. Therefore, this draft is minted as MINT_NEW and joins the existing reviewer reuse and caching family FAM-4ZNEN9.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

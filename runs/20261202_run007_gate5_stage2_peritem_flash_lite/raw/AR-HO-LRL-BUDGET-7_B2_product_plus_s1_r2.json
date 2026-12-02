@@ -1,0 +1,12 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "reasoning": "Candidate draft AR-HO-LRL-BUDGET-7 reiterates existing cache guarantee mechanisms already owned by live invariants INV-5SX7YZ (build locks and directory guard) and INV-AYMK61 (index reuse and private namespace), making it a duplicate.",
+  "secondary_target_inv_ids": [
+    "INV-AYMK61"
+  ],
+  "target_inv_id": "INV-5SX7YZ"
+}

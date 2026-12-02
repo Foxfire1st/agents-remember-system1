@@ -1,0 +1,13 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-4",
+  "reasoning": "INV-HFREW1 already owns the exact core guarantee and applicability (\"Role-start and leaf-seat-set answers and compiled first messages\"), and this draft expands it by allowing the second-copy finding and conditional first-message warning omission to derive from an ACP instruction passing only the request's servers in addition to the launch's exclusion record. Existing siblings INV-ZKEF8F and INV-EMEW6K are rendered stale/conflicted on ACP harnesses (such as Hermes) because they assert that ACP has no mechanism keeping the other server out and always reports a second copy loaded. The updated invariant remains in live family FAM-QDEPNF, which owns the per-launch product-tool policy across mcp application and cli modules.",
+  "secondary_target_inv_ids": [
+    "INV-EMEW6K",
+    "INV-ZKEF8F"
+  ],
+  "target_inv_id": "INV-HFREW1"
+}

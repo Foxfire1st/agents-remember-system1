@@ -1,0 +1,78 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-1",
+      "reasoning": "Impact and dependent default compact=true behavior is already fully guaranteed by live invariant INV-FM7P08 and INV-DGH0R7 in the snapshot.",
+      "secondary_target_inv_ids": [
+        "INV-DGH0R7"
+      ],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-2",
+      "reasoning": "Tier-1 role knowledge_read view and batching ceilings are fully covered by live invariant INV-4BJMGY in the snapshot.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4BJMGY"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-3",
+      "reasoning": "Large record bounding inside 5,000 tokens for record(compact=true) is guaranteed by live invariant INV-HYYYX5 and INV-KTGZFV in the snapshot.",
+      "secondary_target_inv_ids": [
+        "INV-KTGZFV"
+      ],
+      "target_inv_id": "INV-HYYYX5"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-4",
+      "reasoning": "Bounded impact, search, records, and compact dependent views are established by live invariant INV-FM7P08 in the snapshot.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-5",
+      "reasoning": "Minimal selectors, optional memoryRoot, and 500-char tool description ceilings are owned by live invariant INV-KTGZFV in the snapshot.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-KTGZFV"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-6",
+      "reasoning": "Optional memoryRoot resolution via contractPath or repo_id with leaf-enclosure guard is guaranteed by live invariant INV-4NNXH1 in the snapshot.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4NNXH1"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-7",
+      "reasoning": "Tier-2 references, plan-review criteria, and templates documenting knowledge_read defaults and views are covered by live invariant INV-YSQJ5K in the snapshot.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-YSQJ5K"
+    }
+  ]
+}

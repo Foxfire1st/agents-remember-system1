@@ -1,0 +1,104 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-1",
+      "reasoning": "No existing live invariant covers the content digest across both runtime lockfiles in certification profiles. Verified as a standalone rule in the snapshot.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-2",
+      "reasoning": "No existing live invariant governs sidebar panel collapse via separator drag past the threshold. Verified against live invariants as standalone.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-3",
+      "reasoning": "No live invariant specifies explicit preset configuration for Panda 2 codegen. Verified as a standalone rule.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-4",
+      "reasoning": "No existing invariant defines Python test execution selecting Coverage.py ctrace core. Verified as standalone.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-5",
+      "reasoning": "No live invariant covers the exact set of six Node dependencies resolved within unchanged caret ranges. Verified as a standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-98S8TF",
+      "item_id": "BLIND-POST-10-6",
+      "reasoning": "Restoring jsdom Storage in test setup aligns with test environment configuration under FAM-98S8TF ('Test observations use guards, controlled time and real producer opportunities').",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-7",
+      "reasoning": "No existing invariant enforces a single Playwright version source derived from the dashboard lock. Verified as standalone.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-8",
+      "reasoning": "No live invariant governs host-neutral failure catch bases outside the Paseo adapter. Verified as standalone.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-9",
+      "reasoning": "INV-HPHVCN governs request-owned computation lifecycle completion, but logging ordered phase durations is a distinct logging guarantee minted as MINT_NEW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-10",
+      "reasoning": "No live invariant covers fast hook and guard test failures on stale Playwright carriers. Verified as standalone.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

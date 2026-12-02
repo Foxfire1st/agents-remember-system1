@@ -1,0 +1,124 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-1",
+      "reasoning": "No existing invariant covers declared dependency constraint ranges and weekly lock refresh policies. Minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-2",
+      "reasoning": "No existing invariant covers dashboard test bootstrap object URL stand-ins for jsdom. Minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-3",
+      "reasoning": "No existing invariant covers the react-resizable-panels v4 contract across dashboard panel groups. Minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-4",
+      "reasoning": "No existing invariant covers the documented dependency doctrine and shipped kit byte totals. Minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-5",
+      "reasoning": "No existing invariant governs typed HostPort composition root bindings for agent host access. Minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-6",
+      "reasoning": "Updates existing invariant INV-JS6GJ7 which pinned Paseo host to 0.16.2, replacing it with the new bundled release pin of 0.17.4 across carriers.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-JS6GJ7"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-7",
+      "reasoning": "No existing invariant covers advisory phase-scoped tool progress reporting. Minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-8",
+      "reasoning": "No existing invariant governs byte-identical lock retention for excluded dependency families. Minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-9",
+      "reasoning": "Updates existing invariant INV-C9JJFK regarding dashboard TypeScript compilation, replacing the older compiler-API test restrictions with the updated compiler-program seam.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-C9JJFK"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-10",
+      "reasoning": "No existing invariant covers in-place panel hiding via the shared sidebar toggle across dashboard views. Minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-11",
+      "reasoning": "Strengthens existing invariant INV-K5MG2M by incorporating detailed CSSOM identifier serialization tests and jsdom native fallback observations.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-K5MG2M"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-12",
+      "reasoning": "Updates existing invariant INV-QQ8TQ7, replacing tree-sitter version pin 0.26.1 with the updated 0.27.0 pin verified across pyproject, uv.lock, and wheel.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QQ8TQ7"
+    }
+  ]
+}

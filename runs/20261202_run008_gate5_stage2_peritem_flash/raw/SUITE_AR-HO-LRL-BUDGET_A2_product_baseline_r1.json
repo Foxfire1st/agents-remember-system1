@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-1",
+      "reasoning": "No live invariant owns master-scoped byte-budget eviction ordering or shortfall reporting for the persistent knowledge-index cache: INV-2B865P covers build temporary file cleanup (explicitly excluding SQLite eviction), INV-5SX7YZ covers build locks and the directory guard, INV-8SMQAE covers in-process cold-miss build sharing, INV-AYMK61 covers index reuse identity across serving builds, and INV-6WXVEA covers converted-base cache OSError tolerance. No live family (including FAM-4ZNEN9, FAM-61DY2V, FAM-ZPQR9K, and FAM-7ZPFMC) covers knowledge-index cache budget governance, while AR-HO-LRL-BUDGET-1 belongs together with its leaf siblings (AR-HO-LRL-BUDGET-2 through AR-HO-LRL-BUDGET-7) as a cohesive new family for master-aware knowledge-index cache budgeting and eviction.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-2",
+      "reasoning": "No live invariant in the snapshot owns read-only cache working-set budget reporting or eviction-pass structured logging: INV-AYMK61, INV-2B865P, and INV-5SX7YZ govern index reuse identity, build-temp cleanup, and cache locks, while INV-1VRJ6K and INV-GESG7R govern per-open review stage tables rather than cache budget/eviction reporting. No existing live family covers this guarantee either (FAM-ZPQR9K scopes the knowledge_read MCP tool and FAM-K65H24 scopes task-review step budgets), and AR-HO-LRL-BUDGET-2 belongs together with the sibling AR-HO-LRL-BUDGET drafts defining and operating the master-aware cache working-set budget.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-3",
+      "reasoning": "No live invariant in the snapshot governs re-deriving each attributed master's state from its task document during knowledge-index eviction planning or budget reporting; existing cache invariants INV-AYMK61, INV-2B865P, INV-5SX7YZ, INV-8SMQAE, and INV-6WXVEA cover keying, temp pruning, locking, build coalescing, and OSError tolerance without conflicting with or being made stale by this rule. No live family (such as FAM-4ZNEN9 or FAM-1ZDJXHP4) covers master-attributed cache budgeting, and AR-HO-LRL-BUDGET-3 belongs together with sibling drafts AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-4",
+      "reasoning": "No live invariant in the snapshot owns the knowledge-index cache's 16 GiB total, 2 GiB active-master guarantee, 4 GiB ceiling, or negative/ordering validation rules (INV-AYMK61 governs index reuse keys, INV-2B865P covers build temp pruning while excluding SQLite age/size eviction, and INV-5SX7YZ / INV-8SMQAE cover locks and in-process build sharing), so AR-HO-LRL-BUDGET-4 must be minted as MINT_NEW without invalidating any existing invariant. None of the live families (such as FAM-4ZNEN9 for live reviewer reuse, FAM-ZPQR9K for knowledge_read queries, or FAM-K65H24 for settings-owned review round budgets) covers knowledge-index cache storage budgets, while AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 jointly define the per-master cache budget and eviction system and belong together in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-5",
+      "reasoning": "No live invariant in the snapshot governs recording per-master attribution (repository and sprint name) in a bounded sidecar on knowledge-index reuse and build; existing cache invariants such as INV-AYMK61 (reuse key and digest metadata), INV-5SX7YZ (build locks and directory guard), and INV-2B865P (temporary-file pruning) govern distinct guarantees and remain valid without conflict. No live family covers the knowledge-index cache budget (FAM-K65H24 governs task maxRounds review budgets and FAM-4ZNEN9 governs live reviewer source/conversion/patch reuse), whereas the sibling drafts AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 belong together in a new family for master-attributed cache budgeting and eviction.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-6",
+      "reasoning": "No live invariant owns stating the served master across all review-open routes or propagating that claim into cold side builds (INV-8JNQJQ covers child-per-side cold building, INV-5SX7YZ/INV-8SMQAE cover locks and build sharing, and INV-1VRJ6K covers stage timing without cache-master attribution), so this is a distinct new guarantee with no conflicts or stale targets. Existing live families such as FAM-XZ5BR65G (reproducible review history), FAM-2HBJREC2 (unchanged realization context), and FAM-K65H24 (settings-owned task-review step budget) cover unrelated guarantees, and INV-8JNQJQ/INV-5SX7YZ/INV-8SMQAE are ungrouped. Because AR-HO-LRL-BUDGET-6 supplies the master claim that sibling drafts AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 record, re-derive, budget, evict, and report over, it belongs with them in a proposed new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-7",
+      "reasoning": "INV-5SX7YZ owns per-destination build locks and the directory guard, and INV-AYMK61 owns memory-tree-key reuse and the no-digest private namespace, while neither they nor INV-2B865P or INV-8SMQAE cover preserving the zero-byte usage marker or never evicting the just-built/opened file under the cache budget change. This distinct non-regression guarantee leaves INV-5SX7YZ and INV-AYMK61 intact and should be minted as MINT_NEW, proposing a new family with sibling drafts AR-HO-LRL-BUDGET-1..6 since no live family (such as FAM-4ZNEN9) covers the KnowledgeIndexCache budget contract.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

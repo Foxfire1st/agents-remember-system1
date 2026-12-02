@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-3",
+  "reasoning": "No live invariant in the snapshot governs the receipt-derived second-copy warning on a started role seat (or omitting that warning when no task server is attached); INV-HFREW1 owns the per-agent secondCopyLoaded finding (separately addressed by sibling AR-HO-DASH-START-4) and the first-message server-choice sentence, while INV-1N75CV only governs ordering missing requirement filenames ahead of other notices in the warning prefix. Under the rubric, this distinct coexisting rule for the warning output must be minted via MINT_NEW and joins live family FAM-QDEPNF, whose guarantee covers truthful per-launch ambient-server policy and reporting without modifying user configuration alongside INV-HFREW1, INV-EMEW6K, and INV-ZKEF8F.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

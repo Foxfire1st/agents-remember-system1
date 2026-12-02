@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "RH-HO-R05-1",
+  "reasoning": "No existing live invariant covers CI site-build-check, gitignored static site outputs, or the GitHub Pages deployment split. Therefore, RH-HO-R05-1 is minted as a new ungrouped invariant (MINT_NEW, UNGROUPED), as it governs repository CI workflow configuration and build exclusions distinct from audit or validation pipelines (FAM-AWJSBW, FAM-S1B3TM, FAM-ZD4QRG).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

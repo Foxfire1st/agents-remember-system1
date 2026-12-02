@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-2",
+  "reasoning": "No live invariant in the snapshot covers site Markdown transformation or `src/rh_pipeline/site/markdown_transforms.py`; `INV-9NDAGK` governs validation in `src/rh_pipeline/validate/jargon.py` (`rh-validate`) rather than fail-closed directive expansion into `<ConceptReveal>`/`<ConceptHover>`, `ZoomTabs`, and glossary generation. None of the existing live families (`FAM-AWJSBW`, `FAM-ZD4QRG`, `FAM-S1B3TM`) cover the VitePress site compilation and deployment pipeline, whereas `RH-HO-R05-2` belongs with its leaf siblings (`RH-HO-R05-1`, `RH-HO-R05-3`, `RH-HO-R05-4`) in a new site-build family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

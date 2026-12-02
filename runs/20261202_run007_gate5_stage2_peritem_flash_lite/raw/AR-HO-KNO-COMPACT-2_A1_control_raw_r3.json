@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-2",
+  "reasoning": "Candidate AR-HO-KNO-COMPACT-2 updates and clarifies the core guarantee already owned by live invariant INV-4BJMGY and family FAM-ZPQR9K concerning Tier-1 role capsules cueing knowledge_read views and batching within ceilings.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-4BJMGY"
+}

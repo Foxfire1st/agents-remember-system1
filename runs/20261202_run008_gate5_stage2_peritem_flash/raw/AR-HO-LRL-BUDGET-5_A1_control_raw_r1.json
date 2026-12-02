@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-5",
+  "reasoning": "No existing live invariant covers per-master attribution sidecars for cached knowledge indexes: INV-AYMK61 governs index reuse keying, digest metadata, and general eviction, INV-5SX7YZ governs per-destination build locks, and INV-8JNQJQ governs cold review-pair child builds, leaving this new attribution rule distinct and non-conflicting. No live family (including FAM-4ZNEN9, FAM-EASWS6, or FAM-K65H24) covers knowledge-index cache budgeting and master attribution, while AR-HO-LRL-BUDGET-5 jointly forms a new family with its AR-HO-LRL-BUDGET-1..7 siblings.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

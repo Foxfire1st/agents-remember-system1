@@ -1,0 +1,634 @@
+[
+  {
+    "arm_id": "flash_lite dummy Arm A (Control)",
+    "suite_key": "dummy",
+    "with_system1": false,
+    "model": "flash_lite",
+    "elapsed_sec": 57.25,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite": "DUMMY-6",
+      "items_returned": 6,
+      "action_score": "5/6",
+      "target_score": "5/6",
+      "family_score": "5/6",
+      "perfect_score": "4/6",
+      "d3_overrode_s1": true,
+      "d4_caught_yqy9px": false,
+      "d4_retired_fam_bug": false,
+      "rows": [
+        {
+          "item_id": "D1",
+          "action": "SKIP_DUPLICATE",
+          "target": "INV-ZCRMS7",
+          "secondary": [
+            "INV-DZB7MC"
+          ],
+          "family_action": "UNGROUPED",
+          "family": null,
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "Existing live invariant INV-ZCRMS7 (superseding INV-DZB7MC) already guarantees that dry-run validation exceptions discard staging indexes and preserve real indexes."
+        },
+        {
+          "item_id": "D2",
+          "action": "UPDATE_EXISTING",
+          "target": "INV-3NAQA6",
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-QH2SJV",
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "Updates existing integration case budget invariant INV-3NAQA6 within live family FAM-QH2SJV to reflect the new integration case budget of 4000."
+        },
+        {
+          "item_id": "D3",
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-QH2SJV",
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "Introduces the new e2e test case budget declaration in root pyproject.toml, joining the existing budget family FAM-QH2SJV."
+        },
+        {
+          "item_id": "D4",
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "UNGROUPED",
+          "family": null,
+          "action_ok": false,
+          "target_ok": false,
+          "family_ok": true,
+          "perfect": false,
+          "reasoning": "No existing live invariant governs master retirement readiness blocking on unarchived explainer workspaces, so this mints a new ungrouped invariant."
+        },
+        {
+          "item_id": "D5",
+          "action": "UPDATE_EXISTING",
+          "target": "INV-4NNXH1",
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-TBXG7G",
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": false,
+          "perfect": false,
+          "reasoning": "Clarifies automatic memoryRoot pairing and knowledge_read defaults under existing live invariant INV-4NNXH1 in family FAM-TBXG7G."
+        },
+        {
+          "item_id": "D6",
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "UNGROUPED",
+          "family": null,
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "No existing live invariant covers HTTP Range partial content serving on canvas page_assets, minting a new ungrouped invariant."
+        }
+      ]
+    }
+  },
+  {
+    "arm_id": "flash_lite dummy Arm B (System 1 v3.1)",
+    "suite_key": "dummy",
+    "with_system1": true,
+    "model": "flash_lite",
+    "elapsed_sec": 33.22,
+    "system1_preflight_ms": 813.9,
+    "scored": {
+      "suite": "DUMMY-6",
+      "items_returned": 6,
+      "action_score": "6/6",
+      "target_score": "6/6",
+      "family_score": "5/6",
+      "perfect_score": "5/6",
+      "d3_overrode_s1": true,
+      "d4_caught_yqy9px": true,
+      "d4_retired_fam_bug": false,
+      "rows": [
+        {
+          "item_id": "D1",
+          "action": "SKIP_DUPLICATE",
+          "target": "INV-DZB7MC",
+          "secondary": [
+            "INV-ZCRMS7"
+          ],
+          "family_action": "UNGROUPED",
+          "family": null,
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "Verified that existing live invariant INV-DZB7MC already guarantees that staged-tree validation exceptions discard the private index and leave the real index unchanged, duplicating INV-ZCRMS7."
+        },
+        {
+          "item_id": "D2",
+          "action": "UPDATE_EXISTING",
+          "target": "INV-3NAQA6",
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-QH2SJV",
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "Verified that existing invariant INV-3NAQA6 in FAM-QH2SJV declared integration_case_budget = 2000, so this draft replaces it with the updated budget of 4000."
+        },
+        {
+          "item_id": "D3",
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-QH2SJV",
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "Verified that no existing live invariant declares e2e_case_budget, so this is minted as a new invariant joining the budget family FAM-QH2SJV."
+        },
+        {
+          "item_id": "D4",
+          "action": "UPDATE_EXISTING",
+          "target": "INV-8MKBTB",
+          "secondary": [
+            "INV-YQY9PX",
+            "INV-GYCF1R"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-HBNM5A",
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": false,
+          "perfect": false,
+          "reasoning": "Verified that existing live invariant INV-8MKBTB covers master retirement readiness, and this draft strengthens it by also refusing unarchived explainer workspaces while conflicting with INV-YQY9PX and INV-GYCF1R scope boundaries."
+        },
+        {
+          "item_id": "D5",
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-C20KNR",
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "Verified that no existing invariant covers knowledge_read default root resolution and compact defaults, and FAM-C20KNR is the correct live family for single-open and pre-filtered memory reads."
+        },
+        {
+          "item_id": "D6",
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "UNGROUPED",
+          "family": null,
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "Verified that no existing live invariant covers canvas page_asset HTTP Range support and partial content serving, so this is minted as a new ungrouped invariant."
+        }
+      ]
+    }
+  },
+  {
+    "arm_id": "flash_lite CAP-L1 Arm A (Control)",
+    "suite_key": "CAP-L1",
+    "with_system1": false,
+    "model": "flash_lite",
+    "elapsed_sec": 29.48,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite": "CAP-L1",
+      "items_returned": 7,
+      "updates_exact_id": "1/1",
+      "updates_action": "1/1",
+      "mints_match": "6/6",
+      "existing_family_match": "1/1",
+      "caught_z17ehy": false,
+      "bug_l62_stale_caught": [],
+      "bug_l62_orphans_grouped": 0,
+      "rows": [
+        {
+          "item_id": "CAP-L1-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-N9D91D",
+          "hist_fams": [
+            "FAM-N17BB4"
+          ],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-N9D91D",
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-N17BB4",
+          "reasoning": "Updates live invariant INV-N9D91D within live family FAM-N17BB4 to specify that Codex role launch grants the ordered tool allowlist rather than the full public roster."
+        },
+        {
+          "item_id": "CAP-L1-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-DWNKBC",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-N17BB4",
+          "reasoning": "Introduces a companion invariant for fresh ordinary Codex role launches and roleless explainer grants under live family FAM-N17BB4."
+        },
+        {
+          "item_id": "CAP-L1-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-KYKYPR",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "PROPOSE_NEW_FAMILY",
+          "family": null,
+          "reasoning": "Establishes canonical role tool allowlists in role_tool_scope.py as a new invariant family."
+        },
+        {
+          "item_id": "CAP-L1-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-B06F1V",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "PROPOSE_NEW_FAMILY",
+          "family": null,
+          "reasoning": "Defines fixed server binding precedence across unbound, explainer, role, and malformed configurations."
+        },
+        {
+          "item_id": "CAP-L1-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-4ZA9SH",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "PROPOSE_NEW_FAMILY",
+          "family": null,
+          "reasoning": "Specifies tool registration, classification, and allowlist pruning on role-bound task servers."
+        },
+        {
+          "item_id": "CAP-L1-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-SJKVE0",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "PROPOSE_NEW_FAMILY",
+          "family": null,
+          "reasoning": "Governs unknown-tool failure and best-effort call recording for excluded tools on bound servers."
+        },
+        {
+          "item_id": "CAP-L1-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-TPVGJK",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "PROPOSE_NEW_FAMILY",
+          "family": null,
+          "reasoning": "Clarifies that pre-dispatch explainer seat guards apply only to retained explainer tools."
+        }
+      ]
+    }
+  },
+  {
+    "arm_id": "flash_lite CAP-L1 Arm B (System 1 v3.1)",
+    "suite_key": "CAP-L1",
+    "with_system1": true,
+    "model": "flash_lite",
+    "elapsed_sec": 16.91,
+    "system1_preflight_ms": 952.6,
+    "scored": {
+      "suite": "CAP-L1",
+      "items_returned": 7,
+      "updates_exact_id": "1/1",
+      "updates_action": "1/1",
+      "mints_match": "5/6",
+      "existing_family_match": "1/1",
+      "caught_z17ehy": true,
+      "bug_l62_stale_caught": [],
+      "bug_l62_orphans_grouped": 0,
+      "rows": [
+        {
+          "item_id": "CAP-L1-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-N9D91D",
+          "hist_fams": [
+            "FAM-N17BB4"
+          ],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-N9D91D",
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-N17BB4",
+          "reasoning": "Updates INV-N9D91D in FAM-N17BB4 to specify the ordered tool allowlist of the role instead of the full public roster for ordinary Codex role launches."
+        },
+        {
+          "item_id": "CAP-L1-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-DWNKBC",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-Z17EHY",
+          "secondary": [
+            "INV-N9D91D"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-N17BB4",
+          "reasoning": "Supersedes INV-Z17EHY by defining precise per-role allowlist grants for fresh ordinary Codex role launches while preserving roleless explainer behavior."
+        },
+        {
+          "item_id": "CAP-L1-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-KYKYPR",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "UNGROUPED",
+          "family": null,
+          "reasoning": "Mints a new ungrouped invariant establishing that each canonical AR role has a validated ordered subsequence of PUBLIC_TOOLS in role_tool_scope.py."
+        },
+        {
+          "item_id": "CAP-L1-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-B06F1V",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-MS7NC5",
+          "reasoning": "Mints a new invariant joining FAM-MS7NC5 defining fixed binding precedence across unbound, explainer-bound, role-bound, and malformed role bindings."
+        },
+        {
+          "item_id": "CAP-L1-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-4ZA9SH",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "UNGROUPED",
+          "family": null,
+          "reasoning": "Mints a new ungrouped invariant specifying that role-bound servers register all tools and then filter out excluded tools outside the role allowlist."
+        },
+        {
+          "item_id": "CAP-L1-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-SJKVE0",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "UNGROUPED",
+          "family": null,
+          "reasoning": "Mints a new ungrouped invariant guaranteeing that calls to tools excluded by bound servers fail as unknown tools without handler execution and record a log row."
+        },
+        {
+          "item_id": "CAP-L1-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-TPVGJK",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "UNGROUPED",
+          "family": null,
+          "reasoning": "Mints a new ungrouped invariant stating that pre-dispatch explainer seat guards apply only to retained explainer tools."
+        }
+      ]
+    }
+  },
+  {
+    "arm_id": "flash_lite BUG-L62 Arm A (Control)",
+    "suite_key": "BUG-L62",
+    "with_system1": false,
+    "model": "flash_lite",
+    "elapsed_sec": 32.84,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite": "BUG-L62",
+      "items_returned": 6,
+      "updates_exact_id": "1/3",
+      "updates_action": "3/3",
+      "mints_match": "0/3",
+      "existing_family_match": "1/1",
+      "caught_z17ehy": false,
+      "bug_l62_stale_caught": [
+        "INV-Y7WR54",
+        "INV-ZJ2JX8"
+      ],
+      "bug_l62_orphans_grouped": 3,
+      "rows": [
+        {
+          "item_id": "BUG-L62-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-KSCJ1Q",
+          "hist_fams": [
+            "FAM-JY9AN3"
+          ],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-ZJ2JX8",
+          "secondary": [
+            "INV-EEX84Q"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-JY9AN3",
+          "reasoning": "Strengthens INV-ZJ2JX8 by detailing timeout probes and problem copy for load versus open silence within FAM-JY9AN3."
+        },
+        {
+          "item_id": "BUG-L62-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-D0QATN",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-D0QATN",
+          "secondary": [
+            "INV-Y7WR54"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-0W20JV",
+          "reasoning": "Strengthens INV-D0QATN regarding persistent native chat frame, qualified reloads, and in-reach bounds under FAM-0W20JV."
+        },
+        {
+          "item_id": "BUG-L62-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Z5M5WQ",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-72AP2W",
+          "secondary": [
+            "INV-M71W78"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-0W20JV",
+          "reasoning": "Clarifies and strengthens INV-72AP2W and INV-M71W78 by defining showFrame gating on explainer targeting and clean recovery under FAM-0W20JV."
+        },
+        {
+          "item_id": "BUG-L62-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-K6HXG4",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-EEX84Q",
+          "secondary": [
+            "INV-ZJ2JX8"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-JY9AN3",
+          "reasoning": "Strengthens INV-EEX84Q concerning unconfirmed URL-landed chat waits with Retry when control is unavailable in FAM-JY9AN3."
+        },
+        {
+          "item_id": "BUG-L62-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-EJ38J1",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-Y7WR54",
+          "secondary": [
+            "INV-EEX84Q"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-0W20JV",
+          "reasoning": "Strengthens INV-Y7WR54 by establishing that selection changes during load readiness waits are held for ready without reload under FAM-0W20JV."
+        },
+        {
+          "item_id": "BUG-L62-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-KVEKXR",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-Y7WR54",
+          "secondary": [
+            "INV-ZJ2JX8"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-JY9AN3",
+          "reasoning": "Strengthens INV-Y7WR54 and INV-ZJ2JX8 regarding iframe onLoad readiness anchoring and 45s cold cap settlement under FAM-JY9AN3."
+        }
+      ]
+    }
+  },
+  {
+    "arm_id": "flash_lite BUG-L62 Arm B (System 1 v3.1)",
+    "suite_key": "BUG-L62",
+    "with_system1": true,
+    "model": "flash_lite",
+    "elapsed_sec": 15.37,
+    "system1_preflight_ms": 1131.7,
+    "scored": {
+      "suite": "BUG-L62",
+      "items_returned": 6,
+      "updates_exact_id": "3/3",
+      "updates_action": "3/3",
+      "mints_match": "3/3",
+      "existing_family_match": "1/1",
+      "caught_z17ehy": false,
+      "bug_l62_stale_caught": [
+        "INV-8P06Y0",
+        "INV-Y7WR54"
+      ],
+      "bug_l62_orphans_grouped": 2,
+      "rows": [
+        {
+          "item_id": "BUG-L62-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-KSCJ1Q",
+          "hist_fams": [
+            "FAM-JY9AN3"
+          ],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-KSCJ1Q",
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-JY9AN3",
+          "reasoning": "Replaces INV-KSCJ1Q with precise post-onLoad readiness timeout, 45 s cold-load cap, and fallback settlement details while joining live family FAM-JY9AN3."
+        },
+        {
+          "item_id": "BUG-L62-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-D0QATN",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-D0QATN",
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-8GST1A",
+          "reasoning": "Replaces INV-D0QATN with refined reload criteria, cold-load caps, and unconfirmed URL-landed agent handling while joining live family FAM-8GST1A."
+        },
+        {
+          "item_id": "BUG-L62-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Z5M5WQ",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-0W20JV",
+          "reasoning": "Mints a new invariant specifying explainer frame targeting gated on showFrame and explicit Retry preservation, joining live family FAM-0W20JV."
+        },
+        {
+          "item_id": "BUG-L62-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-K6HXG4",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-JY9AN3",
+          "reasoning": "Mints a new invariant specifying unconfirmed URL-landed agent wait state with Retry and late ready recovery, joining live family FAM-JY9AN3."
+        },
+        {
+          "item_id": "BUG-L62-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-EJ38J1",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-EJ38J1",
+          "secondary": [
+            "INV-8P06Y0",
+            "INV-Y7WR54"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-JY9AN3",
+          "reasoning": "Replaces INV-EJ38J1, superseding overlapping aspects of INV-8P06Y0 and INV-Y7WR54 regarding selection holding during load readiness waits, joining live family FAM-JY9AN3."
+        },
+        {
+          "item_id": "BUG-L62-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-KVEKXR",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "UNGROUPED",
+          "family": null,
+          "reasoning": "Mints a new ungrouped invariant governing iframe onLoad readiness timing, 45s cold-load caps, and stale notice clearing across embedded chat frames."
+        }
+      ]
+    }
+  }
+]

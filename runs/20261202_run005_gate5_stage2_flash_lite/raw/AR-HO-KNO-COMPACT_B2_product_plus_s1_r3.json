@@ -1,0 +1,51 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-1",
+      "reasoning": "AR-HO-KNO-COMPACT-1 refines how impact and dependent default to compact=true via shared effective_compact and continuation binding, which directly reinforces existing invariant INV-FM7P08 and family FAM-ZPQR9K.",
+      "secondary_target_inv_ids": [
+        "INV-DGH0R7"
+      ],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N36SWD",
+      "item_id": "AR-HO-KNO-COMPACT-2",
+      "reasoning": "AR-HO-KNO-COMPACT-2 updates Tier-1 role capsules to cue knowledge_read views and batching within compiled capsule ceilings and wire ceilings, reinforcing INV-4BJMGY and family FAM-N36SWD.",
+      "secondary_target_inv_ids": [
+        "INV-Y6GVZ7",
+        "INV-4HZG3V"
+      ],
+      "target_inv_id": "INV-4BJMGY"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-3",
+      "reasoning": "AR-HO-KNO-COMPACT-3 establishes record(compact=true) behavior keeping identities and paths while bounding timelines and lists inside 5,000 tokens. This is a distinct record-view compact mode under FAM-ZPQR9K not fully owned by INV-FM7P08 or INV-KTGZFV, so it is minted as a new invariant joining FAM-ZPQR9K.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-4",
+      "reasoning": "AR-HO-KNO-COMPACT-4 consolidates knowledge_read views impact, search, records, dependent, and record(compact=true), reinforcing INV-FM7P08 under family FAM-ZPQR9K.",
+      "secondary_target_inv_ids": [
+        "INV-KTGZFV"
+      ],
+      "target_inv_id": "INV-FM7P08"
+    }
+  ]
+}

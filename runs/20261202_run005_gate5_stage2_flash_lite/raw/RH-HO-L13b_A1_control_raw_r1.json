@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "Minting new invariant for live explainer corpus regression checks, Stages 05-07 ledger tokens, and 56 Concept Cards sidebar alignment, joining validator suite family FAM-S1B3TM and complementing INV-9NDAGK, INV-ZN8F2W, and INV-VGNZKV.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

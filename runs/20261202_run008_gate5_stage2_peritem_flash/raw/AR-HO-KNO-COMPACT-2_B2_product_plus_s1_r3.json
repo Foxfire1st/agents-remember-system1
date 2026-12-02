@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-2",
+  "reasoning": "Existing live invariant INV-4BJMGY already owns the Tier-1 capsule guarantee that all eight non-Bootstrap roles name knowledge_read and their role-appropriate views within all 37 compiled capsule and wire token ceilings without touching Bootstrap, core/every-role.md, or operations/coordination.md. The draft strengthens INV-4BJMGY by updating the view cues to reflect compact defaults and adding explicit Reviewer single code-lane impact sweep with dependent(staleOnly=true) and Curator batched recordIds up to 25 in records. INV-4BJMGY is ungrouped in the snapshot and does not belong to live tool-layer families FAM-C20KNR or FAM-ZPQR9K (nor retired FAM-27AEW1), so it remains UNGROUPED.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-4BJMGY"
+}

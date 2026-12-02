@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-STAGE07-1",
+      "reasoning": "Candidate draft RH-HO-STAGE07-1 is fully covered by live invariant INV-VGNZKV ('Editorial light VitePress shell, MathJax 3 SVG and script-off Vue components') within live family FAM-033QTE. Therefore, it is classified as SKIP_DUPLICATE and joins the existing family FAM-033QTE with no secondary conflicting invariants.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

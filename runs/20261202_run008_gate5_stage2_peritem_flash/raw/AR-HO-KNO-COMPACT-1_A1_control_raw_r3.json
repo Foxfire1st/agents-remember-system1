@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "reasoning": "No existing live invariant owns ReadToolRequest.compact tri-state default resolution (effective_compact) or impact continuation digest binding: INV-FM7P08 governs the view payload/budget contracts, INV-KTGZFV governs MCP registration selectors and the 5,000-token exception bound, and INV-DGH0R7 governs DependentRead.include_moving_commit defaulting True in marks.py rather than tool-layer compact defaults, with none rendered stale. Because defaulting impact and dependent to compact=true directly delivers bounded drafting and verification queries on knowledge_read, the new invariant belongs in live family FAM-ZPQR9K alongside INV-FM7P08 and INV-KTGZFV.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

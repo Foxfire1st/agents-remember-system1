@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-1",
+      "reasoning": "No existing live invariant governs knowledge-index cache eviction order prioritizing retired masters, active masters above ceilings, and respecting master guarantees.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-2",
+      "reasoning": "No existing live invariant covers the read-only working-set report and structured per-pass logging for knowledge-index cache budgets and eviction decisions.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-3",
+      "reasoning": "No existing live invariant ensures dynamic re-derivation of master states from task documents during cache eviction passes and reports.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-4",
+      "reasoning": "No existing live invariant defines the 16 GiB total cache limit, 2 GiB guarantee, 4 GiB ceiling, and validation checks for knowledge-index caches.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-5",
+      "reasoning": "No existing live invariant mandates bounded attribution sidecars recording repository-qualified masters served by review open knowledge indexes.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-6",
+      "reasoning": "No existing live invariant enforces master claim propagation across all review open routes (live, drafted, reopened, delivered comparison, legacy range, source realization).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-7",
+      "reasoning": "No existing live invariant explicitly preserves build locks, eviction guards, key-based reuse, zero-byte markers, and anti-eviction protection for newly built index files under the budget changes.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

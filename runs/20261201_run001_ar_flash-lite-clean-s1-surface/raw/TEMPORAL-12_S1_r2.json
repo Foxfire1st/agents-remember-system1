@@ -1,0 +1,130 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-1",
+      "reasoning": "No existing live invariant covers declared dependency constraint ranges and weekly lockfile refresh schedules via Renovate or fallback workflows; minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-2",
+      "reasoning": "No existing live invariant covers jsdom test bootstrap blob object URL stand-ins; minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-3",
+      "reasoning": "No existing live invariant covers dashboard panel groups using react-resizable-panels v4 contract and state persistence; minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-4",
+      "reasoning": "No existing live invariant states the dependency policy generated-lock mechanism and canvas-kit starters metadata; minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-5",
+      "reasoning": "No existing live invariant mandates reaching agent host exclusively through typed HostPort composition roots; minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-6",
+      "reasoning": "Updates live invariant INV-JS6GJ7 by bumping the pinned Paseo host release version from 0.16.2 to 0.17.4 across the bundled contract, manifest, and lock.",
+      "secondary_target_inv_ids": [
+        "INV-JS6GJ7"
+      ],
+      "target_inv_id": "INV-JS6GJ7"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-7",
+      "reasoning": "No existing live invariant covers advisory, phase-scoped tool progress reporting channels; minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-8",
+      "reasoning": "No existing live invariant governs byte-identical lock entries for excluded dependency families; minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-9",
+      "reasoning": "Updates live invariant INV-C9JJFK by transitioning dashboard TypeScript 7 compilation to route through compilerProgram.ts and removing the legacy typescript-compiler-api alias.",
+      "secondary_target_inv_ids": [
+        "INV-C9JJFK"
+      ],
+      "target_inv_id": "INV-C9JJFK"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-10",
+      "reasoning": "Live invariant INV-7QYXJP already fully guarantees the shared sidebar toggle hiding mounted panels in place and releasing track width to main content.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-7QYXJP"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-11",
+      "reasoning": "Strengthens live invariant INV-K5MG2M by incorporating native jsdom 31 CSS.escape presence and guarded stand-in fallback behavior.",
+      "secondary_target_inv_ids": [
+        "INV-K5MG2M"
+      ],
+      "target_inv_id": "INV-K5MG2M"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-12",
+      "reasoning": "No existing live invariant covers catalog tree-sitter pin verification against lock/wheel and read_anchors holder containment; minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

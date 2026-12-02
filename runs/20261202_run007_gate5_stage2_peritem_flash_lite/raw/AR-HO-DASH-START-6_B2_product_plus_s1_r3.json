@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-CR0HHJ",
+  "item_id": "AR-HO-DASH-START-6",
+  "reasoning": "Candidate AR-HO-DASH-START-6 introduces a distinct guarantee for Bootstrap starting from the dashboard role launcher as a free agent with standard choices and parentless selection table, complementing existing parentless start mechanics in INV-85VB61 within family FAM-CR0HHJ.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

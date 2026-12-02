@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S140B6",
+      "item_id": "BLIND-BUG-L32-1",
+      "reasoning": "No existing invariant covers the documented held-queue bounds and D987 reset delivery ceiling, making this a new invariant minted under FAM-S140B6.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-FD58VB",
+      "item_id": "BLIND-BUG-L32-2",
+      "reasoning": "Introduces the dedicated bounded post-reset held-message delivery pass complementing limit resets in FAM-FD58VB.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-3",
+      "reasoning": "Updates the post-reset delivery mechanism in live invariant INV-1ZKP4R to integrate the durable reset index and independent 16-worker reset scheduler.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-FD58VB",
+      "item_id": "BLIND-BUG-L32-4",
+      "reasoning": "Establishes the durable reset index and independent wake scheduler for provider-limited held messages within FAM-FD58VB.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-FD58VB",
+      "item_id": "BLIND-BUG-L32-5",
+      "reasoning": "Defines dashboard startup enrollment of provider-limited holds into the reset index, aligning with FAM-FD58VB.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-FD58VB",
+      "item_id": "BLIND-BUG-L32-6",
+      "reasoning": "Replaces and strengthens live invariant INV-E27J2R by integrating the durable reset index and 16-worker reset scheduler into provider-limited post-reset delivery within FAM-FD58VB.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-E27J2R"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "RH-HO-R05-1",
+  "reasoning": "No existing live invariant covers CI site build checks, gitignored outputs, and Pages deployment split for dual-repo rh-proof-skeleton. Verified across all live invariants (INV-01DVB3 through INV-ZSMC71) and live families (FAM-AWJSBW, FAM-S1B3TM, FAM-ZD4QRG) in snapshot RH-HO-R05.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

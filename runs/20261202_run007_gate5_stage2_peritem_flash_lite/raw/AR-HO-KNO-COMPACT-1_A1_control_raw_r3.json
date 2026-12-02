@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "reasoning": "No existing live invariant governs the shared effective_compact default true for impact and dependent views or the impact continuation digest binding. We mint AR-HO-KNO-COMPACT-1 as MINT_NEW and attach it to live family FAM-ZPQR9K ('Bounded drafting and verification queries on knowledge_read'), which houses related knowledge_read query view contracts.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

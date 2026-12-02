@@ -1,0 +1,84 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R06-Stage00-1",
+      "reasoning": "Exact same rule as INV-V207JN in FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-V207JN"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZD4QRG",
+      "item_id": "RH-R06-Stage00-2",
+      "reasoning": "Exact same rule as INV-Y5X0FK in FAM-ZD4QRG.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-Y5X0FK"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-3",
+      "reasoning": "Exact same rule as INV-MVJ01Q in FAM-AWJSBW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-MVJ01Q"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-4",
+      "reasoning": "Exact same rule as INV-ZSMC71 in FAM-AWJSBW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-ZSMC71"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-5",
+      "reasoning": "Exact same rule as INV-YAHFY5 in FAM-AWJSBW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-YAHFY5"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-6",
+      "reasoning": "Exact same rule as INV-VAZE4Y in FAM-AWJSBW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VAZE4Y"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R06-Stage00-7",
+      "reasoning": "Exact same rule as INV-VGNZKV in FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-R06-Stage00-8",
+      "reasoning": "No existing live invariant covers the rh-check-upstream CLI and pre-leaf triage module introduced in Stage 00; minting new ungrouped invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

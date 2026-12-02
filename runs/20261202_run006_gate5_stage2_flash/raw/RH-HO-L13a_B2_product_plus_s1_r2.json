@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-L13a-1",
+      "reasoning": "INV-VGNZKV in the snapshot already owns this exact core guarantee for the editorial light VitePress shell, MathJax 3 SVG build config, and script-off Vue components across site/docs/.vitepress/config.mts, site/package.json, tokens.css, and the four Vue components. The draft strengthens INV-VGNZKV by adding the requirement that Foundational Concepts sidebar /concepts/<slug> links are unique and aligned 1:1 with live docs/concepts/*.md (guarded by tests/unit/test_concept_corpus_alignment.py), with no conflicting or stale secondary invariants and remaining a member of live family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

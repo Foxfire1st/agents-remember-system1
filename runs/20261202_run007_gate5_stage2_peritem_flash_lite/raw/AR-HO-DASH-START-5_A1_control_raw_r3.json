@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-N17BB4",
+  "item_id": "AR-HO-DASH-START-5",
+  "reasoning": "Candidate draft AR-HO-DASH-START-5 introduces a new rule for Bootstrap's first launcher view provisioning on an absent or unreachable host, returning the host's real catalog. It is minted as MINT_NEW and joins live family FAM-N17BB4, complementing INV-D3VXYX.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

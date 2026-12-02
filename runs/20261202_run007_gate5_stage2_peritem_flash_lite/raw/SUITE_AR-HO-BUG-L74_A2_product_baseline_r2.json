@@ -1,0 +1,24 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-TYKA3T",
+      "item_id": "AR-HO-BUG-L74-1",
+      "reasoning": "No existing live invariant exclusively covers the comprehensive exit path guarantees (client transport shutdown, process group kill on failure, and kernel parent-death signal on outside kill) of the native stdio bounded-memory test server. It joins FAM-TYKA3T which governs child process lifetime and lifecycle management guarantees for auxiliary servers.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-BUG-L74-2",
+      "reasoning": "No existing live invariant covers the specific session/call timeout bounds (1800s whole session, 300s per call, 60s initialize) and stage-naming expiry messages for the native stdio memory test, warranting a MINT_NEW introduce action proposed as a new family alongside sibling draft AR-HO-BUG-L74-1 (complementing INV-FZY2XS).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

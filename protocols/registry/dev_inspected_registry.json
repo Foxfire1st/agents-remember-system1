@@ -1,0 +1,577 @@
+{
+  "schema": "ar-dev-inspected-registry/v2",
+  "purpose": "Machine-readable registry of every commit/suite previously evaluated or inspected in DEV runs (`run001`..`run004`, `cross_repo_rh`, `clean_blind_eval`). `check_leakage_ancestry.py` FAILS CLOSED if any blind hold-out manifest includes any commit listed here.",
+  "ar": [
+    {
+      "suite": "TEMPORAL-12 / BLIND-POST-10",
+      "commit_sha": "13b501e3083e0f6918604ddedba790e1065eb657",
+      "reason": "Evaluated in run001, run002, run003; demoted to DEV."
+    },
+    {
+      "suite": "DEP-L8",
+      "commit_sha": "dd778a7925adbfb2bc42d1c6ddba9fb2713f2662",
+      "reason": "Evaluated in run001, run002; demoted to DEV."
+    },
+    {
+      "suite": "BLIND-BUG-L77",
+      "commit_sha": "893ae2f48f2755aac98527d5df76e155d6d7fa1f",
+      "reason": "Evaluated in run003; demoted to DEV."
+    },
+    {
+      "suite": "BLIND-BUG-L32",
+      "commit_sha": "4efebd85ad8959d2fe35f69c6b69fcc8ecfd761e",
+      "reason": "Evaluated in run003; demoted to DEV."
+    },
+    {
+      "suite": "BLIND-BUG-L78",
+      "commit_sha": "934debc1a95f91928a2cc9575e6aba2f8161d37c",
+      "reason": "Evaluated in run003; demoted to DEV."
+    }
+  ],
+  "rh": [
+    {
+      "suite": "RH-R06-Stage00",
+      "commit_sha": "9becc528674fe1730308a61309684574e74e9278",
+      "reason": "Evaluated in run004 and cross_repo_rh; demoted to DEV."
+    },
+    {
+      "suite": "RH-R07-Journey",
+      "commit_sha": "9a1334fc75200670d659e87d1cbaa9749f33d958",
+      "reason": "S1-inspected in cross_repo_rh (`DEV-S2-FIRST` per protocols/protocol_rh.md:14)."
+    },
+    {
+      "suite": "RH-R18",
+      "commit_sha": "02aeddc1b9d95e9ca440464ec91f9787c2dd25cf",
+      "reason": "Evaluated in run004; cutoff boundary for RH-BLIND-POST-R18."
+    },
+    {
+      "suite": "RH-R20a (Leaf 14a)",
+      "commit_sha": "f998b228c0f6f49987821f627916be42a1b17c8a",
+      "reason": "Evaluated in run004 (`RH-R20a`, 6 items); demoted to DEV."
+    }
+  ],
+  "ar_items": [
+    {
+      "inv_id": "INV-0SSZQM",
+      "action": "MINT_NEW",
+      "statement_sha256": "1bbec14cfb4de6681d4844ee4da0cb8ec66930225f8d9f84a03398f195714ced",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L32",
+      "first_seen_item_id": "BLIND-BUG-L32-4"
+    },
+    {
+      "inv_id": "INV-1R7N0A",
+      "action": "MINT_NEW",
+      "statement_sha256": "a13b1fd234035cc546518334a23e71d582029f9303089123d138157035fc2e72",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-POST-10",
+      "first_seen_item_id": "BLIND-POST-10-6"
+    },
+    {
+      "inv_id": "INV-1ZKP4R",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "4c20f1b91eb824920176fb793af2c373579bd7058e53680c8e052e9ece905458",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L32",
+      "first_seen_item_id": "BLIND-BUG-L32-3"
+    },
+    {
+      "inv_id": "INV-1ZKP4R",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "672b756240a631b825e26abe3519c487553646e4db524d46eefcc2a9674e943a",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L77",
+      "first_seen_item_id": "BLIND-BUG-L77-3"
+    },
+    {
+      "inv_id": "INV-2FMHMB",
+      "action": "MINT_NEW",
+      "statement_sha256": "20966e5c7761f7f5a740f6158ae24c9dc5951b744e44abbe58491429f9be26e0",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L78",
+      "first_seen_item_id": "BLIND-BUG-L78-5"
+    },
+    {
+      "inv_id": "INV-41H1CS",
+      "action": "MINT_NEW",
+      "statement_sha256": "26a82fb0d8d041fe990498a69e37135afb293d01ee1f0007cfaef71c79c6e98e",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "TEMPORAL-12",
+      "first_seen_item_id": "TEMPORAL-12-1"
+    },
+    {
+      "inv_id": "INV-45HR10",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "cd849f3825984094685676df1393e8c173896b186312826312a8542a29c35109",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "DEP-L8",
+      "first_seen_item_id": "DEP-L8-3"
+    },
+    {
+      "inv_id": "INV-6NJ5ZH",
+      "action": "MINT_NEW",
+      "statement_sha256": "5c333dce0badc5c41e1cd17f39bca06a3e96c846e70ae98af1cc231dc3420384",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L32",
+      "first_seen_item_id": "BLIND-BUG-L32-2"
+    },
+    {
+      "inv_id": "INV-70577K",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "8d30355da2366f2386edd27f8e874c118153e92108915f33d070fcda59a06eca",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L78",
+      "first_seen_item_id": "BLIND-BUG-L78-3"
+    },
+    {
+      "inv_id": "INV-7509VZ",
+      "action": "MINT_NEW",
+      "statement_sha256": "9a7c79fbb0ad23d4a5e6c57bc478ad4f3ccc075a2c8edc62f819de682590f0ff",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-POST-10",
+      "first_seen_item_id": "BLIND-POST-10-10"
+    },
+    {
+      "inv_id": "INV-7W8HBG",
+      "action": "MINT_NEW",
+      "statement_sha256": "60a38259dbf9b76257ed0024b8b741ed7adb908c19b82f0ef6e2d90774af864e",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "TEMPORAL-12",
+      "first_seen_item_id": "TEMPORAL-12-5"
+    },
+    {
+      "inv_id": "INV-7WZB6F",
+      "action": "MINT_NEW",
+      "statement_sha256": "4c400a41a8d9933fe7254e62778256d507a9641ee500f9dfa6b517d102dc2d32",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "TEMPORAL-12",
+      "first_seen_item_id": "TEMPORAL-12-3"
+    },
+    {
+      "inv_id": "INV-7XXFM7",
+      "action": "MINT_NEW",
+      "statement_sha256": "f56387d892c5c4663db27e2da7d665a8b774198a8cb5771853d80b386dc2b42d",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "TEMPORAL-12",
+      "first_seen_item_id": "TEMPORAL-12-4"
+    },
+    {
+      "inv_id": "INV-83SQ72",
+      "action": "MINT_NEW",
+      "statement_sha256": "0c193faa1c0b33d858f67eacdf0d4d0a4b9e605e60b30ae0c66aff533f88a084",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L78",
+      "first_seen_item_id": "BLIND-BUG-L78-4"
+    },
+    {
+      "inv_id": "INV-8B9XTK",
+      "action": "MINT_NEW",
+      "statement_sha256": "78e2998f9587fddaa125e6f4b5ce7644bb7e04492cf8c3f1895439c93ae43d15",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "DEP-L8",
+      "first_seen_item_id": "DEP-L8-1"
+    },
+    {
+      "inv_id": "INV-8QBF57",
+      "action": "MINT_NEW",
+      "statement_sha256": "8f78f8d3a7f749aaf576f55f368d074e8991b5a57ed5eabd8d13cc949ae2a585",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "TEMPORAL-12",
+      "first_seen_item_id": "TEMPORAL-12-10"
+    },
+    {
+      "inv_id": "INV-8SQBRK",
+      "action": "MINT_NEW",
+      "statement_sha256": "957d181691137c397e01974c2913838a155563cf3746af99f89d37f76e5c1c4e",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-POST-10",
+      "first_seen_item_id": "BLIND-POST-10-7"
+    },
+    {
+      "inv_id": "INV-A5SQPQ",
+      "action": "MINT_NEW",
+      "statement_sha256": "8f995506b28dd6344d1cd3402f6c091c54d8dbdc57b82f61cd9281aefb6229d8",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-POST-10",
+      "first_seen_item_id": "BLIND-POST-10-8"
+    },
+    {
+      "inv_id": "INV-AADV7Q",
+      "action": "MINT_NEW",
+      "statement_sha256": "40ed388cc807a5b5ad77ddaf14943721a34db3cf9b1068de3329c8f8e7f5b0df",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L78",
+      "first_seen_item_id": "BLIND-BUG-L78-2"
+    },
+    {
+      "inv_id": "INV-AFVK1G",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "4fce6a8404ff7b96cabb1749870b0fb1068a61791018a0c4249006721c0c3838",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "DEP-L8",
+      "first_seen_item_id": "DEP-L8-6"
+    },
+    {
+      "inv_id": "INV-C9JJFK",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "3314ef4ad19d3900343f73eae515812d802662cbaa2f795142107c739fc8905c",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "TEMPORAL-12",
+      "first_seen_item_id": "TEMPORAL-12-9"
+    },
+    {
+      "inv_id": "INV-CAAWDR",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "34d16bbe525d2c5bf70935cb8c99b99d85672c7c4e3c30075353e69f61083f64",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L77",
+      "first_seen_item_id": "BLIND-BUG-L77-5"
+    },
+    {
+      "inv_id": "INV-E27J2R",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "2883756cedc36c6b22c443cfdfa3d1c335f74b9741693b56555099cc8d754871",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L32",
+      "first_seen_item_id": "BLIND-BUG-L32-6"
+    },
+    {
+      "inv_id": "INV-EQMWCB",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "9804ae2352e49e7694e7df6190e09ebed3fd76f61327ee2e5d7c03d1f0116d69",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "DEP-L8",
+      "first_seen_item_id": "DEP-L8-2"
+    },
+    {
+      "inv_id": "INV-G4CKZ7",
+      "action": "MINT_NEW",
+      "statement_sha256": "85120cbac0c8cb260c78c12b7d123b61b161ba22ea05b8ccf8819cc8a3c479d2",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-POST-10",
+      "first_seen_item_id": "BLIND-POST-10-2"
+    },
+    {
+      "inv_id": "INV-GNEXD9",
+      "action": "MINT_NEW",
+      "statement_sha256": "5e15d41467f91219d3b490bda20d9729f877efc709c88d0ed6b04e38ac0b58ef",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-POST-10",
+      "first_seen_item_id": "BLIND-POST-10-5"
+    },
+    {
+      "inv_id": "INV-GV3950",
+      "action": "MINT_NEW",
+      "statement_sha256": "5f8c8c2d3e435a6575c944155952cfbe1271bb976c3a1691c1ae4baf94c0156d",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L32",
+      "first_seen_item_id": "BLIND-BUG-L32-5"
+    },
+    {
+      "inv_id": "INV-JFXH4G",
+      "action": "MINT_NEW",
+      "statement_sha256": "1f72cc8840364d4dfe1e1e52b91cbc4f415604f9faecb56ff7ff255b307b67f0",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-POST-10",
+      "first_seen_item_id": "BLIND-POST-10-1"
+    },
+    {
+      "inv_id": "INV-JS6GJ7",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "84ac31011a59b019c0b0efded023ccba02693fc9e553e8b429d5adaad8994e89",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "TEMPORAL-12",
+      "first_seen_item_id": "TEMPORAL-12-6"
+    },
+    {
+      "inv_id": "INV-K5MG2M",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "0bf546729669f19a70e706287458923d53650683aa38d9cf4c3150c46fa9c06e",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "TEMPORAL-12",
+      "first_seen_item_id": "TEMPORAL-12-11"
+    },
+    {
+      "inv_id": "INV-MJD5ND",
+      "action": "MINT_NEW",
+      "statement_sha256": "7af18042b5d63c5b3a66666f8a034987ef3216665b11ab8d57cfe950f1479fd3",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-POST-10",
+      "first_seen_item_id": "BLIND-POST-10-9"
+    },
+    {
+      "inv_id": "INV-Q3KBXN",
+      "action": "MINT_NEW",
+      "statement_sha256": "82ae8227fe50b2de8453d949c5de602c028e20c0dfbccdecfeaa0b08c6a9f8fc",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "TEMPORAL-12",
+      "first_seen_item_id": "TEMPORAL-12-2"
+    },
+    {
+      "inv_id": "INV-QJTQ98",
+      "action": "MINT_NEW",
+      "statement_sha256": "db2371edd215a33486d9f1cac1c60393b7e796eee55436f1b76597a1b7f8e0f9",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L77",
+      "first_seen_item_id": "BLIND-BUG-L77-4"
+    },
+    {
+      "inv_id": "INV-QN22D9",
+      "action": "MINT_NEW",
+      "statement_sha256": "c266a53dd997883c4321ff3b121c16e717d51b7119e0c638d62ad7635e94bfbc",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L77",
+      "first_seen_item_id": "BLIND-BUG-L77-2"
+    },
+    {
+      "inv_id": "INV-QQ8TQ7",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "fdaf2cdcf12e45e8c1183da530874bf4e96b4e2f87f4d2120cc3e8f37907a24c",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "TEMPORAL-12",
+      "first_seen_item_id": "TEMPORAL-12-12"
+    },
+    {
+      "inv_id": "INV-R3NNHK",
+      "action": "MINT_NEW",
+      "statement_sha256": "b0a854a29f2cdcb888824eaaff501c36b6ecbf1c0cb220c186c0ff2d400dcf03",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "DEP-L8",
+      "first_seen_item_id": "DEP-L8-4"
+    },
+    {
+      "inv_id": "INV-R5SYZY",
+      "action": "MINT_NEW",
+      "statement_sha256": "8c24b1f4962e13659ae5c951530f87672d48791f81926a76c9fe297f2a8ce29e",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-POST-10",
+      "first_seen_item_id": "BLIND-POST-10-3"
+    },
+    {
+      "inv_id": "INV-VGWQF7",
+      "action": "MINT_NEW",
+      "statement_sha256": "e7e77b31835ee63e3db554b73d915dc250ba7eb38b7f0a3ca40b67026ecf6847",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-POST-10",
+      "first_seen_item_id": "BLIND-POST-10-4"
+    },
+    {
+      "inv_id": "INV-W48HES",
+      "action": "MINT_NEW",
+      "statement_sha256": "f18b676908e10e8c805411b126859b06449993cd5a5d2513da6e3aec9733f1ef",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L32",
+      "first_seen_item_id": "BLIND-BUG-L32-1"
+    },
+    {
+      "inv_id": "INV-X3PCSC",
+      "action": "MINT_NEW",
+      "statement_sha256": "f28e9265b80d83a92a4962e007828121b3649c4efcc9bb3475592ed4a69e4717",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L77",
+      "first_seen_item_id": "BLIND-BUG-L77-1"
+    },
+    {
+      "inv_id": "INV-XHJ6ZG",
+      "action": "MINT_NEW",
+      "statement_sha256": "81bb20db7f266eb485501816dd5af65f6a45e6a593422837e8d8597dd863d11c",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "TEMPORAL-12",
+      "first_seen_item_id": "TEMPORAL-12-8"
+    },
+    {
+      "inv_id": "INV-Y212FN",
+      "action": "MINT_NEW",
+      "statement_sha256": "1260b9cd38dd799483256e8aecf3ef5d62006fd34403f42d46e1bf1f67a3307e",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "DEP-L8",
+      "first_seen_item_id": "DEP-L8-5"
+    },
+    {
+      "inv_id": "INV-Z1KBDN",
+      "action": "MINT_NEW",
+      "statement_sha256": "cb606695a9b2116ca5fe274513097682d0e4cf8c03064ed190355217f2bdb648",
+      "first_seen_run": "20261201_run002_ar_flash-lite-near-identical-floor",
+      "first_seen_suite": "TEMPORAL-12",
+      "first_seen_item_id": "TEMPORAL-12-7"
+    },
+    {
+      "inv_id": "INV-ZZ9R1B",
+      "action": "MINT_NEW",
+      "statement_sha256": "d0ea6e41292da1c134c5096ffb254585a2050bee17a9189a0db9f1654aceb6e8",
+      "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
+      "first_seen_suite": "BLIND-BUG-L78",
+      "first_seen_item_id": "BLIND-BUG-L78-1"
+    }
+  ],
+  "rh_items": [
+    {
+      "inv_id": "INV-0SYK8A",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "efe9b68c52a51915e4486e3e27228c4f462bb671e7be7dbc3086e14fb15914ae",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R18",
+      "first_seen_item_id": "RH-R18-1"
+    },
+    {
+      "inv_id": "INV-4QG397",
+      "action": "MINT_NEW",
+      "statement_sha256": "4c219f5a642c3ae052d77576490927424314a21ccfe66d6fecaaa595932ba437",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R18",
+      "first_seen_item_id": "RH-R18-5"
+    },
+    {
+      "inv_id": "INV-6RS2X5",
+      "action": "MINT_NEW",
+      "statement_sha256": "dfab2df50e51e73866b26b558def073dfc81de98128400c977a2823cb1d10ebe",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R18",
+      "first_seen_item_id": "RH-R18-6"
+    },
+    {
+      "inv_id": "INV-AWJRQ7",
+      "action": "MINT_NEW",
+      "statement_sha256": "b57ad65d03517e4f2dc8a725772566da8cf93a7592cac62dcdea1ba17bd1d3db",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R20a",
+      "first_seen_item_id": "RH-R20a-4"
+    },
+    {
+      "inv_id": "INV-AXWQKZ",
+      "action": "MINT_NEW",
+      "statement_sha256": "b4f650d421c500af6fa13713fc74607ff7410dee95059cc1a44bf7b6b43a0a25",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R06-Stage00",
+      "first_seen_item_id": "RH-R06-Stage00-8"
+    },
+    {
+      "inv_id": "INV-CDQEJK",
+      "action": "MINT_NEW",
+      "statement_sha256": "07f802db3970d79abd4b8bd79f0301fcac9cce2a40441678d9961ef5647bd18e",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R18",
+      "first_seen_item_id": "RH-R18-2"
+    },
+    {
+      "inv_id": "INV-GXDXCT",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "cc502ae72fc1b2e9a08e411c153fd93ea94aea3a311b8dadbe0aeaf72104a204",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R18",
+      "first_seen_item_id": "RH-R18-4"
+    },
+    {
+      "inv_id": "INV-MFT343",
+      "action": "MINT_NEW",
+      "statement_sha256": "ab8bf0bc286cb980376c960e0c7c4dde3ab5c621d8a4b59a7da3a85588bec519",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R20a",
+      "first_seen_item_id": "RH-R20a-1"
+    },
+    {
+      "inv_id": "INV-MVJ01Q",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "40dd6aeb81b5e7a2634b9d54985db598ece6fea763ee41132f449437fc2d8af1",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R06-Stage00",
+      "first_seen_item_id": "RH-R06-Stage00-3"
+    },
+    {
+      "inv_id": "INV-MVT85F",
+      "action": "MINT_NEW",
+      "statement_sha256": "49f858c4d07d59eac06fd6feae9992bbefe1b2b7ad7873bba3400d53f653b6cb",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R20a",
+      "first_seen_item_id": "RH-R20a-2"
+    },
+    {
+      "inv_id": "INV-QDCDJD",
+      "action": "MINT_NEW",
+      "statement_sha256": "4ecff39a5212d785d562392b39c5608fbb856255a1be5e6e7490617be2af0cbd",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R20a",
+      "first_seen_item_id": "RH-R20a-5"
+    },
+    {
+      "inv_id": "INV-T2XTNN",
+      "action": "MINT_NEW",
+      "statement_sha256": "127c25e93238ef18e22e045a40af33137f7767e5d871d2d735d31de88b55f78a",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R18",
+      "first_seen_item_id": "RH-R18-3"
+    },
+    {
+      "inv_id": "INV-V207JN",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "2283d378e43aaea74bdb23df9dd45c05a1a9efe419f094a454b12e1bef7979e9",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R06-Stage00",
+      "first_seen_item_id": "RH-R06-Stage00-1"
+    },
+    {
+      "inv_id": "INV-V207JN",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "9080299e26f812152f3e2b8f0eb9f66e7f92462390a6d59df17e11d2a73924dd",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R20a",
+      "first_seen_item_id": "RH-R20a-3"
+    },
+    {
+      "inv_id": "INV-VAZE4Y",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "f3148090bccd03c1cab9e191b829651b5642e0a36fb023cbf292e86795ef1431",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R06-Stage00",
+      "first_seen_item_id": "RH-R06-Stage00-6"
+    },
+    {
+      "inv_id": "INV-VGNZKV",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "a57c378e2dd0bf2168a5158ce551024af3153aceae5c54f95e26201d6fafb2e2",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R18",
+      "first_seen_item_id": "RH-R18-7"
+    },
+    {
+      "inv_id": "INV-VGNZKV",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "e953bc989c0e35d2d9ddedac96de139ea1538a71c0ae9ef311f9f1275871c947",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R20a",
+      "first_seen_item_id": "RH-R20a-6"
+    },
+    {
+      "inv_id": "INV-VGNZKV",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "f5337e75d3b35982a1c8e952072a102c621e6e72fea3a7aca10814cb198174a4",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R06-Stage00",
+      "first_seen_item_id": "RH-R06-Stage00-7"
+    },
+    {
+      "inv_id": "INV-Y5X0FK",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "ab4146eab2c284a7dc524f390e4089921b709a417901f891dd0f60a42b7cbd9e",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R06-Stage00",
+      "first_seen_item_id": "RH-R06-Stage00-2"
+    },
+    {
+      "inv_id": "INV-YAHFY5",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "d1e661a30d54f04780571fa5e55f9f153085c13c499bb8a77c69bccc05cefd52",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R06-Stage00",
+      "first_seen_item_id": "RH-R06-Stage00-5"
+    },
+    {
+      "inv_id": "INV-ZSMC71",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "be617663fdbb01871f7a6275f89dbc62249e3306f387c73895d9a5b4f0814bf6",
+      "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
+      "first_seen_suite": "RH-R06-Stage00",
+      "first_seen_item_id": "RH-R06-Stage00-4"
+    }
+  ]
+}

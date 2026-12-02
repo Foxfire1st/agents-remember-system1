@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-3",
+  "reasoning": "Live invariant INV-HFREW1 (in FAM-QDEPNF) owns the per-agent secondCopyLoaded status on role-start/leaf-seat-set answers and the first-message server-choice sentence, whereas AR-HO-DASH-START-3 introduces a distinct coexisting rule for the receipt-derived second-copy warning on a started role seat (suppressed by an exclusion record or ACP instruction, and omitted when no task server is attached). Live invariants INV-EMEW6K and INV-ZKEF8F govern pinned Paseo 0.11.1 provider exclusion/exception bounds without conflicting with this receipt-driven warning rule, and INV-1N75CV governs warning-prefix ordering rather than second-copy warning emission. The new invariant belongs in live family FAM-QDEPNF alongside INV-HFREW1, INV-EMEW6K, and INV-ZKEF8F under its per-launch ambient-server policy and truthful reporting guarantee.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

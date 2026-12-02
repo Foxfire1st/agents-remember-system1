@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-3",
+  "reasoning": "Candidate AR-HO-LRL-BUDGET-3 introduces a distinct rule requiring each master's state to be re-derived from its task document during planning or report reading, ensuring completed masters are reclaimed first without guaranteed preservation while unreadable documents keep masters active. No existing live invariant owns this specific master state re-derivation and reclamation policy. As multiple new sibling items in leaf AR-HO-LRL-BUDGET share this domain, they belong together in a new family under PROPOSE_NEW_FAMILY.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

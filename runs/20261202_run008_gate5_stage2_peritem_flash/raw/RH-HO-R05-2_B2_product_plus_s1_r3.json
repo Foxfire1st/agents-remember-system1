@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-2",
+  "reasoning": "No live invariant in the snapshot covers src/rh_pipeline/site/markdown_transforms.py or directive-to-Vue compilation (INV-9NDAGK in FAM-S1B3TM only validates directives and Level-1 jargon ordering in src/rh_pipeline/validate/jargon.py, aligning with INV-N55EQ7 single-responsibility ownership), so RH-HO-R05-2 is minted as MINT_NEW with no stale or conflicting invariants. None of the three live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) cover the rh-build-site VitePress compilation pipeline, whereas RH-HO-R05-2 works jointly with siblings RH-HO-R05-1, RH-HO-R05-3, and RH-HO-R05-4 and warrants PROPOSE_NEW_FAMILY.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

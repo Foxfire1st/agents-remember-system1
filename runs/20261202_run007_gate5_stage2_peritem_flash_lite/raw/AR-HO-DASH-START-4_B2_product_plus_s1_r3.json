@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-4",
+  "reasoning": "Candidate draft AR-HO-DASH-START-4 revises live invariant INV-HFREW1 by explicitly clarifying that the second copy indicator is derived from either the launch's exclusion record or its ACP instruction giving the session the request's servers alone. Since INV-HFREW1 already owns this core guarantee and belongs to live family FAM-QDEPNF, we update INV-HFREW1 and keep its existing family JOIN_EXISTING FAM-QDEPNF.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-HFREW1"
+}

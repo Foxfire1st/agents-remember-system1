@@ -1,0 +1,124 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-1",
+      "reasoning": "No existing live invariant governs declared dependency range constraints and weekly lock refresh schedules, so this rule is minted as a new invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-2",
+      "reasoning": "No existing live invariant covers jsdom object URL stand-ins in dashboard test setup, requiring a new invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-3",
+      "reasoning": "No existing live invariant governs react-resizable-panels v4 component group contracts across dashboard panels, so a new invariant is minted.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-4",
+      "reasoning": "No existing live invariant specifies dependency policy documentation and canvas-kit starter bytes, warranting a new invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-5",
+      "reasoning": "No live invariant enforces typed HostPort routing across agent host calls and composition roots, so this rule is minted as a new invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-6",
+      "reasoning": "Updates existing invariant INV-JS6GJ7 which pinned Paseo to 0.16.2, replacing it with the bundled host contract release pin to 0.17.4 across its carriers.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-JS6GJ7"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-7",
+      "reasoning": "No live invariant governs advisory, phase-scoped tool progress channels and isolation from call outcome, requiring a new invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-8",
+      "reasoning": "No existing invariant explicitly protects byte-identical lock entries for excluded dependency families in the dashboard lockfile, so a new invariant is minted.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-9",
+      "reasoning": "Existing live invariant INV-C9JJFK already fully guarantees Dashboard compilation on TypeScript 7 and compiler-API seam isolation.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-C9JJFK"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-10",
+      "reasoning": "Clarifies and refines existing live invariant INV-7QYXJP regarding shared sidebar toggle panel hiding in place, aria-hidden inertness, and width release.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-7QYXJP"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-11",
+      "reasoning": "Existing live invariant INV-K5MG2M already guarantees the jsdom CSS.escape stand-in following CSSOM identifier serialization.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-K5MG2M"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-12",
+      "reasoning": "Updates existing live invariant INV-QQ8TQ7, updating the bundled language catalog tree-sitter pin from 0.26.1 to 0.27.0 while retaining read_anchors and containment semantics.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QQ8TQ7"
+    }
+  ]
+}

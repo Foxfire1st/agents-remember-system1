@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-6",
+  "reasoning": "No live invariant in the snapshot owns offering Bootstrap in the dashboard role launcher as a free parentless seat with standard harness/model/effort/mode choices and first-run dispatch (distinct from INV-85VB61 on unbound MCP role_start, INV-RNPZRD on Bootstrap model-only overrides, INV-D3VXYX on cold scaffold prep, INV-0GPNBS on Bootstrap start answers, and INV-AFTG56/INV-7DMXZ3 on general launch choice resolution), and it creates no conflict with them. None of the existing live families (FAM-CR0HHJ, FAM-N17BB4, FAM-RT2XDA, FAM-AW30YS, FAM-GDXSJG) covers this guarantee, while this item belongs together with sibling leaf drafts such as AR-HO-DASH-START-5 in a new dashboard Bootstrap-start family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

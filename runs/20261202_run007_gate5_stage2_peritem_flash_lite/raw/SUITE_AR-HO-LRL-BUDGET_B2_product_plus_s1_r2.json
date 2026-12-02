@@ -1,0 +1,76 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-1",
+      "reasoning": "No existing live invariant covers the hierarchical cache eviction policy across total budgets (removing retired or completed masters first, then active masters above ceiling, then LRU across active masters while respecting individual guarantees and reporting shortfalls). Therefore, AR-HO-LRL-BUDGET-1 is minted as a new invariant (MINT_NEW) and grouped with its leaf sibling drafts under PROPOSE_NEW_FAMILY.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QH2SJV",
+      "item_id": "AR-HO-LRL-BUDGET-2",
+      "reasoning": "No existing live invariant covers the cache's read-only reporting of working-set budget, usage, ceilings, state, and eviction pass structured lines. It joins FAM-QH2SJV as its core guarantee aligns with current budget declarations and bounded review operations.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-3",
+      "reasoning": "Candidate AR-HO-LRL-BUDGET-3 introduces a distinct new guarantee regarding re-deriving master state from task documents during pass planning or report reading, which is not owned by any existing invariant in the snapshot. No live family genuinely covers this specific re-derivation rule, so it is minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-4",
+      "reasoning": "No existing live invariant in the snapshot governs the knowledge-index cache budget totals, per-master guarantees, and ceilings (16 GiB total, 2 GiB guarantee, 4 GiB ceiling, refusing negative sizes, guarantees above ceilings, and ceilings above totals). Therefore, this draft must be minted as a new invariant with no parent family or secondary conflicts.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-5",
+      "reasoning": "No existing live invariant in the snapshot owns the guarantee that every cached index records the masters it serves in a bounded sidecar on reuse and build, so tree usage is tracked per master. Therefore, AR-HO-LRL-BUDGET-5 must be minted as MINT_NEW and PROPOSE_NEW_FAMILY.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-6",
+      "reasoning": "No existing live invariant mandates that every review open states the master whose working set it builds across live, drafted, recorded reopen, delivered comparison, legacy recorded range, and contract-bound source realization routes. Therefore, AR-HO-LRL-BUDGET-6 is minted as a new invariant (MINT_NEW) and proposed as part of a new family (PROPOSE_NEW_FAMILY) alongside its leaf sibling drafts in AR-HO-LRL-BUDGET.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-7",
+      "reasoning": "Candidate draft AR-HO-LRL-BUDGET-7 reiterates existing cache guarantee mechanisms already owned by live invariants INV-5SX7YZ (build locks and directory guard) and INV-AYMK61 (index reuse and private namespace), making it a duplicate.",
+      "secondary_target_inv_ids": [
+        "INV-AYMK61"
+      ],
+      "target_inv_id": "INV-5SX7YZ"
+    }
+  ]
+}

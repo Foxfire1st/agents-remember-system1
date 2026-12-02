@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-6",
+  "reasoning": "No existing live invariant guarantees that every review open across all routes states the master it serves and attributes cold side builds like warm reuse. Because multiple new invariant drafts are introduced under leaf AR-HO-LRL-BUDGET, a new family is proposed.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

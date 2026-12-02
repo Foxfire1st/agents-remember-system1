@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-README-1",
+      "reasoning": "Candidate draft RH-HO-README-1 refines and strengthens existing live invariant INV-VGNZKV (part of family FAM-033QTE) by explicitly specifying the compact navbar siteTitle, 272px sidebar header framing, and retained full HTML title for the VitePress shell.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

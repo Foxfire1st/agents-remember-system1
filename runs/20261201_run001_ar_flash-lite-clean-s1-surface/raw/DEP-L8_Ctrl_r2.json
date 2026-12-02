@@ -1,0 +1,75 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-1",
+      "reasoning": "Replaces Pyright with Pyrefly across hooks, wrappers, certification profiles, replay scenarios, tests, and contributor docs, updating INV-EQMWCB and existing invariant family FAM-WDBEQS.",
+      "secondary_target_inv_ids": [
+        "INV-EQMWCB",
+        "INV-45HR10"
+      ],
+      "target_inv_id": "INV-EQMWCB"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-2",
+      "reasoning": "Refines INV-EQMWCB by configuring root [tool.pyrefly] project-includes and project-excludes to match zero tracked Python files.",
+      "secondary_target_inv_ids": [
+        "INV-EQMWCB"
+      ],
+      "target_inv_id": "INV-EQMWCB"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-3",
+      "reasoning": "Refines INV-45HR10 for Pyrefly command-line file lists with --force-exclude matching [tool.pyrefly] project-excludes.",
+      "secondary_target_inv_ids": [
+        "INV-45HR10"
+      ],
+      "target_inv_id": "INV-45HR10"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-4",
+      "reasoning": "Introduces a new verification invariant for whole-tree Pyrefly checks at zero errors with bounded suppressions, joining family FAM-WDBEQS.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-5",
+      "reasoning": "Replaces Pyright configuration with Pyrefly under root [tool.pyrefly] and dev extra, superseding INV-EQMWCB configuration details.",
+      "secondary_target_inv_ids": [
+        "INV-EQMWCB"
+      ],
+      "target_inv_id": "INV-EQMWCB"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-6",
+      "reasoning": "Updates INV-AFVK1G to clarify Pyrefly invocation details (--min-severity error --force-exclude --python-interpreter-path) within hook execution tiers.",
+      "secondary_target_inv_ids": [
+        "INV-AFVK1G"
+      ],
+      "target_inv_id": "INV-AFVK1G"
+    }
+  ]
+}

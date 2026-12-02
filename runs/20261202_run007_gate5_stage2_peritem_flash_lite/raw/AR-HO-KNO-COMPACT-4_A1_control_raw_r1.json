@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-4",
+  "reasoning": "Draft AR-HO-KNO-COMPACT-4 updates live invariant INV-FM7P08 by expanding knowledge_read query coverage to include compact-by-default impact, explicit compact=false preservation for dependent views, and bounded record(compact=true) views. No existing family owns INV-FM7P08, so family_action remains UNGROUPED with family_id as null.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-FM7P08"
+}

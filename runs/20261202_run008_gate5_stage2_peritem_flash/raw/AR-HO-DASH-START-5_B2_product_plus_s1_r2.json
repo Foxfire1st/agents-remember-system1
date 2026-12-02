@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-5",
+  "reasoning": "No live invariant owns cold Bootstrap first-run host provisioning during a launcher options request: INV-D3VXYX governs scaffold preparation on a Bootstrap role start (and refuses configured non-answering hosts at start), while INV-RQ2ZB8, INV-VNT8DT, and INV-QZKWWY govern configured-host catalog reads, metadata coalescing, and disconnect cancellation rather than cold provisioning. Existing live families FAM-QDY93G (build-owned CLI/install/dashboard-start host lifecycle), FAM-RT2XDA (launcher strip UI and Result/report controls), and FAM-N17BB4 (choice resolution against host offerings) do not cover cold Bootstrap launcher-view provisioning, so this standalone rule is minted ungrouped like INV-D3VXYX and INV-VNT8DT.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

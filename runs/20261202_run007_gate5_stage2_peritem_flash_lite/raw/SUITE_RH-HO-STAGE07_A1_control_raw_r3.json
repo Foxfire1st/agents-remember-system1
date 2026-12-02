@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-STAGE07-1",
+      "reasoning": "Candidate draft RH-HO-STAGE07-1 matches existing live invariant INV-VGNZKV verbatim without meaningful change, and belongs to live family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

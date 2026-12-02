@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-4",
+  "reasoning": "Existing live invariant INV-FM7P08 already owns this exact core guarantee governing knowledge_read views impact, search, verbatim batch records, and dependent compact views. It correctly belongs to live family FAM-ZPQR9K.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-FM7P08"
+}

@@ -1,0 +1,13 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "reasoning": "The candidate draft updates the existing guarantee owned by INV-FM7P08 and FAM-ZPQR9K concerning compact defaults and shared effective_compact handling across knowledge_read impact, search, dependent, and record views. Therefore, we use UPDATE_EXISTING targeting INV-FM7P08, join existing family FAM-ZPQR9K, and clarify how effective_compact binds the resolved boolean across views.",
+  "secondary_target_inv_ids": [
+    "INV-DGH0R7",
+    "INV-SDDMXE"
+  ],
+  "target_inv_id": "INV-FM7P08"
+}

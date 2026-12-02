@@ -1,0 +1,24 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-BUG-L74-1",
+      "reasoning": "No existing live invariant in the snapshot covers the comprehensive exit path guarantees (client transport stop, process group kill on outliving shutdown, and kernel parent-death signal on external kill) for the native stdio memory test server. Verified against snapshot invariants and families.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-BUG-L74-2",
+      "reasoning": "No existing live invariant covers the native stdio test session, call, and initialize timeouts (1800s, 300s, 60s) or stage-named expiry messages verified in mcp/tests/test_mcp_memory_bounded_stdio.py and mcp/tests/mcp_memory_bounded_stdio_support.py (complementing INV-FZY2XS). Therefore, minting as a new invariant grouped via PROPOSE_NEW_FAMILY with its leaf sibling draft.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

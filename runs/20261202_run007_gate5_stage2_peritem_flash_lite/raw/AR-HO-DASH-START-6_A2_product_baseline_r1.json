@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-6",
+  "reasoning": "No existing live invariant covers the specific rule that the dashboard role launcher offers Bootstrap as a free agent with the same harness, model, effort, and mode choices as other roles, binding no task document or parent, and starting through the ordinary first-run dispatch and parentless selection table. Therefore, AR-HO-DASH-START-6 is minted as a new standalone invariant (UNGROUPED).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-HO-R05-1",
+      "reasoning": "Candidate draft RH-HO-R05-1 introduces a novel dual-repo CI site-build check, gitignored outputs, and Pages deployment split configuration across .github/workflows/quality.yml and .gitignore that is not owned by any existing live invariant. Therefore, it must be minted as MINT_NEW and left UNGROUPED since no live family genuinely covers dual-repo GitHub Pages and VitePress site build verification.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-2",
+      "reasoning": "No existing live invariant covers markdown transformation functions compiling explainer directives like expand_concept_directives, ZoomTabs, and page glossary transforms in markdown_transforms.py; therefore, this must be minted as a new invariant (MINT_NEW) and grouped under a proposed new family (PROPOSE_NEW_FAMILY) alongside its sibling site compilation drafts.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-3",
+      "reasoning": "No existing invariant in the snapshot covers the fail-closed atomic compilation, rendering, and stale file pruning of VitePress static site generation in src/rh_pipeline/site/ and src/rh_pipeline/cli/build_site.py. Therefore, this candidate must be minted as a new invariant (MINT_NEW) and proposed as a new family (PROPOSE_NEW_FAMILY) alongside its leaf sibling drafts.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-4",
+      "reasoning": "No existing live invariant covers VitePress site configuration, MathJax 3 SVG rendering, base path settings, editorial light palette tokens, and the four globally registered Vue components (VerificationBanner, ConceptReveal, ConceptHover, ZoomTabs). Therefore, minting a new invariant and proposing a new family is required.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

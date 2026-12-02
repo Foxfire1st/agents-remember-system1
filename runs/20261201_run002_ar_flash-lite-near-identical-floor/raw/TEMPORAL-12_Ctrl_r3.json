@@ -1,0 +1,132 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-1",
+      "reasoning": "No existing live invariant in the snapshot covers dependency declaration range rules and weekly Renovate/fallback lockrefresh automation. Minted as a new invariant in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-2",
+      "reasoning": "No existing live invariant covers dashboard test bootstrap supplying inert object URLs for jsdom URL compatibility. Minted as a new invariant in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-3",
+      "reasoning": "No existing live invariant covers the react-resizable-panels v4 contract across dashboard panel groups. Minted as a new invariant in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-4",
+      "reasoning": "No existing live invariant covers the dependency doctrine stating generated-lock mechanism and shipped kit bytes/totals. Minted as a new invariant in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-5",
+      "reasoning": "No existing live invariant covers reaching the agent host exclusively through the bound typed HostPort across composition roots. Minted as a new invariant in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N1K4XP-shared-support-settings-safety.json",
+      "item_id": "TEMPORAL-12-6",
+      "reasoning": "Updates the pinned Paseo release contract from INV-JS6GJ7 (pinning 0.16.2) to 0.17.4 across carriers. Cites INV-JS6GJ7 as secondary target.",
+      "secondary_target_inv_ids": [
+        "INV-JS6GJ7"
+      ],
+      "target_inv_id": "INV-JS6GJ7"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-7",
+      "reasoning": "No existing live invariant covers advisory, phase-scoped tool progress channels unaffected by sender failures or heartbeats. Minted as a new invariant in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-8",
+      "reasoning": "No existing live invariant covers excluded dependency families keeping byte-identical lock entries during in-range refreshes. Minted as a new invariant in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS-pyright-bare-and-file-list-scope-parity.json",
+      "item_id": "TEMPORAL-12-9",
+      "reasoning": "Updates TypeScript version from INV-C9JJFK (TypeScript 7.0.2) to TypeScript 7 with explicit compiler seam and oxlint enforcement. Cites INV-C9JJFK as secondary target.",
+      "secondary_target_inv_ids": [
+        "INV-C9JJFK"
+      ],
+      "target_inv_id": "INV-C9JJFK"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-10",
+      "reasoning": "No existing live invariant covers the shared sidebar toggle hiding mounted panels in place while maintaining aria-hidden/inert status and toggle reachability. Minted as a new invariant in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-SK1BFPE2-Explicit-invariant-meaning.json",
+      "item_id": "TEMPORAL-12-11",
+      "reasoning": "Strengthens INV-K5MG2M covering jsdom CSS.escape stand-in and native fallback behavior. Cites INV-K5MG2M as secondary target.",
+      "secondary_target_inv_ids": [
+        "INV-K5MG2M"
+      ],
+      "target_inv_id": "INV-K5MG2M"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QGHGXQ-unified-server-tree-sitter-syntax-highlighting.json",
+      "item_id": "TEMPORAL-12-12",
+      "reasoning": "Updates tree-sitter pin from INV-QQ8TQ7 (0.26.1) to 0.27.0 and links read_anchors containment semantics. Cites INV-QQ8TQ7 as secondary target.",
+      "secondary_target_inv_ids": [
+        "INV-QQ8TQ7"
+      ],
+      "target_inv_id": "INV-QQ8TQ7"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "DEP-L8-1",
+      "reasoning": "Introduces the repository-wide transition executing Pyrefly across hooks, wrappers, certification rails, and scenarios, with no prior live invariant covering Pyrefly execution.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-2",
+      "reasoning": "Replaces the Pyright root configuration invariant INV-EQMWCB in FAM-WDBEQS with the equivalent [tool.pyrefly] scoping configuration.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-EQMWCB"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-3",
+      "reasoning": "Replaces the Pyright CLI file-list invariant INV-45HR10 in FAM-WDBEQS with the equivalent Pyrefly file-list and --force-exclude behavior.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-45HR10"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "DEP-L8-4",
+      "reasoning": "Introduces zero-error type checking across the tracked Python tree with bounded suppressions under Pyrefly, as no prior live invariant tracked Pyrefly error metrics.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "DEP-L8-5",
+      "reasoning": "Introduces root [tool.pyrefly] and dev extra specifications replacing Pyright repository-wide, rendering INV-EQMWCB and INV-45HR10 stale.",
+      "secondary_target_inv_ids": [
+        "INV-EQMWCB",
+        "INV-45HR10"
+      ],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "DEP-L8-6",
+      "reasoning": "Updates live ungrouped invariant INV-AFVK1G to reflect Pyrefly hook integration with --min-severity error and --force-exclude.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-AFVK1G"
+    }
+  ]
+}

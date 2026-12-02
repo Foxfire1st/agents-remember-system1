@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-TE2628",
+      "item_id": "BLIND-BUG-L32-1",
+      "reasoning": "Minted as a new invariant documenting held-queue bounds and D987 reset-delivery ceiling, joining live family FAM-TE2628.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-2",
+      "reasoning": "Minted as a new standalone invariant governing the bounded post-reset held-message delivery pass and physical witness ceiling.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-3",
+      "reasoning": "Updates and replaces live invariant INV-1ZKP4R to incorporate updated silent turn-end notification and provider-limited reset delivery rules.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-4",
+      "reasoning": "Minted as a new standalone invariant defining the durable reset index and independent wake scheduler.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-5",
+      "reasoning": "Minted as a new standalone invariant covering startup adoption of saved provider-limited held waits into the reset index.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-6",
+      "reasoning": "Strengthens existing live invariant INV-E27J2R with precise post-reset delivery timing and durable reset index mechanics.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-E27J2R"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b2-1",
+      "reasoning": "INV-QDCDJD already owns the XML-parsed docs/assets SVG quality gate (viewBox, title, desc, unique IDs, and 10.5px minimum authored font size across src/rh_pipeline/validate/svg.py, cli/validate.py, and site/compiler.py), and the draft strengthens it by eliminating the temporary six-entry Stage 06-07 SVG_ALLOWLIST exemption for permanent 100% enforcement. Keep INV-QDCDJD in its existing live family FAM-S1B3TM, which governs the deterministic rh-validate and SVG asset validation suite.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ]
+}

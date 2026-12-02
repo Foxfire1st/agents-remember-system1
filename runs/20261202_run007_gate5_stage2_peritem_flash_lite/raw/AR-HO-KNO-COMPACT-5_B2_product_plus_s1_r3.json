@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-5",
+  "reasoning": "Candidate draft AR-HO-KNO-COMPACT-5 clarifies the precise selector parameters and nullable compact/memoryRoot ordering for knowledge_read, updating existing live invariant INV-KTGZFV within live family FAM-ZPQR9K.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-KTGZFV"
+}

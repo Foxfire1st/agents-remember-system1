@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-1",
+  "reasoning": "No existing live invariant or family covers dual-repo CI site-build verification, gitignored site outputs, or GitHub Pages deployment splitting. Candidate RH-HO-R05-1 introduces this site build and CI pipeline separation alongside sibling drafts in leaf RH-HO-R05, warranting a new family proposal (PROPOSE_NEW_FAMILY). Verified against snapshot families FAM-AWJSBW, FAM-S1B3TM, and FAM-ZD4QRG.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

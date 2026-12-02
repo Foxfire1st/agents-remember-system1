@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-BUG-L74-1",
+  "reasoning": "No live invariant owns server-child termination on every exit path of the native stdio bounded-memory test: INV-FZY2XS covers only the three-cycle workload and memory/growth assertions, while INV-HHZP57 (in FAM-TYKA3T) governs the dashboard reviewer's worklist child rather than the test's stdio server. Existing test families FAM-3FTGSA (module resets, source census, private tmux) and FAM-TG3WK0 (reader/sweep protocol limits and test asyncio selector caps) do not cover the native stdio memory test's server lifecycle or session bounds, whereas AR-HO-BUG-L74-1 and its sibling AR-HO-BUG-L74-2 belong together in a new family guaranteeing bounded, leak-free native stdio memory test runs.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

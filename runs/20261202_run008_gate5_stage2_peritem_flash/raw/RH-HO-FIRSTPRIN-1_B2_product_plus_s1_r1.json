@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-033QTE",
+  "item_id": "RH-HO-FIRSTPRIN-1",
+  "reasoning": "INV-VGNZKV already owns the VitePress configuration, MathJax 3 SVG setup, editorial light theme, and script-off Vue components (VerificationBanner, ConceptReveal, ConceptHover, and ZoomTabs), and this draft updates it solely to specify ZoomTabs defaulting Level 1 to 'first-principles' with legacy 'abitur' URL aliases. No other live snapshot invariants conflict or become stale, and INV-VGNZKV remains a member of live family FAM-033QTE.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-VGNZKV"
+}

@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-1",
+      "reasoning": "Candidate draft AR-HO-KNO-COMPACT-1 introduces the shared effective_compact resolution where impact and dependent answer compact by default and explicit compact=false returns full shape, complementing INV-FM7P08 and joining live family FAM-ZPQR9K.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-2",
+      "reasoning": "Existing live invariant INV-4BJMGY guarantees the exact same rule verbatim without meaningful change. It is ungrouped (membership:INV-4BJMGY has disposition no_family in history).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4BJMGY"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-3",
+      "reasoning": "No existing live invariant in FAM-ZPQR9K owns the specific record(compact=true) large-record bounding rule inside the 5,000-token tool layer. Candidate AR-HO-KNO-COMPACT-3 is minted as a new invariant (MINT_NEW, introduce) and grouped via PROPOSE_NEW_FAMILY with its leaf sibling drafts.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-4",
+      "reasoning": "Existing live invariant INV-FM7P08 and live family FAM-ZPQR9K already cover the core guarantee of knowledge_read serving bounded impact, search, records, and dependent views. The candidate clarifies record(compact=true) and batch record behavior under INV-FM7P08 and joins FAM-ZPQR9K.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-5",
+      "reasoning": "Candidate AR-HO-KNO-COMPACT-5 updates existing invariant INV-KTGZFV in family FAM-ZPQR9K by detailing knowledge_read's minimal selector order, optional memoryRoot resolution, and nullable compact parameter while preserving role byte budgets, the 500-character description ceiling, and the 5,000-token answer bound.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-KTGZFV"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-TBXG7G",
+      "item_id": "AR-HO-KNO-COMPACT-6",
+      "reasoning": "No existing invariant specifically governs knowledge_read resolving memoryRoot from contractPath or a configured repo_id with leaf-enclosure refusal, so AR-HO-KNO-COMPACT-6 is minted as MINT_NEW and joins FAM-TBXG7G which guarantees automatic code-tree and memoryRoot pairing precedence.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-7",
+      "reasoning": "Existing invariant INV-YSQJ5K already owns the core guarantee covering Tier-2 knowledge references and templates documenting knowledge_read views and defaults. We update INV-YSQJ5K and join existing family FAM-ZPQR9K.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-YSQJ5K"
+    }
+  ]
+}

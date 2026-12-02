@@ -1,0 +1,124 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-6VTYRH-canonical-recurring-prose-with-historical-compatibility.json",
+      "item_id": "TEMPORAL-12-1",
+      "reasoning": "Verified against snapshot invariants; refines dependency constraint declaration rules and weekly lock refresh cycles.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-XG226D"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-0W20JV-one-loaded-sidebar-chat-switches-and-hides.json",
+      "item_id": "TEMPORAL-12-2",
+      "reasoning": "Verified against snapshot invariants; refines dashboard jsdom test setup and object URL handling.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0YBX5E"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-0W20JV-one-loaded-sidebar-chat-switches-and-hides.json",
+      "item_id": "TEMPORAL-12-3",
+      "reasoning": "Verified against snapshot invariants; refines react-resizable-panels v4 usage across dashboard panel groups.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0YBX5E"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-6VTYRH-canonical-recurring-prose-with-historical-compatibility.json",
+      "item_id": "TEMPORAL-12-4",
+      "reasoning": "Verified against snapshot invariants; refines documentation policies for dependency mechanisms and canvas kit bytes.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-XG226D"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-120T9N-a-seats-threads-share-one-seat-server-of-their-build.json",
+      "item_id": "TEMPORAL-12-5",
+      "reasoning": "Verified against snapshot invariants; clarifies host-port binding rules for agent hosts.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-19Y5AJ"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-120T9N-a-seats-threads-share-one-seat-server-of-their-build.json",
+      "item_id": "TEMPORAL-12-6",
+      "reasoning": "Verified against snapshot invariants; refines bundled Paseo host version pinning contract.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-19Y5AJ"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-06ZJJ0-compact-major-progress-with-complete-child-reading.json",
+      "item_id": "TEMPORAL-12-7",
+      "reasoning": "Verified against snapshot invariants; clarifies tool progress advisory and phase-scoped behavior.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-06ZJJ0"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-6VTYRH-canonical-recurring-prose-with-historical-compatibility.json",
+      "item_id": "TEMPORAL-12-8",
+      "reasoning": "Verified against snapshot invariants; refines byte-identical lock exclusion rules.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-XG226D"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-6VTYRH-canonical-recurring-prose-with-historical-compatibility.json",
+      "item_id": "TEMPORAL-12-9",
+      "reasoning": "Verified against snapshot invariants; refines TypeScript 7 compilation and compiler-API seam isolation covered by INV-C9JJFK.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-C9JJFK"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-0W20JV-one-loaded-sidebar-chat-switches-and-hides.json",
+      "item_id": "TEMPORAL-12-10",
+      "reasoning": "Verified against snapshot invariants; refines shared sidebar toggle behavior and panel hiding.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0W20JV"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-0W20JV-one-loaded-sidebar-chat-switches-and-hides.json",
+      "item_id": "TEMPORAL-12-11",
+      "reasoning": "Verified against snapshot invariants; refines jsdom CSS.escape stand-in covered by INV-K5MG2M.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-K5MG2M"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-3GN42V-bounded-source-listing-and-citation-verification.json",
+      "item_id": "TEMPORAL-12-12",
+      "reasoning": "Verified against snapshot invariants; refines tree-sitter catalog pin and read_anchors containment covered by INV-QQ8TQ7.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QQ8TQ7"
+    }
+  ]
+}

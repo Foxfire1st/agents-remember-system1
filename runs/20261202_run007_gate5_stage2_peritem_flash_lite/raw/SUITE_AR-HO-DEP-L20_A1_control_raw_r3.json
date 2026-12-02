@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "The draft candidate revises and updates existing live invariant INV-FRMTDQ regarding the certification-profile declared test consumers matching the source-observed set. INV-FRMTDQ already owns this core guarantee, making UPDATE_EXISTING with effect clarify correct. It does not belong to any live family, so family_action is UNGROUPED and family_id is null.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

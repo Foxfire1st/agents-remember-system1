@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-4ZNEN9",
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "reasoning": "The draft invariant states that cache locks, eviction directory guard, reuse by memory-tree key, private namespace, zero-byte usage marker, and protection of the just-built/opened file are unchanged by the budget modification. No existing live invariant guarantees this exact combination of preserved cache mechanics, so it is minted as a new invariant joining live family FAM-4ZNEN9 (Exact live reviewer reuse).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

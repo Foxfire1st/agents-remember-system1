@@ -1,0 +1,73 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-1",
+      "reasoning": "Updates and replaces the Pyright hook/wrapper/test scope guarantees in INV-EQMWCB and INV-45HR10 to Pyrefly as verified in DEP-L8 snapshot files.",
+      "secondary_target_inv_ids": [
+        "INV-EQMWCB",
+        "INV-45HR10"
+      ],
+      "target_inv_id": "INV-EQMWCB"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-2",
+      "reasoning": "Updates the root pyproject.toml [tool.pyrefly] exclusion scope, superseding INV-EQMWCB within FAM-WDBEQS.",
+      "secondary_target_inv_ids": [
+        "INV-EQMWCB"
+      ],
+      "target_inv_id": "INV-EQMWCB"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-3",
+      "reasoning": "Updates Pyrefly CLI file list and force-exclude behavior, superseding INV-45HR10 within FAM-WDBEQS.",
+      "secondary_target_inv_ids": [
+        "INV-45HR10"
+      ],
+      "target_inv_id": "INV-45HR10"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "DEP-L8-4",
+      "reasoning": "Introduces a new invariant covering whole-tree Pyrefly type checking at zero errors with bounded suppressions, with no existing direct invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "DEP-L8-5",
+      "reasoning": "Introduces a new invariant covering the repository-wide replacement of Pyright with Pyrefly in pyproject.toml configuration and dev extra.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AFVK1G",
+      "item_id": "DEP-L8-6",
+      "reasoning": "Strengthens existing hook tier invariant INV-AFVK1G with Pyrefly integration and caching details verified in DEP-L8.",
+      "secondary_target_inv_ids": [
+        "INV-AFVK1G"
+      ],
+      "target_inv_id": "INV-AFVK1G"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-5",
+  "reasoning": "No existing live invariant owns Bootstrap's cold first launcher-view options path running first-run provisioning (scaffold, runtime block once, and host) and returning the real host catalog while leaving other bridge failures unprovisioned: INV-D3VXYX covers cold Bootstrap role_start scaffold preparation, INV-RQ2ZB8 covers metadata reads from an already-configured Paseo runtime with saved-part fallback, and INV-96C24X covers CLI dashboard startup. No live family (such as FAM-QDY93G, FAM-N17BB4, or FAM-RT2XDA) covers cold dashboard Bootstrap provisioning and launch, and AR-HO-DASH-START-5 belongs with its new leaf siblings (e.g., AR-HO-DASH-START-6 and AR-HO-DASH-START-2) in a new dashboard-launched Bootstrap family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

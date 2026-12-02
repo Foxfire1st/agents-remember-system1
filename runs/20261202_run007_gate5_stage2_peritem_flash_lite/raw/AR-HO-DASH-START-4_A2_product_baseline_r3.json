@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-4",
+  "reasoning": "Candidate draft AR-HO-DASH-START-4 clarifies the existing invariant INV-HFREW1 under live family FAM-QDEPNF by explicitly incorporating ACP instruction derivations for second-copy loading.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-HFREW1"
+}

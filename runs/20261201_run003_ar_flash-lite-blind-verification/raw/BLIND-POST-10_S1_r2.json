@@ -1,0 +1,106 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-1",
+      "reasoning": "No existing invariant covers certification profile lock digests covering both runtime locks across all rails and the profileDigest. Verified via snapshot search.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-2",
+      "reasoning": "No existing invariant covers separator drag past the collapse threshold as sidebar hide restoring pre-drag split. Verified via snapshot search.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-3",
+      "reasoning": "No existing invariant covers Panda 2 configuration naming preset packages explicitly to avoid silent emission failure. Verified via snapshot search.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-4",
+      "reasoning": "No existing invariant covers selecting Coverage.py ctrace core for Python test runs on CPython 3.14. Verified via snapshot search.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-8P577R",
+      "item_id": "BLIND-POST-10-5",
+      "reasoning": "Minted as new invariant joining live family FAM-8P577R governing derived master order and dependency version specifications across authoring and readers. Verified via snapshot files.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-98S8TF",
+      "item_id": "BLIND-POST-10-6",
+      "reasoning": "Minted as new invariant joining live family FAM-98S8TF governing test observations, environment guards, and storage setup. Verified via snapshot files.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-7",
+      "reasoning": "No existing invariant covers explainer Playwright version read at import from generated package-data lock. Verified via snapshot search.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-8",
+      "reasoning": "No existing invariant covers callers catching host-neutral failure bases subclassed by Paseo failures and HostPortUnbound. Verified via snapshot search.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AHHW29",
+      "item_id": "BLIND-POST-10-9",
+      "reasoning": "Updates INV-HPHVCN under family FAM-AHHW29 to ensure tool call log carries ordered phase durations upon completion or failure. Verified via snapshot files.",
+      "secondary_target_inv_ids": [
+        "INV-HPHVCN"
+      ],
+      "target_inv_id": "INV-HPHVCN"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AHHW29",
+      "item_id": "BLIND-POST-10-10",
+      "reasoning": "Minted as new invariant joining live family FAM-AHHW29 governing gate and hook validation of carrier versions and generated locks. Verified via snapshot files.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

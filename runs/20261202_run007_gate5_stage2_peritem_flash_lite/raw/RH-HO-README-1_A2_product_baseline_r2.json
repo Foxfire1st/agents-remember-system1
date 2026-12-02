@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-033QTE",
+  "item_id": "RH-HO-README-1",
+  "reasoning": "Candidate draft RH-HO-README-1 is already fully covered verbatim/without meaningful change by existing live invariant INV-VGNZKV belonging to family FAM-033QTE.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-VGNZKV"
+}

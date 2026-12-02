@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-HO-R05-1",
+      "reasoning": "No existing live invariant or family covers dual-repo CI site-build verification, gitignored build outputs, or the separation of GitHub Pages publishing. Therefore, RH-HO-R05-1 is minted as a new standalone invariant (MINT_NEW, UNGROUPED) verified against the snapshot.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-2",
+      "reasoning": "No existing live invariant covers markdown transformation functions and fail-closed directive expansion in src/rh_pipeline/site/markdown_transforms.py. Because multiple new sibling drafts in leaf RH-HO-R05 govern site generation, compilation, and rendering, a new family is proposed.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-3",
+      "reasoning": "No existing live invariant covers the fail-closed atomic compilation, in-memory validation, and stale pruning for the VitePress site builder (src/rh_pipeline/site/ and build_site.py). Therefore, RH-HO-R05-3 must be minted as a new invariant under a proposed new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-HO-R05-4",
+      "reasoning": "No existing live invariant or family covers VitePress site configuration, build-time MathJax 3 SVG math, and frontend Vue components. Therefore, RH-HO-R05-4 is minted as a new standalone invariant under UNGROUPED, separate from audit (FAM-AWJSBW), explainer validation (FAM-S1B3TM), and Lean extraction (FAM-ZD4QRG).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

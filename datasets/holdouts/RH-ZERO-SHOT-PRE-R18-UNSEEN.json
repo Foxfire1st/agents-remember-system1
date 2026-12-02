@@ -1,0 +1,287 @@
+{
+  "schema": "ar-frozen-blind-holdout/v2.1",
+  "name": "RH-ZERO-SHOT-PRE-R18-UNSEEN",
+  "frozen_at": "2026-12-02T02:41:05.408085+00:00",
+  "repo_key": "rh",
+  "repo_path": "/home/firefox/projects/ar-coordination/memory-repos/ar-rh-proof-skeleton",
+  "cutoff_sha": "02aeddc1b",
+  "allow_pre_cutoff_era": true,
+  "excluded_candidates": [
+    {
+      "suite": "RH-R20a (Leaf 14a)",
+      "commit_sha": "f998b228c0f6f49987821f627916be42a1b17c8a",
+      "reason": "Already evaluated in `runs/20261201_run004_rh_flash-lite-crossrepo-clean-surface/pack.json` (6 items); classified DEV."
+    },
+    {
+      "suite": "RH-R07-Journey",
+      "commit_sha": "9a1334fc75200670d659e87d1cbaa9749f33d958",
+      "reason": "Already S1-inspected in `cross_repo_rh` (`DEV-S2-FIRST` per `protocols/protocol_rh.md:14`); removed from blind hold-outs."
+    },
+    {
+      "suite": "RH-R18 & RH-R06-Stage00",
+      "commit_sha": "02aeddc1b9d95e9ca440464ec91f9787c2dd25cf / 9becc528674fe1730308a61309684574e74e9278",
+      "reason": "Already evaluated in `run004`; classified DEV (`02aeddc1b` is the post-R18 cutoff)."
+    }
+  ],
+  "inv_id_repeat_counts": {
+    "INV-VGNZKV": 4
+  },
+  "suites": [
+    {
+      "suite_key": "RH-HO-R05",
+      "era": "unseen_pre_r18",
+      "commit_sha": "186db0e884cf2eb32d111334f1854c1182811e30",
+      "base_sha": "6ded37d5ec745516ed7ec900ed9d36310213624d",
+      "commit_date": "2026-11-25 23:08:17 +0100",
+      "commit_message": "RH-R05: Stage 00 explainer essays, 12 Concept Cards, 5 SVGs, GitHub Pages workflow, MathJax 3 design-guidelines, and Leaf 05 onboarding/knowledge records",
+      "items": [
+        {
+          "item_id": "RH-HO-R05-1",
+          "title": "Dual-repo CI site-build-check, gitignored outputs and Pages deployment split",
+          "draft_statement": "rh-proof-skeleton removes its broken pages.yml, ignores generated site/docs outputs in .gitignore, and verifies static-site compilation and VitePress build on every PR via quality.yml site-build-check, while ar-rh-proof-skeleton/.github/workflows/pages.yml owns public GitHub Pages deployment.",
+          "statement_sha256": "89b0cfdbc60a923cf6d12186392baf7d7be17ab02d5d8fb80cf5c9d3bd2d7b96",
+          "applicability": "CI verification in .github/workflows/quality.yml, generated-output exclusions in .gitignore and the split of public GitHub Pages publishing to ar-rh-proof-skeleton/.github/workflows/pages.yml.",
+          "touched_files": [
+            ".github/workflows/quality.yml",
+            ".gitignore"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-GXDXCT",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.7077
+        },
+        {
+          "item_id": "RH-HO-R05-2",
+          "title": "Fail-closed concept directive expansion, ZoomTabs and page glossary transforms",
+          "draft_statement": "expand_concept_directives expands {{concept:slug|inline prose}} into <ConceptReveal> and {{term:slug[|display]}} into <ConceptHover> with HTML-escaped attributes, preserves fenced code, inline code, and LaTeX math untouched, and fails closed with SiteDirectiveError on malformed or unknown directives.",
+          "statement_sha256": "e665b1a0cbce6f78d1023838575bb4ec7431bb21ea234e2129b5ece17e9898c4",
+          "applicability": "Pure Markdown transformation functions in src/rh_pipeline/site/markdown_transforms.py compiling explainer directives, three-level zoom sections and static page glossaries.",
+          "touched_files": [
+            "src/rh_pipeline/site/markdown_transforms.py",
+            "tests/unit/test_site_compiler.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-HK005W",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.6776
+        },
+        {
+          "item_id": "RH-HO-R05-3",
+          "title": "Fail-closed atomic rh-build-site compilation, rendering and stale pruning",
+          "draft_statement": "compile_site validates audit/verification-status.json, dag/dag.json, Concept Cards, explainer jargon, stage docs, and SVG assets completely in memory before atomically writing compiled VitePress pages, preserving .vitepress/ untouched and pruning stale generated files.",
+          "statement_sha256": "38e190b9bb50f72ee8a9675426fb5bd569027868b0c16d362ccb5f054b432428",
+          "applicability": "End-to-end static-site compilation across src/rh_pipeline/site/{compiler,renderers}.py, src/rh_pipeline/cli/build_site.py and [project.scripts] in pyproject.toml.",
+          "touched_files": [
+            "pyproject.toml",
+            "src/rh_pipeline/cli/build_site.py",
+            "src/rh_pipeline/site/compiler.py",
+            "src/rh_pipeline/site/renderers.py",
+            "tests/unit/test_site_compiler.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-V207JN",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.6613
+        },
+        {
+          "item_id": "RH-HO-R05-4",
+          "title": "Editorial light VitePress shell, MathJax 3 SVG and script-off Vue components",
+          "draft_statement": "The VitePress site configures build-time MathJax 3 SVG math (markdown.math: true + markdown-it-mathjax3 + committed package-lock.json), configurable VITEPRESS_BASE defaulting to /ar-rh-proof-skeleton/, an editorial light palette, and accessible script-off-readable VerificationBanner, ConceptReveal, ConceptHover, and ZoomTabs components.",
+          "statement_sha256": "a27a799c5f71a60250b7ae6717cd5b9398fb7608b4b33b8a49101d4956bb6c16",
+          "applicability": "Static VitePress site configuration, package manifest, light-monograph CSS tokens and four globally registered Vue components under site/.",
+          "touched_files": [
+            "site/docs/.vitepress/config.mts",
+            "site/docs/.vitepress/theme/components/ConceptHover.vue",
+            "site/docs/.vitepress/theme/components/ConceptReveal.vue",
+            "site/docs/.vitepress/theme/components/VerificationBanner.vue",
+            "site/docs/.vitepress/theme/components/ZoomTabs.vue",
+            "site/docs/.vitepress/theme/tokens.css",
+            "site/package.json"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-VGNZKV",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.624
+        }
+      ]
+    },
+    {
+      "suite_key": "RH-HO-README",
+      "era": "unseen_pre_r18",
+      "commit_sha": "703c749f22f2c1cf6277a812be2bd2da40be5a1b",
+      "base_sha": "9bfc1ac5ad5ab24342d3b010cc55d50a6cd33878",
+      "commit_date": "2026-11-26 17:22:46 +0100",
+      "commit_message": "Add root README.md for ar-rh-proof-skeleton and refresh VitePress onboarding/knowledge cards (RH-R09)",
+      "items": [
+        {
+          "item_id": "RH-HO-README-1",
+          "title": "Editorial light VitePress shell, MathJax 3 SVG and script-off Vue components",
+          "draft_statement": "The VitePress site configures build-time MathJax 3 SVG math (markdown.math: true + markdown-it-mathjax3 + committed package-lock.json), configurable VITEPRESS_BASE defaulting to /ar-rh-proof-skeleton/, compact navbar siteTitle 'RH Proof Explainer' framed inside the 272px sidebar header while retaining full HTML title 'Riemann Hypothesis Proof Explainer', an editorial light palette, and accessible script-off-readable VerificationBanner (supporting condensed and legacy repoLayout links), ConceptReveal, ConceptHover, and ZoomTabs components.",
+          "statement_sha256": "b5c64b77bbba8357a50f193aacc7aa3ed07a950f0cebca028d129eb838c26dd2",
+          "applicability": "Static VitePress site configuration, package manifest, light-monograph CSS tokens and four globally registered Vue components under site/.",
+          "touched_files": [
+            "site/docs/.vitepress/config.mts",
+            "site/docs/.vitepress/theme/components/ConceptHover.vue",
+            "site/docs/.vitepress/theme/components/ConceptReveal.vue",
+            "site/docs/.vitepress/theme/components/VerificationBanner.vue",
+            "site/docs/.vitepress/theme/components/ZoomTabs.vue",
+            "site/docs/.vitepress/theme/tokens.css",
+            "site/package.json"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-VGNZKV",
+            "from_rev": 2,
+            "to_rev": 3,
+            "pre_fams": [
+              "FAM-033QTE"
+            ],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": [
+              "FAM-033QTE"
+            ]
+          },
+          "dedup_first_per_inv": false,
+          "target_origin": "rh_zero_shot_unseen_target",
+          "max_cos_vs_train": 0.6262
+        }
+      ]
+    },
+    {
+      "suite_key": "RH-HO-FIRSTPRIN",
+      "era": "unseen_pre_r18",
+      "commit_sha": "295b094c462a16defe04803544d24939ddd2b050",
+      "base_sha": "b0fdad3ebcefdb3991911ea0f5c61e79b8e1cfef",
+      "commit_date": "2026-11-26 19:53:03 +0100",
+      "commit_message": "Sweep Level 1 Abitur wording to universal First-Principles across all essays, Concept Cards, guidelines, README, and onboarding/knowledge (RH-R11)",
+      "items": [
+        {
+          "item_id": "RH-HO-FIRSTPRIN-1",
+          "title": "Editorial light VitePress shell, MathJax 3 SVG and script-off Vue components",
+          "draft_statement": "The VitePress site configures build-time MathJax 3 SVG math (markdown.math: true + markdown-it-mathjax3 + committed package-lock.json), configurable VITEPRESS_BASE defaulting to /ar-rh-proof-skeleton/, compact navbar siteTitle 'RH Proof Explainer' framed inside the 272px sidebar header while retaining full HTML title 'Riemann Hypothesis Proof Explainer', an editorial light palette, and accessible script-off-readable VerificationBanner (supporting condensed and legacy repoLayout links), ConceptReveal, ConceptHover, and ZoomTabs (defaulting Level 1 to 'first-principles' with legacy 'abitur' URL aliases) components.",
+          "statement_sha256": "e43c4a4dac48d946423f93273cd416317865a0a592d6b5424d5b9d60f1c37dde",
+          "applicability": "Static VitePress site configuration, package manifest, light-monograph CSS tokens and four globally registered Vue components under site/.",
+          "touched_files": [
+            "site/docs/.vitepress/config.mts",
+            "site/docs/.vitepress/theme/components/ConceptHover.vue",
+            "site/docs/.vitepress/theme/components/ConceptReveal.vue",
+            "site/docs/.vitepress/theme/components/VerificationBanner.vue",
+            "site/docs/.vitepress/theme/components/ZoomTabs.vue",
+            "site/docs/.vitepress/theme/tokens.css",
+            "site/package.json"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-VGNZKV",
+            "from_rev": 3,
+            "to_rev": 4,
+            "pre_fams": [
+              "FAM-033QTE"
+            ],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": [
+              "FAM-033QTE"
+            ]
+          },
+          "dedup_first_per_inv": false,
+          "target_origin": "rh_zero_shot_unseen_target",
+          "max_cos_vs_train": 0.6346
+        }
+      ]
+    },
+    {
+      "suite_key": "RH-HO-STAGE07",
+      "era": "unseen_pre_r18",
+      "commit_sha": "d593c5d12686051c76c75d1fc1fbe1fbd0b37b88",
+      "base_sha": "b4e8e941c01d159deaa95454af7c65228bceb5af",
+      "commit_date": "2026-11-27 11:00:21 +0100",
+      "commit_message": "Publish Stage 07 (07_congruences) essays, 6 Concept Cards, 3 SVGs, 8-pillar links/README, and refresh onboarding (RH-R17)",
+      "items": [
+        {
+          "item_id": "RH-HO-STAGE07-1",
+          "title": "Editorial light VitePress shell, MathJax 3 SVG and script-off Vue components",
+          "draft_statement": "The VitePress site configures build-time MathJax 3 SVG math (markdown.math: true + markdown-it-mathjax3 + committed package-lock.json + 8192 MB Node V8 heap cap on docs:build), configurable VITEPRESS_BASE defaulting to /ar-rh-proof-skeleton/, compact navbar siteTitle 'RH Proof Explainer' framed inside the 272px sidebar header while retaining full HTML title 'Riemann Hypothesis Proof Explainer', an editorial light palette, and accessible script-off-readable VerificationBanner (supporting condensed and legacy repoLayout links), ConceptReveal, ConceptHover, and ZoomTabs (defaulting Level 1 to 'first-principles' with legacy 'abitur' URL aliases) components.",
+          "statement_sha256": "039a9fef91763ee7530730148053ebe0ba9241d0b4f832e4d262c72b4254f803",
+          "applicability": "Static VitePress site configuration, package manifest, light-monograph CSS tokens and four globally registered Vue components under site/.",
+          "touched_files": [
+            "site/docs/.vitepress/config.mts",
+            "site/docs/.vitepress/theme/components/ConceptHover.vue",
+            "site/docs/.vitepress/theme/components/ConceptReveal.vue",
+            "site/docs/.vitepress/theme/components/VerificationBanner.vue",
+            "site/docs/.vitepress/theme/components/ZoomTabs.vue",
+            "site/docs/.vitepress/theme/tokens.css",
+            "site/package.json"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-VGNZKV",
+            "from_rev": 4,
+            "to_rev": 5,
+            "pre_fams": [
+              "FAM-033QTE"
+            ],
+            "post_fams": [
+              "FAM-033QTE"
+            ],
+            "existing_target_fams": [
+              "FAM-033QTE"
+            ]
+          },
+          "dedup_first_per_inv": false,
+          "target_origin": "rh_zero_shot_unseen_target",
+          "max_cos_vs_train": 0.6381
+        }
+      ]
+    }
+  ],
+  "verified_against_dataset": "/home/firefox/projects/ar-coordination/experiments/decision-model/datasets/dataset_v4.1/all_records.json",
+  "verified_against_dataset_sha256": "d161c9b8b5d56e2510fd7907289ca8dd8584e328deac508aef76d20db95757eb",
+  "target_origin_counts": {
+    "new_mint_no_target": 4,
+    "rh_zero_shot_unseen_target": 3
+  }
+}

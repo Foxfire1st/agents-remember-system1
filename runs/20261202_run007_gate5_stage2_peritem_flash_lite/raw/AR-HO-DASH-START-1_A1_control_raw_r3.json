@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-RT2XDA",
+  "item_id": "AR-HO-DASH-START-1",
+  "reasoning": "Existing live invariant INV-0GPNBS already guarantees that the registered Bootstrap success response preserves its actual seat identity and dashboard/chat continuation, covering the exact same rule verbatim. It belongs to live family FAM-RT2XDA.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-0GPNBS"
+}

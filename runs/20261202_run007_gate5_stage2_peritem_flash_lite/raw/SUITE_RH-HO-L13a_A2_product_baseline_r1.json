@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-L13a-1",
+      "reasoning": "Candidate draft RH-HO-L13a-1 is identical in substance and scope to existing live invariant INV-VGNZKV under live family FAM-033QTE. Therefore, it should skip as a duplicate without modifying existing live rules.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

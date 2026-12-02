@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-033QTE",
+  "item_id": "RH-HO-FIRSTPRIN-1",
+  "reasoning": "INV-VGNZKV already owns the exact VitePress site configuration, editorial light tokens, and four script-off Vue components guarantee (matching title, applicability, and statement verbatim except for the ZoomTabs clause). The draft strengthens INV-VGNZKV by adding the explicit ZoomTabs requirement that Level 1 defaults to 'first-principles' while preserving legacy 'abitur' URL aliases. It retains INV-VGNZKV's membership in the live Phase 4 family FAM-033QTE, and no other live invariant in the snapshot conflicts or becomes stale.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-VGNZKV"
+}

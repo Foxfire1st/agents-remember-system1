@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-L13a-1",
+      "reasoning": "Draft RH-HO-L13a-1 shares the exact title, applicability, and core VitePress configuration/component guarantee of live INV-VGNZKV, adding the constraint that Foundational Concepts sidebar /concepts/<slug> links are unique and aligned 1:1 with live docs/concepts/*.md (guarded by tests/unit/test_concept_corpus_alignment.py). No other live invariant conflicts with or is rendered stale by this addition, and INV-VGNZKV remains properly grouped in live family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

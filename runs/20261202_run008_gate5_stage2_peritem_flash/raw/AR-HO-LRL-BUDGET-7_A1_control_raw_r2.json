@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "reasoning": "No live invariant owns this combined preservation rule: INV-5SX7YZ covers only per-destination build locks and the eviction directory guard, INV-AYMK61 covers only format/model/tree-key reuse, digest metadata, and unknown-build private namespaces, and neither INV-2B865P nor INV-8SMQAE covers the zero-byte usage marker or never evicting the just-built or opened file. Existing cache invariants are ungrouped and no live family (such as FAM-ZPQR9K, FAM-EASWS6, FAM-4ZNEN9, or FAM-K65H24) covers KnowledgeIndexCache eviction and budget mechanics, so this budget-preservation invariant should be minted as MINT_NEW and grouped with its AR-HO-LRL-BUDGET-1..6 siblings via PROPOSE_NEW_FAMILY with no conflicting secondary targets.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-S1B3TM",
+  "item_id": "RH-HO-L13b-1",
+  "reasoning": "The guarantee for candidate RH-HO-L13b-1 is fully owned by live invariants INV-9NDAGK, INV-ZN8F2W, INV-H9CTX9, and INV-T2XTNN within family FAM-S1B3TM, which validate the explainer corpus, jargon rules, concept corpus, CLI validation, and term collisions.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-9NDAGK"
+}

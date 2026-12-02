@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "No existing live invariant covers the unit test regression checks in tests/unit/test_post_13b_corpus_invariants.py and run_memory_checks for Stages 05-07 ledger tokens, thesis anchors, and 56 Concept Cards sidebar alignment. This new invariant extends the deterministic explainer validator suite under FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

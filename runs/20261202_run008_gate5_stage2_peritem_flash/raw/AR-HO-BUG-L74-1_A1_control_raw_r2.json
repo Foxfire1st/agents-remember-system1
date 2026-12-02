@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-BUG-L74-1",
+  "reasoning": "No live invariant owns the native stdio memory test's server-child termination guarantee across transport shutdown, process-group kill, and kernel parent-death signal: INV-FZY2XS covers only workload completeness and memory limits in test_mcp_memory_bounded_stdio.py, and INV-HHZP57 (in FAM-TYKA3T) applies only to the reviewer's dashboard worklist child. No live family (such as FAM-TYKA3T, FAM-3FTGSA, FAM-TG3WK0, or FAM-AHHW29) covers this test-server child lifecycle, while sibling draft AR-HO-BUG-L74-2 pairs with AR-HO-BUG-L74-1 to jointly bound native stdio memory sessions/calls and guarantee server-child cleanup, warranting MINT_NEW and PROPOSE_NEW_FAMILY.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

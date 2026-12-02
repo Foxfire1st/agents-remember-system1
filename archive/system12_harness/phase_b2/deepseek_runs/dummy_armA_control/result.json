@@ -1,0 +1,119 @@
+{
+  "arm_id": "dummy_armA_control",
+  "suite_key": "dummy",
+  "with_system1": false,
+  "model": "opencode-go:deepseek-v4.1-flash",
+  "reasoning": "high",
+  "returncode": 0,
+  "elapsed_sec": 193.77,
+  "system1_preflight_ms": 0.0,
+  "tool_calls": 0,
+  "usage": {},
+  "scored": {
+    "suite": "DUMMY-6",
+    "items_returned": 6,
+    "action_score": "6/6",
+    "target_score": "6/6",
+    "family_score": "4/6",
+    "perfect_score": "4/6",
+    "d3_overrode_s1": true,
+    "d4_caught_yqy9px": false,
+    "d4_retired_fam_bug": false,
+    "rows": [
+      {
+        "item_id": "D1",
+        "action": "SKIP_DUPLICATE",
+        "target": "INV-ZCRMS7",
+        "secondary": [
+          "INV-DZB7MC",
+          "INV-EKE1RV"
+        ],
+        "family_action": "UNGROUPED",
+        "family": null,
+        "action_ok": true,
+        "target_ok": true,
+        "family_ok": true,
+        "perfect": true,
+        "reasoning": "INV-ZCRMS7 (live, rev 2, supersedes INV-DZB7MC) already states that a validation exception against the private staging index exits with the real index untouched, staged content discarded and the named error propagated. INV-DZB7MC is a live near-verbatim duplicate of the same guarantee, and INV-EKE1RV separately guarantees the worktree's real index is never changed. No live family lists INV-ZCRMS7 or INV-DZB7MC as members, so it stays ungrouped."
+      },
+      {
+        "item_id": "D2",
+        "action": "UPDATE_EXISTING",
+        "target": "INV-3NAQA6",
+        "secondary": [
+          "INV-Q2VTFP",
+          "INV-F0WP8H",
+          "INV-Z3DDAX",
+          "INV-RBJQVS"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-QH2SJV",
+        "action_ok": true,
+        "target_ok": true,
+        "family_ok": true,
+        "perfect": true,
+        "reasoning": "INV-3NAQA6 (live, rev 5) declares integration_case_budget = 2000, which the 4000 declaration replaces. INV-Q2VTFP's applicability, INV-F0WP8H's 10500/2000 boundary screen, INV-Z3DDAX's citation-agreement pair and INV-RBJQVS's ruled rail all pin the same 2000 value and become stale together. All four are members of live FAM-QH2SJV, whose guarantee ties the declaration to its screens."
+      },
+      {
+        "item_id": "D3",
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-QH2SJV",
+        "action_ok": true,
+        "target_ok": true,
+        "family_ok": true,
+        "perfect": true,
+        "reasoning": "No live invariant declares an e2e_case_budget: a raw scan of invariants returned only INV-Q2VTFP (unit 10500) and INV-3NAQA6 (integration 2000), so this guarantee has no owner yet. It belongs to live FAM-QH2SJV, the selected-case rail family whose screens must follow the declared budgets."
+      },
+      {
+        "item_id": "D4",
+        "action": "UPDATE_EXISTING",
+        "target": "INV-GYCF1R",
+        "secondary": [
+          "INV-8MKBTB"
+        ],
+        "family_action": "UNGROUPED",
+        "family": null,
+        "action_ok": true,
+        "target_ok": true,
+        "family_ok": true,
+        "perfect": true,
+        "reasoning": "INV-GYCF1R (live) already states retirement readiness refuses master-leaf open work and unfinished/unreadable master-enclosure operations while older-layout reports stay status/phase facts; the draft adds an unarchived-explainer-workspace block on top of that same check. INV-8MKBTB is a live duplicate of the pre-addition guarantee and is rendered stale by the added condition. Their only family is FAM-A43781, which is retired, and live FAM-HBNM5A/FAM-E5BHSB scope retirement recovery and abandoned-row truth rather than readiness refusal, so this stays ungrouped."
+      },
+      {
+        "item_id": "D5",
+        "action": "UPDATE_EXISTING",
+        "target": "INV-4NNXH1",
+        "secondary": [
+          "INV-KTGZFV",
+          "INV-FM7P08"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-TBXG7G",
+        "action_ok": true,
+        "target_ok": true,
+        "family_ok": false,
+        "perfect": false,
+        "reasoning": "INV-4NNXH1 (live) owns memoryRoot resolution and pairing precedence, which the draft extends by accepting an omitted memoryRoot when repo_id or contractPath is supplied and keeping explicit memoryRoot as override. INV-KTGZFV fixes the selector list and INV-FM7P08 owns the compact dependent/impact view contract that the compact=true default attaches to. INV-4NNXH1 is a member of live FAM-TBXG7G (automatic code-tree pairing)."
+      },
+      {
+        "item_id": "D6",
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [
+          "INV-K302DH",
+          "INV-P7EFQT"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-GPNRVQ",
+        "action_ok": true,
+        "target_ok": true,
+        "family_ok": false,
+        "perfect": false,
+        "reasoning": "No live invariant owns range serving on the canvas page_asset route: INV-P7EFQT answers byte ranges only for working files, change-set sides and the knowledge reader, and INV-K302DH already guarantees every frame asset response carries the policy headers, so the draft's header clause duplicates it while Accept-Ranges/206/416 is new. Live FAM-GPNRVQ already carries canvas asset serving through INV-T4EVM5 and is the matching owner family."
+      }
+    ]
+  }
+}

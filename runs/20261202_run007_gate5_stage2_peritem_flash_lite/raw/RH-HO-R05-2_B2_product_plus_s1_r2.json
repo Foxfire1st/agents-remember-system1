@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-2",
+  "reasoning": "Candidate draft RH-HO-R05-2 introduces a novel Markdown transformation guarantee for compiling concept directives, ZoomTabs, and page glossaries in src/rh_pipeline/site/markdown_transforms.py that is not owned by any existing live invariant in the snapshot. No existing live invariant covers markdown compilation or concept directive expansion. Therefore, it is minted as MINT_NEW and proposed into a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

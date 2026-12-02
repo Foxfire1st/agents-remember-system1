@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-3",
+  "reasoning": "No existing live invariant in the snapshot covers the specific second-copy warning rule on launch receipts for task-server-bound role seats versus taskless seats, verified across live invariants and touched files role_launch_second_copy.py and role_launch_outcome.py.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

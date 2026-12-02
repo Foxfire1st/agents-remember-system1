@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-2",
+  "reasoning": "No existing live invariant owns read-only working-set budget reporting or per-eviction-pass structured logging for KnowledgeIndexCache; existing cache invariants INV-AYMK61, INV-5SX7YZ, INV-2B865P, INV-8SMQAE, INV-6WXVEA, and CLI completeness rule INV-QQGSAN cover reuse identity, locking, temp-file pruning, concurrent build sharing, OSError tolerance, and enumeration completeness without conflicting or becoming stale. Neither live knowledge_index family FAM-4ZNEN9 (exact live reviewer reuse) nor FAM-ZPQR9K (bounded knowledge_read FTS5 queries) covers master working-set cache budgets, and AR-HO-LRL-BUDGET-2 belongs with its sibling drafts AR-HO-LRL-BUDGET-1 and AR-HO-LRL-BUDGET-3 through AR-HO-LRL-BUDGET-7 in a new family for the working-set budget subsystem.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

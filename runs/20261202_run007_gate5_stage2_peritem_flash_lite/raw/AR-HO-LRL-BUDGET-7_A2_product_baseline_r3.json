@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-4ZNEN9",
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "reasoning": "Candidate draft AR-HO-LRL-BUDGET-7 introduces a new governing rule regarding cache build locks, directory guards, reuse keys, zero-byte usage markers, and file eviction protections, complementing existing index/cache invariants such as INV-5SX7YZ, INV-2B865P, and INV-AYMK61 within live family FAM-4ZNEN9.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-CR0HHJ",
+  "item_id": "AR-HO-DASH-START-2",
+  "reasoning": "Candidate AR-HO-DASH-START-2 restates and refines the rule already owned by INV-85VB61 regarding unbound tool server role_start refusal / dashboard role launcher start and role_message refusal. Verified live invariant INV-85VB61 belongs to live family FAM-CR0HHJ.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-85VB61"
+}

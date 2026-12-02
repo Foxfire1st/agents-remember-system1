@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-3",
+  "reasoning": "Existing live invariant INV-HFREW1 (in family FAM-QDEPNF) already guarantees that the role start's answer states whether a second copy is loaded based on the launch exclusion record and task server presence, rendering this draft a duplicate.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-HFREW1"
+}

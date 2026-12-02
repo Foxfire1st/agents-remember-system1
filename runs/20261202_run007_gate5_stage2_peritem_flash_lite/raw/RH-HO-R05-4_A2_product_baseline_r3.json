@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "RH-HO-R05-4",
+  "reasoning": "No existing live invariant covers the VitePress site configuration, MathJax 3 SVG math, configurable base path, editorial palette, and accessible script-off components (ConceptHover, ConceptReveal, VerificationBanner, ZoomTabs), making this a distinct MINT_NEW invariant in an ungrouped family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

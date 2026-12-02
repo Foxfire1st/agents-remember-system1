@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "INV-QBWBNV already owns the serving-layer no-upward-import and injected-port guarantee across serving/_app_lifespan.py and tests/test_provider_limit_layering.py (previously framed around an injected port or existing import for usage reads). This draft strengthens INV-QBWBNV to cover both usage reads and turn-end reads through the injected host with no bridge import and both asserted by test_provider_limit_layering.py. INV-QBWBNV is standalone and none of the candidate families (including FAM-FD58VB, which governs early limit resets and suppressions, or FAM-CAG581/FAM-Y44NA4) cover serving-layer dependency injection or import-layering boundaries, so it remains UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ]
+}

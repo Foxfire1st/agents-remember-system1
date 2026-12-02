@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-1",
+      "reasoning": "Establishes archival-monograph design tokens in DESIGN.md, full/tinted callout borders, and mobile diagram scrolling within FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-2",
+      "reasoning": "Introduces conditional flagship asset embedding and base-safe rendering rules in Concept Index and landing pages within FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-3",
+      "reasoning": "Strengthens INV-V207JN by detailing in-memory validation of XML-parsed SVG assets, conditional flagship diagrams, and decluttered Concept Index summaries during atomic site compilation.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-V207JN"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R20a-4",
+      "reasoning": "Introduces shared alt-text resolution order (visual_alt, SVG title, and generic diagram fallback) for Concept Card figures and hovers under FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R20a-5",
+      "reasoning": "Implements XML parsing and validation for SVGs under docs/assets with allowlist checks under FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-6",
+      "reasoning": "Strengthens INV-VGNZKV with explicit router prefetch settings, path-keyed multi-sidebar group layouts, and responsive measure/scroll rules in FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

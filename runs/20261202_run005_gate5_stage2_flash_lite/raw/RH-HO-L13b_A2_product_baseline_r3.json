@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "RH-HO-L13b-1 establishes post-13b live explainer corpus validation, Stages 05-07 thesis anchor and ledger token integrity, and 56 Concept Card regression checks under FAM-S1B3TM, as no prior live invariant in the snapshot covers this exact post-13b test suite guarantee.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

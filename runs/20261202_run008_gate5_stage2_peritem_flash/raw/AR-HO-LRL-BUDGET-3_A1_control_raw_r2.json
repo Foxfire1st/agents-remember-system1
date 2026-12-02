@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-3",
+  "reasoning": "No existing live invariant in the snapshot governs master attribution or re-deriving a master's active/completed state from its task document for knowledge-index cache eviction and reporting; existing cache invariants such as INV-AYMK61, INV-5SX7YZ, INV-8SMQAE, and INV-2B865P cover index reuse keying, locking, in-process build coalescing, and build temp-file cleanup without conflict. Existing families like FAM-ZPQR9K (knowledge_read FTS5 queries) and FAM-K65H24 (settings-owned task review budget) do not cover knowledge-index cache budgeting, while AR-HO-LRL-BUDGET-3 and its sibling drafts (AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7) jointly define the new master-attributed cache budget guarantee and belong together in a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

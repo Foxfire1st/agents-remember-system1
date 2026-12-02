@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "reasoning": "No existing live invariant in the snapshot covers cache eviction prioritization across retired, completed, and active masters under the byte budget. AR-HO-LRL-BUDGET-1 introduces this eviction priority rule and groups with its leaf sibling drafts under a proposed new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

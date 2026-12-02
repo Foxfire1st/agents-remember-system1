@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-5",
+  "reasoning": "INV-KTGZFV already owns the core guarantee regarding knowledge_read minimal selector parameters, 500-character description ceiling, and tool-answer token bounds; the candidate draft clarifies the selector parameter details (view placement, optional memoryRoot, and nullable compact). Therefore, we update INV-KTGZFV and keep it in its existing live family FAM-ZPQR9K.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-KTGZFV"
+}

@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b1-1",
+      "reasoning": "Candidate draft RH-HO-L14b1-1 is an exact duplicate of existing live invariant INV-QDCDJD under live family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ]
+}

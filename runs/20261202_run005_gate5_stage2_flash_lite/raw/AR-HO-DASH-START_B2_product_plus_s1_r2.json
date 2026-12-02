@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-0BVSZB",
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "Verified against live invariant INV-0GPNBS and family FAM-0BVSZB, the bootstrap success response correctly preserves seat identity and dashboard continuation address, ensuring it reports non-answering states correctly.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "Verified against live invariant INV-85VB61 and family FAM-CR0HHJ, unbound tool servers calling role_start must be handled by the dashboard start function with strict caller-has-no-binding checks and refusal for role_message.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "Verified against live invariant INV-HFREW1 and family FAM-QDEPNF, second-copy warnings correctly derive from launch exclusion records and task-server definitions.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-HFREW1"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-4",
+      "reasoning": "Already covered by live invariant INV-85VB61 under FAM-CR0HHJ.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-5",
+      "reasoning": "Already covered by live invariant INV-HFREW1 under FAM-QDEPNF.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-HFREW1"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-0BVSZB",
+      "item_id": "AR-HO-DASH-START-6",
+      "reasoning": "Already covered by live invariant INV-0GPNBS under FAM-0BVSZB.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    }
+  ]
+}

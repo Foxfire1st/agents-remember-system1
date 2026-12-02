@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-4",
+  "reasoning": "Live invariant INV-HFREW1 already owns this exact core guarantee (per-agent secondCopyLoaded status derived from the launch record and conditional retention of the two-server sentence in the first message), and AR-HO-DASH-START-4 clarifies its derivation basis to include an ACP instruction that gives the session the request's servers alone alongside the exclusion record. INV-ZKEF8F and INV-EMEW6K remain compatible because they are explicitly scoped to pinned Paseo/host 0.11.1 and exclude future host/provider mechanisms. Keep INV-HFREW1 in its live parent family FAM-QDEPNF, whose per-launch product-tool policy guarantee still directly covers it.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-HFREW1"
+}

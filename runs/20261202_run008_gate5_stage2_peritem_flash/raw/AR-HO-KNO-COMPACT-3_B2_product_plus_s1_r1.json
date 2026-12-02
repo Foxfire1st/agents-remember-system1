@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "reasoning": "No live invariant owns the tool-layer record(compact=true) shaping rule in knowledge.py and knowledge_views/record_compact.py: INV-FM7P08 covers impact, search, verbatim batch records, and compact dependent views, INV-KTGZFV covers selector registration and the 5,000-token ceiling, INV-AJBF9F covers record-view link assessment, and INV-DGH0R7 covers include_moving_commit history-walk opt-out. Minting AR-HO-KNO-COMPACT-3 as MINT_NEW introduces this distinct view='record' compact projection rule without conflicting with or staling existing invariants (including INV-HYYYX5 and INV-CFECGB). Joining live family FAM-ZPQR9K attaches it alongside INV-KTGZFV and INV-FM7P08 under the shared bounded knowledge_read retrieval and 5,000-token ceiling guarantee.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

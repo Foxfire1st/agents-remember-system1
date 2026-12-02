@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "reasoning": "Mint AR-HO-LRL-BUDGET-7 as a new invariant: while INV-5SX7YZ owns per-destination build locks and the directory guard and INV-AYMK61 owns reuse keying and the no-digest private namespace (alongside INV-2B865P and INV-8SMQAE for temp-file pruning and build sharing), no live invariant owns the budget-preservation guarantee or covers the zero-byte usage marker and protection of the just-built or opened file from eviction. No conflict renders INV-5SX7YZ, INV-AYMK61, INV-2B865P, or INV-8SMQAE stale, and no live family (including FAM-4ZNEN9, FAM-ZPQR9K, FAM-61DY2V, and FAM-7ZPFMC) covers knowledge-index cache budgeting, so this belongs in a new family alongside the AR-HO-LRL-BUDGET sibling drafts.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

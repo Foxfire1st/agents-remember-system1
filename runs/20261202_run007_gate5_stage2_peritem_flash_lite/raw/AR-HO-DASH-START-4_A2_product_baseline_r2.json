@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-4",
+  "reasoning": "Candidate draft AR-HO-DASH-START-4 expands the derivation source for second-copy status in role start answers to include ACP instructions alongside the exclusion record, directly refining live invariant INV-HFREW1 within family FAM-QDEPNF.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-HFREW1"
+}

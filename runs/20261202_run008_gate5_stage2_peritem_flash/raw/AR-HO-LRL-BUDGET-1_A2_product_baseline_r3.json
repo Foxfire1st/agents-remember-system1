@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "reasoning": "No live invariant in the snapshot owns master-aware byte-budget eviction or shortfall reporting over cached knowledge-index SQLite files (INV-2B865P covers only dead-builder temp-file pruning, INV-5SX7YZ covers build/evict locking, INV-8SMQAE covers in-process cold-miss sharing, and INV-AYMK61 covers reuse keying and metadata), so AR-HO-LRL-BUDGET-1 is minted as MINT_NEW with no stale or conflicting targets. No live family covers knowledge-index cache budgeting (FAM-4ZNEN9, FAM-61DY2V, FAM-ZPQR9K, and FAM-7ZPFMC govern reviewer reuse, gated publication, knowledge_read FTS5 queries, and consolidation passes), whereas AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 jointly establish the master-attributed cache-budget mechanism and belong together in a proposed new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

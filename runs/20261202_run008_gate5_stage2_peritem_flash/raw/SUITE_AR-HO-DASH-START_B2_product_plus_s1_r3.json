@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "Live invariant INV-0GPNBS already owns this exact guarantee with identical applicability (\"The success answer of a registered Bootstrap role start, whether the host was already running or was prepared by this call.\"), preserving actual seat identity, naming the dashboard/chat continuation, and publishing dashboardAddress only when the origin answers and the owner action is not failed (reporting the owner/origin result otherwise). Draft AR-HO-DASH-START-1 adds no new condition or scope change over INV-0GPNBS (which remains more complete via its chatAddress and same-request retry conditions), so it is a duplicate to skip rather than replace. INV-0GPNBS is standalone and ungrouped, and none of the candidate live families (such as FAM-CAG581 on background watch/healing pacing, FAM-8SX6BT on bounded/logged tool answers, or FAM-N6S3XT on bound server identity verification) genuinely cover this Bootstrap response contract.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "INV-85VB61 already owns the exact guarantee governing an unbound tool server calling `role_start` and `role_message` alongside the dashboard's parentless start selection, and AR-HO-DASH-START-2 replaces its `role_start` rule from delegating parentless selections to refusing unbound `role_start` with `caller-has-no-binding` and a dashboard pointer while keeping unbound `role_message` refused and moving all free-seat starts (including Bootstrap) to the dashboard role launcher. No other live invariant in the snapshot conflicts with or is rendered stale by this change, and INV-85VB61's existing live family FAM-CR0HHJ (\"Removal keeps one host plane and truthful legacy-state boundaries\") continues to cover keeping parentless starts on the single host-owned dashboard launcher rather than an unbound dispatch path.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "INV-HFREW1 governs the per-agent secondCopyLoaded answer field and the first-message server-choice sentence (and INV-ZKEF8F covers the host 0.11.1 Codex/ACP/Pi exception), whereas AR-HO-DASH-START-3 introduces a distinct coexisting rule for the receipt-derived second-copy warning on seats with a task server, its suppression via exclusion record or ACP instruction, and omitting the warning when no task server is present. Because no existing live invariant owns this warning rule or conflicts with it, it is minted as MINT_NEW and joins live family FAM-QDEPNF, whose guarantee covers truthful per-launch product-tool exclusion and protective second-copy disclosure alongside INV-HFREW1, INV-EMEW6K, and INV-ZKEF8F.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-4",
+      "reasoning": "AR-HO-DASH-START-4 owns the exact same core guarantee and applicability as live INV-HFREW1, updating its derivation clause to include an ACP instruction that gives the session the request's servers alone alongside the launch's exclusion record while preserving the first-message warning rule. Keep INV-HFREW1 in its live family FAM-QDEPNF, whose joint per-launch tool-policy guarantee directly covers truthful per-agent second-copy reporting and conditional protective instructions; host0.11.1-scoped INV-ZKEF8F and INV-EMEW6K remain consistent and non-stale.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-HFREW1"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-5",
+      "reasoning": "No live invariant in the snapshot owns cold-host provisioning and catalog retrieval on a Bootstrap launcher options request: INV-D3VXYX governs cold Bootstrap role_start scaffold preparation, INV-0PAKA9 governs the single paseoRuntime authority block, INV-96C24X governs dashboard CLI startup, and INV-QZKWWY/INV-VNT8DT govern options cancellation and metadata bridge coalescing without conflicting with this rule. Existing live families FAM-QDY93G, FAM-RT2XDA, and FAM-N17BB4 do not cover cold Bootstrap dashboard-launcher provisioning, whereas AR-HO-DASH-START-5 jointly pairs with sibling drafts AR-HO-DASH-START-6 and AR-HO-DASH-START-2 to establish dashboard-launched cold Bootstrap, warranting a new family proposal.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-6",
+      "reasoning": "No live invariant owns offering Bootstrap in the dashboard role launcher as a free agent with standard harness/model/effort/mode choices, no bound task document or parent, and first-run parentless dispatch (`INV-85VB61` governs unbound MCP `role_start`, `INV-RNPZRD` governs model-only overrides, `INV-MGQ6ES` governs first-run validation/reconciliation, and `INV-63Z0MN`/`INV-6SGHBB`/`INV-AJ0X9B` govern other launcher rules), so this must be minted as new with no conflicting secondary targets. Existing live families (`FAM-AW30YS`, `FAM-N17BB4`, `FAM-RT2XDA`, `FAM-CR0HHJ`) do not genuinely cover this guarantee, and parallel Bootstrap/launcher invariants (`INV-0GPNBS`, `INV-D3VXYX`, `INV-RNPZRD`, `INV-MGQ6ES`, `INV-AJ0X9B`) are standalone, making `UNGROUPED` appropriate.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

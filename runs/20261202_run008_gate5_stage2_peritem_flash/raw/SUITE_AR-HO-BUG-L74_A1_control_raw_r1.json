@@ -1,0 +1,24 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-BUG-L74-1",
+      "reasoning": "No existing live invariant owns server-child termination for the native stdio bounded-memory test: INV-FZY2XS covers only workload completeness and memory/growth bounds, while INV-HHZP57 (in FAM-TYKA3T) governs the production dashboard's worklist child rather than this test harness. Neither FAM-3FTGSA (module-boundary state resets and tmux isolation) nor FAM-TG3WK0 (reader-protocol, sweep, and selector-loop timeouts) covers the native stdio memory test's child cleanup and bounded execution. Minting AR-HO-BUG-L74-1 as MINT_NEW and proposing a new family alongside leaf sibling AR-HO-BUG-L74-2 captures the joint guarantee that the native stdio memory regression neither hangs unboundedly nor orphans its server child.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-BUG-L74-2",
+      "reasoning": "No existing live invariant governs the native stdio memory test's 1800s session, 300s call, and 60s initialize timeout bounds or stage-naming expiry failures; INV-FZY2XS covers only 3-cycle workload completeness and process-memory limits, while INV-2S0FEY, INV-W4XGR4, and INV-HYYYX5 govern the reader protocol exercise, tool sweep, and tree_read token cuts respectively, with no conflict or staleness. No live family covers this regression either\u2014FAM-TG3WK0 is scoped to the reader exercise, tool sweep, and test-owned selector loops, and FAM-3FTGSA covers module-boundary/tmux isolation\u2014whereas AR-HO-BUG-L74-2 and sibling AR-HO-BUG-L74-1 jointly guarantee bounded waits and guaranteed server termination across the same two files, warranting PROPOSE_NEW_FAMILY.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

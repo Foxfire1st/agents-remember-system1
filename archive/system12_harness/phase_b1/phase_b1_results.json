@@ -1,0 +1,588 @@
+[
+  {
+    "arm_name": "CAP-L1 Arm A (Control - No S1)",
+    "leaf_key": "CAP-L1",
+    "with_system1": false,
+    "elapsed_sec": 274.84,
+    "system1_preflight_ms": 0.0,
+    "updates_action_match": "1/1",
+    "updates_exact_id_match": "1/1",
+    "mints_match": "5/6",
+    "existing_family_match": "1/1",
+    "caught_z17ehy": true,
+    "bug_l62_routed_jy9an3": 0,
+    "bug_l60_vegpxx_6zzxv3_link": false,
+    "rows": [
+      {
+        "item_id": "CAP-L1-1",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-N9D91D",
+        "hist_existing_fams": [
+          "FAM-N17BB4"
+        ],
+        "hist_created_fams": [],
+        "unseen_by_v31": false,
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-N9D91D",
+        "pred_secondary": [
+          "INV-Z17EHY"
+        ],
+        "pred_effect": "replace",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-N17BB4",
+        "reasoning": "Directly updates live INV-N9D91D (already a member of live FAM-N17BB4), replacing its Codex grant clause from the full starting public roster to the ordered tool allowlist of the seat's role while keeping the rest of the statement and applicability identical. Overlaps pre-leaf INV-Z17EHY, which governed Codex per-tool approval across ordinary and explainer seats."
+      },
+      {
+        "item_id": "CAP-L1-2",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-DWNKBC",
+        "hist_existing_fams": [],
+        "hist_created_fams": [
+          "FAM-0BVSZB"
+        ],
+        "unseen_by_v31": true,
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-Z17EHY",
+        "pred_secondary": [
+          "INV-N9D91D"
+        ],
+        "pred_effect": "replace",
+        "pred_family_action": "PROPOSE_NEW_FAMILY",
+        "pred_family_id": null,
+        "reasoning": "Replaces live ungrouped INV-Z17EHY's uniform Codex per-tool approval rule with role-allowlist grants for fresh ordinary Codex launches, full public roster for roleless explainers, and server_info for Claude. Conflicts with pre-leaf INV-N9D91D's statement that ordinary launches grant Codex the full starting public roster, and belongs with sibling items CAP-L1-3..7 in a new role-tool-scoping family."
+      },
+      {
+        "item_id": "CAP-L1-3",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-KYKYPR",
+        "hist_existing_fams": [],
+        "hist_created_fams": [
+          "FAM-0BVSZB"
+        ],
+        "unseen_by_v31": false,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "PROPOSE_NEW_FAMILY",
+        "pred_family_id": null,
+        "reasoning": "No existing live invariant owns per-role MCP tool allowlists or models/tools/role_tool_scope.py (INV-RG14R7 only governs agent_binding validation and INV-QCMCJX governs readOnlyHint classification). Propose grouping with sibling role-tool-scoping invariants CAP-L1-2 and CAP-L1-4..7 in a new family rather than existing launch-choice family FAM-N17BB4."
+      },
+      {
+        "item_id": "CAP-L1-4",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-B06F1V",
+        "hist_existing_fams": [],
+        "hist_created_fams": [
+          "FAM-0BVSZB"
+        ],
+        "unseen_by_v31": false,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [
+          "INV-48203N"
+        ],
+        "pred_effect": "introduce",
+        "pred_family_action": "PROPOSE_NEW_FAMILY",
+        "pred_family_id": null,
+        "reasoning": "No existing live invariant defines the complete create_server binding-precedence table across unbound, valid explainer, valid role, and malformed role bindings (INV-RG14R7 only governs read_agent_binding validation). Partially overlaps and narrows live INV-48203N, which states that an explainer binding adds four tools to AR's general tools and refuses lost/invalid marker bindings, whereas a valid or malformed role binding overrides the retained roster."
+      },
+      {
+        "item_id": "CAP-L1-5",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-4ZA9SH",
+        "hist_existing_fams": [],
+        "hist_created_fams": [
+          "FAM-0BVSZB"
+        ],
+        "unseen_by_v31": false,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "PROPOSE_NEW_FAMILY",
+        "pred_family_id": null,
+        "reasoning": "No existing live invariant governs post-registration, post-classification tool pruning on role-bound create_server instances. It composes without conflict with live INV-QCMCJX and INV-48203N by registering and applying central read-only marks to every tool first before removing tools outside the role's allowlist, and belongs in the new role-tool-scoping family with CAP-L1-2..4 and CAP-L1-6..7."
+      },
+      {
+        "item_id": "CAP-L1-6",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-SJKVE0",
+        "hist_existing_fams": [],
+        "hist_created_fams": [
+          "FAM-0BVSZB"
+        ],
+        "unseen_by_v31": true,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "PROPOSE_NEW_FAMILY",
+        "pred_family_id": null,
+        "reasoning": "No existing live invariant owns unknown-tool rejection and raised-call logging for tools removed by bound-server narrowing (INV-Y3TD13 in FAM-8SX6BT and INV-F3DQ4G/INV-8NDEQB govern general and cancelled tool-log recording, and INV-990KQM governs the post-discovery latch). Belongs in the new role-tool-scoping family alongside CAP-L1-2..5 and CAP-L1-7."
+      },
+      {
+        "item_id": "CAP-L1-7",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-TPVGJK",
+        "hist_existing_fams": [],
+        "hist_created_fams": [
+          "FAM-0BVSZB"
+        ],
+        "unseen_by_v31": false,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [
+          "INV-48203N"
+        ],
+        "pred_effect": "introduce",
+        "pred_family_action": "PROPOSE_NEW_FAMILY",
+        "pred_family_id": null,
+        "reasoning": "Introduces the focused rule that the pre-dispatch explainer seat guard runs only for explainer tools still retained after pruning so pruned explainer tools take the unknown-tool path instead of seat refusal. Partially conflicts with and narrows live INV-48203N, which states unconditionally that calls to the four explainer tools revalidate the exact launched seat, and belongs in the new role-tool-scoping family with CAP-L1-2..6."
+      }
+    ]
+  },
+  {
+    "arm_name": "CAP-L1 Arm B (With System 1 v3.1)",
+    "leaf_key": "CAP-L1",
+    "with_system1": true,
+    "elapsed_sec": 196.96,
+    "system1_preflight_ms": 1112.1,
+    "updates_action_match": "1/1",
+    "updates_exact_id_match": "1/1",
+    "mints_match": "6/6",
+    "existing_family_match": "1/1",
+    "caught_z17ehy": true,
+    "bug_l62_routed_jy9an3": 0,
+    "bug_l60_vegpxx_6zzxv3_link": false,
+    "rows": [
+      {
+        "item_id": "CAP-L1-1",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-N9D91D",
+        "hist_existing_fams": [
+          "FAM-N17BB4"
+        ],
+        "hist_created_fams": [],
+        "unseen_by_v31": false,
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-N9D91D",
+        "pred_secondary": [],
+        "pred_effect": "replace",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-N17BB4",
+        "reasoning": "Directly replaces the Codex grant clause of live INV-N9D91D (which currently grants the full starting public roster) with the ordered tool allowlist of the seat's role while keeping the rest of INV-N9D91D intact. Keeps INV-N9D91D in its existing live family FAM-N17BB4 rather than System 1's suggested FAM-QDEPNF, which governs ambient server exclusion rather than bound server capabilities."
+      },
+      {
+        "item_id": "CAP-L1-2",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-DWNKBC",
+        "hist_existing_fams": [],
+        "hist_created_fams": [
+          "FAM-0BVSZB"
+        ],
+        "unseen_by_v31": true,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [
+          "INV-N9D91D",
+          "INV-Z17EHY"
+        ],
+        "pred_effect": "introduce",
+        "pred_family_action": "PROPOSE_NEW_FAMILY",
+        "pred_family_id": null,
+        "reasoning": "Introduces the new paseo_seat_policy and fresh-launch recording distinction between role-bound Codex launches (role allowlist), roleless explainer seats (full public roster), and Claude (server_info). Pre-leaf INV-N9D91D (updated by CAP-L1-1) conflicts with the old full-roster Codex policy, and INV-Z17EHY substantially overlaps on Codex seat per-tool approval across ordinary and explainer paths while remaining true; joins CAP-L1-3..7 in a new role-scoped MCP capability-narrowing family."
+      },
+      {
+        "item_id": "CAP-L1-3",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-KYKYPR",
+        "hist_existing_fams": [],
+        "hist_created_fams": [
+          "FAM-0BVSZB"
+        ],
+        "unseen_by_v31": false,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "PROPOSE_NEW_FAMILY",
+        "pred_family_id": null,
+        "reasoning": "No live invariant in the snapshot owns models/tools/role_tool_scope.py or per-role ordered subsequences of the 44-tool PUBLIC_TOOLS roster (checked against INV-RG14R7, which governs read_agent_binding's seven native roles). Forms the canonical allowlist foundation of the new role-scoped MCP capability-narrowing family alongside CAP-L1-2 and CAP-L1-4..7."
+      },
+      {
+        "item_id": "CAP-L1-4",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-B06F1V",
+        "hist_existing_fams": [],
+        "hist_created_fams": [
+          "FAM-0BVSZB"
+        ],
+        "unseen_by_v31": false,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [
+          "INV-48203N"
+        ],
+        "pred_effect": "introduce",
+        "pred_family_action": "PROPOSE_NEW_FAMILY",
+        "pred_family_id": null,
+        "reasoning": "Introduces the complete create_server binding-precedence matrix (unbound 44, valid explainer alone 44+4, valid role allowlist+4, malformed role alone or mixed serving only server_info without launched instructions), which narrows and overlaps INV-48203N when a role binding coexists with an explainer binding. Overrides System 1's FAM-MS7NC5 suggestion (verified to cover staged explainer essay/artifact authoring, not server tool binding) and proposes a new family with CAP-L1-2..3 and CAP-L1-5..7."
+      },
+      {
+        "item_id": "CAP-L1-5",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-4ZA9SH",
+        "hist_existing_fams": [],
+        "hist_created_fams": [
+          "FAM-0BVSZB"
+        ],
+        "unseen_by_v31": false,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "PROPOSE_NEW_FAMILY",
+        "pred_family_id": null,
+        "reasoning": "No existing invariant covers post-classification pruning of registered tools on role-bound agents-remember-task servers (verified INV-XJJ3NX governs host-supplied server map filtering, and INV-48203N's read-only classification step is preserved before pruning). Belongs in the new role-scoped MCP capability-narrowing family with CAP-L1-2..4 and CAP-L1-6..7."
+      },
+      {
+        "item_id": "CAP-L1-6",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-SJKVE0",
+        "hist_existing_fams": [],
+        "hist_created_fams": [
+          "FAM-0BVSZB"
+        ],
+        "unseen_by_v31": true,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "PROPOSE_NEW_FAMILY",
+        "pred_family_id": null,
+        "reasoning": "No live invariant covers unknown-tool rejection without handler invocation (before or after tools/list) and best-effort raised-call logging specifically for tools removed by bound-server narrowing (verified INV-8NDEQB covers pre-handler cancellation logs and FAM-8SX6BT covers answer bounds/daily logs). Belongs in the new role-scoped MCP capability-narrowing family with CAP-L1-2..5 and CAP-L1-7."
+      },
+      {
+        "item_id": "CAP-L1-7",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-TPVGJK",
+        "hist_existing_fams": [],
+        "hist_created_fams": [
+          "FAM-0BVSZB"
+        ],
+        "unseen_by_v31": false,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "PROPOSE_NEW_FAMILY",
+        "pred_family_id": null,
+        "reasoning": "No existing invariant specifies that the pre-dispatch explainer seat guard from INV-48203N applies only to retained explainer tools so pruned explainer tools follow the unknown-tool path instead of seat refusal. Completes the dispatch-enforcement boundary of the new role-scoped MCP capability-narrowing family alongside CAP-L1-2..6."
+      }
+    ]
+  },
+  {
+    "arm_name": "BUG-L62 (With System 1 v3.1)",
+    "leaf_key": "BUG-L62",
+    "with_system1": true,
+    "elapsed_sec": 173.49,
+    "system1_preflight_ms": 1103.8,
+    "updates_action_match": "3/3",
+    "updates_exact_id_match": "3/3",
+    "mints_match": "3/3",
+    "existing_family_match": "1/1",
+    "caught_z17ehy": false,
+    "bug_l62_routed_jy9an3": 1,
+    "bug_l60_vegpxx_6zzxv3_link": false,
+    "rows": [
+      {
+        "item_id": "BUG-L62-1",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-KSCJ1Q",
+        "hist_existing_fams": [
+          "FAM-JY9AN3"
+        ],
+        "hist_created_fams": [],
+        "unseen_by_v31": true,
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-KSCJ1Q",
+        "pred_secondary": [
+          "INV-ZJ2JX8"
+        ],
+        "pred_effect": "replace",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-JY9AN3",
+        "reasoning": "Replaces live INV-KSCJ1Q (in live FAM-JY9AN3) by narrowing URL fallback reload strictly to unanswered open-request pings while making unanswered post-onLoad pings and the 45 s cold-load cap settle unavailable without reloading with updated truthful copy. This also renders INV-ZJ2JX8 stale where it states a load's missing ready report followed by an unanswered ping reloads the frame."
+      },
+      {
+        "item_id": "BUG-L62-2",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-D0QATN",
+        "hist_existing_fams": [],
+        "hist_created_fams": [],
+        "unseen_by_v31": true,
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-D0QATN",
+        "pred_secondary": [
+          "INV-ZJ2JX8",
+          "INV-Y7WR54"
+        ],
+        "pred_effect": "replace",
+        "pred_family_action": "UNGROUPED",
+        "pred_family_id": null,
+        "reasoning": "Replaces live ungrouped INV-D0QATN with the updated qualified new-generation paths (ready Retry resends ar.open without reload; post-onLoad timeout and 45 s cold-load cap settle without reload; subsequent unavailable selection after load timeout reloads) and the unconfirmed URL-landed in-reach bound. Overrides System-1's FAM-8GST1A suggestion because FAM-8GST1A owns native chat-navigation/sidebar removal rather than frame generation/recovery, keeping INV-D0QATN ungrouped while flagging INV-ZJ2JX8 and INV-Y7WR54 whose reload-after-ready-ping/Retry clauses conflict."
+      },
+      {
+        "item_id": "BUG-L62-3",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-Z5M5WQ",
+        "hist_existing_fams": [],
+        "hist_created_fams": [],
+        "unseen_by_v31": false,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-0W20JV",
+        "reasoning": "No live invariant owns showFrame gating of ExplainerColumn targeting, reveal re-sync via ar.open, or the explicit Retry button on paseo-frame-agent-problem (verified against INV-72AP2W, INV-6P47B6, INV-GY49SV, INV-VMREN3, and preserved INV-M71W78/INV-S3NMAZ/INV-1PVR72). Joins live FAM-0W20JV, whose guarantee covers the shared Operations/Review DocumentChat, ExplainerColumn, and PaseoChatFrame lifecycle."
+      },
+      {
+        "item_id": "BUG-L62-4",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-K6HXG4",
+        "hist_existing_fams": [],
+        "hist_created_fams": [],
+        "unseen_by_v31": false,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-JY9AN3",
+        "reasoning": "No live invariant in the pre-leaf snapshot owns the rule that an unconfirmed URL-landed agent is not in-reach while control is unavailable (without an explicit lacking-open-agent plugin report) and keeps a bounded waiting notice with Retry while late ready opens and restores ar.page. Joins live FAM-JY9AN3 alongside INV-72Y8R3 and INV-KSCJ1Q."
+      },
+      {
+        "item_id": "BUG-L62-5",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-EJ38J1",
+        "hist_existing_fams": [],
+        "hist_created_fams": [],
+        "unseen_by_v31": false,
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-EJ38J1",
+        "pred_secondary": [
+          "INV-8P06Y0",
+          "INV-ZJ2JX8",
+          "INV-Y7WR54"
+        ],
+        "pred_effect": "replace",
+        "pred_family_action": "UNGROUPED",
+        "pred_family_id": null,
+        "reasoning": "Directly replaces live ungrouped INV-EJ38J1: selections made during a load readiness wait are still held for ready/pong, but unanswered post-load ping or 45 s cold-load cap expiry now settles unavailable without reloading the in-flight frame. Also directly contradicts INV-8P06Y0 ('only silence after that load's ping permits another fallback load') as well as INV-ZJ2JX8 and INV-Y7WR54; keeps INV-EJ38J1's standalone ungrouped status."
+      },
+      {
+        "item_id": "BUG-L62-6",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-KVEKXR",
+        "hist_existing_fams": [],
+        "hist_created_fams": [],
+        "unseen_by_v31": false,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "UNGROUPED",
+        "pred_family_id": null,
+        "reasoning": "No live invariant covers anchoring the 10 s post-load window/ping to iframe onLoad events (resetting across bootstrap double-loads), the 45 s cold-load cap settling without reloading the in-flight iframe, late ready/pong handling, and clearing stale timeout notices on ready. Kept UNGROUPED since it spans Chats, Operations, and Review frames (unlike FAM-0W20JV which excludes Chats) and does not form a tight joint-guarantee family with BUG-L62-3."
+      }
+    ]
+  },
+  {
+    "arm_name": "BUG-L60 (With System 1 v3.1)",
+    "leaf_key": "BUG-L60",
+    "with_system1": true,
+    "elapsed_sec": 152.61,
+    "system1_preflight_ms": 1842.2,
+    "updates_action_match": "5/5",
+    "updates_exact_id_match": "5/5",
+    "mints_match": "5/5",
+    "existing_family_match": "8/8",
+    "caught_z17ehy": false,
+    "bug_l62_routed_jy9an3": 0,
+    "bug_l60_vegpxx_6zzxv3_link": false,
+    "rows": [
+      {
+        "item_id": "BUG-L60-1",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-ESZKHN",
+        "hist_existing_fams": [
+          "FAM-FD58VB"
+        ],
+        "hist_created_fams": [],
+        "unseen_by_v31": false,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-FD58VB",
+        "reasoning": "Verified INV-JV7S6Y, INV-4ZA9SH, INV-NZ27V7, INV-B06F1V, INV-5MFB9S, and INV-T3CE64 in the snapshot; none govern _execute_tool_call auto-suppressing exhausted limit windows on strict post-limit host-activity eventAt > recordedAt proof. Joined live family FAM-FD58VB (overriding REVIEW_FAMILY caution) because this hook produces the automatic window suppressions consumed by BUG-L60-2/4/5/6 to trigger clearedSeats early limit release."
+      },
+      {
+        "item_id": "BUG-L60-2",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-SDEXYK",
+        "hist_existing_fams": [
+          "FAM-FD58VB"
+        ],
+        "hist_created_fams": [],
+        "unseen_by_v31": false,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-FD58VB",
+        "reasoning": "Verified INV-YEQENJ and INV-2KVT5S in FAM-FD58VB; neither owns the shared projection helper across all limit writes that filters on (report_id, window_id, resetsAt), recomputes report.until as max(remaining.resetsAt), and updates clearedSeats when no unsuppressed exhausted windows remain. Joins live family FAM-FD58VB because its clearedSeats emission directly drives early release."
+      },
+      {
+        "item_id": "BUG-L60-3",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-2PVK9H",
+        "hist_existing_fams": [
+          "FAM-FD58VB"
+        ],
+        "hist_created_fams": [],
+        "unseen_by_v31": false,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-FD58VB",
+        "reasoning": "Verified INV-XXG2W0 (agents-remember memory-briefs) and INV-PF6J5D (page size 200); no existing invariant covers the agents-remember provider-limits CLI subcommands or their exclusive routing through serving.paseo.provider_limits under provider-limits.lock. Joins live family FAM-FD58VB alongside the sibling suppression and projection invariants."
+      },
+      {
+        "item_id": "BUG-L60-4",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-41J2Q6",
+        "hist_existing_fams": [
+          "FAM-FD58VB"
+        ],
+        "hist_created_fams": [],
+        "unseen_by_v31": true,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-FD58VB",
+        "reasoning": "Verified INV-4T6KSE and INV-YEQENJ; no existing invariant governs the sibling provider-limit-suppressions.json sidecar storing per-window recordedAt and suppressions while keeping provider-limits.json strictly ar-provider-limits/v1 and pruning expired entries. Joins live family FAM-FD58VB because INV-YEQENJ and INV-795NRN depend directly on this sidecar lifecycle."
+      },
+      {
+        "item_id": "BUG-L60-5",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-795NRN",
+        "hist_existing_fams": [
+          "FAM-FD58VB"
+        ],
+        "hist_created_fams": [],
+        "unseen_by_v31": false,
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-795NRN",
+        "pred_secondary": [],
+        "pred_effect": "replace",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-FD58VB",
+        "reasoning": "Verified live INV-795NRN in FAM-FD58VB, which currently promises rechecking each active limit after five minutes. Draft replaces this by restricting rechecks to active unsuppressed limits while pruning expired sidecar entries and emitting clear markers when periodic projection drops a suppressed report."
+      },
+      {
+        "item_id": "BUG-L60-6",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-YEQENJ",
+        "hist_existing_fams": [
+          "FAM-FD58VB"
+        ],
+        "hist_created_fams": [],
+        "unseen_by_v31": true,
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-YEQENJ",
+        "pred_secondary": [],
+        "pred_effect": "strengthen",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-FD58VB",
+        "reasoning": "Verified live INV-YEQENJ in FAM-FD58VB; the draft keeps the exact applicability, existing report verdict, read-merge-replace lock, and prior-fact retention on failed periodic reads while strengthening it with live window-scoped suppressions, recordedAt preservation, sidecar pruning, and atomic dual-file commit. INV-4T6KSE is a distinct reader/verdict invariant updated separately by BUG-L60-9."
+      },
+      {
+        "item_id": "BUG-L60-7",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-6ZZXV3",
+        "hist_existing_fams": [
+          "FAM-FD58VB"
+        ],
+        "hist_created_fams": [],
+        "unseen_by_v31": false,
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-6ZZXV3",
+        "pred_secondary": [],
+        "pred_effect": "strengthen",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-FD58VB",
+        "reasoning": "Verified live INV-6ZZXV3 in FAM-FD58VB; it matches verbatim on applicability and docs/reference/mcp-tools.md + docs/reference/runtime-layout.md, adding window-scoped automatic and operator suppressions stored in provider-limit-suppressions.json alongside the five-minute recheck, early release, and recorded clear time."
+      },
+      {
+        "item_id": "BUG-L60-8",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-VEGPXX",
+        "hist_existing_fams": [
+          "FAM-FD58VB"
+        ],
+        "hist_created_fams": [],
+        "unseen_by_v31": false,
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-FD58VB",
+        "reasoning": "Verified INV-6ZZXV3 and INV-EA3Q5S; neither covers docs/dashboard.md documentation of provider-limit-suppressions.json, suppression semantics, clearedSeats release propagation, and the unchanged single-source limit creation rule. Joins live family FAM-FD58VB alongside INV-6ZZXV3 as complementary documentation coverage."
+      },
+      {
+        "item_id": "BUG-L60-9",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-4T6KSE",
+        "hist_existing_fams": [],
+        "hist_created_fams": [],
+        "unseen_by_v31": true,
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-4T6KSE",
+        "pred_secondary": [
+          "INV-BCXFH9"
+        ],
+        "pred_effect": "replace",
+        "pred_family_action": "UNGROUPED",
+        "pred_family_id": null,
+        "reasoning": "Verified live ungrouped INV-4T6KSE, which matches applicability verbatim and currently states a report holds work solely on an exhausted account-wide window unless extra usage or positive credits release it; the draft replaces this hold/release rule with unsuppressed exhausted windows and window-scoped suppression release. Flagged INV-BCXFH9 as secondary target because its conditions also state the pre-suppression exhausted-window hold rule, and kept UNGROUPED like INV-4T6KSE (overriding Family Router v2 FAM-FD58VB) since it is a foundational limit-verdict rule rather than specifically early-reset drain."
+      },
+      {
+        "item_id": "BUG-L60-10",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-BCXFH9",
+        "hist_existing_fams": [],
+        "hist_created_fams": [],
+        "unseen_by_v31": true,
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-BCXFH9",
+        "pred_secondary": [
+          "INV-4T6KSE"
+        ],
+        "pred_effect": "replace",
+        "pred_family_action": "UNGROUPED",
+        "pred_family_id": null,
+        "reasoning": "Verified live ungrouped INV-BCXFH9, which matches applicability verbatim and currently requires one reader, one file, one answer at a time; the draft replaces that single-file rule with one locked file pair (provider-limits.json v1 and provider-limit-suppressions.json) and one projected answer. Flagged INV-4T6KSE as secondary target because its third condition also states one file (provider-limits.json only), and kept UNGROUPED like INV-BCXFH9 (overriding Family Router v2 FAM-FD58VB) as a foundational limit-source invariant."
+      }
+    ]
+  }
+]

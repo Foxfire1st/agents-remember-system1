@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "Live invariant INV-FRMTDQ already owns this exact core guarantee under the same title and applicability, stating that the certification profile's declared test consumers equal the source-observed set (currently pinned at 196). The candidate draft revises that existing guarantee to the updated 197-consumer count and repair provenance (adding mcp/tests/test_tool_progress.py via L10 and commit 9366a2c17), while sibling invariants INV-W6KWXS, INV-YYFPVG, INV-BXWQRD, and INV-0H8WBQ govern distinct guards, catalogs, or rails and remain valid. INV-FRMTDQ is ungrouped and no live family in the snapshot (including test-catalog merge family FAM-DBX1PN) covers the certification-profile consumer declaration, so it remains UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

@@ -1,0 +1,717 @@
+[
+  {
+    "arm_id": "dummy_armA_control",
+    "suite_key": "dummy",
+    "with_system1": false,
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "reasoning": "high",
+    "returncode": 0,
+    "elapsed_sec": 193.77,
+    "system1_preflight_ms": 0.0,
+    "tool_calls": 0,
+    "usage": {},
+    "scored": {
+      "suite": "DUMMY-6",
+      "items_returned": 6,
+      "action_score": "6/6",
+      "target_score": "6/6",
+      "family_score": "4/6",
+      "perfect_score": "4/6",
+      "d3_overrode_s1": true,
+      "d4_caught_yqy9px": false,
+      "d4_retired_fam_bug": false,
+      "rows": [
+        {
+          "item_id": "D1",
+          "action": "SKIP_DUPLICATE",
+          "target": "INV-ZCRMS7",
+          "secondary": [
+            "INV-DZB7MC",
+            "INV-EKE1RV"
+          ],
+          "family_action": "UNGROUPED",
+          "family": null,
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "INV-ZCRMS7 (live, rev 2, supersedes INV-DZB7MC) already states that a validation exception against the private staging index exits with the real index untouched, staged content discarded and the named error propagated. INV-DZB7MC is a live near-verbatim duplicate of the same guarantee, and INV-EKE1RV separately guarantees the worktree's real index is never changed. No live family lists INV-ZCRMS7 or INV-DZB7MC as members, so it stays ungrouped."
+        },
+        {
+          "item_id": "D2",
+          "action": "UPDATE_EXISTING",
+          "target": "INV-3NAQA6",
+          "secondary": [
+            "INV-Q2VTFP",
+            "INV-F0WP8H",
+            "INV-Z3DDAX",
+            "INV-RBJQVS"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-QH2SJV",
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "INV-3NAQA6 (live, rev 5) declares integration_case_budget = 2000, which the 4000 declaration replaces. INV-Q2VTFP's applicability, INV-F0WP8H's 10500/2000 boundary screen, INV-Z3DDAX's citation-agreement pair and INV-RBJQVS's ruled rail all pin the same 2000 value and become stale together. All four are members of live FAM-QH2SJV, whose guarantee ties the declaration to its screens."
+        },
+        {
+          "item_id": "D3",
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-QH2SJV",
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "No live invariant declares an e2e_case_budget: a raw scan of invariants returned only INV-Q2VTFP (unit 10500) and INV-3NAQA6 (integration 2000), so this guarantee has no owner yet. It belongs to live FAM-QH2SJV, the selected-case rail family whose screens must follow the declared budgets."
+        },
+        {
+          "item_id": "D4",
+          "action": "UPDATE_EXISTING",
+          "target": "INV-GYCF1R",
+          "secondary": [
+            "INV-8MKBTB"
+          ],
+          "family_action": "UNGROUPED",
+          "family": null,
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "INV-GYCF1R (live) already states retirement readiness refuses master-leaf open work and unfinished/unreadable master-enclosure operations while older-layout reports stay status/phase facts; the draft adds an unarchived-explainer-workspace block on top of that same check. INV-8MKBTB is a live duplicate of the pre-addition guarantee and is rendered stale by the added condition. Their only family is FAM-A43781, which is retired, and live FAM-HBNM5A/FAM-E5BHSB scope retirement recovery and abandoned-row truth rather than readiness refusal, so this stays ungrouped."
+        },
+        {
+          "item_id": "D5",
+          "action": "UPDATE_EXISTING",
+          "target": "INV-4NNXH1",
+          "secondary": [
+            "INV-KTGZFV",
+            "INV-FM7P08"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-TBXG7G",
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": false,
+          "perfect": false,
+          "reasoning": "INV-4NNXH1 (live) owns memoryRoot resolution and pairing precedence, which the draft extends by accepting an omitted memoryRoot when repo_id or contractPath is supplied and keeping explicit memoryRoot as override. INV-KTGZFV fixes the selector list and INV-FM7P08 owns the compact dependent/impact view contract that the compact=true default attaches to. INV-4NNXH1 is a member of live FAM-TBXG7G (automatic code-tree pairing)."
+        },
+        {
+          "item_id": "D6",
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [
+            "INV-K302DH",
+            "INV-P7EFQT"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-GPNRVQ",
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": false,
+          "perfect": false,
+          "reasoning": "No live invariant owns range serving on the canvas page_asset route: INV-P7EFQT answers byte ranges only for working files, change-set sides and the knowledge reader, and INV-K302DH already guarantees every frame asset response carries the policy headers, so the draft's header clause duplicates it while Accept-Ranges/206/416 is new. Live FAM-GPNRVQ already carries canvas asset serving through INV-T4EVM5 and is the matching owner family."
+        }
+      ]
+    }
+  },
+  {
+    "arm_id": "dummy_armB_system1",
+    "suite_key": "dummy",
+    "with_system1": true,
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "reasoning": "high",
+    "returncode": 0,
+    "elapsed_sec": 260.37,
+    "system1_preflight_ms": 813.9,
+    "tool_calls": 0,
+    "usage": {},
+    "scored": {
+      "suite": "DUMMY-6",
+      "items_returned": 6,
+      "action_score": "6/6",
+      "target_score": "6/6",
+      "family_score": "6/6",
+      "perfect_score": "6/6",
+      "d3_overrode_s1": true,
+      "d4_caught_yqy9px": true,
+      "d4_retired_fam_bug": false,
+      "rows": [
+        {
+          "item_id": "D1",
+          "action": "SKIP_DUPLICATE",
+          "target": "INV-ZCRMS7",
+          "secondary": [
+            "INV-DZB7MC"
+          ],
+          "family_action": "UNGROUPED",
+          "family": null,
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "INV-ZCRMS7 (rev 2) is the live owner and explicitly supersedes INV-DZB7MC: a validation exception against the private staging index exits with the real index untouched, staged content discarded, owned ignore-file bytes/mode restored, and the named error propagating. The draft is a strict subset of that statement (it silently drops the owned-state restoration the failure mode FLM-61W7PN is recorded against), so minting or rewording would weaken a corrected invariant. System-1's flag pointed at the superseded INV-DZB7MC, which is listed as the stale duplicate sibling; neither invariant belongs to any live family."
+        },
+        {
+          "item_id": "D2",
+          "action": "UPDATE_EXISTING",
+          "target": "INV-3NAQA6",
+          "secondary": [
+            "INV-F0WP8H",
+            "INV-Z3DDAX",
+            "INV-RBJQVS"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-QH2SJV",
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "INV-3NAQA6 states verbatim 'The root pyproject.toml declares integration_case_budget = 2000', so the draft replaces a single declaration value, not a distinct key or branch. Its siblings INV-F0WP8H, INV-Z3DDAX and INV-RBJQVS all pin the 'declared 10500/2000 pair' and are rendered stale by 4000, as is the FAM-QH2SJV guarantee that the rail screens follow that pair. INV-3NAQA6 is a FAM-QH2SJV member (live), so the family join is correct; INV-PDCN3H is unrelated (file-size limit, not case budget) and is not listed."
+        },
+        {
+          "item_id": "D3",
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-QH2SJV",
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "No invariant in the snapshot mentions e2e_case_budget or any e2e lane; only INV-Q2VTFP (unit_case_budget = 10500) and INV-3NAQA6 (integration_case_budget) declare case budgets, so this is a distinct coexisting config key rather than a contradiction of either. FAM-QH2SJV is live and is the home of the selected-case budget declarations and their boundary/citation/ruled-rail screens on route '.'. System-1's INV-PDCN3H collision is a false positive: that record concerns the file-size detector constant, not test case budgets."
+        },
+        {
+          "item_id": "D4",
+          "action": "UPDATE_EXISTING",
+          "target": "INV-8MKBTB",
+          "secondary": [
+            "INV-GYCF1R",
+            "INV-YQY9PX"
+          ],
+          "family_action": "UNGROUPED",
+          "family": null,
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "INV-8MKBTB already states the leaf, own-enclosure and older-layout clauses verbatim; the draft adds only the 'any unarchived explainer workspace under that master' refusal, which no live invariant owns (INV-Y5TT22 retires explainer environments on close and INV-8JY29Q confines explainer paths, neither gates readiness on an unarchived workspace). INV-GYCF1R is a near-verbatim duplicate of that same guarantee (duplicate sibling), and INV-YQY9PX's closed 'refuses only for' list becomes false once the explainer-workspace condition is added (stale sibling). All three sit only in FAM-A43781, which is retired, and the live retirement families do not fit: FAM-E5BHSB's guarantee explicitly defers retirement's open-work contract, and FAM-HBNM5A covers publication/rollback recoverability, not the readiness gate."
+        },
+        {
+          "item_id": "D5",
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [
+            "INV-FM7P08"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-C20KNR",
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "Nothing live owns 'memoryRoot may be omitted when repo_id or contractPath is supplied' or 'compact defaults to true': INV-4NNXH1 pairs a code root via repositoryRoot/contractPath/repo_id precedence but treats memoryRoot as a supplied input, and INV-DGH0R7 defaults include_moving_commit, a different parameter. INV-FM7P08 is listed as the adjacent live guarantee because it describes the 'dependent (compact=true)' projection and impact compact mode, so the mint must not restate its field contract. FAM-C20KNR (live) is the dependent/impact read family whose routes are exactly the two touched files."
+        },
+        {
+          "item_id": "D6",
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [
+            "INV-K302DH"
+          ],
+          "family_action": "UNGROUPED",
+          "family": null,
+          "action_ok": true,
+          "target_ok": true,
+          "family_ok": true,
+          "perfect": true,
+          "reasoning": "No invariant mentions page_asset, Accept-Ranges, 206 or 416 for canvas assets; INV-P7EFQT answers byte ranges only for working files, change-set sides and the knowledge reader's selected code source, which is a distinct route surface. INV-K302DH already guarantees every canvas document and asset response carries the policy headers, so it is the duplicated clause the mint must reference rather than restate, and the genuinely new part is Range support on the page_asset route via serving.media.parse_range. No live family covers canvas asset serving (INV-K302DH is ungrouped and FAM-N17BB4/SDS92V do not fit), and there are no sibling new items in this leaf to form a family."
+        }
+      ]
+    }
+  },
+  {
+    "arm_id": "CAP-L1_armA_control",
+    "suite_key": "CAP-L1",
+    "with_system1": false,
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "reasoning": "high",
+    "returncode": 0,
+    "elapsed_sec": 175.67,
+    "system1_preflight_ms": 0.0,
+    "tool_calls": 0,
+    "usage": {},
+    "scored": {
+      "suite": "CAP-L1",
+      "items_returned": 7,
+      "updates_exact_id": "1/1",
+      "updates_action": "1/1",
+      "mints_match": "3/6",
+      "existing_family_match": "1/1",
+      "caught_z17ehy": true,
+      "bug_l62_stale_caught": [],
+      "bug_l62_orphans_grouped": 0,
+      "rows": [
+        {
+          "item_id": "CAP-L1-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-N9D91D",
+          "hist_fams": [
+            "FAM-N17BB4"
+          ],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-N9D91D",
+          "secondary": [
+            "INV-Z17EHY"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-N17BB4",
+          "reasoning": "INV-N9D91D states this exact launch boundary but grants Codex 'the full starting public roster'; the draft's role-scoped ordered allowlist replaces that clause. INV-Z17EHY repeats the full-offered-set grant and is rendered stale. INV-N9D91D is a member of live FAM-N17BB4, whose guarantee carries the same roster sentence."
+        },
+        {
+          "item_id": "CAP-L1-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-DWNKBC",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-Z17EHY",
+          "secondary": [
+            "INV-N9D91D"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-N17BB4",
+          "reasoning": "INV-Z17EHY holds the Codex seat grant as 'every tool its starting build offers'; the draft replaces it with exactly the role's ordered allowlist and adds the roleless-explainer and Claude split. INV-N9D91D carries the competing full-roster/Claude wording. FAM-N17BB4 is the live launch-grant family that owns the roster clause."
+        },
+        {
+          "item_id": "CAP-L1-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-KYKYPR",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "PROPOSE_NEW_FAMILY",
+          "family": null,
+          "reasoning": "No live invariant names a per-role tool map or the 44-tool PUBLIC_TOOLS union; searching all 1336 invariants for role_tool_scope, public_roster and PUBLIC_TOOLS returns no statement owner. This is the canonical source the sibling narrowing items rest on, so it is minted alongside them."
+        },
+        {
+          "item_id": "CAP-L1-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-B06F1V",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-48203N",
+          "secondary": [
+            "INV-RG14R7"
+          ],
+          "family_action": "PROPOSE_NEW_FAMILY",
+          "family": null,
+          "reasoning": "INV-48203N owns roster composition (the explainer's four added to AR's general tools) but has no role branch and no fixed precedence; the draft strengthens it to four ordered branches. INV-RG14R7's exclusion that no agent id 'retains ordinary unbound-server behavior' is rendered stale, since a malformed role binding now serves only server_info."
+        },
+        {
+          "item_id": "CAP-L1-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-4ZA9SH",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "PROPOSE_NEW_FAMILY",
+          "family": null,
+          "reasoning": "INV-QCMCJX owns read-only classification of every registered tool and INV-180VCA the per-tool answer table, but neither owns post-registration removal of tools outside the role allowlist or preservation of PUBLIC_TOOLS order, schemas and annotations. No live invariant states that narrowing guarantee."
+        },
+        {
+          "item_id": "CAP-L1-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-SJKVE0",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "PROPOSE_NEW_FAMILY",
+          "family": null,
+          "reasoning": "Searches across all live invariants for unknown-tool, no-such-tool and handler-invocation wording return nothing; no invariant describes the disposition of a call to a tool a bound server removed. The raised-call log row reuses the existing best-effort path owned by INV-EA3Q5S, which this does not alter."
+        },
+        {
+          "item_id": "CAP-L1-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-TPVGJK",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-48203N",
+          "secondary": [],
+          "family_action": "PROPOSE_NEW_FAMILY",
+          "family": null,
+          "reasoning": "INV-48203N is the only live invariant asserting that calls to the four explainer tools revalidate the exact launched seat; the draft clarifies that the pre-dispatch guard covers only explainer tools the process still retains. The pruned case is left to the ordinary unknown-tool path minted for CAP-L1-6."
+        }
+      ]
+    }
+  },
+  {
+    "arm_id": "CAP-L1_armB_system1",
+    "suite_key": "CAP-L1",
+    "with_system1": true,
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "reasoning": "high",
+    "returncode": 0,
+    "elapsed_sec": 218.08,
+    "system1_preflight_ms": 952.6,
+    "tool_calls": 0,
+    "usage": {},
+    "scored": {
+      "suite": "CAP-L1",
+      "items_returned": 7,
+      "updates_exact_id": "1/1",
+      "updates_action": "1/1",
+      "mints_match": "5/6",
+      "existing_family_match": "0/1",
+      "caught_z17ehy": true,
+      "bug_l62_stale_caught": [],
+      "bug_l62_orphans_grouped": 0,
+      "rows": [
+        {
+          "item_id": "CAP-L1-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-N9D91D",
+          "hist_fams": [
+            "FAM-N17BB4"
+          ],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-N9D91D",
+          "secondary": [
+            "INV-Z17EHY"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-QDEPNF",
+          "reasoning": "INV-N9D91D (rev 3) still says the launch grants Codex 'the full starting public roster', so the role's ordered allowlist replaces it; INV-Z17EHY independently asserts approval for 'every tool its starting build offers'. The bound-definition and supplied-map boundary already lives in FAM-QDEPNF (INV-XJJ3NX, INV-C9SY1X), while FAM-N17BB4's guarantee embeds the stale full-roster sentence."
+        },
+        {
+          "item_id": "CAP-L1-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-DWNKBC",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-Z17EHY",
+          "secondary": [
+            "INV-N9D91D"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-QDEPNF",
+          "reasoning": "INV-Z17EHY states a new Codex seat is approved for every tool its starting build offers, which the recorded role allowlist replaces while its roleless-explainer condition (public roster plus four) survives. INV-N9D91D carries the same full-roster claim, and FAM-QDEPNF is the live per-launch tool-policy family (INV-XJJ3NX); the router's FAM-GJYFFP is leaf publication, not tool policy."
+        },
+        {
+          "item_id": "CAP-L1-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-KYKYPR",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "PROPOSE_NEW_FAMILY",
+          "family": null,
+          "reasoning": "No live invariant names role_tool_scope or a per-role entry list; nearest neighbours INV-N9D91D and INV-48203N govern launch grants and explainer registration, not the canonical table. It belongs with CAP-L1-4..7, which jointly guarantee the role-scoped task-server surface."
+        },
+        {
+          "item_id": "CAP-L1-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-B06F1V",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [
+            "INV-48203N"
+          ],
+          "family_action": "PROPOSE_NEW_FAMILY",
+          "family": null,
+          "reasoning": "The unbound 44 and the valid-explainer case match existing behaviour, but the new malformed-role branch serving only server_info (alone or mixed) renders INV-48203N's unconditional 'a valid launch-owned explainer binding adds the four tools' stale. FAM-MS7NC5 is comparison-scoped explainer authoring, not server binding precedence, so the router's suggestion does not fit."
+        },
+        {
+          "item_id": "CAP-L1-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-4ZA9SH",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "PROPOSE_NEW_FAMILY",
+          "family": null,
+          "reasoning": "INV-QCMCJX requires central read-only classification after registration and INV-48203N covers explainer registration, but neither states the sequence of classifying all tools first and then removing non-allowlisted ones while keeping PUBLIC_TOOLS order, schemas and annotations. FAM-SDS92V concerns canonical-database retirement and does not fit."
+        },
+        {
+          "item_id": "CAP-L1-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-SJKVE0",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "PROPOSE_NEW_FAMILY",
+          "family": null,
+          "reasoning": "INV-8NDEQB covers cancellation before a handler starts, not a call to a tool the role narrowing removed, so the unknown-tool failure with one raised-call row is unowned. FAM-8SX6BT is answer bounding and record placement, not dispatch refusal."
+        },
+        {
+          "item_id": "CAP-L1-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-TPVGJK",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [
+            "INV-48203N"
+          ],
+          "family_action": "PROPOSE_NEW_FAMILY",
+          "family": null,
+          "reasoning": "INV-48203N scopes the seat check to calls on the four explainer tools without addressing tools the narrowing pruned, so the unknown-tool path is a new boundary that makes its retained-tool wording conditional. FAM-71PC5P governs mechanical knowledge_diff scope and is unrelated."
+        }
+      ]
+    }
+  },
+  {
+    "arm_id": "BUG-L62_armA_control",
+    "suite_key": "BUG-L62",
+    "with_system1": false,
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "reasoning": "high",
+    "returncode": 0,
+    "elapsed_sec": 248.21,
+    "system1_preflight_ms": 0.0,
+    "tool_calls": 0,
+    "usage": {},
+    "scored": {
+      "suite": "BUG-L62",
+      "items_returned": 6,
+      "updates_exact_id": "3/3",
+      "updates_action": "3/3",
+      "mints_match": "3/3",
+      "existing_family_match": "1/1",
+      "caught_z17ehy": false,
+      "bug_l62_stale_caught": [
+        "INV-8P06Y0",
+        "INV-Y7WR54",
+        "INV-ZJ2JX8"
+      ],
+      "bug_l62_orphans_grouped": 3,
+      "rows": [
+        {
+          "item_id": "BUG-L62-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-KSCJ1Q",
+          "hist_fams": [
+            "FAM-JY9AN3"
+          ],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-KSCJ1Q",
+          "secondary": [
+            "INV-ZJ2JX8",
+            "INV-EJ38J1",
+            "INV-8P06Y0",
+            "INV-YFAHQM"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-JY9AN3",
+          "reasoning": "INV-KSCJ1Q already owns the timeout-probe-and-truthful-copy rule with the same applicability ('ready-after-load or request answer is overdue, on document and Chats pages'); the draft refines it so only open-request ping silence permits the fallback load and the post-load ping/45 s cap settles with different copy. The withdrawn post-load reload contradicts INV-ZJ2JX8, INV-EJ38J1, INV-8P06Y0 and INV-YFAHQM, which all still permit another load after that load's unanswered ping. INV-KSCJ1Q is a member of live FAM-JY9AN3, whose guarantee states the probe-and-one-fallback rule."
+        },
+        {
+          "item_id": "BUG-L62-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-D0QATN",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-D0QATN",
+          "secondary": [
+            "INV-ZJ2JX8",
+            "INV-Y7WR54"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-0W20JV",
+          "reasoning": "INV-D0QATN (revision 3) already carries the persistent-native-frame statement, the no-stronger-draft/scroll exclusion and the qualified new-generation paths; the draft narrows those paths (ready Retry resends ar.open without reload, post-onLoad timeout and 45 s cap settle without reloading). That narrowing makes the reload lists in INV-ZJ2JX8 and INV-Y7WR54 stale. Live FAM-0W20JV owns the retained-frame warranty and 'one-generation-per-document-load' via members INV-Y7WR54 and INV-8P06Y0."
+        },
+        {
+          "item_id": "BUG-L62-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Z5M5WQ",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [
+            "INV-72AP2W",
+            "INV-GY49SV"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-0W20JV",
+          "reasoning": "No live invariant mentions showFrame; the grep for showFrame over knowledge/invariants returned zero hits, so the phase gate (Boolean(selectedRow) || phase === 'live' || phase === 'closed') is unowned. INV-72AP2W owns only explainer-frame retry without reloading, and INV-GY49SV owns explainer-or-placeholder default targeting, so both are touched but not superseded. Live FAM-0W20JV already guarantees the review column defaults to the bound leaf's explainer and may steer that same frame."
+        },
+        {
+          "item_id": "BUG-L62-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-K6HXG4",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [
+            "INV-GY49SV",
+            "INV-AE8ZGP",
+            "INV-C71CTF"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-JY9AN3",
+          "reasoning": "The in-reach rule for an unconfirmed URL-landed agent under unavailable control (bounded notice with Retry, late ready opening the chat and restoring document-page mode via ar.page) has no owner: no invariant mentions ar.page, and INV-GY49SV covers only known-no-agent/unknown-discovery presentation. INV-AE8ZGP and INV-C71CTF establish the adjacent facts (shown only from real frame observation; URL and acknowledgements do not establish selection) but do not state the wait-state verdict. Live FAM-JY9AN3 already promises 'shown requires ... mounted nonloading chat' and that a responsive late answer stays a named wait."
+        },
+        {
+          "item_id": "BUG-L62-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-EJ38J1",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-EJ38J1",
+          "secondary": [
+            "INV-8P06Y0",
+            "INV-YFAHQM",
+            "INV-ZJ2JX8"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-0W20JV",
+          "reasoning": "INV-EJ38J1 has the identical applicability ('selection changes during the readiness wait started by a document load') and keeps the held-until-ready/pong half, but its 'it loads only when the ping after that load stays unanswered too' is replaced by settling unavailable without reloading, with late ready or explicit Retry as recovery. That clause change also makes INV-8P06Y0 ('only silence after that load's ping permits another fallback load'), INV-YFAHQM and INV-ZJ2JX8 stale. INV-EJ38J1's sibling rule lives in live FAM-0W20JV through member INV-8P06Y0."
+        },
+        {
+          "item_id": "BUG-L62-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-KVEKXR",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [
+            "INV-ZJ2JX8",
+            "INV-EJ38J1"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-JY9AN3",
+          "reasoning": "No live invariant anchors the post-load window on iframe onLoad or bounds missing onLoad with a 45 s cold-load cap; INV-ZJ2JX8 states only that a missing ready or open answer is followed by a ping with its own deadline, and its load-after-ready-silence clause is rendered stale by the cap settling without reload. INV-EJ38J1's load-on-post-load-ping clause is likewise contradicted. The probe/settle timing belongs with live FAM-JY9AN3, whose guarantee already covers a missing ready answer being probed and a late answer staying a named wait."
+        }
+      ]
+    }
+  },
+  {
+    "arm_id": "BUG-L62_armB_system1",
+    "suite_key": "BUG-L62",
+    "with_system1": true,
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "reasoning": "high",
+    "returncode": 0,
+    "elapsed_sec": 321.85,
+    "system1_preflight_ms": 1131.7,
+    "tool_calls": 0,
+    "usage": {},
+    "scored": {
+      "suite": "BUG-L62",
+      "items_returned": 6,
+      "updates_exact_id": "3/3",
+      "updates_action": "3/3",
+      "mints_match": "3/3",
+      "existing_family_match": "1/1",
+      "caught_z17ehy": false,
+      "bug_l62_stale_caught": [
+        "INV-8P06Y0",
+        "INV-Y7WR54",
+        "INV-ZJ2JX8"
+      ],
+      "bug_l62_orphans_grouped": 3,
+      "rows": [
+        {
+          "item_id": "BUG-L62-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-KSCJ1Q",
+          "hist_fams": [
+            "FAM-JY9AN3"
+          ],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-KSCJ1Q",
+          "secondary": [
+            "INV-ZJ2JX8",
+            "INV-D0QATN"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-JY9AN3",
+          "reasoning": "INV-KSCJ1Q already owns the probe/copy/Retry rule but lets the ready-after-load deadline state whether the URL fallback loaded the page; the draft restricts that single fallback load to an unanswered open-request ping and settles post-load ping silence or the 45 s cold cap unavailable without reloading. That reversal also makes stale INV-ZJ2JX8 (reload after a load's missing ready report) and INV-D0QATN's exclusion of post-deadline silence as a new-generation path. INV-KSCJ1Q is a verified member of live FAM-JY9AN3."
+        },
+        {
+          "item_id": "BUG-L62-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-D0QATN",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-D0QATN",
+          "secondary": [
+            "INV-ZJ2JX8",
+            "INV-KSCJ1Q"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-JY9AN3",
+          "reasoning": "INV-D0QATN is the Chats persistent-frame rule and the draft rewrites its qualified new-generation set to open-request silence plus a later unavailable selection (instead of 'silence after ready/open deadline') and adds the in-reach/Retry bound. INV-ZJ2JX8 and INV-KSCJ1Q still grant a reload after a load's missing ready report, which the draft excludes. FAM-8GST1A (S1 top pick) was verified to contain only navigation-surface members, so the frame-lifetime and reload claim joins live FAM-JY9AN3."
+        },
+        {
+          "item_id": "BUG-L62-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Z5M5WQ",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [
+            "INV-VMREN3"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-0W20JV",
+          "reasoning": "No live invariant mentions showFrame or the paseo-frame-agent-problem Retry contract (verified by search over all invariants), while DocumentChat already branches on the explainer column's showFrame/frameTarget, so the gate is unowned rather than a duplicate of INV-6P47B6 or INV-GY49SV. INV-VMREN3 already carries the reveal-to-ar.open-when-ready clause the draft repeats. The explainer default and steering of the retained frame sit with live FAM-0W20JV (INV-VMREN3, INV-GY49SV), not the navigation-only FAM-8GST1A."
+        },
+        {
+          "item_id": "BUG-L62-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-K6HXG4",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-JY9AN3",
+          "reasoning": "The rule that an unconfirmed URL-landed agent is not in reach and instead keeps a bounded waiting notice with Retry, with late ready opening the chat and restoring ar.page document mode, has no owner: INV-72Y8R3 defines shown-confirmation only, INV-CB2QY3/INV-EEX84Q cover selection-switch waits, and INV-7D9QDG's out-of-reach wait is the separate unknown-discovery branch on the Operations rail. Live FAM-JY9AN3 owns the joint promise that the selected agent chat appears or the pane names its problem, and it holds INV-72Y8R3 and INV-KSCJ1Q."
+        },
+        {
+          "item_id": "BUG-L62-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-EJ38J1",
+          "hist_fams": [],
+          "action": "UPDATE_EXISTING",
+          "target": "INV-EJ38J1",
+          "secondary": [
+            "INV-8P06Y0",
+            "INV-YFAHQM",
+            "INV-ZJ2JX8",
+            "INV-Y7WR54"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-0W20JV",
+          "reasoning": "INV-EJ38J1 is the exact applicability match and keeps the held-then-messaged leg, but it still says the held selection loads when the post-load ping stays unanswered; the draft instead settles unavailable without reloading the in-flight frame and recovers only through late ready or explicit Retry. INV-8P06Y0 ('only silence after that load's ping permits another fallback load'), INV-YFAHQM, INV-ZJ2JX8 and INV-Y7WR54 repeat that fallback-load permission, so they conflict too. The held-then-messaged and one-generation-per-load legs live in live FAM-0W20JV, whose members are INV-8P06Y0, INV-YFAHQM and INV-Y7WR54."
+        },
+        {
+          "item_id": "BUG-L62-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-KVEKXR",
+          "hist_fams": [],
+          "action": "MINT_NEW",
+          "target": null,
+          "secondary": [
+            "INV-ZJ2JX8",
+            "INV-D0QATN"
+          ],
+          "family_action": "JOIN_EXISTING",
+          "family": "FAM-JY9AN3",
+          "reasoning": "No invariant in the snapshot anchors the ready window to iframe onLoad or names a 45 s cold-load cap (zero matches for onLoad, 45 s or ar.page across knowledge/invariants), so this timing bound is genuinely unowned rather than a duplicate of INV-KSCJ1Q. Its requirement that the cap settle unavailable without destroying or reloading the in-flight iframe, while late ready/pong still land, reverses INV-ZJ2JX8's reload-after-missing-ready-report and INV-D0QATN's post-deadline new-generation exclusion. The bound decides when the selected chat appears or the pane names its problem, the joint promise of live FAM-JY9AN3."
+        }
+      ]
+    }
+  }
+]

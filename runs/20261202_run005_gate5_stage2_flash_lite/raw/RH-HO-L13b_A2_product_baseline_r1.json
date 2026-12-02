@@ -1,0 +1,17 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "Existing live invariants INV-H9CTX9, INV-9NDAGK, and INV-VGNZKV under FAM-S1B3TM and FAM-033QTE already guarantee full memory corpus validation, Level-1 jargon ordering, schema checks, and VitePress sidebar alignment with all 56 Concept Cards.",
+      "secondary_target_inv_ids": [
+        "INV-9NDAGK",
+        "INV-VGNZKV"
+      ],
+      "target_inv_id": "INV-H9CTX9"
+    }
+  ]
+}

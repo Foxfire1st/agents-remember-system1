@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "weaken",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-1",
+  "reasoning": "Live invariant INV-0GPNBS already owns the registered Bootstrap role-start success response guarantee across landing_answer_shapes.py, role_start_answer.py, and models/role_agents.py, with identical applicability. AR-HO-DASH-START-1 narrows (weakens) INV-0GPNBS by dropping the chatAddress/chat-continuation obligation while retaining actual seat identity and dashboardAddress origin-probe publication truth (leaving cli/dashboard_address.py's INV-TMKPZR untouched). INV-0GPNBS belongs to no live family in knowledge/families/, and no live family guarantee covers Bootstrap start continuation addresses, so it remains UNGROUPED.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-0GPNBS"
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-6",
+  "reasoning": "No live invariant owns stating the served master across all review-open routes or propagating that claim into cold side builds (INV-8JNQJQ covers child-per-side cold building, INV-5SX7YZ/INV-8SMQAE cover locks and build sharing, and INV-1VRJ6K covers stage timing without cache-master attribution), so this is a distinct new guarantee with no conflicts or stale targets. Existing live families such as FAM-XZ5BR65G (reproducible review history), FAM-2HBJREC2 (unchanged realization context), and FAM-K65H24 (settings-owned task-review step budget) cover unrelated guarantees, and INV-8JNQJQ/INV-5SX7YZ/INV-8SMQAE are ungrouped. Because AR-HO-LRL-BUDGET-6 supplies the master claim that sibling drafts AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 record, re-derive, budget, evict, and report over, it belongs with them in a proposed new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

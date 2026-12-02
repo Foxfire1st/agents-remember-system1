@@ -1,0 +1,59 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L78-1",
+      "reasoning": "No existing live invariant covers the precise isolation recovery mechanics of commit checks taking back exclusively their own run-proved stash entry. Minted as a standalone rule under UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-1SEJYW",
+      "item_id": "BLIND-BUG-L78-2",
+      "reasoning": "Refining and strengthening the pre-sync and cancel check rules governed by INV-T46B5W and INV-JZRBBJ within FAM-1SEJYW.",
+      "secondary_target_inv_ids": [
+        "INV-T46B5W",
+        "INV-JZRBBJ"
+      ],
+      "target_inv_id": "INV-T46B5W"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-1SEJYW",
+      "item_id": "BLIND-BUG-L78-3",
+      "reasoning": "Extends and strengthens the restoration proof coverage defined in INV-70577K within live family FAM-1SEJYW.",
+      "secondary_target_inv_ids": [
+        "INV-70577K"
+      ],
+      "target_inv_id": "INV-70577K"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-1SEJYW",
+      "item_id": "BLIND-BUG-L78-4",
+      "reasoning": "Establishes the precise ownership rules for sync park creation and ref-stack isolation, joining live family FAM-1SEJYW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L78-5",
+      "reasoning": "Establishes repository-wide lock and drop safety rules for stash drops across worktrees, minted as a new standalone invariant under UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

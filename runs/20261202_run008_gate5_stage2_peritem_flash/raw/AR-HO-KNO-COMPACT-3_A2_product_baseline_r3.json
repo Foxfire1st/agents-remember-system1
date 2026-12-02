@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "reasoning": "No live invariant in the snapshot governs compact projection of knowledge_read view='record' via record_compact.py: INV-FM7P08 covers impact, search, verbatim batch records, and dependent(compact=true); INV-AJBF9F covers record-view link assessment parity; and INV-HYYYX5 covers tree_read 4,000-token legacy paging versus the 5,000-token tool-answer exception. Neither live family FAM-ZPQR9K (whose guarantee is scoped to ix_fts search, impact, batch records, and compact dependent rows without mcp/tools routes) nor FAM-C20KNR (single-open/cached impact, dependent, and weakness reads) covers record(compact=true), so this introduces a distinct new invariant. It belongs with sibling new item AR-HO-KNO-COMPACT-1 (shared effective_compact and test_knowledge_read_defaults.py in mcp/tools/knowledge.py) in a proposed new compact-defaults/compact-record family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

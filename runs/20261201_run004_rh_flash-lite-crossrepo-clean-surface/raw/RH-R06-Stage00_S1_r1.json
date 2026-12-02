@@ -1,0 +1,98 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-1",
+      "reasoning": "Refines INV-V207JN in FAM-AWJSBW (or FAM-033QTE) for fail-closed atomic compilation of audit, dag, concept cards, jargon, stage docs, and SVG assets in memory while preserving .vitepress/ and pruning stale generated files.",
+      "secondary_target_inv_ids": [
+        "INV-V207JN"
+      ],
+      "target_inv_id": "INV-V207JN"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZD4QRG",
+      "item_id": "RH-R06-Stage00-2",
+      "reasoning": "Updates INV-Y5X0FK in FAM-ZD4QRG to specify versioned 8-stage condensed stage map loading and import-only Stage 00 DAG construction.",
+      "secondary_target_inv_ids": [
+        "INV-Y5X0FK"
+      ],
+      "target_inv_id": "INV-Y5X0FK"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-3",
+      "reasoning": "Refines INV-MVJ01Q in FAM-AWJSBW for read-only upstream and replay provenance collection with fail-closed validation.",
+      "secondary_target_inv_ids": [
+        "INV-MVJ01Q"
+      ],
+      "target_inv_id": "INV-MVJ01Q"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-4",
+      "reasoning": "Updates INV-ZSMC71 in FAM-AWJSBW for self-contained VerificationStatus and atomic audit artifact replacement.",
+      "secondary_target_inv_ids": [
+        "INV-ZSMC71"
+      ],
+      "target_inv_id": "INV-ZSMC71"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-5",
+      "reasoning": "Strengthens INV-YAHFY5 in FAM-AWJSBW regarding comment- and literal-aware Lean 4 lexical static scanning and challenge/solution separation.",
+      "secondary_target_inv_ids": [
+        "INV-YAHFY5"
+      ],
+      "target_inv_id": "INV-YAHFY5"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-6",
+      "reasoning": "Updates INV-VAZE4Y in FAM-AWJSBW for immutable Phase 0 audit domain models and timestamp-free canonical JSON.",
+      "secondary_target_inv_ids": [
+        "INV-VAZE4Y"
+      ],
+      "target_inv_id": "INV-VAZE4Y"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R06-Stage00-7",
+      "reasoning": "Updates INV-VGNZKV in FAM-033QTE for editorial light VitePress shell, MathJax 3 SVG, and script-off Vue components.",
+      "secondary_target_inv_ids": [
+        "INV-VGNZKV"
+      ],
+      "target_inv_id": "INV-VGNZKV"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-8",
+      "reasoning": "Mints a new invariant for the read-only pre-leaf upstream freshness triage CLI (rh-check-upstream) within FAM-AWJSBW since no existing live invariant covers the triage exit codes and classification logic.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

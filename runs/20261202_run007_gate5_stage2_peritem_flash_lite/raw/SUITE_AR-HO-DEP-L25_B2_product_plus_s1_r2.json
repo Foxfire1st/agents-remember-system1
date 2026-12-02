@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-FD58VB",
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "Candidate draft AR-HO-DEP-L25-1 is fully covered by existing live invariant INV-QBWBNV ('A layer never imports upward: the serving layer declares the port it needs for a read that belongs above it, the composition root binds the real implementation, and the read crosses no layer edge.') and related invariants in family FAM-FD58VB (such as INV-4T6KSE and INV-795NRN) which govern the serving tick, injected port usage reader, and provider-limit layering tests.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ]
+}

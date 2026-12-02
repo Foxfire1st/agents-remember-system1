@@ -1,0 +1,12 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-6",
+  "reasoning": "No live invariant owns offering Bootstrap as a free agent in the dashboard role launcher (existing Bootstrap invariants INV-0GPNBS, INV-D3VXYX, INV-RNPZRD, and INV-MGQ6ES govern success responses, cold scaffold preparation, model-only overrides, and first-run validation order, while INV-85VB61 governs unbound MCP role_start and INV-HPD40B/INV-AJ0X9B/INV-63Z0MN/INV-5MP23G govern other launcher concerns), so AR-HO-DASH-START-6 must be minted as MINT_NEW. Adding Bootstrap to the dashboard role launcher renders INV-3ZXAD9's '8 launcher roles' declaration stale. No live launcher or choice family (FAM-RT2XDA, FAM-AW30YS, FAM-GDXSJG, FAM-N17BB4, FAM-CR0HHJ) covers dashboard-owned Bootstrap launching, whereas the sibling drafts in AR-HO-DASH-START (-1 through -6) jointly establish that end-to-end dashboard Bootstrap start contract, warranting PROPOSE_NEW_FAMILY.",
+  "secondary_target_inv_ids": [
+    "INV-3ZXAD9"
+  ],
+  "target_inv_id": null
+}

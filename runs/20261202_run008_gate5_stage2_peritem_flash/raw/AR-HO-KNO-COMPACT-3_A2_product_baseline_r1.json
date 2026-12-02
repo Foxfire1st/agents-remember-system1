@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "reasoning": "No live invariant owns tool-layer compact projection for knowledge_read view='record': INV-FM7P08 covers impact, search, verbatim batch records, and compact dependent views, INV-AJBF9F covers link assessment on view='record', INV-DGH0R7 covers include_moving_commit opt-out on dependent/impact, and INV-KTGZFV/INV-CFECGB/INV-HYYYX5 only retain the 5,000-token tool ceiling. Neither live family FAM-ZPQR9K (scoped to v8 FTS5 search, impact, 20-record batch, and compact dependent) nor FAM-C20KNR (scoped to impact, dependent, and weakness optimization) covers record(compact=true) section bounding, while new leaf siblings AR-HO-KNO-COMPACT-1 and AR-HO-KNO-COMPACT-3 jointly establish effective_compact defaulting and 5,000-token compact record bounding in mcp/tools/knowledge.py.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

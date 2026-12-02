@@ -1,0 +1,117 @@
+{
+  "arm_id": "CAP-L1_armA_control",
+  "suite_key": "CAP-L1",
+  "with_system1": false,
+  "model": "opencode-go:deepseek-v4.1-flash",
+  "reasoning": "high",
+  "returncode": 0,
+  "elapsed_sec": 175.67,
+  "system1_preflight_ms": 0.0,
+  "tool_calls": 0,
+  "usage": {},
+  "scored": {
+    "suite": "CAP-L1",
+    "items_returned": 7,
+    "updates_exact_id": "1/1",
+    "updates_action": "1/1",
+    "mints_match": "3/6",
+    "existing_family_match": "1/1",
+    "caught_z17ehy": true,
+    "bug_l62_stale_caught": [],
+    "bug_l62_orphans_grouped": 0,
+    "rows": [
+      {
+        "item_id": "CAP-L1-1",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-N9D91D",
+        "hist_fams": [
+          "FAM-N17BB4"
+        ],
+        "action": "UPDATE_EXISTING",
+        "target": "INV-N9D91D",
+        "secondary": [
+          "INV-Z17EHY"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-N17BB4",
+        "reasoning": "INV-N9D91D states this exact launch boundary but grants Codex 'the full starting public roster'; the draft's role-scoped ordered allowlist replaces that clause. INV-Z17EHY repeats the full-offered-set grant and is rendered stale. INV-N9D91D is a member of live FAM-N17BB4, whose guarantee carries the same roster sentence."
+      },
+      {
+        "item_id": "CAP-L1-2",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-DWNKBC",
+        "hist_fams": [],
+        "action": "UPDATE_EXISTING",
+        "target": "INV-Z17EHY",
+        "secondary": [
+          "INV-N9D91D"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-N17BB4",
+        "reasoning": "INV-Z17EHY holds the Codex seat grant as 'every tool its starting build offers'; the draft replaces it with exactly the role's ordered allowlist and adds the roleless-explainer and Claude split. INV-N9D91D carries the competing full-roster/Claude wording. FAM-N17BB4 is the live launch-grant family that owns the roster clause."
+      },
+      {
+        "item_id": "CAP-L1-3",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-KYKYPR",
+        "hist_fams": [],
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [],
+        "family_action": "PROPOSE_NEW_FAMILY",
+        "family": null,
+        "reasoning": "No live invariant names a per-role tool map or the 44-tool PUBLIC_TOOLS union; searching all 1336 invariants for role_tool_scope, public_roster and PUBLIC_TOOLS returns no statement owner. This is the canonical source the sibling narrowing items rest on, so it is minted alongside them."
+      },
+      {
+        "item_id": "CAP-L1-4",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-B06F1V",
+        "hist_fams": [],
+        "action": "UPDATE_EXISTING",
+        "target": "INV-48203N",
+        "secondary": [
+          "INV-RG14R7"
+        ],
+        "family_action": "PROPOSE_NEW_FAMILY",
+        "family": null,
+        "reasoning": "INV-48203N owns roster composition (the explainer's four added to AR's general tools) but has no role branch and no fixed precedence; the draft strengthens it to four ordered branches. INV-RG14R7's exclusion that no agent id 'retains ordinary unbound-server behavior' is rendered stale, since a malformed role binding now serves only server_info."
+      },
+      {
+        "item_id": "CAP-L1-5",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-4ZA9SH",
+        "hist_fams": [],
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [],
+        "family_action": "PROPOSE_NEW_FAMILY",
+        "family": null,
+        "reasoning": "INV-QCMCJX owns read-only classification of every registered tool and INV-180VCA the per-tool answer table, but neither owns post-registration removal of tools outside the role allowlist or preservation of PUBLIC_TOOLS order, schemas and annotations. No live invariant states that narrowing guarantee."
+      },
+      {
+        "item_id": "CAP-L1-6",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-SJKVE0",
+        "hist_fams": [],
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [],
+        "family_action": "PROPOSE_NEW_FAMILY",
+        "family": null,
+        "reasoning": "Searches across all live invariants for unknown-tool, no-such-tool and handler-invocation wording return nothing; no invariant describes the disposition of a call to a tool a bound server removed. The raised-call log row reuses the existing best-effort path owned by INV-EA3Q5S, which this does not alter."
+      },
+      {
+        "item_id": "CAP-L1-7",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-TPVGJK",
+        "hist_fams": [],
+        "action": "UPDATE_EXISTING",
+        "target": "INV-48203N",
+        "secondary": [],
+        "family_action": "PROPOSE_NEW_FAMILY",
+        "family": null,
+        "reasoning": "INV-48203N is the only live invariant asserting that calls to the four explainer tools revalidate the exact launched seat; the draft clarifies that the pre-dispatch guard covers only explainer tools the process still retains. The pruned case is left to the ordinary unknown-tool path minted for CAP-L1-6."
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "No existing live invariant owns the paired-memory live-corpus regression guarantee across src/rh_pipeline/cli/validate.py::run_memory_checks and tests/unit/test_post_13b_corpus_invariants.py requiring zero validation findings on ar-rh-proof-skeleton/docs/{concepts,stages}/, preserved Stage 05-07 thesis anchors and exact Level-1 ledger tokens, and 56-card VitePress sidebar alignment (distinct from validator mechanics in INV-H9CTX9, INV-9NDAGK, INV-ZN8F2W, INV-T2XTNN and site shell config in INV-VGNZKV). Joining live family FAM-S1B3TM is appropriate because its guarantee covers deterministic validation of <memory>/docs/{concepts,stages}/ via rh-validate/cli/validate.py across concept schemas, term/alias collisions, and Level-1 jargon order.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

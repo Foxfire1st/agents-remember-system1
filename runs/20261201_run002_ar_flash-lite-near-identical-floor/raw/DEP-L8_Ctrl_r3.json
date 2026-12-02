@@ -1,0 +1,71 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "DEP-L8-1",
+      "reasoning": "No existing live invariant covers Pyrefly execution across local hooks, code-quality planning modules, certification profile python-typecheck rail, replay scenarios, tests, and contributor documentation. Verified against live snapshot invariants.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "DEP-L8-2",
+      "reasoning": "Establishes [tool.pyrefly] scoping rules in root pyproject.toml superseding INV-EQMWCB (which covers [tool.pyright]). Verified against live snapshot invariant INV-EQMWCB.",
+      "secondary_target_inv_ids": [
+        "INV-EQMWCB"
+      ],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "DEP-L8-3",
+      "reasoning": "Covers Pyrefly command-line file lists with --force-exclude matching project-excludes, superseding INV-45HR10 (which covers Pyright CLI file lists). Verified against live snapshot invariant INV-45HR10.",
+      "secondary_target_inv_ids": [
+        "INV-45HR10"
+      ],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "DEP-L8-4",
+      "reasoning": "Defines zero Pyrefly errors across the tracked Python tree with bounded suppressions. Minted as a new rule in the new Pyrefly transition family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "DEP-L8-5",
+      "reasoning": "Configures repository-wide Pyrefly replacement of Pyright in root pyproject.toml and dev extra. Verified against live snapshot invariants INV-EQMWCB and INV-45HR10.",
+      "secondary_target_inv_ids": [
+        "INV-EQMWCB",
+        "INV-45HR10"
+      ],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-6",
+      "reasoning": "Updates live invariant INV-AFVK1G (FAM-WDBEQS) to reflect Pyrefly hook invocation with --min-severity error --force-exclude --python-interpreter-path instead of silencing pyright-python wrapper update notices.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-AFVK1G"
+    }
+  ]
+}

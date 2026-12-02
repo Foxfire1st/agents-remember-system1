@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DEP-L20-1",
+  "reasoning": "Live invariant INV-FRMTDQ already owns this exact guarantee (title 'Certification-profile consumers equal the source-observed set' and identical applicability on DependencyOwnershipGraph, selector pin, and canonical digest); the draft updates the observed/declared consumer count from 196 to 197 after adding mcp/tests/test_tool_progress.py and declaring it in commit 9366a2c17. Sibling guard invariant INV-W6KWXS remains complementary and unaffected, and no live family (including FAM-DBX1PN for TOML catalog merges or FAM-Z69A94 for Python runtime) covers INV-FRMTDQ, keeping it ungrouped.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-FRMTDQ"
+}

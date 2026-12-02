@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-2",
+  "reasoning": "No live invariant in the snapshot owns read-only working-set budget reporting or per-eviction-pass structured logging for the knowledge-index cache: existing cache invariants (INV-AYMK61, INV-5SX7YZ, INV-2B865P, INV-6WXVEA, INV-8SMQAE) cover key identity, locks, temp-file pruning, deletion tolerance, and cold-build sharing, while INV-1VRJ6K, INV-GESG7R, and INV-1K90VW cover Intent review stage tables rather than cache budget reports, and none conflict with this draft. No live family covers knowledge-index cache working-set budgeting (e.g., FAM-ZPQR9K governs knowledge_read queries and FAM-K65H24 governs settings review budgets), and the seven AR-HO-LRL-BUDGET-* sibling drafts belong together in a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

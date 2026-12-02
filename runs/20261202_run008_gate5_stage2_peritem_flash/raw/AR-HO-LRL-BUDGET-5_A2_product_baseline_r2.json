@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-5",
+  "reasoning": "No live invariant owns recording served masters (by repository and sprint name) in a bounded sidecar per cached knowledge-index file on reuse and build: INV-AYMK61 governs reuse keys, source-digest metadata, and age/size eviction, INV-5SX7YZ, INV-8SMQAE, and INV-2B865P govern locks, single-flight misses, and temp-file pruning, and INV-1VRJ6K/INV-EYDVZP govern transient in-memory review stage tables. No existing live family covers the shared knowledge-index master-budget and eviction contract (FAM-4ZNEN9 covers exact live reviewer reuse and FAM-K65H24 covers task review settings budgets), whereas AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 jointly define this new cache-budgeting mechanism and belong together in a proposed new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

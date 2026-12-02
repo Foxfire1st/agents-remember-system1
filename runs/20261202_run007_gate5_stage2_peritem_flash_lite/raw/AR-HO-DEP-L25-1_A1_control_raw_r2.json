@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DEP-L25-1",
+  "reasoning": "Candidate draft AR-HO-DEP-L25-1 is fully covered by existing live invariant INV-QBWBNV, which already guarantees layer isolation and injected-port serving reads tested by mcp/tests/test_provider_limit_layering.py.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-QBWBNV"
+}

@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "Existing invariant INV-QBWBNV already guarantees that the serving layer avoids upward imports through injected ports and composition root bindings, covering the serving lifespan's usage reads and turn-end interactions asserted by test_provider_limit_layering.py.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ]
+}

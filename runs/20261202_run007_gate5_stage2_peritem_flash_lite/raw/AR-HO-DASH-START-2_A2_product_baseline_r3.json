@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "replace",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-CR0HHJ",
+  "item_id": "AR-HO-DASH-START-2",
+  "reasoning": "AR-HO-DASH-START-2 replaces live invariant INV-85VB61 within family FAM-CR0HHJ, specifying that an unbound tool server refuses role_start with caller-has-no-binding and a dashboard pointer while requiring all free seats and Bootstrap to start from the dashboard role launcher.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-85VB61"
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-6",
+  "reasoning": "No live invariant owns omitted-memoryRoot resolution via contractPath or configured repo_id with the leaf-enclosure bare-repo_id refusal on knowledge_read: INV-4NNXH1 governs pairing an already-resolved memoryRoot to its code repository, INV-KTGZFV governs MCP selector parameters and ceilings (targeted by sibling AR-HO-KNO-COMPACT-5), INV-753SKJFF governs canonical converted-root vs legacy-DB selection, and INV-K6Q2R4 governs context_packet/read_ar_files task scoping. None of these conflict with or are made stale by this guard, and no live family guarantee (including FAM-TBXG7G or FAM-ZPQR9K) covers memoryRoot defaulting and leaf-enclosure refusal, so this is a standalone MINT_NEW ungrouped invariant.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

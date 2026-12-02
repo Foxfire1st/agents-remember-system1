@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "reasoning": "Candidate AR-HO-LRL-BUDGET-7 establishes that cache locks, eviction directory guard, reuse by tree key, private namespace, usage marker, and eviction protection remain unchanged under budget modifications. While INV-5SX7YZ covers build locks and INV-AYMK61 covers index reuse, no single live invariant owns this comprehensive rule, making it a new ungrouped invariant.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

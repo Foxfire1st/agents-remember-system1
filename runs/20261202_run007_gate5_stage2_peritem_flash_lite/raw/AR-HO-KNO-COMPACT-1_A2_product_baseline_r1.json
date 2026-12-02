@@ -1,0 +1,12 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-C20KNR",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "reasoning": "AR-HO-KNO-COMPACT-1 refines and extends the impact and dependent compact/effective_compact default guarantees established in INV-FM7P08 and FAM-C20KNR (sharing family FAM-C20KNR).",
+  "secondary_target_inv_ids": [
+    "INV-FM7P08"
+  ],
+  "target_inv_id": "INV-FM7P08"
+}

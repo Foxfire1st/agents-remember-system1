@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "No live invariant owns this paired-memory regression guarantee across cli/validate.py::run_memory_checks, Stage 05-07 thesis anchors and exact Level-1 ledger tokens, and 56-card config.mts sidebar alignment: INV-H9CTX9 covers rh-validate CLI wiring/exit behavior, INV-9NDAGK/INV-ZN8F2W/INV-T2XTNN cover generic validator mechanics, and INV-VGNZKV covers the VitePress site shell. Neither FAM-S1B3TM (validator mechanics) nor FAM-033QTE (Phase 4 site compilation/theme) has a guarantee that covers Stage 05-07 prose ledger tokens alongside live corpus validation and sidebar alignment, so this standalone cross-repo regression invariant should be minted as MINT_NEW and UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

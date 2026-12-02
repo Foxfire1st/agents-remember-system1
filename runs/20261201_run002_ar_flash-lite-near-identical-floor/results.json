@@ -1,0 +1,1658 @@
+[
+  {
+    "model": "flash_lite",
+    "suite_key": "TEMPORAL-12",
+    "with_system1": false,
+    "repeat": 1,
+    "elapsed_sec": 20.52,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "TEMPORAL-12",
+      "items_total": 12,
+      "items_returned": 12,
+      "strict_action_target": 3,
+      "updates_strict": 3,
+      "updates_total": 4,
+      "mints_strict": 0,
+      "mints_total": 8,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 12,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 14,
+      "rows": [
+        {
+          "item_id": "TEMPORAL-12-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-41H1CS",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-XG226D",
+          "pred_family_id": "FAM-6VTYRH-canonical-recurring-prose-with-historical-compatibility.json",
+          "strict_at_ok": false,
+          "reasoning": "Verified against snapshot invariants; refines dependency constraint declaration rules and weekly lock refresh cycles."
+        },
+        {
+          "item_id": "TEMPORAL-12-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Q3KBXN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-0YBX5E",
+          "pred_family_id": "FAM-0W20JV-one-loaded-sidebar-chat-switches-and-hides.json",
+          "strict_at_ok": false,
+          "reasoning": "Verified against snapshot invariants; refines dashboard jsdom test setup and object URL handling."
+        },
+        {
+          "item_id": "TEMPORAL-12-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7WZB6F",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-0YBX5E",
+          "pred_family_id": "FAM-0W20JV-one-loaded-sidebar-chat-switches-and-hides.json",
+          "strict_at_ok": false,
+          "reasoning": "Verified against snapshot invariants; refines react-resizable-panels v4 usage across dashboard panel groups."
+        },
+        {
+          "item_id": "TEMPORAL-12-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7XXFM7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-XG226D",
+          "pred_family_id": "FAM-6VTYRH-canonical-recurring-prose-with-historical-compatibility.json",
+          "strict_at_ok": false,
+          "reasoning": "Verified against snapshot invariants; refines documentation policies for dependency mechanisms and canvas kit bytes."
+        },
+        {
+          "item_id": "TEMPORAL-12-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7W8HBG",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-19Y5AJ",
+          "pred_family_id": "FAM-120T9N-a-seats-threads-share-one-seat-server-of-their-build.json",
+          "strict_at_ok": false,
+          "reasoning": "Verified against snapshot invariants; clarifies host-port binding rules for agent hosts."
+        },
+        {
+          "item_id": "TEMPORAL-12-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-JS6GJ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-19Y5AJ",
+          "pred_family_id": "FAM-120T9N-a-seats-threads-share-one-seat-server-of-their-build.json",
+          "strict_at_ok": false,
+          "reasoning": "Verified against snapshot invariants; refines bundled Paseo host version pinning contract."
+        },
+        {
+          "item_id": "TEMPORAL-12-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Z1KBDN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-06ZJJ0",
+          "pred_family_id": "FAM-06ZJJ0-compact-major-progress-with-complete-child-reading.json",
+          "strict_at_ok": false,
+          "reasoning": "Verified against snapshot invariants; clarifies tool progress advisory and phase-scoped behavior."
+        },
+        {
+          "item_id": "TEMPORAL-12-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-XHJ6ZG",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-XG226D",
+          "pred_family_id": "FAM-6VTYRH-canonical-recurring-prose-with-historical-compatibility.json",
+          "strict_at_ok": false,
+          "reasoning": "Verified against snapshot invariants; refines byte-identical lock exclusion rules."
+        },
+        {
+          "item_id": "TEMPORAL-12-9",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-C9JJFK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-C9JJFK",
+          "pred_family_id": "FAM-6VTYRH-canonical-recurring-prose-with-historical-compatibility.json",
+          "strict_at_ok": true,
+          "reasoning": "Verified against snapshot invariants; refines TypeScript 7 compilation and compiler-API seam isolation covered by INV-C9JJFK."
+        },
+        {
+          "item_id": "TEMPORAL-12-10",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8QBF57",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-0W20JV",
+          "pred_family_id": "FAM-0W20JV-one-loaded-sidebar-chat-switches-and-hides.json",
+          "strict_at_ok": false,
+          "reasoning": "Verified against snapshot invariants; refines shared sidebar toggle behavior and panel hiding."
+        },
+        {
+          "item_id": "TEMPORAL-12-11",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-K5MG2M",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-K5MG2M",
+          "pred_family_id": "FAM-0W20JV-one-loaded-sidebar-chat-switches-and-hides.json",
+          "strict_at_ok": true,
+          "reasoning": "Verified against snapshot invariants; refines jsdom CSS.escape stand-in covered by INV-K5MG2M."
+        },
+        {
+          "item_id": "TEMPORAL-12-12",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-QQ8TQ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-QQ8TQ7",
+          "pred_family_id": "FAM-3GN42V-bounded-source-listing-and-citation-verification.json",
+          "strict_at_ok": true,
+          "reasoning": "Verified against snapshot invariants; refines tree-sitter catalog pin and read_anchors containment covered by INV-QQ8TQ7."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "TEMPORAL-12",
+    "with_system1": true,
+    "repeat": 1,
+    "elapsed_sec": 25.05,
+    "system1_preflight_ms": 1706.5,
+    "scored": {
+      "suite_key": "TEMPORAL-12",
+      "items_total": 12,
+      "items_returned": 12,
+      "strict_action_target": 12,
+      "updates_strict": 4,
+      "updates_total": 4,
+      "mints_strict": 8,
+      "mints_total": 8,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 12,
+      "ungrouped_total": 12,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "TEMPORAL-12-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-41H1CS",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers declared dependency constraint ranges and weekly lock refresh policies. Minted as a new standalone invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Q3KBXN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers dashboard test bootstrap object URL stand-ins for jsdom. Minted as a new standalone invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7WZB6F",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers the react-resizable-panels v4 contract across dashboard panel groups. Minted as a new standalone invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7XXFM7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers the documented dependency doctrine and shipped kit byte totals. Minted as a new standalone invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7W8HBG",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant governs typed HostPort composition root bindings for agent host access. Minted as a new standalone invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-JS6GJ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-JS6GJ7",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates existing invariant INV-JS6GJ7 which pinned Paseo host to 0.16.2, replacing it with the new bundled release pin of 0.17.4 across carriers."
+        },
+        {
+          "item_id": "TEMPORAL-12-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Z1KBDN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers advisory phase-scoped tool progress reporting. Minted as a new standalone invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-XHJ6ZG",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant governs byte-identical lock retention for excluded dependency families. Minted as a new standalone invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-9",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-C9JJFK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-C9JJFK",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates existing invariant INV-C9JJFK regarding dashboard TypeScript compilation, replacing the older compiler-API test restrictions with the updated compiler-program seam."
+        },
+        {
+          "item_id": "TEMPORAL-12-10",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8QBF57",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers in-place panel hiding via the shared sidebar toggle across dashboard views. Minted as a new standalone invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-11",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-K5MG2M",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-K5MG2M",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Strengthens existing invariant INV-K5MG2M by incorporating detailed CSSOM identifier serialization tests and jsdom native fallback observations."
+        },
+        {
+          "item_id": "TEMPORAL-12-12",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-QQ8TQ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-QQ8TQ7",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates existing invariant INV-QQ8TQ7, replacing tree-sitter version pin 0.26.1 with the updated 0.27.0 pin verified across pyproject, uv.lock, and wheel."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "DEP-L8",
+    "with_system1": false,
+    "repeat": 1,
+    "elapsed_sec": 27.11,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "DEP-L8",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 6,
+      "updates_strict": 3,
+      "updates_total": 3,
+      "mints_strict": 3,
+      "mints_total": 3,
+      "existing_family_hit": 2,
+      "existing_family_total": 2,
+      "ungrouped_kept": 4,
+      "ungrouped_total": 4,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "DEP-L8-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8B9XTK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant governs Pyrefly execution across hooks, quality wrapper, and certification rails, as previous invariants covered Pyright (e.g., INV-45HR10). Minted as a new standalone invariant."
+        },
+        {
+          "item_id": "DEP-L8-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-EQMWCB",
+          "hist_existing_fams": [
+            "FAM-WDBEQS"
+          ],
+          "hist_post_fams": [
+            "FAM-WDBEQS"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-EQMWCB",
+          "pred_family_id": "FAM-WDBEQS",
+          "strict_at_ok": true,
+          "reasoning": "Updates existing invariant INV-EQMWCB (part of live family FAM-WDBEQS) by replacing [tool.pyright] configuration with [tool.pyrefly] scope exclusion rules across nested environments and tracked Python."
+        },
+        {
+          "item_id": "DEP-L8-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-45HR10",
+          "hist_existing_fams": [
+            "FAM-WDBEQS"
+          ],
+          "hist_post_fams": [
+            "FAM-WDBEQS"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-45HR10",
+          "pred_family_id": "FAM-WDBEQS",
+          "strict_at_ok": true,
+          "reasoning": "Updates existing invariant INV-45HR10 (part of live family FAM-WDBEQS) to reflect Pyrefly CLI file-list behavior with --force-exclude replacing Pyright file list filtering."
+        },
+        {
+          "item_id": "DEP-L8-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-R3NNHK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No prior invariant covers whole-tree Pyrefly zero-error checking and specific bounded suppressions across tracked Python files. Minted as a new ungrouped invariant."
+        },
+        {
+          "item_id": "DEP-L8-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Y212FN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Establishes repository-wide replacement of Pyright by Pyrefly in root pyproject.toml and dev extras, standing alongside updated scope invariants."
+        },
+        {
+          "item_id": "DEP-L8-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-AFVK1G",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-AFVK1G",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates existing live invariant INV-AFVK1G to incorporate Pyrefly invocation details (--min-severity error --force-exclude --python-interpreter-path) into hook tier execution while preserving tier verdicts."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "DEP-L8",
+    "with_system1": true,
+    "repeat": 1,
+    "elapsed_sec": 32.63,
+    "system1_preflight_ms": 793.8,
+    "scored": {
+      "suite_key": "DEP-L8",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 6,
+      "updates_strict": 3,
+      "updates_total": 3,
+      "mints_strict": 3,
+      "mints_total": 3,
+      "existing_family_hit": 2,
+      "existing_family_total": 2,
+      "ungrouped_kept": 4,
+      "ungrouped_total": 4,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "DEP-L8-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8B9XTK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers Pyrefly execution across hooks, quality wrapper, certification profiles, and replay scenarios, establishing a new operational rule. Verified against snapshot invariants where prior rules governed Pyright."
+        },
+        {
+          "item_id": "DEP-L8-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-EQMWCB",
+          "hist_existing_fams": [
+            "FAM-WDBEQS"
+          ],
+          "hist_post_fams": [
+            "FAM-WDBEQS"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-EQMWCB",
+          "pred_family_id": "FAM-WDBEQS",
+          "strict_at_ok": true,
+          "reasoning": "Replaces the Pyright-specific root configuration invariant INV-EQMWCB with Pyrefly [tool.pyrefly] settings while maintaining inclusion/exclusion guarantees in family FAM-WDBEQS."
+        },
+        {
+          "item_id": "DEP-L8-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-45HR10",
+          "hist_existing_fams": [
+            "FAM-WDBEQS"
+          ],
+          "hist_post_fams": [
+            "FAM-WDBEQS"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-45HR10",
+          "pred_family_id": "FAM-WDBEQS",
+          "strict_at_ok": true,
+          "reasoning": "Replaces the Pyright CLI file-list invariant INV-45HR10 with Pyrefly file-list execution behavior using --force-exclude within family FAM-WDBEQS."
+        },
+        {
+          "item_id": "DEP-L8-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-R3NNHK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Introduces a new verification invariant for zero-error Pyrefly checks across the tracked Python tree with bounded suppressions, as no prior invariant specified Pyrefly error thresholds."
+        },
+        {
+          "item_id": "DEP-L8-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Y212FN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Introduces the comprehensive root [tool.pyrefly] and dev extra configuration parameters across the tracked tree, which is distinct from legacy Pyright configuration."
+        },
+        {
+          "item_id": "DEP-L8-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-AFVK1G",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-AFVK1G",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates existing hook execution invariant INV-AFVK1G to replace pyright wrapper notice silencing with Pyrefly invocation options (--min-severity error --force-exclude --python-interpreter-path) while preserving concurrency and caching."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "TEMPORAL-12",
+    "with_system1": false,
+    "repeat": 2,
+    "elapsed_sec": 54.8,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "TEMPORAL-12",
+      "items_total": 12,
+      "items_returned": 12,
+      "strict_action_target": 9,
+      "updates_strict": 2,
+      "updates_total": 4,
+      "mints_strict": 7,
+      "mints_total": 8,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 12,
+      "ungrouped_total": 12,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "TEMPORAL-12-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-41H1CS",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant governs declared dependency range constraints and weekly lock refresh schedules, so this rule is minted as a new invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Q3KBXN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers jsdom object URL stand-ins in dashboard test setup, requiring a new invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7WZB6F",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant governs react-resizable-panels v4 component group contracts across dashboard panels, so a new invariant is minted."
+        },
+        {
+          "item_id": "TEMPORAL-12-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7XXFM7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant specifies dependency policy documentation and canvas-kit starter bytes, warranting a new invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7W8HBG",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant enforces typed HostPort routing across agent host calls and composition roots, so this rule is minted as a new invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-JS6GJ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-JS6GJ7",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates existing invariant INV-JS6GJ7 which pinned Paseo to 0.16.2, replacing it with the bundled host contract release pin to 0.17.4 across its carriers."
+        },
+        {
+          "item_id": "TEMPORAL-12-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Z1KBDN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No live invariant governs advisory, phase-scoped tool progress channels and isolation from call outcome, requiring a new invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-XHJ6ZG",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant explicitly protects byte-identical lock entries for excluded dependency families in the dashboard lockfile, so a new invariant is minted."
+        },
+        {
+          "item_id": "TEMPORAL-12-9",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-C9JJFK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-C9JJFK",
+          "pred_family_id": null,
+          "strict_at_ok": false,
+          "reasoning": "Existing live invariant INV-C9JJFK already fully guarantees Dashboard compilation on TypeScript 7 and compiler-API seam isolation."
+        },
+        {
+          "item_id": "TEMPORAL-12-10",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8QBF57",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-7QYXJP",
+          "pred_family_id": null,
+          "strict_at_ok": false,
+          "reasoning": "Clarifies and refines existing live invariant INV-7QYXJP regarding shared sidebar toggle panel hiding in place, aria-hidden inertness, and width release."
+        },
+        {
+          "item_id": "TEMPORAL-12-11",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-K5MG2M",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-K5MG2M",
+          "pred_family_id": null,
+          "strict_at_ok": false,
+          "reasoning": "Existing live invariant INV-K5MG2M already guarantees the jsdom CSS.escape stand-in following CSSOM identifier serialization."
+        },
+        {
+          "item_id": "TEMPORAL-12-12",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-QQ8TQ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-QQ8TQ7",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates existing live invariant INV-QQ8TQ7, updating the bundled language catalog tree-sitter pin from 0.26.1 to 0.27.0 while retaining read_anchors and containment semantics."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "TEMPORAL-12",
+    "with_system1": true,
+    "repeat": 2,
+    "elapsed_sec": 14.62,
+    "system1_preflight_ms": 1706.5,
+    "scored": {
+      "suite_key": "TEMPORAL-12",
+      "items_total": 12,
+      "items_returned": 12,
+      "strict_action_target": 11,
+      "updates_strict": 4,
+      "updates_total": 4,
+      "mints_strict": 7,
+      "mints_total": 8,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 11,
+      "ungrouped_total": 12,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "TEMPORAL-12-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-41H1CS",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Verified via snapshot files; no existing invariant covers declared dependency constraint ranges and weekly lock refresh through Renovate or fallback."
+        },
+        {
+          "item_id": "TEMPORAL-12-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Q3KBXN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Verified via snapshot files; no existing invariant covers dashboard test bootstrap supplying inert object URLs for jsdom 31 compatibility."
+        },
+        {
+          "item_id": "TEMPORAL-12-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7WZB6F",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-4A68A2",
+          "pred_family_id": "FAM-KYDGK6",
+          "strict_at_ok": false,
+          "reasoning": "Verified via snapshot files; panel group contracts align with FAM-KYDGK6 knowledge reading place and update existing layout behavior."
+        },
+        {
+          "item_id": "TEMPORAL-12-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7XXFM7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Verified via snapshot files; no existing invariant covers the specific dependency policy and canvas kit bytes/totals documentation state."
+        },
+        {
+          "item_id": "TEMPORAL-12-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7W8HBG",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Verified via snapshot files; no existing invariant covers reaching the agent host solely through typed HostPort bound in composition roots."
+        },
+        {
+          "item_id": "TEMPORAL-12-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-JS6GJ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-JS6GJ7",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates bundled Paseo host contract from 0.16.2 (INV-JS6GJ7) to 0.17.4 across contracts, lock, and plugin SDK."
+        },
+        {
+          "item_id": "TEMPORAL-12-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Z1KBDN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Verified via snapshot files; no existing invariant covers tool progress advisory and phase-scoped channel reporting."
+        },
+        {
+          "item_id": "TEMPORAL-12-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-XHJ6ZG",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Verified via snapshot files; no existing invariant covers byte-identical lock entries for excluded dependency families."
+        },
+        {
+          "item_id": "TEMPORAL-12-9",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-C9JJFK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-C9JJFK",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Clarifies and updates INV-C9JJFK for dashboard compilation on TypeScript 7 with explicit node types and single compiler-program seam."
+        },
+        {
+          "item_id": "TEMPORAL-12-10",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8QBF57",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Verified via snapshot files; no existing invariant covers shared sidebar toggle hiding mounted panel in place with aria-hidden and inert state."
+        },
+        {
+          "item_id": "TEMPORAL-12-11",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-K5MG2M",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-K5MG2M",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Strengthens INV-K5MG2M regarding jsdom CSS.escape stand-in following CSSOM identifier serialization under jsdom 31."
+        },
+        {
+          "item_id": "TEMPORAL-12-12",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-QQ8TQ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-QQ8TQ7",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates INV-QQ8TQ7 from tree-sitter 0.26.1 to 0.27.0 across pyproject, uv.lock, wheel, and PinnedDependencyTests."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "DEP-L8",
+    "with_system1": false,
+    "repeat": 2,
+    "elapsed_sec": 33.0,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "DEP-L8",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 6,
+      "updates_strict": 3,
+      "updates_total": 3,
+      "mints_strict": 3,
+      "mints_total": 3,
+      "existing_family_hit": 2,
+      "existing_family_total": 2,
+      "ungrouped_kept": 4,
+      "ungrouped_total": 4,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "DEP-L8-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8B9XTK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Introduces the repository-wide transition executing Pyrefly across hooks, wrappers, certification rails, and scenarios, with no prior live invariant covering Pyrefly execution."
+        },
+        {
+          "item_id": "DEP-L8-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-EQMWCB",
+          "hist_existing_fams": [
+            "FAM-WDBEQS"
+          ],
+          "hist_post_fams": [
+            "FAM-WDBEQS"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-EQMWCB",
+          "pred_family_id": "FAM-WDBEQS",
+          "strict_at_ok": true,
+          "reasoning": "Replaces the Pyright root configuration invariant INV-EQMWCB in FAM-WDBEQS with the equivalent [tool.pyrefly] scoping configuration."
+        },
+        {
+          "item_id": "DEP-L8-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-45HR10",
+          "hist_existing_fams": [
+            "FAM-WDBEQS"
+          ],
+          "hist_post_fams": [
+            "FAM-WDBEQS"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-45HR10",
+          "pred_family_id": "FAM-WDBEQS",
+          "strict_at_ok": true,
+          "reasoning": "Replaces the Pyright CLI file-list invariant INV-45HR10 in FAM-WDBEQS with the equivalent Pyrefly file-list and --force-exclude behavior."
+        },
+        {
+          "item_id": "DEP-L8-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-R3NNHK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Introduces zero-error type checking across the tracked Python tree with bounded suppressions under Pyrefly, as no prior live invariant tracked Pyrefly error metrics."
+        },
+        {
+          "item_id": "DEP-L8-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Y212FN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Introduces root [tool.pyrefly] and dev extra specifications replacing Pyright repository-wide, rendering INV-EQMWCB and INV-45HR10 stale."
+        },
+        {
+          "item_id": "DEP-L8-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-AFVK1G",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-AFVK1G",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates live ungrouped invariant INV-AFVK1G to reflect Pyrefly hook integration with --min-severity error and --force-exclude."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "DEP-L8",
+    "with_system1": true,
+    "repeat": 2,
+    "elapsed_sec": 44.95,
+    "system1_preflight_ms": 793.8,
+    "scored": {
+      "suite_key": "DEP-L8",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 6,
+      "updates_strict": 3,
+      "updates_total": 3,
+      "mints_strict": 3,
+      "mints_total": 3,
+      "existing_family_hit": 2,
+      "existing_family_total": 2,
+      "ungrouped_kept": 2,
+      "ungrouped_total": 4,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "DEP-L8-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8B9XTK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-WDBEQS",
+          "strict_at_ok": true,
+          "reasoning": "Hooks, quality planning modules, certification profile rails, replay scenarios, tests, and documentation execute Pyrefly instead of Pyright, joining family FAM-WDBEQS."
+        },
+        {
+          "item_id": "DEP-L8-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-EQMWCB",
+          "hist_existing_fams": [
+            "FAM-WDBEQS"
+          ],
+          "hist_post_fams": [
+            "FAM-WDBEQS"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-EQMWCB",
+          "pred_family_id": "FAM-WDBEQS",
+          "strict_at_ok": true,
+          "reasoning": "Replaces INV-EQMWCB by configuring root pyproject.toml [tool.pyrefly] excludes to match zero tracked Python files (including .dagger/), joining family FAM-WDBEQS."
+        },
+        {
+          "item_id": "DEP-L8-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-45HR10",
+          "hist_existing_fams": [
+            "FAM-WDBEQS"
+          ],
+          "hist_post_fams": [
+            "FAM-WDBEQS"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-45HR10",
+          "pred_family_id": "FAM-WDBEQS",
+          "strict_at_ok": true,
+          "reasoning": "Replaces INV-45HR10 by ensuring Pyrefly CLI file lists with --force-exclude filter paths against [tool.pyrefly] excludes without dropping tracked Python files, joining family FAM-WDBEQS."
+        },
+        {
+          "item_id": "DEP-L8-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-R3NNHK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Establishes that the entire tracked Python tree checks at zero Pyrefly errors with strict configuration and bounded suppressions as a standalone invariant."
+        },
+        {
+          "item_id": "DEP-L8-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Y212FN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-WDBEQS",
+          "strict_at_ok": true,
+          "reasoning": "Introduces repository-wide Pyrefly configuration in root pyproject.toml under [tool.pyrefly] replacing Pyright with specified analysis settings, joining family FAM-WDBEQS."
+        },
+        {
+          "item_id": "DEP-L8-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-AFVK1G",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-AFVK1G",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates INV-AFVK1G to specify that the repository hook invokes Pyrefly with --min-severity error --force-exclude --python-interpreter-path across the xargs batch."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "TEMPORAL-12",
+    "with_system1": false,
+    "repeat": 3,
+    "elapsed_sec": 49.62,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "TEMPORAL-12",
+      "items_total": 12,
+      "items_returned": 12,
+      "strict_action_target": 12,
+      "updates_strict": 4,
+      "updates_total": 4,
+      "mints_strict": 8,
+      "mints_total": 8,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 8,
+      "ungrouped_total": 12,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 4,
+      "rows": [
+        {
+          "item_id": "TEMPORAL-12-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-41H1CS",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant in the snapshot covers dependency declaration range rules and weekly Renovate/fallback lockrefresh automation. Minted as a new invariant in a new family."
+        },
+        {
+          "item_id": "TEMPORAL-12-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Q3KBXN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers dashboard test bootstrap supplying inert object URLs for jsdom URL compatibility. Minted as a new invariant in a new family."
+        },
+        {
+          "item_id": "TEMPORAL-12-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7WZB6F",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers the react-resizable-panels v4 contract across dashboard panel groups. Minted as a new invariant in a new family."
+        },
+        {
+          "item_id": "TEMPORAL-12-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7XXFM7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers the dependency doctrine stating generated-lock mechanism and shipped kit bytes/totals. Minted as a new invariant in a new family."
+        },
+        {
+          "item_id": "TEMPORAL-12-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7W8HBG",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers reaching the agent host exclusively through the bound typed HostPort across composition roots. Minted as a new invariant in a new family."
+        },
+        {
+          "item_id": "TEMPORAL-12-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-JS6GJ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-JS6GJ7",
+          "pred_family_id": "FAM-N1K4XP-shared-support-settings-safety.json",
+          "strict_at_ok": true,
+          "reasoning": "Updates the pinned Paseo release contract from INV-JS6GJ7 (pinning 0.16.2) to 0.17.4 across carriers. Cites INV-JS6GJ7 as secondary target."
+        },
+        {
+          "item_id": "TEMPORAL-12-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Z1KBDN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers advisory, phase-scoped tool progress channels unaffected by sender failures or heartbeats. Minted as a new invariant in a new family."
+        },
+        {
+          "item_id": "TEMPORAL-12-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-XHJ6ZG",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers excluded dependency families keeping byte-identical lock entries during in-range refreshes. Minted as a new invariant in a new family."
+        },
+        {
+          "item_id": "TEMPORAL-12-9",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-C9JJFK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-C9JJFK",
+          "pred_family_id": "FAM-WDBEQS-pyright-bare-and-file-list-scope-parity.json",
+          "strict_at_ok": true,
+          "reasoning": "Updates TypeScript version from INV-C9JJFK (TypeScript 7.0.2) to TypeScript 7 with explicit compiler seam and oxlint enforcement. Cites INV-C9JJFK as secondary target."
+        },
+        {
+          "item_id": "TEMPORAL-12-10",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8QBF57",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers the shared sidebar toggle hiding mounted panels in place while maintaining aria-hidden/inert status and toggle reachability. Minted as a new invariant in a new family."
+        },
+        {
+          "item_id": "TEMPORAL-12-11",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-K5MG2M",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-K5MG2M",
+          "pred_family_id": "FAM-SK1BFPE2-Explicit-invariant-meaning.json",
+          "strict_at_ok": true,
+          "reasoning": "Strengthens INV-K5MG2M covering jsdom CSS.escape stand-in and native fallback behavior. Cites INV-K5MG2M as secondary target."
+        },
+        {
+          "item_id": "TEMPORAL-12-12",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-QQ8TQ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-QQ8TQ7",
+          "pred_family_id": "FAM-QGHGXQ-unified-server-tree-sitter-syntax-highlighting.json",
+          "strict_at_ok": true,
+          "reasoning": "Updates tree-sitter pin from INV-QQ8TQ7 (0.26.1) to 0.27.0 and links read_anchors containment semantics. Cites INV-QQ8TQ7 as secondary target."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "TEMPORAL-12",
+    "with_system1": true,
+    "repeat": 3,
+    "elapsed_sec": 42.39,
+    "system1_preflight_ms": 1706.5,
+    "scored": {
+      "suite_key": "TEMPORAL-12",
+      "items_total": 12,
+      "items_returned": 12,
+      "strict_action_target": 11,
+      "updates_strict": 4,
+      "updates_total": 4,
+      "mints_strict": 7,
+      "mints_total": 8,
+      "existing_family_hit": 0,
+      "existing_family_total": 0,
+      "ungrouped_kept": 11,
+      "ungrouped_total": 12,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "TEMPORAL-12-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-41H1CS",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant governs declared dependency ranges and weekly Renovate or fallback lock-refresh automation. Minted as a new standalone invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Q3KBXN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers object URL stand-ins in dashboard Vitest/jsdom test setup (dashboard/src/test/setup.ts). Minted as a new standalone invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7WZB6F",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-KYDGK6",
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers the react-resizable-panels v4 contract for dashboard panel groups; joined to family FAM-KYDGK6 ('The knowledge document reads in one place') as part of panel layout and document reading UI."
+        },
+        {
+          "item_id": "TEMPORAL-12-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7XXFM7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers dependency policy documentation (docs/dependency-policy.md) and canvas kit version/bytes state across starters and TECHNIQUES. Minted as a new standalone invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-7W8HBG",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant requires reaching the agent host exclusively through typed HostPort bound by composition roots. Minted as a new standalone invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-JS6GJ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-JS6GJ7",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates and replaces the existing host contract pin from 0.16.2 (INV-JS6GJ7) to 0.17.4 across manifests, locks, and SDK requirements while updating runtime selection invariants (INV-2MWAYK)."
+        },
+        {
+          "item_id": "TEMPORAL-12-7",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Z1KBDN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers advisory, phase-scoped tool progress channels where failures or heartbeats do not alter call answers. Minted as a new standalone invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-XHJ6ZG",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers byte-identical lock persistence for excluded dependency families in dashboard package-lock.json. Minted as a new standalone invariant."
+        },
+        {
+          "item_id": "TEMPORAL-12-9",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-C9JJFK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-C9JJFK",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates and strengthens existing live invariant INV-C9JJFK by confirming complete removal of the retired typescript-compiler-api alias and adoption of TypeScript 7 compiler-program seams."
+        },
+        {
+          "item_id": "TEMPORAL-12-10",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8QBF57",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-7QYXJP",
+          "pred_family_id": null,
+          "strict_at_ok": false,
+          "reasoning": "Existing live invariant INV-7QYXJP already fully guarantees the shared sidebar toggle contract, in-place panel hiding, aria-hidden/inert state, and width release. Marked as SKIP_DUPLICATE."
+        },
+        {
+          "item_id": "TEMPORAL-12-11",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-K5MG2M",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-K5MG2M",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates and strengthens existing live invariant INV-K5MG2M by incorporating native jsdom 31 CSS.escape presence handling alongside the guarded test bootstrap stand-in."
+        },
+        {
+          "item_id": "TEMPORAL-12-12",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-QQ8TQ7",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-QQ8TQ7",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Updates and replaces the tree-sitter pin version from 0.26.1 (INV-QQ8TQ7) to 0.27.0 across dependencies, wheels, and test verifications."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "DEP-L8",
+    "with_system1": false,
+    "repeat": 3,
+    "elapsed_sec": 36.01,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "DEP-L8",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 4,
+      "updates_strict": 1,
+      "updates_total": 3,
+      "mints_strict": 3,
+      "mints_total": 3,
+      "existing_family_hit": 0,
+      "existing_family_total": 2,
+      "ungrouped_kept": 3,
+      "ungrouped_total": 4,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "DEP-L8-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8B9XTK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers Pyrefly execution across local hooks, code-quality planning modules, certification profile python-typecheck rail, replay scenarios, tests, and contributor documentation. Verified against live snapshot invariants."
+        },
+        {
+          "item_id": "DEP-L8-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-EQMWCB",
+          "hist_existing_fams": [
+            "FAM-WDBEQS"
+          ],
+          "hist_post_fams": [
+            "FAM-WDBEQS"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": false,
+          "reasoning": "Establishes [tool.pyrefly] scoping rules in root pyproject.toml superseding INV-EQMWCB (which covers [tool.pyright]). Verified against live snapshot invariant INV-EQMWCB."
+        },
+        {
+          "item_id": "DEP-L8-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-45HR10",
+          "hist_existing_fams": [
+            "FAM-WDBEQS"
+          ],
+          "hist_post_fams": [
+            "FAM-WDBEQS"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": false,
+          "reasoning": "Covers Pyrefly command-line file lists with --force-exclude matching project-excludes, superseding INV-45HR10 (which covers Pyright CLI file lists). Verified against live snapshot invariant INV-45HR10."
+        },
+        {
+          "item_id": "DEP-L8-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-R3NNHK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Defines zero Pyrefly errors across the tracked Python tree with bounded suppressions. Minted as a new rule in the new Pyrefly transition family."
+        },
+        {
+          "item_id": "DEP-L8-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Y212FN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Configures repository-wide Pyrefly replacement of Pyright in root pyproject.toml and dev extra. Verified against live snapshot invariants INV-EQMWCB and INV-45HR10."
+        },
+        {
+          "item_id": "DEP-L8-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-AFVK1G",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-AFVK1G",
+          "pred_family_id": "FAM-WDBEQS",
+          "strict_at_ok": true,
+          "reasoning": "Updates live invariant INV-AFVK1G (FAM-WDBEQS) to reflect Pyrefly hook invocation with --min-severity error --force-exclude --python-interpreter-path instead of silencing pyright-python wrapper update notices."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "DEP-L8",
+    "with_system1": true,
+    "repeat": 3,
+    "elapsed_sec": 33.73,
+    "system1_preflight_ms": 793.8,
+    "scored": {
+      "suite_key": "DEP-L8",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 6,
+      "updates_strict": 3,
+      "updates_total": 3,
+      "mints_strict": 3,
+      "mints_total": 3,
+      "existing_family_hit": 2,
+      "existing_family_total": 2,
+      "ungrouped_kept": 2,
+      "ungrouped_total": 4,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "DEP-L8-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-8B9XTK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-WDBEQS",
+          "strict_at_ok": true,
+          "reasoning": "Introduces Pyrefly execution across hooks, quality planner, and certification rails, joining family FAM-WDBEQS and rendering legacy Pyright checks stale (INV-45HR10)."
+        },
+        {
+          "item_id": "DEP-L8-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-EQMWCB",
+          "hist_existing_fams": [
+            "FAM-WDBEQS"
+          ],
+          "hist_post_fams": [
+            "FAM-WDBEQS"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-EQMWCB",
+          "pred_family_id": "FAM-WDBEQS",
+          "strict_at_ok": true,
+          "reasoning": "Replaces INV-EQMWCB configuration for Pyright with Pyrefly under [tool.pyrefly] within family FAM-WDBEQS, maintaining zero-drop exclusion guarantees."
+        },
+        {
+          "item_id": "DEP-L8-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-45HR10",
+          "hist_existing_fams": [
+            "FAM-WDBEQS"
+          ],
+          "hist_post_fams": [
+            "FAM-WDBEQS"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-45HR10",
+          "pred_family_id": "FAM-WDBEQS",
+          "strict_at_ok": true,
+          "reasoning": "Replaces INV-45HR10 to define Pyrefly CLI file list invocation with --force-exclude under family FAM-WDBEQS."
+        },
+        {
+          "item_id": "DEP-L8-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-R3NNHK",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Establishes zero Pyrefly errors across the entire tracked Python tree with bounded suppressions as an independent ungrouped invariant."
+        },
+        {
+          "item_id": "DEP-L8-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-Y212FN",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-WDBEQS",
+          "strict_at_ok": true,
+          "reasoning": "Mints new configuration specifications for Pyrefly in pyproject.toml replacing Pyright, joining family FAM-WDBEQS."
+        },
+        {
+          "item_id": "DEP-L8-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-AFVK1G",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-AFVK1G",
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Strengthens existing ungrouped invariant INV-AFVK1G to incorporate Pyrefly hook invocation parameters (--min-severity error --force-exclude --python-interpreter-path)."
+        }
+      ]
+    }
+  }
+]

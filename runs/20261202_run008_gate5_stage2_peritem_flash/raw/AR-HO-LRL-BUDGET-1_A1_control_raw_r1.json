@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "reasoning": "No existing live invariant owns the per-master byte-budget eviction order, guarantee floor, or shortfall reporting; INV-AYMK61 governs index reuse identity, INV-5SX7YZ governs per-destination build locks and `.evict.lock`, INV-2B865P governs dead-builder temporary file pruning, and INV-6WXVEA governs concurrent deletion tolerance during eviction. No existing live family covers cache byte-budget eviction (FAM-4ZNEN9, FAM-ZPQR9K, and FAM-61DY2V govern live reviewer reuse, `knowledge_read` FTS5 queries, and gated leaf publication), and this draft belongs with its AR-HO-LRL-BUDGET-2 through AR-HO-LRL-BUDGET-7 siblings in a new cache-budget family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

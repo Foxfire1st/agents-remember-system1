@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "reasoning": "No existing live invariant owns this combined budget-preservation guarantee: INV-5SX7YZ governs cold per-destination build locks and the directory guard while explicitly excluding warm reuse and private unknown-build files, INV-AYMK61 governs reuse identity and private namespaces without locks or usage markers, and neither (nor INV-6WXVEA) owns the zero-byte usage marker or never-evicting the just-built or opened file. No live family covers knowledge-index cache budgeting, locks, or markers (FAM-4ZNEN9 covers live reviewer capture/conversion reuse and FAM-EASWS6 covers generation-qualified change-set/dashboard content reuse), so this belongs with the AR-HO-LRL-BUDGET sibling drafts in a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

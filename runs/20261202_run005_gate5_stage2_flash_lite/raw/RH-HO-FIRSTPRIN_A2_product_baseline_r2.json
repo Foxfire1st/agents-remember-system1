@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-FIRSTPRIN-1",
+      "reasoning": "RH-HO-FIRSTPRIN-1 updates and clarifies live invariant INV-VGNZKV under family FAM-033QTE by explicitly specifying ZoomTabs Level 1 defaulting to first-principles with legacy abitur URL aliases.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

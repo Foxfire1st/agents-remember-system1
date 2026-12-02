@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-7",
+  "reasoning": "Candidate AR-HO-KNO-COMPACT-7 updates existing live invariant INV-YSQJ5K to incorporate comprehensive AR-HO-KNO-COMPACT specifications (optional memoryRoot, compact=true defaults, batched recordIds, and bounded tool responses) across Tier-2 references and templates.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-YSQJ5K"
+}

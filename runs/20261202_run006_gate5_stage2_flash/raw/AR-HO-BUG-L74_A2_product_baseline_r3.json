@@ -1,0 +1,24 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-BUG-L74-1",
+      "reasoning": "No live invariant owns server-child termination across transport shutdown, process-group kill, and kernel parent-death signal for the native stdio memory test: INV-FZY2XS verifies only the 3-cycle workload and memory limits, and INV-HHZP57 (in FAM-TYKA3T) governs the reviewer worklist child rather than the test server subprocess. Existing test families FAM-3FTGSA (module resets, closed state census, and pytest tmux servers) and FAM-TG3WK0 (reader/sweep protocol timeouts and fixture event loops) do not cover this guarantee, so this pairs with AR-HO-BUG-L74-2 in a new family for bounded execution and cleanup of the native stdio memory test.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-BUG-L74-2",
+      "reasoning": "No live invariant specifies the 1800s session, 300s call, and 60s initialize deadlines with stage-named expiry failures for the native stdio memory test: INV-FZY2XS and INV-HYYYX5 cover memory/growth limits and 4,000-token tree paging, while INV-2S0FEY and INV-W4XGR4 govern the reader protocol exercise and tool sweep under FAM-TG3WK0. Since FAM-TG3WK0 and FAM-3FTGSA do not cover the native stdio bounded-memory driver, this belongs with AR-HO-BUG-L74-1 in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

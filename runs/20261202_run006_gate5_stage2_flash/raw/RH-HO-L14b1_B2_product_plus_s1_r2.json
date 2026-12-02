@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b1-1",
+      "reasoning": "INV-QDCDJD already owns the XML-parsed SVG quality gate and stale-checked temporary allowlist over docs/assets/**/*.svg across svg.py, validate.py, and compiler.py. The draft strengthens INV-QDCDJD by shrinking the temporary allowlist exemption from fifteen Stage 03-07 asset keys to six Stage 06-07 asset keys, bringing the nine resolved assets under the 10.5px authored font floor while keeping INV-QDCDJD in its existing live validator family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ]
+}

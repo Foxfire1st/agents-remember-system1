@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b1-1",
+      "reasoning": "Draft RH-HO-L14b1-1 updates live invariant INV-QDCDJD by narrowing the temporary allowlist from fifteen Stage 03-07 keys to six Stage 06-07 keys. It retains all core XML parsing, viewBox, title/desc, unique ID, and 10.5px font-size validation guarantees within live family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ]
+}

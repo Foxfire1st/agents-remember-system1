@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b2-1",
+      "reasoning": "Candidate draft RH-HO-L14b2-1 is already fully covered by live invariant INV-QDCDJD and belongs to live family FAM-S1B3TM without any meaningful change or new rule.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ]
+}

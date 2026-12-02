@@ -1,0 +1,104 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-1",
+      "reasoning": "No existing live invariant covers certification profile digests over both runtime lockfiles across all rails. Verified against snapshot invariants where quality and profile families do not own lock digest synchronization.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-8GST1A",
+      "item_id": "BLIND-POST-10-2",
+      "reasoning": "Extends the live sidebar collapse guarantee in FAM-8GST1A by establishing that separator drag past the collapse threshold triggers the shared toggle hide without storing layout.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-3",
+      "reasoning": "No live invariant or family covers Panda 2 configuration preset package naming requirements for dashboard code generation.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-3FTGSA",
+      "item_id": "BLIND-POST-10-4",
+      "reasoning": "Complements Python runtime state isolation in FAM-3FTGSA by enforcing Coverage.py's ctrace core selection for CPython 3.14 test compatibility.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-5",
+      "reasoning": "No existing live invariant governs the exact stable build resolutions for the dashboard's six named Node dependencies within unchanged caret ranges.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-6",
+      "reasoning": "No existing live invariant covers jsdom Storage restoration in dashboard Vitest test bootstrap under Node versions defining global storage.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-7",
+      "reasoning": "No existing live invariant governs the single source derivation of the explainer's Playwright version from dashboard lock data.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-8",
+      "reasoning": "No existing live invariant establishes host-neutral failure base catches and port unbound raising for adapters outside Paseo.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-9",
+      "reasoning": "No existing live invariant governs tool call log recording of ordered phase durations across completed progress phases.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-10",
+      "reasoning": "No existing live invariant covers fast hook checks and guard test failure on stale Playwright carriers.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

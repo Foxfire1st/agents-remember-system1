@@ -1,0 +1,54 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-1",
+      "reasoning": "No existing live invariant owns master-attributed tiered byte-budget eviction (INV-2B865P covers orphaned build temporary files, INV-6WXVEA covers concurrent deletion OSError tolerance, INV-5SX7YZ covers build/eviction locks, and INV-AYMK61 covers index identity and private-file inclusion in eviction). No live family covers knowledge-index cache budgeting, so this joins the other AR-HO-LRL-BUDGET rules in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-2",
+      "reasoning": "No existing live invariant governs the read-only working-set budget/decision report or structured eviction-pass log line (INV-1VRJ6K and INV-GESG7R govern per-open Intent review stage tables, and INV-AYMK61 covers index identity metadata). No live family covers knowledge-index cache budgeting, so this belongs in the new AR-HO-LRL-BUDGET family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-3",
+      "reasoning": "No existing live invariant governs re-deriving each master's active versus retired/completed state from its task document during eviction planning and report reads while treating unreadable documents as active (INV-2B865P, INV-5SX7YZ, INV-8SMQAE, and INV-AYMK61 govern temp cleanup, locking, build coalescing, and index identity). No live family covers knowledge-index cache budgeting and master attribution, so this joins the new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-4",
+      "reasoning": "No existing live invariant specifies the 16 GiB total, 2 GiB per-master guarantee, and 4 GiB per-master ceiling cache budget or its ordering/non-negativity validation (INV-ANKVYJ governs tool-log folder budgets and INV-AYMK61 governs index reuse identity). No live family covers knowledge-index cache budgeting, so this joins the new AR-HO-LRL-BUDGET family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-5",
+      "reasoning": "No existing live invariant governs recording repository- and sprint-qualified served masters in a bounded sidecar on reuse and build so shared indexes count once in total and once per master (INV-AYMK61 governs index format/model revision and source digest metadata, not master-usage sidecars). No live family covers knowledge-index cache budgeting and master attribution, so this joins the new AR-HO-LRL-BUDGET family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

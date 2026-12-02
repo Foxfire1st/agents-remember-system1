@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-R05-1",
+      "reasoning": "No existing live invariant covers dual-repo CI site-build-check, gitignored outputs, and Pages deployment split across quality.yml and pages.yml. It belongs to FAM-S1B3TM as part of the validation and CI quality suite.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-R05-2",
+      "reasoning": "No existing invariant governs fail-closed concept directive expansion (expanding concept and term directives while preserving code/math and failing closed). It naturally joins FAM-S1B3TM as part of the deterministic explainer and validator suite.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-R05-3",
+      "reasoning": "No existing invariant covers fail-closed atomic rh-build-site compilation, rendering, and stale pruning. It joins FAM-S1B3TM alongside validation and compilation workflows.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-R05-4",
+      "reasoning": "No existing invariant covers VitePress MathJax 3 SVG math, base path configuration, editorial light palette, and script-off-readable Vue components. It joins FAM-S1B3TM as part of the explainer site UI and presentation suite.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

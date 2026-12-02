@@ -1,0 +1,71 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "Live invariant INV-0GPNBS already owns this exact rule and applicability (\"The success answer of a registered Bootstrap role start, whether the host was already running or was prepared by this call\"), explicitly guaranteeing preservation of the started seat identity and publication of dashboardAddress only when the dashboard origin actually answers and the owner action has not failed (alongside chatAddress derivation and same-request retry reconciliation). Because INV-0GPNBS already covers the draft without meaningful change and does not belong to any live family (unrelated answer/seat families such as FAM-8SX6BT and FAM-N6S3XT govern overflow/logging bounds and peer-server binding rather than Bootstrap continuation addresses), this draft is a duplicate and remains UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "AR-HO-DASH-START-2 directly replaces INV-85VB61 on the exact same scope (unbound tool server role_start/role_message and the dashboard's parentless start selection), switching unbound role_start from host-owned execution to refusal with caller-has-no-binding and a dashboard pointer while keeping free seats (including Bootstrap) on the dashboard role launcher and keeping unbound role_message refused. It also renders INV-RNPZRD stale/conflicted because Bootstrap now starts exclusively from the dashboard role launcher rather than via an unbound MCP caller-harness model-only override in role_launch_request_rules.py. Keep INV-85VB61's existing live family FAM-CR0HHJ, as refusing unbound MCP role_start and confining parentless/free-seat starts to the dashboard launcher maintains FAM-CR0HHJ's single host-owned launch plane boundary.",
+      "secondary_target_inv_ids": [
+        "INV-RNPZRD"
+      ],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "No existing live invariant governs emitting or suppressing the receipt-derived second-copy warning on a started role seat: INV-HFREW1 covers the per-agent secondCopyLoaded finding and first-message server instruction (corresponding to sibling AR-HO-DASH-START-4), INV-ZKEF8F and INV-EMEW6K cover the Paseo 0.11.1 provider exceptions, and INV-1N75CV covers ordering missing-requirement filenames ahead of other role-start notices. Because this draft introduces a distinct coexisting rule for the second-copy warning conditioned on task-server presence, exclusion records, and ACP instruction, it should be minted as MINT_NEW and join live family FAM-QDEPNF, which owns the truthful per-launch ambient-server policy and second-copy reporting across application and cli launch modules.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-4",
+      "reasoning": "INV-HFREW1 already owns the exact core guarantee and applicability (\"Role-start and leaf-seat-set answers and compiled first messages\"), and this draft expands it by allowing the second-copy finding and conditional first-message warning omission to derive from an ACP instruction passing only the request's servers in addition to the launch's exclusion record. Existing siblings INV-ZKEF8F and INV-EMEW6K are rendered stale/conflicted on ACP harnesses (such as Hermes) because they assert that ACP has no mechanism keeping the other server out and always reports a second copy loaded. The updated invariant remains in live family FAM-QDEPNF, which owns the per-launch product-tool policy across mcp application and cli modules.",
+      "secondary_target_inv_ids": [
+        "INV-EMEW6K",
+        "INV-ZKEF8F"
+      ],
+      "target_inv_id": "INV-HFREW1"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-5",
+      "reasoning": "No live invariant owns cold first-run host provisioning from Bootstrap's launcher options view: INV-D3VXYX governs a cold Bootstrap role start rather than launcher metadata/options requests, and INV-RQ2ZB8 governs reading and caching choices from an already-configured Paseo runtime. Neither FAM-N17BB4 (choice resolution against host offerings), FAM-QDY93G (CLI/build-owned host install and dashboard start lifecycle), nor FAM-RT2XDA (launcher strip UI layout) covers this guarantee; instead, this draft belongs with siblings AR-HO-DASH-START-2 and AR-HO-DASH-START-6 in a new dashboard-owned Bootstrap launch family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-6",
+      "reasoning": "No live invariant owns offering Bootstrap in the dashboard role launcher (`RoleLauncher.tsx`, `roleLaunchModel.ts`); existing Bootstrap/launcher invariants cover distinct contracts (`INV-0GPNBS` covers the start response, `INV-D3VXYX` cold scaffold setup, `INV-RNPZRD` model-only overrides, `INV-MGQ6ES` request/lineage validation, `INV-85VB61` unbound MCP `role_start`, and `INV-AJ0X9B`/`INV-HPD40B` standalone masters and Consolidator). Adding Bootstrap as a ninth launcher role renders `INV-3ZXAD9`'s \"(8 launcher roles)\" declaration stale. None of `FAM-CR0HHJ`, `FAM-RT2XDA`, `FAM-N17BB4`, or `FAM-GDXSJG` covers dashboard launcher role-roster admission for Bootstrap, so this standalone rule stays `UNGROUPED`.",
+      "secondary_target_inv_ids": [
+        "INV-3ZXAD9"
+      ],
+      "target_inv_id": null
+    }
+  ]
+}

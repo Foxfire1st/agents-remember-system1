@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-2",
+  "reasoning": "No live invariant owns site Markdown compilation in src/rh_pipeline/site/markdown_transforms.py (INV-9NDAGK governs validation in src/rh_pipeline/validate/jargon.py for rh-validate, distinct from expanding directives into <ConceptReveal>/<ConceptHover>, ZoomTabs, and glossaries with SiteDirectiveError). None of the live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) cover static site compilation, and RH-HO-R05-2 belongs together with its leaf siblings RH-HO-R05-1, RH-HO-R05-3, and RH-HO-R05-4 in a new site-compiler and publishing family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "The guarantees described in RH-HO-L13b-1 regarding live explainer corpus validation, concept schema, term/alias collisions, Level-1 jargon order, Stages 05-07 thesis anchors and ledger tokens, and VitePress sidebar alignment are already fully owned by existing live invariants INV-H9CTX9, INV-T2XTNN, INV-9NDAGK, INV-ZN8F2W, and INV-VGNZKV under family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-S1B3TM"
+    }
+  ]
+}

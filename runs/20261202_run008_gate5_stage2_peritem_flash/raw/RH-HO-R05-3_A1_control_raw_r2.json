@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-3",
+  "reasoning": "No live invariant in the snapshot covers static-site compilation via compile_site and rh-build-site: existing atomic CLI and validation invariants (INV-01DVB3, INV-7MVB06, INV-H9CTX9, INV-EWYG1N, INV-ZN8F2W, INV-9NDAGK) govern rh-extract, rh-audit, rh-validate, and upstream validation without conflicting with or being rendered stale by RH-HO-R05-3. Because none of the live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) cover VitePress site compilation and deployment, and RH-HO-R05-3 operates jointly with leaf siblings RH-HO-R05-1, RH-HO-R05-2, and RH-HO-R05-4, it should be minted as MINT_NEW and propose a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "RH-HO-R05-4",
+  "reasoning": "No existing live invariant or family covers VitePress site configuration, build-time MathJax 3 SVG math, and frontend Vue components. Therefore, RH-HO-R05-4 is minted as a new standalone invariant under UNGROUPED, separate from audit (FAM-AWJSBW), explainer validation (FAM-S1B3TM), and Lean extraction (FAM-ZD4QRG).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

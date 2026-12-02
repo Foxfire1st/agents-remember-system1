@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-1",
+      "reasoning": "No existing live invariant covers dual-repo CI site-build checks, gitignored build outputs, or the separation of public GitHub Pages publishing to ar-rh-proof-skeleton/.github/workflows/pages.yml.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-2",
+      "reasoning": "No existing live invariant covers markdown transformation functions compiling explainer directives, zoom sections, or page glossaries in markdown_transforms.py.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-3",
+      "reasoning": "No existing live invariant covers end-to-end atomic static-site compilation, audit validation, and stale file pruning via rh-build-site.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-4",
+      "reasoning": "No existing live invariant covers VitePress site configuration, MathJax 3 SVG rendering, editorial light theme tokens, or accessible script-off Vue components.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

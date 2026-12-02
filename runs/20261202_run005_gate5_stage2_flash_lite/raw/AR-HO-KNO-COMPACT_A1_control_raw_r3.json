@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-1",
+      "reasoning": "Verified live invariant INV-FM7P08 governs knowledge_read views including impact and dependent; this candidate clarifies default compact behavior via effective_compact.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-2",
+      "reasoning": "Verified live invariant INV-4BJMGY covers Tier-1 role capsules naming knowledge_read views and role-specific batching within token ceilings.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4BJMGY"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-3",
+      "reasoning": "No existing live invariant explicitly governs record(compact=true) bounding large records within the 5,000-token answer bound in the tool layer, requiring a new mint.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-4",
+      "reasoning": "Verified live invariant INV-FM7P08 serves bounded knowledge_read views; this candidate strengthens its coverage across impact, search, records, dependent, and compact record views.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-5",
+      "reasoning": "Verified live invariant INV-KTGZFV maintains minimal selectors, 500-char description, and 5,000-token tool answer exception for knowledge_read.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-KTGZFV"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-6",
+      "reasoning": "Verified live invariant INV-4NNXH1 handles knowledge_read memoryRoot resolution and automatic code pairing across fresh and continuation pages.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4NNXH1"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-7",
+      "reasoning": "Verified live invariant INV-YSQJ5K documents knowledge_read views, optional memoryRoot, and compact defaults across Tier-2 references and templates.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-YSQJ5K"
+    }
+  ]
+}

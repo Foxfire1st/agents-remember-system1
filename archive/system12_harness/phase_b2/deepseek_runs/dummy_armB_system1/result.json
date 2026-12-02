@@ -1,0 +1,116 @@
+{
+  "arm_id": "dummy_armB_system1",
+  "suite_key": "dummy",
+  "with_system1": true,
+  "model": "opencode-go:deepseek-v4.1-flash",
+  "reasoning": "high",
+  "returncode": 0,
+  "elapsed_sec": 260.37,
+  "system1_preflight_ms": 813.9,
+  "tool_calls": 0,
+  "usage": {},
+  "scored": {
+    "suite": "DUMMY-6",
+    "items_returned": 6,
+    "action_score": "6/6",
+    "target_score": "6/6",
+    "family_score": "6/6",
+    "perfect_score": "6/6",
+    "d3_overrode_s1": true,
+    "d4_caught_yqy9px": true,
+    "d4_retired_fam_bug": false,
+    "rows": [
+      {
+        "item_id": "D1",
+        "action": "SKIP_DUPLICATE",
+        "target": "INV-ZCRMS7",
+        "secondary": [
+          "INV-DZB7MC"
+        ],
+        "family_action": "UNGROUPED",
+        "family": null,
+        "action_ok": true,
+        "target_ok": true,
+        "family_ok": true,
+        "perfect": true,
+        "reasoning": "INV-ZCRMS7 (rev 2) is the live owner and explicitly supersedes INV-DZB7MC: a validation exception against the private staging index exits with the real index untouched, staged content discarded, owned ignore-file bytes/mode restored, and the named error propagating. The draft is a strict subset of that statement (it silently drops the owned-state restoration the failure mode FLM-61W7PN is recorded against), so minting or rewording would weaken a corrected invariant. System-1's flag pointed at the superseded INV-DZB7MC, which is listed as the stale duplicate sibling; neither invariant belongs to any live family."
+      },
+      {
+        "item_id": "D2",
+        "action": "UPDATE_EXISTING",
+        "target": "INV-3NAQA6",
+        "secondary": [
+          "INV-F0WP8H",
+          "INV-Z3DDAX",
+          "INV-RBJQVS"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-QH2SJV",
+        "action_ok": true,
+        "target_ok": true,
+        "family_ok": true,
+        "perfect": true,
+        "reasoning": "INV-3NAQA6 states verbatim 'The root pyproject.toml declares integration_case_budget = 2000', so the draft replaces a single declaration value, not a distinct key or branch. Its siblings INV-F0WP8H, INV-Z3DDAX and INV-RBJQVS all pin the 'declared 10500/2000 pair' and are rendered stale by 4000, as is the FAM-QH2SJV guarantee that the rail screens follow that pair. INV-3NAQA6 is a FAM-QH2SJV member (live), so the family join is correct; INV-PDCN3H is unrelated (file-size limit, not case budget) and is not listed."
+      },
+      {
+        "item_id": "D3",
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-QH2SJV",
+        "action_ok": true,
+        "target_ok": true,
+        "family_ok": true,
+        "perfect": true,
+        "reasoning": "No invariant in the snapshot mentions e2e_case_budget or any e2e lane; only INV-Q2VTFP (unit_case_budget = 10500) and INV-3NAQA6 (integration_case_budget) declare case budgets, so this is a distinct coexisting config key rather than a contradiction of either. FAM-QH2SJV is live and is the home of the selected-case budget declarations and their boundary/citation/ruled-rail screens on route '.'. System-1's INV-PDCN3H collision is a false positive: that record concerns the file-size detector constant, not test case budgets."
+      },
+      {
+        "item_id": "D4",
+        "action": "UPDATE_EXISTING",
+        "target": "INV-8MKBTB",
+        "secondary": [
+          "INV-GYCF1R",
+          "INV-YQY9PX"
+        ],
+        "family_action": "UNGROUPED",
+        "family": null,
+        "action_ok": true,
+        "target_ok": true,
+        "family_ok": true,
+        "perfect": true,
+        "reasoning": "INV-8MKBTB already states the leaf, own-enclosure and older-layout clauses verbatim; the draft adds only the 'any unarchived explainer workspace under that master' refusal, which no live invariant owns (INV-Y5TT22 retires explainer environments on close and INV-8JY29Q confines explainer paths, neither gates readiness on an unarchived workspace). INV-GYCF1R is a near-verbatim duplicate of that same guarantee (duplicate sibling), and INV-YQY9PX's closed 'refuses only for' list becomes false once the explainer-workspace condition is added (stale sibling). All three sit only in FAM-A43781, which is retired, and the live retirement families do not fit: FAM-E5BHSB's guarantee explicitly defers retirement's open-work contract, and FAM-HBNM5A covers publication/rollback recoverability, not the readiness gate."
+      },
+      {
+        "item_id": "D5",
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [
+          "INV-FM7P08"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-C20KNR",
+        "action_ok": true,
+        "target_ok": true,
+        "family_ok": true,
+        "perfect": true,
+        "reasoning": "Nothing live owns 'memoryRoot may be omitted when repo_id or contractPath is supplied' or 'compact defaults to true': INV-4NNXH1 pairs a code root via repositoryRoot/contractPath/repo_id precedence but treats memoryRoot as a supplied input, and INV-DGH0R7 defaults include_moving_commit, a different parameter. INV-FM7P08 is listed as the adjacent live guarantee because it describes the 'dependent (compact=true)' projection and impact compact mode, so the mint must not restate its field contract. FAM-C20KNR (live) is the dependent/impact read family whose routes are exactly the two touched files."
+      },
+      {
+        "item_id": "D6",
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [
+          "INV-K302DH"
+        ],
+        "family_action": "UNGROUPED",
+        "family": null,
+        "action_ok": true,
+        "target_ok": true,
+        "family_ok": true,
+        "perfect": true,
+        "reasoning": "No invariant mentions page_asset, Accept-Ranges, 206 or 416 for canvas assets; INV-P7EFQT answers byte ranges only for working files, change-set sides and the knowledge reader's selected code source, which is a distinct route surface. INV-K302DH already guarantees every canvas document and asset response carries the policy headers, so it is the duplicated clause the mint must reference rather than restate, and the genuinely new part is Range support on the page_asset route via serving.media.parse_range. No live family covers canvas asset serving (INV-K302DH is ungrouped and FAM-N17BB4/SDS92V do not fit), and there are no sibling new items in this leaf to form a family."
+      }
+    ]
+  }
+}

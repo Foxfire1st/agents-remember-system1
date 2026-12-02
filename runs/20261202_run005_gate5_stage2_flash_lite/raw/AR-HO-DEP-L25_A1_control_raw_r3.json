@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "Existing invariant INV-QBWBNV already guarantees that the serving layer never imports upward and reaches reads through the injected host and provider-limit layering test. Thus, AR-HO-DEP-L25-1 is a duplicate of INV-QBWBNV. INV-QBWBNV is ungrouped (family_id = null).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ]
+}

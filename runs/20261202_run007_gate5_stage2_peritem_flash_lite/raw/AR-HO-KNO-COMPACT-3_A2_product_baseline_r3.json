@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "reasoning": "The draft refines the record view behavior under compact mode, which is already owned by INV-FM7P08 within live family FAM-ZPQR9K. Therefore, it updates the existing invariant INV-FM7P08 under family FAM-ZPQR9K with clarify effect.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-FM7P08"
+}

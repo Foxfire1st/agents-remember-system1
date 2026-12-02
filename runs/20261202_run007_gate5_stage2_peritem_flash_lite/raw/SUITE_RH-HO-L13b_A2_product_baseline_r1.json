@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "Candidate draft RH-HO-L13b-1 introduces a novel validation regression check covering memory validation, concept schema, term/alias collisions, Level-1 jargon order, and VitePress sidebar alignment under FAM-S1B3TM without duplicating any existing live invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

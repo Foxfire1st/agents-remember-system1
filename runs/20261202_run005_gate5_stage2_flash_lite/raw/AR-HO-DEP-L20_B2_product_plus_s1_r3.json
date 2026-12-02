@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-14NZRC",
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "INV-FRMTDQ already covers the certification-profile declared test consumers matching the source-observed set (updated from 196 to 197 after L10 test addition and commit 9366a2c17). It belongs to live family FAM-14NZRC.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

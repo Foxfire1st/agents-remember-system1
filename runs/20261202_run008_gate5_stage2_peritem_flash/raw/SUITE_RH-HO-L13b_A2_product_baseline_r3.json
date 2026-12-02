@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "No live invariant in the snapshot owns this paired-memory live-corpus regression guarantee across run_memory_checks, Stage 05-07 thesis anchors and exact Level-1 ledger tokens, and 56-card VitePress sidebar alignment (`INV-H9CTX9`, `INV-ZN8F2W`, `INV-9NDAGK`, and `INV-T2XTNN` cover validator/CLI mechanics while `INV-VGNZKV` covers the VitePress shell and 56-slug sidebar config without Stage 05-07 content ledgers). It introduces no conflict or staleness against `INV-VGNZKV` or `INV-T2XTNN`. Because it combines Stage 05-07 mathematical/prose ledger anchors with cross-cutting live-corpus checks spanning both validator and VitePress config surfaces, neither `FAM-S1B3TM` nor `FAM-033QTE` genuinely covers it, making `UNGROUPED` appropriate.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

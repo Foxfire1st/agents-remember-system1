@@ -1,0 +1,2339 @@
+{
+  "stats": {
+    "live_invariants": 1544,
+    "live_families": 119,
+    "ungrouped_invariants": 781,
+    "total_possible_pairs": 1191196,
+    "candidate_pairs_scored": 1004,
+    "contradiction_candidates_total": 41,
+    "dup_sub_candidates_total": 16,
+    "ungrouped_hits_ge_075": 295,
+    "ungrouped_hits_ge_090": 205,
+    "total_scan_sec": 55.26
+  },
+  "top40_contradictions": [
+    {
+      "inv_a": "INV-Q157G2",
+      "inv_b": "INV-T1ZJXG",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.9663,
+      "probs": {
+        "COEXISTS": 0.0337,
+        "EQUIVALENT": 0.0559,
+        "A_STRONGER": 0.0797,
+        "B_STRONGER": 0.0736,
+        "CONTRADICTS": 0.757
+      },
+      "cosine": 0.8799,
+      "shared_files_count": 1,
+      "shared_files": [
+        "mcp/src/agents_remember/worktrees/modules/finalize_task_documents.py"
+      ],
+      "statement_a": "Finalization reports an unreadable proven canonical sibling as a fact without changing its membership, row, node or bytes, while an unbound title entry receives a named unresolved-identity refusal and is never guessed or called a missing folder.",
+      "statement_b": "Finalization reports an existing unreadable sibling as a fact without dropping its stored membership only when its canonical identity is admitted; an unbound title or id refuses with named unresolved identity rather than a guessed path.",
+      "rank_score": 0.7721
+    },
+    {
+      "inv_a": "INV-A73MER",
+      "inv_b": "INV-KK7SWT",
+      "fams_a": [],
+      "fams_b": [
+        "FAM-120T9N"
+      ],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.8341,
+      "probs": {
+        "COEXISTS": 0.1659,
+        "EQUIVALENT": 0.0469,
+        "A_STRONGER": 0.1591,
+        "B_STRONGER": 0.0826,
+        "CONTRADICTS": 0.5455
+      },
+      "cosine": 0.8413,
+      "shared_files_count": 4,
+      "shared_files": [
+        "mcp/src/agents_remember/models/core.py",
+        "mcp/tests/test_build_currentness.py",
+        "mcp/tests/test_seat_forwarder_fallback.py",
+        "mcp/tests/test_seat_forwarder_processes.py"
+      ],
+      "statement_a": "`server_info` answers with the line's compact running-servers summary (count, staleCount, the count per role and the newest five entries with pid, role, loadedDigest, startedAt and state) and keeps `serving` and the caller's binding in every way of serving, while the call's detail record lists every live running server whole, a seat server under `mcp-seat` and a thread that fell back under `mcp-fallback`.",
+      "statement_b": "`server_info` answers each session with the transport `stdio`, the serving way and the serving process. The list of running servers holds one `mcp-seat` entry for each seat server that runs: one for each seat and build, and two of the same seat and build when a thread starts after the seat's runtime folder has gone, until the first of them idles out; and one `mcp-fallback` entry for each thread that fell back.",
+      "rank_score": 0.7644
+    },
+    {
+      "inv_a": "INV-NZ0Z70",
+      "inv_b": "INV-X5YYNC",
+      "fams_a": [
+        "FAM-120T9N"
+      ],
+      "fams_b": [
+        "FAM-120T9N"
+      ],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.9434,
+      "probs": {
+        "COEXISTS": 0.0566,
+        "EQUIVALENT": 0.0566,
+        "A_STRONGER": 0.0711,
+        "B_STRONGER": 0.0718,
+        "CONTRADICTS": 0.7439
+      },
+      "cosine": 0.7239,
+      "shared_files_count": 2,
+      "shared_files": [
+        "mcp/src/agents_remember/mcp/seat/forwarder.py",
+        "mcp/tests/test_seat_forwarder_processes.py"
+      ],
+      "statement_a": "In mid-session a forwarder never falls back: a call that finds no reachable server is answered with an error that names the cause and says that the call was not sent, and each later call makes a new attempt of at most 15 s.",
+      "statement_b": "A forwarder starts its fallback at the latest 15 s after its own start, whatever path the order took, with every step ending at that deadline, and in mid-session each attempt has the same 15 s.",
+      "rank_score": 0.7468
+    },
+    {
+      "inv_a": "INV-5TT40M",
+      "inv_b": "INV-68QN0P",
+      "fams_a": [],
+      "fams_b": [
+        "FAM-3NG1K9"
+      ],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.8985,
+      "probs": {
+        "COEXISTS": 0.1015,
+        "EQUIVALENT": 0.052,
+        "A_STRONGER": 0.0894,
+        "B_STRONGER": 0.0706,
+        "CONTRADICTS": 0.6865
+      },
+      "cosine": 0.7962,
+      "shared_files_count": 2,
+      "shared_files": [
+        "mcp/src/agents_remember/cli/paseo_role_start.py",
+        "mcp/src/agents_remember/cli/role_message_delivery.py"
+      ],
+      "statement_a": "Who may start what is decided from the caller\u2019s binding: an Architect may start every native role except Architect; an Orchestrator may start Manager, Worker, Reviewer, Curator, Consolidator and Investigator only under its own sprint; a Manager may start Worker, Reviewer, Curator, Consolidator and Investigator only under its own master and sprint; Worker, Reviewer, Curator, Consolidator and Investigator start none. Investigator accepts Projects, sprint or sprint/master selections and refuses a leaf before launch; anything else is refused with the rule in words.",
+      "statement_b": "Architect, Orchestrator and Manager start an Investigator only in their admitted Projects/sprint/master scopes; a leaf selection refuses before launch and the selected panel keeps its primary Manager or Orchestrator.",
+      "rank_score": 0.7388
+    },
+    {
+      "inv_a": "INV-D9T2BC",
+      "inv_b": "INV-TT5CTW",
+      "fams_a": [
+        "FAM-JSCKZX"
+      ],
+      "fams_b": [
+        "FAM-JSCKZX"
+      ],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.9451,
+      "probs": {
+        "COEXISTS": 0.0549,
+        "EQUIVALENT": 0.0684,
+        "A_STRONGER": 0.1144,
+        "B_STRONGER": 0.1435,
+        "CONTRADICTS": 0.6188
+      },
+      "cosine": 0.642,
+      "shared_files_count": 3,
+      "shared_files": [
+        "mcp/src/agents_remember/controlplane/attention_dismissals.py",
+        "mcp/tests/test_drift_dismissal_occurrences.py",
+        "mcp/tests/test_observer_projection_attention.py"
+      ],
+      "statement_a": "Dismissal cleanup reclaims only things or ended occurrences proved gone by a complete successful source observation.",
+      "statement_b": "Only a changed actionable drift set or an observed healthy-to-failed recurrence resurfaces a dismissed operational item.",
+      "rank_score": 0.6571
+    },
+    {
+      "inv_a": "INV-GTM0WS",
+      "inv_b": "INV-XYD593",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.9547,
+      "probs": {
+        "COEXISTS": 0.0453,
+        "EQUIVALENT": 0.0501,
+        "A_STRONGER": 0.0551,
+        "B_STRONGER": 0.0578,
+        "CONTRADICTS": 0.7917
+      },
+      "cosine": 0.7939,
+      "shared_files_count": 0,
+      "shared_files": [],
+      "statement_a": "knowledge_integrity_check projects routes as summary counts and worklist as path, digest, itemCount, state, owner, and itemsByKind without inlining per-family route rows or worklist items.",
+      "statement_b": "The routes report is answered by one routes_report function so the curator's knowledge-routes command and knowledge_integrity_check compute the same routes, route state, and mechanical suggestions, while knowledge_integrity_check summarizes routes into bounded counts inline and preserves the full per-family rows in the validated payload and daily tool log.",
+      "rank_score": 0.6285
+    },
+    {
+      "inv_a": "INV-GYCF1R",
+      "inv_b": "INV-YQY9PX",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.9555,
+      "probs": {
+        "COEXISTS": 0.0445,
+        "EQUIVALENT": 0.0486,
+        "A_STRONGER": 0.1431,
+        "B_STRONGER": 0.1386,
+        "CONTRADICTS": 0.6252
+      },
+      "cosine": 0.8279,
+      "shared_files_count": 1,
+      "shared_files": [
+        "mcp/src/agents_remember/worktrees/task_retirement.py"
+      ],
+      "statement_a": "Retirement readiness refuses open work of the master's leaves, and an unfinished or unreadable operation of the master's own enclosure, and an operation report that an older layout kept elsewhere is a fact with its status and phase.",
+      "statement_b": "The readiness of a retirement refuses only for open work of the master, which is a leaf worktree directory that exists, a leaf branch with commits its landing line does not reach, and an operation record that is unfinished or cannot be read, and it reports everything else as a fact in the answer and in the retirement record.",
+      "rank_score": 0.6052
+    },
+    {
+      "inv_a": "INV-7T4ENM",
+      "inv_b": "INV-JRXN00",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.9464,
+      "probs": {
+        "COEXISTS": 0.0536,
+        "EQUIVALENT": 0.0523,
+        "A_STRONGER": 0.2317,
+        "B_STRONGER": 0.1031,
+        "CONTRADICTS": 0.5593
+      },
+      "cosine": 0.7701,
+      "shared_files_count": 2,
+      "shared_files": [
+        "mcp/src/agents_remember/application/user_settings_init.py",
+        "mcp/tests/test_mik_r196_settings_init_preserves_existing.py"
+      ],
+      "statement_a": "Settings initialization never follows or truncates an existing sibling temporary path or overwrites a destination that appears after preview.",
+      "statement_b": "Settings initialization reads every pre-existing destination without overwriting, merging, changing permissions or silently completing choices.",
+      "rank_score": 0.5874
+    },
+    {
+      "inv_a": "INV-18QNN3",
+      "inv_b": "INV-GGF749",
+      "fams_a": [
+        "FAM-GPNRVQ"
+      ],
+      "fams_b": [
+        "FAM-GPNRVQ"
+      ],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.9292,
+      "probs": {
+        "COEXISTS": 0.0708,
+        "EQUIVALENT": 0.05,
+        "A_STRONGER": 0.0929,
+        "B_STRONGER": 0.0714,
+        "CONTRADICTS": 0.715
+      },
+      "cosine": 0.8188,
+      "shared_files_count": 0,
+      "shared_files": [],
+      "statement_a": "A bounded source read counts only lines that exist: a requested range that runs past the object's end ends at its last line and is present, a remaining count is stated as known only where the read measured it, and no continuation leads at or past the object's end, so a start line no byte can hold is a measured absence rather than an empty line.",
+      "statement_b": "A bounded source read must not turn an existing empty file or an unread range beyond a decoded prefix into measured absence, and its continuation must reach the remaining requested source.",
+      "rank_score": 0.5855
+    },
+    {
+      "inv_a": "INV-1VRJ6K",
+      "inv_b": "INV-EYDVZP",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.9141,
+      "probs": {
+        "COEXISTS": 0.0859,
+        "EQUIVALENT": 0.0461,
+        "A_STRONGER": 0.3953,
+        "B_STRONGER": 0.0568,
+        "CONTRADICTS": 0.4159
+      },
+      "cosine": 0.8314,
+      "shared_files_count": 4,
+      "shared_files": [
+        "mcp/src/agents_remember/serving/review_open_observation.py",
+        "mcp/src/agents_remember/serving/review_open_stages.py",
+        "mcp/tests/test_review_git_trees.py",
+        "mcp/tests/test_review_open_stages.py"
+      ],
+      "statement_a": "Every open of the Intent review page records one bounded in-memory stage table keyed by its open id \u2014 one row per stage with its offset and duration, both memory sides' cache state and child build spans with their overlap, the comparison's tree ids, and the total \u2014 publishes it from a separate read-only route and one structured log line when the open's last active read finishes, and leaves every review reply, comparison record and cache decision byte-identical.",
+      "statement_b": "Every review open records a stage table keyed by its existing per-open id, carrying the task and leaf, the code and memory tree ids, each side's cache state, and monotonic durations from request acceptance through response sent, with each side build's start offset and seconds.",
+      "rank_score": 0.5787
+    },
+    {
+      "inv_a": "INV-7DMXZ3",
+      "inv_b": "INV-AFTG56",
+      "fams_a": [
+        "FAM-N17BB4"
+      ],
+      "fams_b": [
+        "FAM-N17BB4"
+      ],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.8171,
+      "probs": {
+        "COEXISTS": 0.1829,
+        "EQUIVALENT": 0.0589,
+        "A_STRONGER": 0.0836,
+        "B_STRONGER": 0.0949,
+        "CONTRADICTS": 0.5796
+      },
+      "cosine": 0.6792,
+      "shared_files_count": 2,
+      "shared_files": [
+        "dashboard/src/cockpit/roleLaunchModel.ts",
+        "mcp/src/agents_remember/cli/paseo_catalog.py"
+      ],
+      "statement_a": "For a new role-agent start, an explicit dashboard permission mode precedes the applicable host profile and matching settings row. When none supplies a mode, the create request uses an advertised host default only for a known mode listing. Create omits modeId when no mode applies. Paseo decides which mode it can apply.",
+      "statement_b": "Role launches resolve provider, model, effort and speed choices against the host catalog and carry accepted fields onto the actual create call; the retained AR built-in agent-ID/settings vocabulary is not a native adapter catalog or execution fallback.",
+      "rank_score": 0.556
+    },
+    {
+      "inv_a": "INV-MFVW1K",
+      "inv_b": "INV-PH30YW",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.7573,
+      "probs": {
+        "COEXISTS": 0.2427,
+        "EQUIVALENT": 0.0584,
+        "A_STRONGER": 0.0814,
+        "B_STRONGER": 0.0718,
+        "CONTRADICTS": 0.5458
+      },
+      "cosine": 0.7194,
+      "shared_files_count": 2,
+      "shared_files": [
+        "mcp/src/agents_remember/cli/role_launch_preparation.py",
+        "mcp/src/agents_remember/cli/role_launch_workspace.py"
+      ],
+      "statement_a": "Before reviving a leaf-bound role, compare the receipt canonical task/contract pair with the current product-resolved pair: a granted direct leaf uses its readable grant and master series contract, an enclosed leaf its canonical enclosure. Missing or changed identity refuses with both values before bridge revival; this comparison creates or starts nothing.",
+      "statement_b": "A granted direct leaf uses its master series checkouts without a leaf enclosure, while role reports and scratch remain in the separate admitted group; reader and revival scope derive from its canonical leaf and current grant/master contract, never caller or environment roots.",
+      "rank_score": 0.5455
+    },
+    {
+      "inv_a": "INV-QJANTP",
+      "inv_b": "INV-QV56TX",
+      "fams_a": [
+        "FAM-120T9N"
+      ],
+      "fams_b": [
+        "FAM-120T9N"
+      ],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.6004,
+      "probs": {
+        "COEXISTS": 0.3996,
+        "EQUIVALENT": 0.0583,
+        "A_STRONGER": 0.0648,
+        "B_STRONGER": 0.0574,
+        "CONTRADICTS": 0.4199
+      },
+      "cosine": 0.7952,
+      "shared_files_count": 3,
+      "shared_files": [
+        "mcp/src/agents_remember/mcp/seat/forwarder.py",
+        "mcp/src/agents_remember/mcp/seat_server.py",
+        "mcp/tests/test_seat_forwarder_processes.py"
+      ],
+      "statement_a": "A forwarder of an earlier build that loses its server moves to a server of the installed build and says so, with the other build named in the lost call's error, `notifications/tools/list_changed` to the harness, a line in `seat-serving.jsonl` and the new build in `server_info`, and when that server speaks another forwarder protocol every later call says to reload the seat.",
+      "statement_b": "When a thread's seat server is lost, its forwarder joins or starts a server of the installed build and opens the tool session again by itself, so the thread's next call is answered without a reload of the seat.",
+      "rank_score": 0.5103
+    },
+    {
+      "inv_a": "INV-FQWZBE",
+      "inv_b": "INV-T1ZJXG",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.9153,
+      "probs": {
+        "COEXISTS": 0.0847,
+        "EQUIVALENT": 0.0479,
+        "A_STRONGER": 0.1845,
+        "B_STRONGER": 0.1714,
+        "CONTRADICTS": 0.5114
+      },
+      "cosine": 0.8398,
+      "shared_files_count": 1,
+      "shared_files": [
+        "mcp/src/agents_remember/worktrees/modules/finalize_task_documents.py"
+      ],
+      "statement_a": "Finalization reads admitted canonical sibling paths, omits proven unreadable members only from linkage validation and reports them as facts; unresolved identity, missing canonical members and duplicate typed rows remain named refusals.",
+      "statement_b": "Finalization reports an existing unreadable sibling as a fact without dropping its stored membership only when its canonical identity is admitted; an unbound title or id refuses with named unresolved identity rather than a guessed path.",
+      "rank_score": 0.5011
+    },
+    {
+      "inv_a": "INV-2NCG51",
+      "inv_b": "INV-F1J9BH",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.7954,
+      "probs": {
+        "COEXISTS": 0.2046,
+        "EQUIVALENT": 0.0593,
+        "A_STRONGER": 0.0904,
+        "B_STRONGER": 0.1762,
+        "CONTRADICTS": 0.4694
+      },
+      "cosine": 0.606,
+      "shared_files_count": 3,
+      "shared_files": [
+        "mcp/src/agents_remember/memory_quality/style/citations/extents.py",
+        "mcp/src/agents_remember/memory_quality/style/citations/grammars.py",
+        "mcp/tests/test_definition_scope.py"
+      ],
+      "statement_a": "Repeated checks retain their independent validation and census passes while sharing source definitions inside their call.",
+      "statement_b": "Inside one MCP tool call, finite command-line operation or background quality worker, each distinct source path, content and grammar is parsed once, while serving commands run without a server-lifetime table.",
+      "rank_score": 0.4817
+    },
+    {
+      "inv_a": "INV-8MKBTB",
+      "inv_b": "INV-YQY9PX",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.9321,
+      "probs": {
+        "COEXISTS": 0.0679,
+        "EQUIVALENT": 0.0478,
+        "A_STRONGER": 0.081,
+        "B_STRONGER": 0.3084,
+        "CONTRADICTS": 0.4949
+      },
+      "cosine": 0.8059,
+      "shared_files_count": 1,
+      "shared_files": [
+        "mcp/src/agents_remember/worktrees/task_retirement.py"
+      ],
+      "statement_a": "Retirement readiness refuses open work of the master leaves and unfinished or unreadable operations of the master own enclosure, while older-layout reports remain facts with status and phase.",
+      "statement_b": "The readiness of a retirement refuses only for open work of the master, which is a leaf worktree directory that exists, a leaf branch with commits its landing line does not reach, and an operation record that is unfinished or cannot be read, and it reports everything else as a fact in the answer and in the retirement record.",
+      "rank_score": 0.4681
+    },
+    {
+      "inv_a": "INV-P0YZDCS9",
+      "inv_b": "INV-SGG6XQ",
+      "fams_a": [
+        "FAM-33YQGFXE"
+      ],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.9506,
+      "probs": {
+        "COEXISTS": 0.0494,
+        "EQUIVALENT": 0.0445,
+        "A_STRONGER": 0.1031,
+        "B_STRONGER": 0.2176,
+        "CONTRADICTS": 0.5854
+      },
+      "cosine": 0.793,
+      "shared_files_count": 0,
+      "shared_files": [],
+      "statement_a": "The task-document enumeration lists only tasks/<repository>/<task>/ entries named *.json, does not descend symlinked directories, excludes any path through 0_archive or enclosures, and sorts only those entries, yielding exactly the list the previous recursive glob produced.",
+      "statement_b": "The sprint census reads exactly the direct task documents of the repository's task root \u2014 `<task root>/<folder>/task.json` \u2014 excludes `0_archive`, `enclosures` and the master's own document, and skips a symlinked task folder; a `task.json` deeper inside a task folder is never read, counted or listed, and each caller keeps its own policy for the direct documents it cannot read.",
+      "rank_score": 0.4642
+    },
+    {
+      "inv_a": "INV-Y7WR54",
+      "inv_b": "INV-ZJ2JX8",
+      "fams_a": [
+        "FAM-0W20JV"
+      ],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.9181,
+      "probs": {
+        "COEXISTS": 0.0819,
+        "EQUIVALENT": 0.0442,
+        "A_STRONGER": 0.0667,
+        "B_STRONGER": 0.3101,
+        "CONTRADICTS": 0.4972
+      },
+      "cosine": 0.7906,
+      "shared_files_count": 1,
+      "shared_files": [
+        "dashboard/src/cockpit/paseoFrameControl.ts"
+      ],
+      "statement_a": "Document loads are counted by generation exactly once at load. They occur for initial mount, explicit Retry/host return, silent ready/open recovery only after unanswered ping, and URL steering when the plugin explicitly lacks open-agent. While a load waits for readiness selections are held; supported ready-channel/late-answer changes do not load.",
+      "statement_b": "The frame's document loads again only when a ping stayed unanswered for the deadline (after a load's missing ready report, or after a request's missing answer), on Retry, and when a host that was gone is back; a plug-in that says it cannot show an agent on request has every agent loaded by its URL; after such a load the next change is a switch again.",
+      "rank_score": 0.4627
+    },
+    {
+      "inv_a": "INV-7QYXJP",
+      "inv_b": "INV-8QBF57",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.6226,
+      "probs": {
+        "COEXISTS": 0.3774,
+        "EQUIVALENT": 0.0533,
+        "A_STRONGER": 0.0682,
+        "B_STRONGER": 0.0569,
+        "CONTRADICTS": 0.4441
+      },
+      "cosine": 0.7465,
+      "shared_files_count": 2,
+      "shared_files": [
+        "dashboard/src/cockpit/sidebarToggle.pages.test.tsx",
+        "dashboard/src/grammar/SidebarToggle.tsx"
+      ],
+      "statement_a": "The admitted page sidebars use the shared toggle outside the panel they hide and release their sidebar track to the main content; the review chat occupies a track only when its open placement is in the grid.",
+      "statement_b": "The shared sidebar toggle hides its mounted panel in place \u2014 the main content takes the released width, the panel is aria-hidden and inert, and the toggle stays reachable \u2014 and showing restores the split.",
+      "rank_score": 0.4559
+    },
+    {
+      "inv_a": "INV-J2SF5K",
+      "inv_b": "INV-TRCBNZ",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.6997,
+      "probs": {
+        "COEXISTS": 0.3003,
+        "EQUIVALENT": 0.0516,
+        "A_STRONGER": 0.0585,
+        "B_STRONGER": 0.1285,
+        "CONTRADICTS": 0.4611
+      },
+      "cosine": 0.6879,
+      "shared_files_count": 2,
+      "shared_files": [
+        "dashboard/src/cockpit/RoleChats.modelOptions.test.tsx",
+        "docs/dashboard.md"
+      ],
+      "statement_a": "The panel lists the catalogue and requests options for only its current provider and model, keeping each answer until Refresh.",
+      "statement_b": "Refresh renews the provider snapshot before listing models and requesting the shown model's options.",
+      "rank_score": 0.4463
+    },
+    {
+      "inv_a": "INV-7VGMWY",
+      "inv_b": "INV-XG226D",
+      "fams_a": [
+        "FAM-Z69A94"
+      ],
+      "fams_b": [
+        "FAM-Z69A94"
+      ],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.8293,
+      "probs": {
+        "COEXISTS": 0.1707,
+        "EQUIVALENT": 0.0616,
+        "A_STRONGER": 0.1074,
+        "B_STRONGER": 0.1086,
+        "CONTRADICTS": 0.5518
+      },
+      "cosine": 0.7823,
+      "shared_files_count": 0,
+      "shared_files": [],
+      "statement_a": "The built package admits every Python 3.14 release (>=3.14,<3.15) while development, CI, and Dagger select uv-managed Python 3.14 from the canonical runtime contract without pinning an exact patch; the package metadata and runtime contract stay separate.",
+      "statement_b": "Every product environment (checkout, PNT, Dagger, CI workflows, manual release, and documented installs) uses uv-managed CPython 3.14; CI uses setup-uv with minor wildcard 0.13.x and Dagger copies /uv from ghcr.io/astral-sh/uv:0.13 and records resolved digest and uv version.",
+      "rank_score": 0.4316
+    },
+    {
+      "inv_a": "INV-PHBM6X",
+      "inv_b": "INV-ZTZSDN",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.6581,
+      "probs": {
+        "COEXISTS": 0.3419,
+        "EQUIVALENT": 0.0715,
+        "A_STRONGER": 0.0953,
+        "B_STRONGER": 0.092,
+        "CONTRADICTS": 0.3993
+      },
+      "cosine": 0.6602,
+      "shared_files_count": 3,
+      "shared_files": [
+        "dashboard/src/cockpit/Cockpit.tsx",
+        "dashboard/src/cockpit/reviewChat.ts",
+        "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+      ],
+      "statement_a": "Dashboard sidebar visibility is remembered independently by page and side; the review chat alone starts closed for each review target and reload and keeps no stored open flag.",
+      "statement_b": "The review tree and chat keep separate resizable widths per viewport class; their saved class widths survive chat placement changes between grid and overlays.",
+      "rank_score": 0.4313
+    },
+    {
+      "inv_a": "INV-7DMXZ3",
+      "inv_b": "INV-RQ2ZB8",
+      "fams_a": [
+        "FAM-N17BB4"
+      ],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.6517,
+      "probs": {
+        "COEXISTS": 0.3483,
+        "EQUIVALENT": 0.0586,
+        "A_STRONGER": 0.0746,
+        "B_STRONGER": 0.0926,
+        "CONTRADICTS": 0.4259
+      },
+      "cosine": 0.7288,
+      "shared_files_count": 2,
+      "shared_files": [
+        "dashboard/src/cockpit/roleLaunchModel.ts",
+        "mcp/src/agents_remember/cli/paseo_catalog.py"
+      ],
+      "statement_a": "For a new role-agent start, an explicit dashboard permission mode precedes the applicable host profile and matching settings row. When none supplies a mode, the create request uses an advertised host default only for a known mode listing. Create omits modeId when no mode applies. Paseo decides which mode it can apply.",
+      "statement_b": "A launcher metadata request reads choices from the configured Paseo runtime. The panel requests feature options for the shown provider and model when it has no held answer for that pair. A new role start reads provider and model metadata and checks features for its resolved pair when needed. Within one operation the answer may be shared, but no process-lifetime cache controls later views or starts. Unavailable parts use the shared last successful answer with its timestamp; a part with no current or saved answer leaves configured values unchecked. Known agent/model/effort choices are validated before workspace or enclosure creation. Launcher rechecks, role-start preparation, tool-server checks, caller-harness checks, settings initialization and settings-driven explainer starts use this same resolver and saved-part policy.",
+      "rank_score": 0.4296
+    },
+    {
+      "inv_a": "INV-7S6YWG",
+      "inv_b": "INV-QCMCJX",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.654,
+      "probs": {
+        "COEXISTS": 0.346,
+        "EQUIVALENT": 0.0712,
+        "A_STRONGER": 0.1203,
+        "B_STRONGER": 0.0907,
+        "CONTRADICTS": 0.3719
+      },
+      "cosine": 0.8286,
+      "shared_files_count": 2,
+      "shared_files": [
+        "mcp/src/agents_remember/mcp/read_only.py",
+        "mcp/src/agents_remember/mcp/server.py"
+      ],
+      "statement_a": "Tool annotation registration merges site-declared hints with the central fail-closed read_only_hint so central classification always wins and unclassified tools still raise UnknownReadOnlyMark.",
+      "statement_b": "Every registered public tool receives its readOnlyHint from the central read-only classification; an unclassified registration refuses. The hint describes declared capability, not a semantic verdict or proof of host-wide purity: knowledge_diff report/capture and context_packet freshness capability are marked false, while the two naming readers read_ar_files and knowledge_read are marked true.",
+      "rank_score": 0.4122
+    },
+    {
+      "inv_a": "INV-3N9432",
+      "inv_b": "INV-JKACW8",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.6039,
+      "probs": {
+        "COEXISTS": 0.3961,
+        "EQUIVALENT": 0.052,
+        "A_STRONGER": 0.0743,
+        "B_STRONGER": 0.0547,
+        "CONTRADICTS": 0.4229
+      },
+      "cosine": 0.6732,
+      "shared_files_count": 2,
+      "shared_files": [
+        "mcp/src/agents_remember/worktrees/direct_landing.py",
+        "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_control_projection.py"
+      ],
+      "statement_a": "A completed direct landing is owned on what its record carries, offered controls mirror admission, and public recovery continues the interrupted same generation and settles its receipt.",
+      "statement_b": "Direct landings retain their journal and their generation-bound action contract.",
+      "rank_score": 0.4031
+    },
+    {
+      "inv_a": "INV-FJ1BZ2",
+      "inv_b": "INV-RAA1VA",
+      "fams_a": [
+        "FAM-120T9N"
+      ],
+      "fams_b": [
+        "FAM-120T9N"
+      ],
+      "pred_label": "COEXISTS",
+      "p_action": 0.5674,
+      "probs": {
+        "COEXISTS": 0.4326,
+        "EQUIVALENT": 0.0654,
+        "A_STRONGER": 0.0593,
+        "B_STRONGER": 0.0673,
+        "CONTRADICTS": 0.3755
+      },
+      "cosine": 0.7584,
+      "shared_files_count": 2,
+      "shared_files": [
+        "mcp/src/agents_remember/mcp/seat/place.py",
+        "mcp/tests/test_seat_forwarder_parts.py"
+      ],
+      "statement_a": "The socket folder is `/run/user/<uid>/agents-remember/` when `/run/user/<uid>` is a real folder of the user and `/tmp/agents-remember-<uid>/` otherwise, with the uid taken from the process and no environment variable taking part.",
+      "statement_b": "A seat server's socket path is `<folder>/<seat>.<build>.sock`, made only from the seat's agent id and settings file and from the build's source digest, and is at most 75 bytes whatever those inputs are, so two seats, a sandbox seat and an installation seat, and two builds never share a socket.",
+      "rank_score": 0.3899
+    },
+    {
+      "inv_a": "INV-0KYRK9",
+      "inv_b": "INV-XA55TP",
+      "fams_a": [
+        "FAM-04M3Z0"
+      ],
+      "fams_b": [
+        "FAM-04M3Z0"
+      ],
+      "pred_label": "COEXISTS",
+      "p_action": 0.5646,
+      "probs": {
+        "COEXISTS": 0.4354,
+        "EQUIVALENT": 0.0761,
+        "A_STRONGER": 0.086,
+        "B_STRONGER": 0.0906,
+        "CONTRADICTS": 0.3119
+      },
+      "cosine": 0.6801,
+      "shared_files_count": 4,
+      "shared_files": [
+        "mcp/src/agents_remember/application/knowledge_writer/code_anchors.py",
+        "mcp/src/agents_remember/memory/knowledge/read_anchors.py",
+        "mcp/src/agents_remember/memory_quality/style/citations/extents.py",
+        "mcp/tests/test_lean_symbol_anchors.py"
+      ],
+      "statement_a": "When an unclassified Lean token permits different end closures, a symbol anchor in the uncertain scope is unverifiable.",
+      "statement_b": "Lean symbol anchors use exact bindings with full-name precedence and expose ambiguity to the writer.",
+      "rank_score": 0.3868
+    },
+    {
+      "inv_a": "INV-BSWZCR",
+      "inv_b": "INV-X5YYNC",
+      "fams_a": [
+        "FAM-120T9N"
+      ],
+      "fams_b": [
+        "FAM-120T9N"
+      ],
+      "pred_label": "COEXISTS",
+      "p_action": 0.6334,
+      "probs": {
+        "COEXISTS": 0.3666,
+        "EQUIVALENT": 0.0539,
+        "A_STRONGER": 0.1345,
+        "B_STRONGER": 0.0887,
+        "CONTRADICTS": 0.3562
+      },
+      "cosine": 0.6626,
+      "shared_files_count": 3,
+      "shared_files": [
+        "mcp/src/agents_remember/mcp/seat/forwarder.py",
+        "mcp/tests/test_seat_forwarder_fallback.py",
+        "mcp/tests/test_seat_forwarder_parts.py"
+      ],
+      "statement_a": "At its start a forwarder joins the seat's server, or else starts one and joins it, and when that fails it becomes the full tool server on its own standard streams, at once when the failure is known and at the latest when its total time from its own start is over.",
+      "statement_b": "A forwarder starts its fallback at the latest 15 s after its own start, whatever path the order took, with every step ending at that deadline, and in mid-session each attempt has the same 15 s.",
+      "rank_score": 0.3857
+    },
+    {
+      "inv_a": "INV-DGTQG6",
+      "inv_b": "INV-QV56TX",
+      "fams_a": [
+        "FAM-7EBNVZ"
+      ],
+      "fams_b": [
+        "FAM-120T9N"
+      ],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.6649,
+      "probs": {
+        "COEXISTS": 0.3351,
+        "EQUIVALENT": 0.0721,
+        "A_STRONGER": 0.0872,
+        "B_STRONGER": 0.0964,
+        "CONTRADICTS": 0.4091
+      },
+      "cosine": 0.7812,
+      "shared_files_count": 1,
+      "shared_files": [
+        "mcp/tests/test_seat_forwarder_processes.py"
+      ],
+      "statement_a": "The product's advice for a stale seat server, in the `currentness.remedy` of its entry in the running-servers inventory and in the stale-build refusal that a seat server gives, is to reconnect the tool server in the seat's threads or to reload the seat, and never to restart that server.",
+      "statement_b": "When a thread's seat server is lost, its forwarder joins or starts a server of the installed build and opens the tool session again by itself, so the thread's next call is answered without a reload of the seat.",
+      "rank_score": 0.3768
+    },
+    {
+      "inv_a": "INV-NZ0Z70",
+      "inv_b": "INV-VRRSAF",
+      "fams_a": [
+        "FAM-120T9N"
+      ],
+      "fams_b": [
+        "FAM-120T9N"
+      ],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.6145,
+      "probs": {
+        "COEXISTS": 0.3855,
+        "EQUIVALENT": 0.0694,
+        "A_STRONGER": 0.0782,
+        "B_STRONGER": 0.0741,
+        "CONTRADICTS": 0.3928
+      },
+      "cosine": 0.6733,
+      "shared_files_count": 2,
+      "shared_files": [
+        "mcp/src/agents_remember/mcp/seat/forwarder.py",
+        "mcp/tests/test_seat_forwarder_processes.py"
+      ],
+      "statement_a": "In mid-session a forwarder never falls back: a call that finds no reachable server is answered with an error that names the cause and says that the call was not sent, and each later call makes a new attempt of at most 15 s.",
+      "statement_b": "A connection that arrives while its seat server is ending is closed without a greeting, and its forwarder takes the thread's calls to the next server, so the connection is served and loses nothing.",
+      "rank_score": 0.3744
+    },
+    {
+      "inv_a": "INV-4BYFWJ",
+      "inv_b": "INV-8AMSGV",
+      "fams_a": [],
+      "fams_b": [
+        "FAM-7AEA19",
+        "FAM-PNH1QS"
+      ],
+      "pred_label": "COEXISTS",
+      "p_action": 0.5932,
+      "probs": {
+        "COEXISTS": 0.4068,
+        "EQUIVALENT": 0.0705,
+        "A_STRONGER": 0.0926,
+        "B_STRONGER": 0.0905,
+        "CONTRADICTS": 0.3396
+      },
+      "cosine": 0.679,
+      "shared_files_count": 3,
+      "shared_files": [
+        "mcp/src/agents_remember/cli/role_handover_projection.py",
+        "mcp/src/agents_remember/cli/role_launch_preparation.py",
+        "mcp/tests/test_role_wire_token_budgets.py"
+      ],
+      "statement_a": "Inline wire handover projections deduplicate repeated task/document/parent/seat/handoverFile fields and tighten wrapper prose while keeping the companion .handover.json 100% lossless, preserving task_name/slug and copy-pasteable arMcpContext.readerArguments.shared inline, and keeping artifact_line and resolve_handover_envelope replay compatible.",
+      "statement_b": "Every parented role handover routes developer questions through its role-appropriate parent channel: parented leaf and investigator roles route developer questions directly to their launch parent's agent ID, while parented Manager and Orchestrator roles route developer questions to the reporting recipient recorded in their report (else their launch parent's agent ID) and route Architect matters and developer questions through their assigned reporting route (with Orchestrator forwarding Architect matters unchanged, and Manager addressing qualifying direct skeletons to an owning Architect agent ID only when corroborated receipt lineage supplies owning_architect_id). Parented leaf roles route work directly to named peer seats and only above-leaf occasions to the parent. The inline handover projection carries `host.parent`, compact structured `host.developerQuestionRoute` (`parent` with `agentId`, or `own-chat`), and compact `leafSeats` (omitting `leafSeats.roleMessageArguments`), while `leafSeats.roleMessageArguments` and the long prose fields `host.developerQuestions`, `host.ownerRelation`, `assignment`, and `canonicalTaskReportPath` remain in the immutable complete handover JSON file; parentless/dashboard handovers preserve own-chat wording.",
+      "rank_score": 0.3733
+    },
+    {
+      "inv_a": "INV-4T6KSE",
+      "inv_b": "INV-YEQENJ",
+      "fams_a": [],
+      "fams_b": [
+        "FAM-FD58VB"
+      ],
+      "pred_label": "COEXISTS",
+      "p_action": 0.5588,
+      "probs": {
+        "COEXISTS": 0.4412,
+        "EQUIVALENT": 0.0569,
+        "A_STRONGER": 0.0613,
+        "B_STRONGER": 0.0694,
+        "CONTRADICTS": 0.3711
+      },
+      "cosine": 0.6881,
+      "shared_files_count": 2,
+      "shared_files": [
+        "mcp/src/agents_remember/serving/paseo/provider_limits.py",
+        "mcp/tests/test_paseo_usage_reports.py"
+      ],
+      "statement_a": "AR reads the host's usage report in one place and for the limit only: a report holds work solely on an unsuppressed exhausted account-wide window, and enabled extra usage, positive credits, or window-scoped suppression releases covered windows.",
+      "statement_b": "Usage results update limits with the existing report verdict and live window-scoped suppressions under one read-merge-replace lock, preserving per-window recordedAt, pruning expired sidecar entries, committing the sidecar and v1 limits file atomically, and retaining prior facts on failed periodic reads.",
+      "rank_score": 0.3593
+    },
+    {
+      "inv_a": "INV-FQWZBE",
+      "inv_b": "INV-Q157G2",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.7085,
+      "probs": {
+        "COEXISTS": 0.2915,
+        "EQUIVALENT": 0.0567,
+        "A_STRONGER": 0.1362,
+        "B_STRONGER": 0.1409,
+        "CONTRADICTS": 0.3747
+      },
+      "cosine": 0.8165,
+      "shared_files_count": 1,
+      "shared_files": [
+        "mcp/src/agents_remember/worktrees/modules/finalize_task_documents.py"
+      ],
+      "statement_a": "Finalization reads admitted canonical sibling paths, omits proven unreadable members only from linkage validation and reports them as facts; unresolved identity, missing canonical members and duplicate typed rows remain named refusals.",
+      "statement_b": "Finalization reports an unreadable proven canonical sibling as a fact without changing its membership, row, node or bytes, while an unbound title entry receives a named unresolved-identity refusal and is never guessed or called a missing folder.",
+      "rank_score": 0.3584
+    },
+    {
+      "inv_a": "INV-B7J1PZ",
+      "inv_b": "INV-WJ9ZD7",
+      "fams_a": [
+        "FAM-8SX6BT"
+      ],
+      "fams_b": [
+        "FAM-8SX6BT"
+      ],
+      "pred_label": "COEXISTS",
+      "p_action": 0.6338,
+      "probs": {
+        "COEXISTS": 0.3662,
+        "EQUIVALENT": 0.0711,
+        "A_STRONGER": 0.1057,
+        "B_STRONGER": 0.1006,
+        "CONTRADICTS": 0.3563
+      },
+      "cosine": 0.7192,
+      "shared_files_count": 2,
+      "shared_files": [
+        "mcp/src/agents_remember/models/tools/tool_answer.py",
+        "mcp/tests/test_tool_answer_table_guards.py"
+      ],
+      "statement_a": "Default answer shaping strips the four envelope fields and recursively caps ordinary lists through retained items, preserving order, counts and location. The overflow guard can retain a correctly typed declared list from the validated whole result in full when it fits. Answer shaping leaves the whole detail result intact.",
+      "statement_b": "The shared overflow guard puts fitting declared outcomes and next actions before the exact recorded locator when available. It keeps any reported log error. Without a recorded locator it sets resultKept to false and ends with a no-file hint. For each eligible field it reserves a fitting whole value or named omission before considering the next field.",
+      "rank_score": 0.356
+    },
+    {
+      "inv_a": "INV-7GVWYD",
+      "inv_b": "INV-XZYGEB",
+      "fams_a": [
+        "FAM-57TZPE"
+      ],
+      "fams_b": [
+        "FAM-14NZRC"
+      ],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.6393,
+      "probs": {
+        "COEXISTS": 0.3607,
+        "EQUIVALENT": 0.06,
+        "A_STRONGER": 0.1406,
+        "B_STRONGER": 0.0738,
+        "CONTRADICTS": 0.3649
+      },
+      "cosine": 0.6791,
+      "shared_files_count": 2,
+      "shared_files": [
+        "dashboard/src/panels/detail-panel/pageParts.tsx",
+        "dashboard/src/panels/lifecycle-list/LifecycleList.tsx"
+      ],
+      "statement_a": "An Operations row formats its own served task stage and started-task activity through the common status word and mark; need bands order works, other started, planned and terminal tasks. Its hover presents title, unauthored-document notice, state/stage, repository, current step, progress, host event and abandoned/discarded counts when present, not removed lifecycle/worktree reports or an unrendered scope/reference path A limited task keeps that same row: its word becomes `rate limited: <time left>` in one compact unit with paused's tone, and its hover retains every BASE field while adding each limited seat's provider, exhausted window and exact reset.",
+      "statement_b": "One status table gives the limited word paused's tone and the time left in the existing compact unit, with the exact reset kept to the detail and the hover.",
+      "rank_score": 0.35
+    },
+    {
+      "inv_a": "INV-97T18K",
+      "inv_b": "INV-ZYWR60",
+      "fams_a": [
+        "FAM-MEH3SB"
+      ],
+      "fams_b": [
+        "FAM-MEH3SB"
+      ],
+      "pred_label": "CONTRADICTS",
+      "p_action": 0.6925,
+      "probs": {
+        "COEXISTS": 0.3075,
+        "EQUIVALENT": 0.0734,
+        "A_STRONGER": 0.1333,
+        "B_STRONGER": 0.133,
+        "CONTRADICTS": 0.3527
+      },
+      "cosine": 0.7043,
+      "shared_files_count": 2,
+      "shared_files": [
+        "mcp/src/agents_remember/application/role_launch_context.py",
+        "mcp/tests/test_role_launch_routes.py"
+      ],
+      "statement_a": "A role start may name a master that no sprint commands, and then names no sprint for it.",
+      "statement_b": "An investigator starts on a master that no sprint commands and never on a leaf.",
+      "rank_score": 0.3472
+    },
+    {
+      "inv_a": "INV-115RDW8H",
+      "inv_b": "INV-8VQR13WX",
+      "fams_a": [
+        "FAM-WEF4M4H1"
+      ],
+      "fams_b": [
+        "FAM-R6R095RW"
+      ],
+      "pred_label": "COEXISTS",
+      "p_action": 0.5624,
+      "probs": {
+        "COEXISTS": 0.4376,
+        "EQUIVALENT": 0.0589,
+        "A_STRONGER": 0.0706,
+        "B_STRONGER": 0.076,
+        "CONTRADICTS": 0.3568
+      },
+      "cosine": 0.6833,
+      "shared_files_count": 2,
+      "shared_files": [
+        "dashboard/src/panels/review/ReviewReadCycle.ts",
+        "dashboard/src/panels/review/ReviewSurface.navigation.test.tsx"
+      ],
+      "statement_a": "Selecting a leaf reads its summary and committed change set without a subject catalogue. Opening the reviewer reads its comparison-keyed catalogue once and one main review for the explicit target subject, or task context when none is named; a catalogue answer selects nothing.",
+      "statement_b": "The surface is handed a read only for the question on screen, so between a selection and its answer nothing of the previous subject's reading, records, comparison identity, currentness or family context is shown under the new subject's heading, and the tree marks only the reader's explicit choice.",
+      "rank_score": 0.3438
+    },
+    {
+      "inv_a": "INV-7PY4J2",
+      "inv_b": "INV-C8SVFY",
+      "fams_a": [],
+      "fams_b": [
+        "FAM-120T9N"
+      ],
+      "pred_label": "COEXISTS",
+      "p_action": 0.555,
+      "probs": {
+        "COEXISTS": 0.445,
+        "EQUIVALENT": 0.0613,
+        "A_STRONGER": 0.0717,
+        "B_STRONGER": 0.0723,
+        "CONTRADICTS": 0.3498
+      },
+      "cosine": 0.6924,
+      "shared_files_count": 2,
+      "shared_files": [
+        "mcp/src/agents_remember/cli/paseo_launch.py",
+        "mcp/tests/test_paseo_agent_tools.py"
+      ],
+      "statement_a": "A launched role tool server receives the host's nonempty AR_PLAYWRIGHT module path through the explicit carried-environment register; an absent value is not replaced with another installation or a guessed module path.",
+      "statement_b": "A launch hands every provider that takes a tool server a stdio definition of one form, whose command runs the launching build's forwarder by its file path with only `--seat <agent id>` and `--config <settings file>` (`-I -S <forwarder.py> --seat <agent id> --config <settings file>`); between seats only the agent id and the seat's binding environment differ. A provider that takes none gets no definition.",
+      "rank_score": 0.3401
+    },
+    {
+      "inv_a": "INV-MMN8Z2",
+      "inv_b": "INV-YQV5CY",
+      "fams_a": [
+        "FAM-120T9N"
+      ],
+      "fams_b": [
+        "FAM-120T9N"
+      ],
+      "pred_label": "COEXISTS",
+      "p_action": 0.5685,
+      "probs": {
+        "COEXISTS": 0.4315,
+        "EQUIVALENT": 0.0642,
+        "A_STRONGER": 0.0949,
+        "B_STRONGER": 0.0964,
+        "CONTRADICTS": 0.313
+      },
+      "cosine": 0.8035,
+      "shared_files_count": 2,
+      "shared_files": [
+        "mcp/src/agents_remember/mcp/seat_server.py",
+        "mcp/tests/test_seat_server_sessions.py"
+      ],
+      "statement_a": "A seat server takes the socket folder's lock for its ending, whether it ends after its idle time or on SIGTERM, and waits at most 5 s for it; when the lock is not free in that time it ends without it.",
+      "statement_b": "A seat server ends itself by its normal exit path once it has had no session, no call still running in a worker thread and no running detached quality run for its idle time of 30 s, counted from the end of the last session or from the first look that found the work ended, so a whole idle time lies after the work's end, and its socket's path and its entry in the list of running servers are then gone. SIGTERM asks it to end before its idle time: it then gives up its socket's path and closes its connections, and still lets every call that runs in a worker thread finish before the process ends.",
+      "rank_score": 0.3392
+    },
+    {
+      "inv_a": "INV-B1DZ6W",
+      "inv_b": "INV-KA3FAN",
+      "fams_a": [],
+      "fams_b": [
+        "FAM-WA0ZNX"
+      ],
+      "pred_label": "COEXISTS",
+      "p_action": 0.5591,
+      "probs": {
+        "COEXISTS": 0.4409,
+        "EQUIVALENT": 0.0633,
+        "A_STRONGER": 0.08,
+        "B_STRONGER": 0.0878,
+        "CONTRADICTS": 0.328
+      },
+      "cosine": 0.7287,
+      "shared_files_count": 2,
+      "shared_files": [
+        "mcp/src/agents_remember/worktrees/modules/kept_tool_calls.py",
+        "mcp/tests/test_tool_answer_table_enclosure.py"
+      ],
+      "statement_a": "Terminal removal keeps the task\u2019s tool calls in its durable report and preserves the enclosure if exporting fails.",
+      "statement_b": "A leaf's own tool-call lines are kept in its master's notes before the terminal task folder is removed, and a failed keep stops the removal with the log left in place.",
+      "rank_score": 0.3309
+    }
+  ],
+  "top40_duplicates_subsumptions": [
+    {
+      "inv_a": "INV-DZB7MC",
+      "inv_b": "INV-ZCRMS7",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "B_STRONGER",
+      "p_action": 0.9742,
+      "probs": {
+        "COEXISTS": 0.0258,
+        "EQUIVALENT": 0.2051,
+        "A_STRONGER": 0.2962,
+        "B_STRONGER": 0.3639,
+        "CONTRADICTS": 0.1089
+      },
+      "cosine": 0.887,
+      "shared_files_count": 6,
+      "shared_files": [
+        "mcp/src/agents_remember/kernel/memory_cache.py",
+        "mcp/src/agents_remember/memory/baseline.py",
+        "mcp/src/agents_remember/worktrees/modules/git.py",
+        "mcp/tests/test_converted_onboarding_drift.py",
+        "mcp/tests/test_converted_onboarding_drift_leaf_route.py",
+        "mcp/tests/test_memory_branch_authority.py"
+      ],
+      "statement_a": "An exception during staged-tree validation in a dry run discards the private staging index and leaves the worktree\u2019s real index unchanged; the named error propagates after restoring only provably owned prepared ignore-file state.",
+      "statement_b": "During prepare/stage/validate against a private staging index, a validation exception exits with the real index untouched: staged private content is discarded, owned ignore-file bytes and mode are restored, and the named error propagates.",
+      "rank_score": 1.0444
+    },
+    {
+      "inv_a": "INV-0EASG7",
+      "inv_b": "INV-BS7TH8",
+      "fams_a": [
+        "FAM-3NG1K9"
+      ],
+      "fams_b": [
+        "FAM-3NG1K9"
+      ],
+      "pred_label": "B_STRONGER",
+      "p_action": 0.956,
+      "probs": {
+        "COEXISTS": 0.044,
+        "EQUIVALENT": 0.0487,
+        "A_STRONGER": 0.1022,
+        "B_STRONGER": 0.6776,
+        "CONTRADICTS": 0.1275
+      },
+      "cosine": 0.8717,
+      "shared_files_count": 3,
+      "shared_files": [
+        "mcp/src/agents_remember/cli/investigator_receipts.py",
+        "mcp/src/agents_remember/cli/paseo_role_tools.py",
+        "mcp/tests/test_investigator.py"
+      ],
+      "statement_a": "A completed document-bound Investigator \u2014 one selected on a sprint or on a master that no sprint commands \u2014 needs a free selection slot before a new message turn is delivered or its closed session is resumed; steering an already open request and exact-request replay reuse their slot.",
+      "statement_b": "Completed document-bound Investigator message turns, on a sprint or a standalone master, acquire an available selection slot before delivery or resume, and selected-sprint/master consumers preserve the exact Investigator request ID through Result/report, Retry, Revive and remount.",
+      "rank_score": 0.921
+    },
+    {
+      "inv_a": "INV-FRMTDQ",
+      "inv_b": "INV-YYFPVG",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "B_STRONGER",
+      "p_action": 0.85,
+      "probs": {
+        "COEXISTS": 0.15,
+        "EQUIVALENT": 0.0422,
+        "A_STRONGER": 0.2565,
+        "B_STRONGER": 0.4988,
+        "CONTRADICTS": 0.0525
+      },
+      "cosine": 0.8183,
+      "shared_files_count": 2,
+      "shared_files": [
+        "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py",
+        "mcp/tests/test_dependency_ownership_ast_helpers.py"
+      ],
+      "statement_a": "The certification profile's declared test consumers are exactly the tests the source observes reading it (197 after the repair, once L10 added `mcp/tests/test_tool_progress.py` and the tip maintenance commit `9366a2c17` declared it), so the ownership graph resolves the declaration instead of refusing it as lifecycle-consumer-mismatch.",
+      "statement_b": "The layers.toml entry of the repository-input consumer declaration names every test that loads the layering contract, so the ownership graph resolves the declaration instead of refusing it as a lifecycle-consumer-mismatch.",
+      "rank_score": 0.7802
+    },
+    {
+      "inv_a": "INV-5ZMMN3",
+      "inv_b": "INV-6AM3V9",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "EQUIVALENT",
+      "p_action": 0.9543,
+      "probs": {
+        "COEXISTS": 0.0457,
+        "EQUIVALENT": 0.3874,
+        "A_STRONGER": 0.3024,
+        "B_STRONGER": 0.1957,
+        "CONTRADICTS": 0.0687
+      },
+      "cosine": 0.7892,
+      "shared_files_count": 1,
+      "shared_files": [
+        "mcp/src/agents_remember/kernel/atomic_write.py"
+      ],
+      "statement_a": "A file beside the target whose name carries a process number that the operating system cannot take is not known to be a leftover: it stays, and the atomic write succeeds.",
+      "statement_b": "An impossible operating-system process number does not establish that a temporary-file writer is gone and cannot turn an already-published atomic write into a failure.",
+      "rank_score": 0.7698
+    },
+    {
+      "inv_a": "INV-1B87DB",
+      "inv_b": "INV-E20AY2",
+      "fams_a": [],
+      "fams_b": [
+        "FAM-E5BHSB"
+      ],
+      "pred_label": "EQUIVALENT",
+      "p_action": 0.9602,
+      "probs": {
+        "COEXISTS": 0.0398,
+        "EQUIVALENT": 0.4991,
+        "A_STRONGER": 0.1376,
+        "B_STRONGER": 0.2578,
+        "CONTRADICTS": 0.0658
+      },
+      "cosine": 0.8124,
+      "shared_files_count": 0,
+      "shared_files": [],
+      "statement_a": "Finalizing a master decides again that an abandoned row whose enclosure records a completed integration refuses by name, for a master of either nature.",
+      "statement_b": "Finalization decides the abandoned-but-landed contradiction again for both atomic and organizational masters and refuses such a row by name.",
+      "rank_score": 0.7266
+    },
+    {
+      "inv_a": "INV-CZV6J3",
+      "inv_b": "INV-DE9ZZF",
+      "fams_a": [],
+      "fams_b": [
+        "FAM-VDDPC6"
+      ],
+      "pred_label": "B_STRONGER",
+      "p_action": 0.8944,
+      "probs": {
+        "COEXISTS": 0.1056,
+        "EQUIVALENT": 0.0802,
+        "A_STRONGER": 0.0744,
+        "B_STRONGER": 0.6466,
+        "CONTRADICTS": 0.0932
+      },
+      "cosine": 0.809,
+      "shared_files_count": 1,
+      "shared_files": [
+        "skills/l-01-agent-lifecycles/operations/bootstrap.md"
+      ],
+      "statement_a": "Bootstrap performs memory/baseline setup without onboarding authorship or citation repair and hands foundation work to a user-started Architect.",
+      "statement_b": "New-repository setup runs memory_init and attributed baseline adoption without authoring onboarding or running its fixer, reports the knowledge state and tells the developer to start the Architect; the Architect opens the regular foundation task whose Curator authors against the required memory commit.",
+      "rank_score": 0.7123
+    },
+    {
+      "inv_a": "INV-8MKBTB",
+      "inv_b": "INV-GYCF1R",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "B_STRONGER",
+      "p_action": 0.9364,
+      "probs": {
+        "COEXISTS": 0.0636,
+        "EQUIVALENT": 0.0565,
+        "A_STRONGER": 0.2723,
+        "B_STRONGER": 0.3348,
+        "CONTRADICTS": 0.2727
+      },
+      "cosine": 0.9393,
+      "shared_files_count": 1,
+      "shared_files": [
+        "mcp/src/agents_remember/worktrees/task_retirement.py"
+      ],
+      "statement_a": "Retirement readiness refuses open work of the master leaves and unfinished or unreadable operations of the master own enclosure, while older-layout reports remain facts with status and phase.",
+      "statement_b": "Retirement readiness refuses open work of the master's leaves, and an unfinished or unreadable operation of the master's own enclosure, and an operation report that an older layout kept elsewhere is a fact with its status and phase.",
+      "rank_score": 0.6765
+    },
+    {
+      "inv_a": "INV-MVYAQ0",
+      "inv_b": "INV-Y0S1BZ",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "B_STRONGER",
+      "p_action": 0.8612,
+      "probs": {
+        "COEXISTS": 0.1388,
+        "EQUIVALENT": 0.145,
+        "A_STRONGER": 0.086,
+        "B_STRONGER": 0.5295,
+        "CONTRADICTS": 0.1007
+      },
+      "cosine": 0.8705,
+      "shared_files_count": 0,
+      "shared_files": [],
+      "statement_a": "After a retirement that kept a legacy seat row's file cell, every task_doc write to that seat document is refused by the protection of the retired row, while the seat document can still be read.",
+      "statement_b": "A retired master seat document whose file cell was retained remains readable, and task_doc writes that would sync its retired row deliberately refuse with the words the master is retired.",
+      "rank_score": 0.662
+    },
+    {
+      "inv_a": "INV-AJKQV2",
+      "inv_b": "INV-VPXD65",
+      "fams_a": [
+        "FAM-VNK792"
+      ],
+      "fams_b": [
+        "FAM-VNK792"
+      ],
+      "pred_label": "COEXISTS",
+      "p_action": 0.6312,
+      "probs": {
+        "COEXISTS": 0.3688,
+        "EQUIVALENT": 0.0562,
+        "A_STRONGER": 0.2895,
+        "B_STRONGER": 0.2067,
+        "CONTRADICTS": 0.0788
+      },
+      "cosine": 0.8295,
+      "shared_files_count": 4,
+      "shared_files": [
+        "mcp/src/agents_remember/cli/paseo_launch.py",
+        "mcp/src/agents_remember/cli/role_launch_archive.py",
+        "mcp/src/agents_remember/cli/role_launch_receipts.py",
+        "mcp/tests/test_leaf_agent_archive.py"
+      ],
+      "statement_a": "A leaf closing mark fences prepared starts and deferred held-seat openings under the receipt lock: an unentered creation or unentered deferred held-seat open settles as gone with zero host calls (and waiting messages undelivered), while an entered creation or entered heldOpenPending open settles through the host and archives any retried agent ID minted under BUG-R51 without erasing retirement attribution or archival debt.",
+      "statement_b": "Under the approved terminal/prepared-start exception, a matching closing mark refuses an unentered leaf creation (settling uncreated deferred held seats as gone with zero host calls and zero owed debt across finalize, cleanup, abandon, and preview) and makes an entered creation or heldOpenPending open archive-only on completion and replay (including any retried agent ID) without erasing the retirement record.",
+      "rank_score": 0.635
+    },
+    {
+      "inv_a": "INV-Y0S1BZ",
+      "inv_b": "INV-ZJTNZY",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "B_STRONGER",
+      "p_action": 0.9095,
+      "probs": {
+        "COEXISTS": 0.0905,
+        "EQUIVALENT": 0.0764,
+        "A_STRONGER": 0.2802,
+        "B_STRONGER": 0.3166,
+        "CONTRADICTS": 0.2364
+      },
+      "cosine": 0.8339,
+      "shared_files_count": 1,
+      "shared_files": [
+        "mcp/src/agents_remember/tasks/master_sync.py"
+      ],
+      "statement_a": "A retired master seat document whose file cell was retained remains readable, and task_doc writes that would sync its retired row deliberately refuse with the words the master is retired.",
+      "statement_b": "A task document whose master sync would touch a retired row is refused as a whole and the refusal says that the master is retired, so the seat document of a retired master can be read and can no longer be written through the task tool.",
+      "rank_score": 0.6152
+    },
+    {
+      "inv_a": "INV-2MWAYK",
+      "inv_b": "INV-RW4566",
+      "fams_a": [],
+      "fams_b": [
+        "FAM-QDY93G"
+      ],
+      "pred_label": "EQUIVALENT",
+      "p_action": 0.9685,
+      "probs": {
+        "COEXISTS": 0.0315,
+        "EQUIVALENT": 0.3817,
+        "A_STRONGER": 0.1456,
+        "B_STRONGER": 0.0812,
+        "CONTRADICTS": 0.3599
+      },
+      "cosine": 0.8286,
+      "shared_files_count": 1,
+      "shared_files": [
+        "mcp/tests/test_paseo_install_contract.py"
+      ],
+      "statement_a": "The Paseo host release is one exact version named by the packaged build contract together with the whole npm lock, every reader takes that version from the contract, and the retired settings-selected version never changes it.",
+      "statement_b": "The packaged contract selects the host release and whole npm lock, and retired settings selectors never change that release.",
+      "rank_score": 0.5529
+    },
+    {
+      "inv_a": "INV-MVYAQ0",
+      "inv_b": "INV-ZJTNZY",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "B_STRONGER",
+      "p_action": 0.7549,
+      "probs": {
+        "COEXISTS": 0.2451,
+        "EQUIVALENT": 0.0509,
+        "A_STRONGER": 0.2453,
+        "B_STRONGER": 0.3367,
+        "CONTRADICTS": 0.122
+      },
+      "cosine": 0.8645,
+      "shared_files_count": 0,
+      "shared_files": [],
+      "statement_a": "After a retirement that kept a legacy seat row's file cell, every task_doc write to that seat document is refused by the protection of the retired row, while the seat document can still be read.",
+      "statement_b": "A task document whose master sync would touch a retired row is refused as a whole and the refusal says that the master is retired, so the seat document of a retired master can be read and can no longer be written through the task tool.",
+      "rank_score": 0.5472
+    },
+    {
+      "inv_a": "INV-D0QATN",
+      "inv_b": "INV-K6HXG4",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "B_STRONGER",
+      "p_action": 0.7067,
+      "probs": {
+        "COEXISTS": 0.2933,
+        "EQUIVALENT": 0.0646,
+        "A_STRONGER": 0.1375,
+        "B_STRONGER": 0.3334,
+        "CONTRADICTS": 0.1712
+      },
+      "cosine": 0.8113,
+      "shared_files_count": 2,
+      "shared_files": [
+        "dashboard/src/cockpit/PaseoChatFrame.tsx",
+        "dashboard/src/cockpit/paseoFrameControl.ts"
+      ],
+      "statement_a": "Chats keeps one persistent native frame across dashboard view/result changes and supported ready-channel execution steering. It adds no stronger draft/scroll guarantee than native application behavior. Explicit Retry while unavailable (ready Retry resends ar.open without reload), host return, silence after an open-request deadline plus unanswered ping, subsequent unavailable selection after load timeout, and explicit lack of open-agent capability are the qualified new-generation paths; a responsive late answer, a post-onLoad readiness timeout, and the 45 s outer cold-load cap settle without reloading while accepting late ready or pong. When control is unavailable without an explicit plug-in report lacking open-agent, an unconfirmed URL-landed agent is not in reach and keeps the waiting notice with Retry.",
+      "statement_b": "When control is unavailable without an explicit plug-in report lacking open-agent capability, an unconfirmed URL-landed agent is not treated as in-reach and instead displays a bounded waiting notice with Retry while late ready still opens the chat and restores document-page mode via ar.page.",
+      "rank_score": 0.5201
+    },
+    {
+      "inv_a": "INV-1BRT5DX6",
+      "inv_b": "INV-4RERAJCC",
+      "fams_a": [
+        "FAM-33YQGFXE"
+      ],
+      "fams_b": [
+        "FAM-33YQGFXE"
+      ],
+      "pred_label": "COEXISTS",
+      "p_action": 0.6808,
+      "probs": {
+        "COEXISTS": 0.3192,
+        "EQUIVALENT": 0.0524,
+        "A_STRONGER": 0.2606,
+        "B_STRONGER": 0.203,
+        "CONTRADICTS": 0.1649
+      },
+      "cosine": 0.8831,
+      "shared_files_count": 1,
+      "shared_files": [
+        "mcp/src/agents_remember/serving/projections/snapshots_impl/_task_documents.py"
+      ],
+      "statement_a": "The bounded task-document body projection retains the corpus-projection equivalence boundary for leaf, master, standalone and sprint documents by using validated addressed TaskDocuments: graph-named masters and their explicitly listed children, plus the owning master and its listed task documents for ordinary dependency facts. It does not rely on a graph-master-only join.",
+      "statement_b": "A task-document body read avoids canonical task-corpus enumeration: it opens the requested document, graph-named masters and their explicitly listed child documents for graph annotation, and the owning master with its explicit task files for ordinary dependency facts. It separately reads task-addressed direct-grant records; retained legacy unaddressed grants use their explicit fallback, not a constant-I/O guarantee.",
+      "rank_score": 0.4969
+    },
+    {
+      "inv_a": "INV-25E23P",
+      "inv_b": "INV-A6TJRJ",
+      "fams_a": [],
+      "fams_b": [],
+      "pred_label": "A_STRONGER",
+      "p_action": 0.7531,
+      "probs": {
+        "COEXISTS": 0.2469,
+        "EQUIVALENT": 0.0528,
+        "A_STRONGER": 0.3371,
+        "B_STRONGER": 0.1068,
+        "CONTRADICTS": 0.2565
+      },
+      "cosine": 0.8565,
+      "shared_files_count": 1,
+      "shared_files": [
+        "mcp/tests/test_role_instruction_corpus_policies.py"
+      ],
+      "statement_a": "When the resolved memory layer holds `system/task-publication.md`, the Manager follows it: claiming a leaf assigns its issue and sets In progress before the start; after the landing and both pushes, close the issue. Without that file, publish nothing.",
+      "statement_b": "When a repository's resolved memory carries `system/task-publication.md`, the Architect follows it and registering a leaf creates that leaf's open linked issue; where that file is absent, nothing is published at registration.",
+      "rank_score": 0.4651
+    },
+    {
+      "inv_a": "INV-JM868W",
+      "inv_b": "INV-PPGGTW",
+      "fams_a": [
+        "FAM-71PC5P"
+      ],
+      "fams_b": [
+        "FAM-71PC5P"
+      ],
+      "pred_label": "B_STRONGER",
+      "p_action": 0.7224,
+      "probs": {
+        "COEXISTS": 0.2776,
+        "EQUIVALENT": 0.0557,
+        "A_STRONGER": 0.1117,
+        "B_STRONGER": 0.3548,
+        "CONTRADICTS": 0.2002
+      },
+      "cosine": 0.7868,
+      "shared_files_count": 0,
+      "shared_files": [],
+      "statement_a": "knowledge_diff is bounded, names omissions and absent selectors, and discloses loose-object capture.",
+      "statement_b": "Knowledge diff names the two compared trees, counts changes, names decision-asking changed records up to the list bound, and locates a caller-readable report of the selected comparison; absent selectors are refused, and per-file patch cuts are disclosed in the report.",
+      "rank_score": 0.4109
+    }
+  ],
+  "top40_ungrouped_placements": [
+    {
+      "inv_id": "INV-QZW2X2",
+      "statement": "A role agent's hand-over, blocked-outside-authority notice, and non-Manager statement of what it awaits reach the waiting agent with role_message; its own chat text is an answer only for a sender that waits on its own call, except that a Manager awaiting a working child or an already-sent developer question with no independent work left records that wait locally in its end line and status file (declaring a valid named wait) and sends no message for that wait. The Manager's local line is `WAITING FOR <child|developer>:`. A message from the awaited agent ends the open wait on that agent, so a later declaration that names it is a new wait whose earlier request no longer counts and the parent gets the line once for the new wait unless the agent is the seat's own child or the name is developer; a message from another agent resets the answered-check run, and an undeclared end then ends the wait.",
+      "files": [
+        "mcp/src/agents_remember/cli/role_launch_preparation.py",
+        "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts",
+        "mcp/src/agents_remember/package_data/paseo_plugin/server/awaited_agents.ts",
+        "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts",
+        "mcp/tests/test_role_instruction_wording.py",
+        "skills/l-01-agent-lifecycles/SKILL.md"
+      ],
+      "recommended_family_id": "FAM-7AEA19",
+      "recommended_family_title": "The developer question chain",
+      "prob": 0.9531,
+      "cosine": 0.775,
+      "shared_files": 5,
+      "runner_up": {
+        "family_id": "FAM-ZWJ8XR",
+        "family_title": "Bounded wake context with complete recoverable message payloads",
+        "prob": 0.0557,
+        "cosine": 0.6763,
+        "shared_files": 0
+      }
+    },
+    {
+      "inv_id": "INV-X22A1K",
+      "statement": "Closeout may carry a leaf's recorded route review over a changed candidate tree only when its plane-stamped base is ancestral, incoming and reviewed paths are disjoint, and the current delta exactly preserves the reviewed pathname bytes, blobs and modes.",
+      "files": [
+        "mcp/src/agents_remember/kernel/git_command.py",
+        "mcp/src/agents_remember/tasks/document_field_effects.py",
+        "mcp/src/agents_remember/tasks/route_review.py",
+        "mcp/src/agents_remember/worktrees/integration/closeout/door_evidence.py",
+        "mcp/src/agents_remember/worktrees/route_review.py",
+        "mcp/tests/test_route_review_clean_sync_door.py"
+      ],
+      "recommended_family_id": "FAM-CZZ8N4",
+      "recommended_family_title": "Final validation follows the code pass",
+      "prob": 0.9843,
+      "cosine": 0.5788,
+      "shared_files": 3,
+      "runner_up": {
+        "family_id": "FAM-7NBVYB",
+        "family_title": "Review credit follows the retained revision",
+        "prob": 0.9061,
+        "cosine": 0.6172,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-4T6KSE",
+      "statement": "AR reads the host's usage report in one place and for the limit only: a report holds work solely on an unsuppressed exhausted account-wide window, and enabled extra usage, positive credits, or window-scoped suppression releases covered windows.",
+      "files": [
+        "mcp/src/agents_remember/observer/provider_limits.py",
+        "mcp/src/agents_remember/package_data/paseo_plugin/server/provider_limits.ts",
+        "mcp/src/agents_remember/serving/paseo/provider_limits.py",
+        "mcp/test_support/agents_remember_test_support/code_quality/projection_types.py",
+        "mcp/tests/test_observer_no_computed_counter.py",
+        "mcp/tests/test_paseo_usage_reports.py"
+      ],
+      "recommended_family_id": "FAM-FD58VB",
+      "recommended_family_title": "Early limit resets and window-scoped suppressions reach seats reliably",
+      "prob": 0.9812,
+      "cosine": 0.6684,
+      "shared_files": 3,
+      "runner_up": {
+        "family_id": "FAM-QDY93G",
+        "family_title": "One build-owned host lifecycle",
+        "prob": 0.043,
+        "cosine": 0.5414,
+        "shared_files": 0
+      }
+    },
+    {
+      "inv_id": "INV-P1QKHK",
+      "statement": "A selected subject carries each side's own recorded revision display version, and visible revision numbers and statement labels use only those versions, including when an invariant has no family rows.",
+      "files": [
+        "dashboard/src/data/reviewFamily.ts",
+        "dashboard/src/panels/review/IntentWordDiff.test.tsx",
+        "dashboard/src/panels/review/ReviewWorkspace.tsx",
+        "dashboard/src/panels/review/SubjectReview.tsx",
+        "dashboard/src/panels/review/reading/ReviewPage.selection.test.tsx",
+        "mcp/src/agents_remember/application/review_revision_comparison.py"
+      ],
+      "recommended_family_id": "FAM-R6R095RW",
+      "recommended_family_title": "Coherent intent and source review",
+      "prob": 0.9812,
+      "cosine": 0.5745,
+      "shared_files": 3,
+      "runner_up": {
+        "family_id": "FAM-7NBVYB",
+        "family_title": "Review credit follows the retained revision",
+        "prob": 0.7422,
+        "cosine": 0.5482,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-AYMK61",
+      "statement": "A persistent knowledge index is reused only for the same memory-tree key, index format and record-model revision; the loaded serving build's source digest is recorded in the index and reported as metadata, never part of the identity, and an unknown loaded identity keeps an unshared private file under one eviction.",
+      "files": [
+        "mcp/src/agents_remember/cli/knowledge_index.py",
+        "mcp/src/agents_remember/memory/carryover.py",
+        "mcp/src/agents_remember/memory/knowledge_index/build.py",
+        "mcp/src/agents_remember/memory/knowledge_index/cache.py",
+        "mcp/src/agents_remember/memory/knowledge_index/query.py",
+        "mcp/src/agents_remember/memory/knowledge_index/schema.py"
+      ],
+      "recommended_family_id": "FAM-7NBVYB",
+      "recommended_family_title": "Review credit follows the retained revision",
+      "prob": 0.9788,
+      "cosine": 0.587,
+      "shared_files": 3,
+      "runner_up": {
+        "family_id": "FAM-ZPQR9K",
+        "family_title": "Bounded drafting and verification queries on knowledge_read",
+        "prob": 0.0829,
+        "cosine": 0.6271,
+        "shared_files": 2
+      }
+    },
+    {
+      "inv_id": "INV-R9CTWA",
+      "statement": "The page store admits WebM and MP4 videos, and readiness refuses autoplay, loop and audio or video without controls.",
+      "files": [
+        "mcp/src/agents_remember/application/review_frame_store.py",
+        "mcp/src/agents_remember/canvas/canvas-prospective-load.mjs",
+        "mcp/src/agents_remember/canvas/readiness.py",
+        "mcp/src/agents_remember/models/knowledge/review_frame.py",
+        "mcp/tests/test_canvas_readiness.py",
+        "mcp/tests/test_review_frame_store.py"
+      ],
+      "recommended_family_id": "FAM-GPNRVQ",
+      "recommended_family_title": "Comparison-bound evidence and its durable frames",
+      "prob": 0.9782,
+      "cosine": 0.4523,
+      "shared_files": 3,
+      "runner_up": {
+        "family_id": "FAM-AWDGE2",
+        "family_title": "Recorded-comparison page with open main review",
+        "prob": 0.07,
+        "cosine": 0.4974,
+        "shared_files": 0
+      }
+    },
+    {
+      "inv_id": "INV-VCAREW",
+      "statement": "The public install route is distinguishable from direct provision, foreign package identity refuses before writes, and real controlled child exclusion/environment propagation preserve the install-child lock and supplied XDG roots.",
+      "files": [
+        "mcp/tests/pnt_sandbox_test_support.py",
+        "mcp/tests/test_pnt_sandbox.py",
+        "scripts/pnt_sandbox/build_tool_calls.py",
+        "scripts/pnt_sandbox/environment.py",
+        "scripts/pnt_sandbox/operations.py"
+      ],
+      "recommended_family_id": "FAM-R37SRZ",
+      "recommended_family_title": "The sandbox tool-call helper's host admission",
+      "prob": 0.9739,
+      "cosine": 0.579,
+      "shared_files": 3,
+      "runner_up": {
+        "family_id": "FAM-6M4B49",
+        "family_title": "single-user-settings-path",
+        "prob": 0.0526,
+        "cosine": 0.5883,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-2ANNY5",
+      "statement": "A running provider subagent is work while its seat's session is open: it is counted, its age runs from when it started, and a seat that holds one is not idle.",
+      "files": [
+        "mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts",
+        "mcp/src/agents_remember/package_data/paseo_plugin/server/subagents.test.ts"
+      ],
+      "recommended_family_id": "FAM-14NZRC",
+      "recommended_family_title": "One host-driven native task entry",
+      "prob": 0.9934,
+      "cosine": 0.5944,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-120T9N",
+        "family_title": "A seat's threads share one seat server of their build",
+        "prob": 0.0965,
+        "cosine": 0.6279,
+        "shared_files": 0
+      }
+    },
+    {
+      "inv_id": "INV-XEQ0TR",
+      "statement": "The Explainer review-presenter capability text instructs Stage 1 knowledge_read (impact, search, records) against bound trees/memory paired with trees/code within the 1,500-word budget (1,469 words), with its packaged copy regenerated via write_generated_capability_copy and enforced by test_canvas_capsule_text.py.",
+      "files": [
+        "mcp/src/agents_remember/canvas/review-presenter.md",
+        "mcp/tests/test_canvas_capsule_text.py"
+      ],
+      "recommended_family_id": "FAM-MS7NC5",
+      "recommended_family_title": "Comparison-scoped explainer authoring",
+      "prob": 0.9934,
+      "cosine": 0.6456,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-AWDGE2",
+        "family_title": "Recorded-comparison page with open main review",
+        "prob": 0.1048,
+        "cosine": 0.6331,
+        "shared_files": 0
+      }
+    },
+    {
+      "inv_id": "INV-0ZE4W6",
+      "statement": "The build and every Update prepare the packet for exactly the bound comparison, recorded or planned, through the comparison owner. A measured loss is carried. An absent input is a named refusal. A planned comparison\u2019s packets are supplemental receipts, and its owner and reference are its own. A leaf with an agreed revision carries that revision\u2019s manifest and its reference folder as receipts in every packet.",
+      "files": [
+        "mcp/src/agents_remember/application/review_evidence_packet.py",
+        "mcp/src/agents_remember/application/review_explainer_receipts.py",
+        "mcp/src/agents_remember/canvas/explainer_maintenance.py",
+        "mcp/src/agents_remember/canvas/explainer_service.py",
+        "mcp/src/agents_remember/models/knowledge/review_frame.py",
+        "mcp/src/agents_remember/serving/explainer.py"
+      ],
+      "recommended_family_id": "FAM-GPNRVQ",
+      "recommended_family_title": "Comparison-bound evidence and its durable frames",
+      "prob": 0.9919,
+      "cosine": 0.7325,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-MS7NC5",
+        "family_title": "Comparison-scoped explainer authoring",
+        "prob": 0.8369,
+        "cosine": 0.6087,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-R1R0Q8",
+      "statement": "The Lean citation scanner binds each source-written name in a simple or bracketed alias command at the command's keyword line and through the end of its target.",
+      "files": [
+        "mcp/src/agents_remember/memory_quality/style/citations/lean_aliases.py",
+        "mcp/src/agents_remember/memory_quality/style/citations/lean_declarations.py",
+        "mcp/tests/test_lean_symbol_anchors.py"
+      ],
+      "recommended_family_id": "FAM-04M3Z0",
+      "recommended_family_title": "Source-written Lean declarations keep their identity through symbol anchoring",
+      "prob": 0.9916,
+      "cosine": 0.6654,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-BWQ4XYF9",
+        "family_title": "Member realization regions in family review",
+        "prob": 0.1308,
+        "cosine": 0.382,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-YETAXG",
+      "statement": "Archive, copies and cleanup owners stay within the armed hard and soft size rails through extraction before addition.",
+      "files": [
+        "mcp/src/agents_remember/application/dataset_copy_survey.py",
+        "mcp/src/agents_remember/application/task_docs/task_sprint_archive_moves.py",
+        "mcp/src/agents_remember/application/task_docs/task_sprint_archive_records.py",
+        "mcp/src/agents_remember/worktrees/modules/terminal_branch_retirement.py"
+      ],
+      "recommended_family_id": "FAM-KVC8JB",
+      "recommended_family_title": "A sprint archive is admitted, bounded and custodial as one operation",
+      "prob": 0.99,
+      "cosine": 0.5562,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-SDS92V",
+        "family_title": "No production canonical knowledge database",
+        "prob": 0.6905,
+        "cosine": 0.5255,
+        "shared_files": 0
+      }
+    },
+    {
+      "inv_id": "INV-NJ51EA",
+      "statement": "A healthy crossing append now cuts oldest whole rows to leave room for the incoming row and writes it under one lock acquisition, and every sibling workspace append obeys the same admission; the river never stands over the ceiling after an append.",
+      "files": [
+        "mcp/src/agents_remember/observer/event_retention.py",
+        "mcp/src/agents_remember/observer/store.py",
+        "mcp/tests/test_tool_event_river.py"
+      ],
+      "recommended_family_id": "FAM-V8AH28",
+      "recommended_family_title": "Completed host-path tool calls land one bounded, attributed river row; failed writes are counted and restarts promise nothing",
+      "prob": 0.9884,
+      "cosine": 0.5991,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-DGPZ0R",
+        "family_title": "A row that answers the worklist answers every gate",
+        "prob": 0.1106,
+        "cosine": 0.5184,
+        "shared_files": 0
+      }
+    },
+    {
+      "inv_id": "INV-X1ADJP",
+      "statement": "Knowledge has one shared tree, Markdown renderer and code primitive instead of its former private renderers.",
+      "files": [
+        "dashboard/src/grammar/ExplorerTree.tsx",
+        "dashboard/src/grammar/Markdown.tsx",
+        "dashboard/src/panels/file-viewer/FilePane.tsx"
+      ],
+      "recommended_family_id": "FAM-KYDGK6",
+      "recommended_family_title": "The knowledge document reads in one place",
+      "prob": 0.988,
+      "cosine": 0.6243,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-AWDGE2",
+        "family_title": "Recorded-comparison page with open main review",
+        "prob": 0.0634,
+        "cosine": 0.5955,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-WZR89C",
+      "statement": "The tokens of a single event stay as a fact of its event; a row of the Event River may show them as the size of that one answer.",
+      "files": [
+        "mcp/src/agents_remember/observer/tool_events.py",
+        "mcp/tests/test_observer_no_computed_counter.py",
+        "mcp/tests/test_tool_event_river.py"
+      ],
+      "recommended_family_id": "FAM-V8AH28",
+      "recommended_family_title": "Completed host-path tool calls land one bounded, attributed river row; failed writes are counted and restarts promise nothing",
+      "prob": 0.9876,
+      "cosine": 0.5375,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-8SX6BT",
+        "family_title": "One bounded answer with its record",
+        "prob": 0.0316,
+        "cosine": 0.5795,
+        "shared_files": 0
+      }
+    },
+    {
+      "inv_id": "INV-VTGJJK",
+      "statement": "The native role launcher composes one explicitly selected supported role source followed by one applicable operation source, keeps canonical task and workspace facts in the separate handover, and injects no shared core block; missing, unsupported, inapplicable or conflicting selection is reported instead of inferred.",
+      "files": [
+        "mcp/src/agents_remember/models/role_capsules/compiler.py",
+        "mcp/tests/test_role_capsule_compiler.py",
+        "skills/l-01-agent-lifecycles/SKILL.md",
+        "skills/l-01-agent-lifecycles/composition-manifest.json"
+      ],
+      "recommended_family_id": "FAM-N36SWD",
+      "recommended_family_title": "Selected stage and immutable detail delivery",
+      "prob": 0.9869,
+      "cosine": 0.6057,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-8DPMB4",
+        "family_title": "Delivered l-01 pointers resolve, and each action has one",
+        "prob": 0.9451,
+        "cosine": 0.6435,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-D0QATN",
+      "statement": "Chats keeps one persistent native frame across dashboard view/result changes and supported ready-channel execution steering. It adds no stronger draft/scroll guarantee than native application behavior. Explicit Retry while unavailable (ready Retry resends ar.open without reload), host return, silence after an open-request deadline plus unanswered ping, subsequent unavailable selection after load timeout, and explicit lack of open-agent capability are the qualified new-generation paths; a responsive late answer, a post-onLoad readiness timeout, and the 45 s outer cold-load cap settle without reloading while accepting late ready or pong. When control is unavailable without an explicit plug-in report lacking open-agent, an unconfirmed URL-landed agent is not in reach and keeps the waiting notice with Retry.",
+      "files": [
+        "dashboard/src/cockpit/Cockpit.tsx",
+        "dashboard/src/cockpit/PaseoChatFrame.tsx",
+        "dashboard/src/cockpit/RoleChats.tsx",
+        "dashboard/src/cockpit/paseoFrameControl.ts"
+      ],
+      "recommended_family_id": "FAM-8GST1A",
+      "recommended_family_title": "Native chat navigation and scoped review-seat selection",
+      "prob": 0.966,
+      "cosine": 0.7349,
+      "shared_files": 3,
+      "runner_up": {
+        "family_id": "FAM-JY9AN3",
+        "family_title": "The selected document's agent chat appears, or the pane names its problem",
+        "prob": 0.2911,
+        "cosine": 0.8008,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-310NFF",
+      "statement": "The serving lifespan reaches usage reads and turn ends through the injected host, imports no bridge module, and the provider-limit layering test asserts both.",
+      "files": [
+        "mcp/src/agents_remember/serving/_app_lifespan.py",
+        "mcp/tests/test_provider_limit_layering.py"
+      ],
+      "recommended_family_id": "FAM-FD58VB",
+      "recommended_family_title": "Early limit resets and window-scoped suppressions reach seats reliably",
+      "prob": 0.9856,
+      "cosine": 0.5719,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-TYKA3T",
+        "family_title": "The reviewer's leaf-wide worklist in a child process",
+        "prob": 0.0992,
+        "cosine": 0.4682,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-M01WK7",
+      "statement": "The head of a task page draws its facts as a strip of labelled facts with the label above the value, and the primary requirement stands there as its link while its text stands once, under Requirements.",
+      "files": [
+        "dashboard/src/panels/detail-panel/docHead.tsx",
+        "dashboard/src/panels/detail-panel/model.ts"
+      ],
+      "recommended_family_id": "FAM-HJDGAQ",
+      "recommended_family_title": "Fixed document-page content continuity",
+      "prob": 0.9852,
+      "cosine": 0.5088,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-06ZJJ0",
+        "family_title": "Compact major progress with complete child reading",
+        "prob": 0.9693,
+        "cosine": 0.5436,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-JZD1F5",
+      "statement": "The closeout docstring states that a partial publication with failed expected-old takeback may retain a reachable commit while preparations restore, whereas proof failure after successful publication return leaves preparations in place.",
+      "files": [
+        "mcp/src/agents_remember/worktrees/modules/closeout_external.py",
+        "mcp/src/agents_remember/worktrees/modules/git.py"
+      ],
+      "recommended_family_id": "FAM-61DY2V",
+      "recommended_family_title": "Gated leaf publication",
+      "prob": 0.9843,
+      "cosine": 0.6771,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-7NBVYB",
+        "family_title": "Review credit follows the retained revision",
+        "prob": 0.5347,
+        "cosine": 0.5856,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-RQ2ZB8",
+      "statement": "A launcher metadata request reads choices from the configured Paseo runtime. The panel requests feature options for the shown provider and model when it has no held answer for that pair. A new role start reads provider and model metadata and checks features for its resolved pair when needed. Within one operation the answer may be shared, but no process-lifetime cache controls later views or starts. Unavailable parts use the shared last successful answer with its timestamp; a part with no current or saved answer leaves configured values unchecked. Known agent/model/effort choices are validated before workspace or enclosure creation. Launcher rechecks, role-start preparation, tool-server checks, caller-harness checks, settings initialization and settings-driven explainer starts use this same resolver and saved-part policy.",
+      "files": [
+        "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx",
+        "dashboard/src/cockpit/roleChatOptionsLoader.ts",
+        "dashboard/src/cockpit/roleLaunchModel.ts",
+        "mcp/src/agents_remember/application/user_settings_init.py",
+        "mcp/src/agents_remember/cli/paseo_bridge.py",
+        "mcp/src/agents_remember/cli/paseo_catalog.py"
+      ],
+      "recommended_family_id": "FAM-N17BB4",
+      "recommended_family_title": "launch-choices-resolve-against-host-offerings",
+      "prob": 0.9639,
+      "cosine": 0.8379,
+      "shared_files": 3,
+      "runner_up": {
+        "family_id": "FAM-RT2XDA",
+        "family_title": "The launcher strip carries no execution prose and keeps the report one action away",
+        "prob": 0.8207,
+        "cosine": 0.7612,
+        "shared_files": 3
+      }
+    },
+    {
+      "inv_id": "INV-CHNC1N",
+      "statement": "An explicitly selected taskless Architect or Investigator at Projects uses the supplied developer request and asks only for missing outcome and registered repository, or missing concern and report scope; it creates no inferred repository, sprint, master or task identity. Investigator concern scope is any kind, and the earlier system-specialist read spelling has that canonical meaning.",
+      "files": [
+        "skills/l-01-agent-lifecycles/SKILL.md",
+        "skills/l-01-agent-lifecycles/composition-manifest.json",
+        "skills/l-01-agent-lifecycles/operations/orientation.md",
+        "skills/l-01-agent-lifecycles/roles/architect.md",
+        "skills/l-01-agent-lifecycles/roles/investigator.md"
+      ],
+      "recommended_family_id": "FAM-TYQYTP",
+      "recommended_family_title": "One scoped investigation produces a report without acquiring leaf mutation authority",
+      "prob": 0.9833,
+      "cosine": 0.7571,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-N36SWD",
+        "family_title": "Selected stage and immutable detail delivery",
+        "prob": 0.8196,
+        "cosine": 0.5776,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-03CT75",
+      "statement": "The native Explainer changed-history and grade-refresh readers deliver exact blob bytes from private spools without retaining a duplicate transport body.",
+      "files": [
+        "mcp/src/agents_remember/application/review_evidence_read.py",
+        "mcp/src/agents_remember/canvas/explainer_target.py",
+        "mcp/tests/test_explainer_worktrees.py",
+        "mcp/tests/test_review_evidence_eof.py"
+      ],
+      "recommended_family_id": "FAM-GPNRVQ",
+      "recommended_family_title": "Comparison-bound evidence and its durable frames",
+      "prob": 0.9818,
+      "cosine": 0.6001,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-AWDGE2",
+        "family_title": "Recorded-comparison page with open main review",
+        "prob": 0.1274,
+        "cosine": 0.6216,
+        "shared_files": 0
+      }
+    },
+    {
+      "inv_id": "INV-EPF322",
+      "statement": "A structural memory merge updates only modeled paths and preserves Git's mode, object ID and stages for each unmodeled path.",
+      "files": [
+        "mcp/src/agents_remember/memory/conversion/crossing_sync.py",
+        "mcp/src/agents_remember/worktrees/knowledge_crossing.py",
+        "mcp/tests/test_knowledge_crossing_git_paths.py"
+      ],
+      "recommended_family_id": "FAM-Q0MQAE",
+      "recommended_family_title": "The structural merge aligns reference numbers",
+      "prob": 0.9818,
+      "cosine": 0.6159,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-7NBVYB",
+        "family_title": "Review credit follows the retained revision",
+        "prob": 0.3344,
+        "cosine": 0.5866,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-Q432XE",
+      "statement": "Authored ceilings, semantic assignments and routing exceptions remain separate from generated instruction measurements and wording.",
+      "files": [
+        "mcp/src/agents_remember/models/role_capsules/details.py",
+        "mcp/src/agents_remember/models/role_capsules/manifest_derived.py",
+        "mcp/tests/test_instruction_digest_renewal.py",
+        "mcp/tests/test_instruction_manifest_renewal.py",
+        "mcp/tests/test_instruction_pointer_renewal.py",
+        "scripts/instruction_renewal/pointers.py"
+      ],
+      "recommended_family_id": "FAM-N36SWD",
+      "recommended_family_title": "Selected stage and immutable detail delivery",
+      "prob": 0.9818,
+      "cosine": 0.4916,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-8DPMB4",
+        "family_title": "Delivered l-01 pointers resolve, and each action has one",
+        "prob": 0.9806,
+        "cosine": 0.5132,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-B3FPFJ",
+      "statement": "The --config help of the memory-citations, removed-stores and knowledge-bootstrap subcommands states that an omitted --config reads the user settings file (agents-remember-settings.json under XDG_CONFIG_HOME or ~/.config), whatever the current directory, as discover_config() does; no --config help of the umbrella parser claims working- or current-directory discovery.",
+      "files": [
+        "mcp/src/agents_remember/cli/discovery.py",
+        "mcp/src/agents_remember/cli/knowledge_bootstrap.py",
+        "mcp/src/agents_remember/cli/memory_citations.py",
+        "mcp/src/agents_remember/cli/removed_stores.py",
+        "mcp/tests/test_cli_discovery.py"
+      ],
+      "recommended_family_id": "FAM-P7XS4J",
+      "recommended_family_title": "One tool-server settings home, named in every discovered run",
+      "prob": 0.9812,
+      "cosine": 0.7371,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-CR0HHJ",
+        "family_title": "Removal keeps one host plane and truthful legacy-state boundaries",
+        "prob": 0.2742,
+        "cosine": 0.619,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-ZEV1G9",
+      "statement": "The memory holds two record kinds beside the ten kinds it already has: a weakness, which names the code place whose waste, fault or debt it records, and a dependent, which names one document, every place that document stands on, and any open explicit deferrals (omitted when empty).",
+      "files": [
+        "mcp/src/agents_remember/models/knowledge_files/documents.py",
+        "mcp/src/agents_remember/models/knowledge_files/ids.py",
+        "mcp/src/agents_remember/models/knowledge_files/records.py"
+      ],
+      "recommended_family_id": "FAM-FQ8TF2",
+      "recommended_family_title": "Dependent deferrals and pre-base staleness flags across writes, syncs and gates",
+      "prob": 0.9812,
+      "cosine": 0.6142,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-PBAB60",
+        "family_title": "Weakness closure remains attributable across publication",
+        "prob": 0.6848,
+        "cosine": 0.6046,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-TMFQYP",
+      "statement": "Positive local tray bounds refuse excess picks and images by name before retention or Send, and the server independently bounds the request and decoded message before filing.",
+      "files": [
+        "dashboard/src/tray/TrayPanel.tsx",
+        "dashboard/src/tray/trayModel.ts",
+        "dashboard/src/tray/trayPreferences.test.ts",
+        "dashboard/src/tray/trayPreferences.ts",
+        "dashboard/src/tray/trayStore.test.ts",
+        "dashboard/src/tray/trayStore.ts"
+      ],
+      "recommended_family_id": "FAM-DB8S4B",
+      "recommended_family_title": "Attributable developer Send and recoverable picked payload",
+      "prob": 0.9595,
+      "cosine": 0.6762,
+      "shared_files": 3,
+      "runner_up": {
+        "family_id": "FAM-S140B6",
+        "family_title": "Native held delivery preserves order through recovery and bounded rotation",
+        "prob": 0.0182,
+        "cosine": 0.6173,
+        "shared_files": 0
+      }
+    },
+    {
+      "inv_id": "INV-RS2QK8",
+      "statement": "Every verdict has a Catalog Binding section naming the review type, the catalogs its table gives and, for each conditional catalog, whether it is bound and why; doctrine is bound when role files are included.",
+      "files": [
+        "skills/l-01-agent-lifecycles/roles/reviewer.md",
+        "skills/l-01-agent-lifecycles/templates/verdict.md"
+      ],
+      "recommended_family_id": "FAM-7NBVYB",
+      "recommended_family_title": "Review credit follows the retained revision",
+      "prob": 0.9788,
+      "cosine": 0.5862,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-83BTBD",
+        "family_title": "The leaf's seats run their loop directly",
+        "prob": 0.9689,
+        "cosine": 0.5617,
+        "shared_files": 2
+      }
+    },
+    {
+      "inv_id": "INV-8AQ8DT",
+      "statement": "Every hand-over refusal is a ValueError, so a held seat's opener answers cannot-open and releases its delivery claim while the retry route answers 409.",
+      "files": [
+        "mcp/src/agents_remember/cli/role_handover_restore.py",
+        "mcp/tests/test_paseo_agent_tools.py"
+      ],
+      "recommended_family_id": "FAM-40M4RD",
+      "recommended_family_title": "A bounded, request-owned hand-over locator keeps the recovery note fitting at any folder depth or home length",
+      "prob": 0.9785,
+      "cosine": 0.5537,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-Q5J2ZC",
+        "family_title": "Named refusal with the known way out at every disabled route",
+        "prob": 0.2818,
+        "cosine": 0.5644,
+        "shared_files": 0
+      }
+    },
+    {
+      "inv_id": "INV-MXVTB7",
+      "statement": "A master's structural merge opens crossing history when it parks before commit, restores only checkpoint-owned closing state if continuation refuses, preserves later crossing rows, and retires close checkpoints after verified commit or rollback.",
+      "files": [
+        "mcp/src/agents_remember/worktrees/knowledge_crossing.py",
+        "mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py",
+        "mcp/tests/test_crossing_history_interruption.py",
+        "mcp/tests/test_worktree_sync_crossing_history.py"
+      ],
+      "recommended_family_id": "FAM-Q0MQAE",
+      "recommended_family_title": "The structural merge aligns reference numbers",
+      "prob": 0.9782,
+      "cosine": 0.6646,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-1SEJYW",
+        "family_title": "Parked work restoration and safe sync cancellation",
+        "prob": 0.1316,
+        "cosine": 0.6851,
+        "shared_files": 0
+      }
+    },
+    {
+      "inv_id": "INV-X0VQ3D",
+      "statement": "core/every-role.md holds the concise role-filtered Tier-0 invariant kernel (including updated AU11.6 naming wire_budget.py ceilings, pinned refused-write recovery, and verbatim retire_child and named-wait rules) while every unit moved out transitions to disposition 'reference' in core/digest-map.json with all 170 units accounted for and zero duplicate copies.",
+      "files": [
+        "mcp/tests/test_instruction_digest_renewal.py",
+        "mcp/tests/test_l84_r1_05_wording_pin.py",
+        "skills/l-01-agent-lifecycles/core/authority.md",
+        "skills/l-01-agent-lifecycles/core/digest-map.json",
+        "skills/l-01-agent-lifecycles/core/every-role.md"
+      ],
+      "recommended_family_id": "FAM-8DPMB4",
+      "recommended_family_title": "Delivered l-01 pointers resolve, and each action has one",
+      "prob": 0.9782,
+      "cosine": 0.6255,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-N36SWD",
+        "family_title": "Selected stage and immutable detail delivery",
+        "prob": 0.9384,
+        "cosine": 0.5978,
+        "shared_files": 2
+      }
+    },
+    {
+      "inv_id": "INV-MRHE25",
+      "statement": "Each selected subject revision names its writer from that side's exact recorded history, distinguishes an unrecorded writer from unread history, and gives a moved, unjudged change one source chip unless the reviewed leaf wrote it.",
+      "files": [
+        "dashboard/src/data/review.ts",
+        "dashboard/src/data/reviewFamily.ts",
+        "dashboard/src/panels/review/ReviewWorkspace.family.test.tsx",
+        "dashboard/src/panels/review/ReviewWorkspace.tsx",
+        "dashboard/src/panels/review/reading/ReviewPage.selection.test.tsx",
+        "mcp/src/agents_remember/application/knowledge_review.py"
+      ],
+      "recommended_family_id": "FAM-7NBVYB",
+      "recommended_family_title": "Review credit follows the retained revision",
+      "prob": 0.9769,
+      "cosine": 0.6142,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-R6R095RW",
+        "family_title": "Coherent intent and source review",
+        "prob": 0.1048,
+        "cosine": 0.5787,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-YN12TG",
+      "statement": "The helper's report keeps ok, packageRoot, results and error with their meanings and adds host, and the tooling's own requests carry the sandbox and its port so the sandbox's corpus and host install are admitted and behave as before.",
+      "files": [
+        "scripts/pnt_sandbox/build_tool_calls.py",
+        "scripts/pnt_sandbox/builder.py",
+        "scripts/pnt_sandbox/operations.py"
+      ],
+      "recommended_family_id": "FAM-R37SRZ",
+      "recommended_family_title": "The sandbox tool-call helper's host admission",
+      "prob": 0.9751,
+      "cosine": 0.6875,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-QDY93G",
+        "family_title": "One build-owned host lifecycle",
+        "prob": 0.0469,
+        "cosine": 0.6317,
+        "shared_files": 0
+      }
+    },
+    {
+      "inv_id": "INV-3ETQAF",
+      "statement": "knowledge_write admits an empty or omitted examined list on a family history row only when the persisted worklist's reached_family item for that family has an empty members list and the produced family record after the write also has no members, regardless of family status.",
+      "files": [
+        "mcp/src/agents_remember/application/knowledge_writer/authoring.py",
+        "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py",
+        "mcp/src/agents_remember/application/knowledge_writer/family_rows.py",
+        "mcp/src/agents_remember/application/knowledge_writer/writer.py",
+        "mcp/tests/test_family_row_writer_gate_alignment.py"
+      ],
+      "recommended_family_id": "FAM-DGPZ0R",
+      "recommended_family_title": "A row that answers the worklist answers every gate",
+      "prob": 0.9735,
+      "cosine": 0.633,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-A3YKR5",
+        "family_title": "The reviewer's outline navigation tree",
+        "prob": 0.1291,
+        "cosine": 0.6797,
+        "shared_files": 0
+      }
+    },
+    {
+      "inv_id": "INV-CV043K",
+      "statement": "Reuse of a live comparison requires the same recorded memory base commit as well as the same comparison trees.",
+      "files": [
+        "mcp/src/agents_remember/application/review_leaf_view_memo.py",
+        "mcp/src/agents_remember/application/review_overview_precompute.py",
+        "mcp/src/agents_remember/application/review_tree_comparison.py",
+        "mcp/src/agents_remember/models/knowledge/review_trees.py",
+        "mcp/tests/test_review_live_answers.py",
+        "mcp/tests/test_review_overview_precompute.py"
+      ],
+      "recommended_family_id": "FAM-4ZNEN9",
+      "recommended_family_title": "Exact live reviewer reuse",
+      "prob": 0.9732,
+      "cosine": 0.7352,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-TYKA3T",
+        "family_title": "The reviewer's leaf-wide worklist in a child process",
+        "prob": 0.9577,
+        "cosine": 0.6298,
+        "shared_files": 2
+      }
+    },
+    {
+      "inv_id": "INV-GWMA1V",
+      "statement": "An explainer authors its page in one environment per leaf, kept outside every worktree, memory repository and task folder. Product-owned environment metadata and publication writers admit their target paths before writing, holding a symlinked or escaping target rather than following it. Publication goes through the frame store only after one model-free load of the prospective revision and a readiness check over that revision\u2019s exact bytes.",
+      "files": [
+        "mcp/src/agents_remember/canvas/explainer_paths.py",
+        "mcp/src/agents_remember/canvas/explainer_server.py",
+        "mcp/src/agents_remember/canvas/explainer_workspace.py",
+        "mcp/src/agents_remember/canvas/presenter.py",
+        "mcp/src/agents_remember/canvas/presenter_tools.py",
+        "mcp/tests/test_canvas_prospective.py"
+      ],
+      "recommended_family_id": "FAM-MS7NC5",
+      "recommended_family_title": "Comparison-scoped explainer authoring",
+      "prob": 0.9723,
+      "cosine": 0.711,
+      "shared_files": 2,
+      "runner_up": {
+        "family_id": "FAM-120T9N",
+        "family_title": "A seat's threads share one seat server of their build",
+        "prob": 0.0557,
+        "cosine": 0.5931,
+        "shared_files": 1
+      }
+    },
+    {
+      "inv_id": "INV-R8BBQC",
+      "statement": "The Operations attention queue publishes the five native kinds beside the operational kinds that survive provider removal, through one server-built interpretation that lists the newest entry first under a stable tie-break. Every row says whether it is an action or a notice and is acknowledged once per occurrence, and a row that carries a task or an agent opens that exact subject.",
+      "files": [
+        "dashboard/src/panels/AttentionQueue.tsx",
+        "mcp/src/agents_remember/observer/projection.py",
+        "mcp/src/agents_remember/observer/reducer_impl/_attention.py",
+        "mcp/src/agents_remember/observer/reducer_impl/_attention_native.py",
+        "mcp/tests/test_attention_native_kinds.py"
+      ],
+      "recommended_family_id": "FAM-57TZPE",
+      "recommended_family_title": "Operations presents attention without losing task truth or reach",
+      "prob": 0.9921,
+      "cosine": 0.7598,
+      "shared_files": 1,
+      "runner_up": {
+        "family_id": "FAM-JSCKZX",
+        "family_title": "Current source-occurrence acknowledgements",
+        "prob": 0.0806,
+        "cosine": 0.6443,
+        "shared_files": 2
+      }
+    },
+    {
+      "inv_id": "INV-KVSY4H",
+      "statement": "The pending-folder preview of a sprint archive lists commanded masters without a row and rows whose recorded status differs from their master documents, and repairs none.",
+      "files": [
+        "mcp/src/agents_remember/application/task_docs/task_sprint_archive.py",
+        "mcp/src/agents_remember/models/task_doc.py",
+        "mcp/tests/test_sprint_archive.py"
+      ],
+      "recommended_family_id": "FAM-KVC8JB",
+      "recommended_family_title": "A sprint archive is admitted, bounded and custodial as one operation",
+      "prob": 0.9919,
+      "cosine": 0.6613,
+      "shared_files": 1,
+      "runner_up": {
+        "family_id": "FAM-HBNM5A",
+        "family_title": "A master retirement is one recoverable operation",
+        "prob": 0.1152,
+        "cosine": 0.6013,
+        "shared_files": 0
+      }
+    },
+    {
+      "inv_id": "INV-8C1DX2",
+      "statement": "Only the developer sets or raises a role-capsule token ceiling. The ceilings live in `wire_budget.py`: the nine default launch pairs' fresh base prompt ceilings and the 37-key compiled capsule ceilings. A leaf that grows a capsule beyond a ceiling names the developer's decision in its task document and records the new value beside the measured count; no ceiling changes without that decision.",
+      "files": [
+        "mcp/src/agents_remember/application/role_capsules/wire_budget.py",
+        "mcp/tests/test_role_wire_token_budgets.py"
+      ],
+      "recommended_family_id": "FAM-N36SWD",
+      "recommended_family_title": "Selected stage and immutable detail delivery",
+      "prob": 0.9911,
+      "cosine": 0.5425,
+      "shared_files": 1,
+      "runner_up": {
+        "family_id": "FAM-7ZPFMC",
+        "family_title": "Consolidator role and memory-only consolidation pass lifecycle",
+        "prob": 0.0462,
+        "cosine": 0.5732,
+        "shared_files": 2
+      }
+    }
+  ],
+  "all_ungrouped_ge_090_count": 205
+}

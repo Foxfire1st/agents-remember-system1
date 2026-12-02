@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "reasoning": "No existing live invariant owns master-tiered byte-budget eviction or shortfall reporting: INV-2B865P governs build temp cleanup, INV-5SX7YZ governs build/evict locks, INV-8SMQAE governs in-process build sharing, and INV-AYMK61 governs index reuse identity without conflicting with or being rendered stale by this rule. None of the live families touching knowledge_index (FAM-4ZNEN9, FAM-61DY2V, FAM-ZPQR9K, FAM-7ZPFMC) or budget/cache rules (FAM-K65H24, FAM-EASWS6) cover master working-set cache budgeting, whereas sibling drafts AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 jointly define this new cache-budget subsystem and belong together in a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

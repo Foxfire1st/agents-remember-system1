@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-6",
+  "reasoning": "No live invariant owns offering Bootstrap as a free agent in the dashboard role launcher: INV-85VB61 governs unbound MCP role_start and parentless table equivalence, INV-AJ0X9B governs standalone masters, INV-HPD40B governs Consolidator, and INV-D3VXYX/INV-0GPNBS/INV-MGQ6ES/INV-RNPZRD govern cold scaffold setup, start response identity, pre-durable validation, and model-only overrides without covering dashboard launcher admission of Bootstrap. None of those live invariants are contradicted or rendered stale by this draft. Because no live family (including FAM-RT2XDA, FAM-AW30YS, FAM-N17BB4, FAM-CR0HHJ, and FAM-GDXSJG) covers dashboard-driven Bootstrap launching and this item pairs with sibling drafts in AR-HO-DASH-START (especially AR-HO-DASH-START-5 for cold host install/choice discovery), it should mint a new invariant and propose a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

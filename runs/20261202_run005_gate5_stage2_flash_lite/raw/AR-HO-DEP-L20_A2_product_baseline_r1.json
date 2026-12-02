@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-DBX1PN",
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "The candidate draft updates the certification profile declared test consumers count from 196 to 197 after tip maintenance commit 9366a2c17 added mcp/tests/test_tool_progress.py, directly corresponding to and updating existing live invariant INV-FRMTDQ. It properly joins the existing shared test catalogs family FAM-DBX1PN.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-033QTE-phase4-static-site-compiler-and-vitepress-pipeline.json",
+  "item_id": "RH-HO-FIRSTPRIN-1",
+  "reasoning": "Live invariant INV-VGNZKV already guarantees the exact same rule verbatim and covers the same requirements, so this candidate draft is an exact duplicate.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-VGNZKV"
+}

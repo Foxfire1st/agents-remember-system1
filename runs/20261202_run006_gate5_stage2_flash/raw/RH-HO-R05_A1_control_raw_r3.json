@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-1",
+      "reasoning": "No live invariant owns .gitignore generated-output exclusions, removal/splitting of pages.yml to ar-rh-proof-skeleton, or the VitePress site-build-check CI job in .github/workflows/quality.yml (INV-H9CTX9 covers only rh-validate and scripts/check-quality.sh parity). None of the live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) cover static-site compilation and Pages deployment, so this belongs in a new family alongside the other RH-HO-R05 site items.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-2",
+      "reasoning": "No live invariant governs Markdown-to-Vue directive expansion, ZoomTabs rendering, or page glossaries in src/rh_pipeline/site/markdown_transforms.py; INV-9NDAGK only validates directives and Level-1 jargon order in src/rh_pipeline/validate/jargon.py without transforming prose. This compilation-phase transform rule pairs with the rest of RH-HO-R05 in a new static-site family outside FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-3",
+      "reasoning": "No live invariant covers fail-closed atomic VitePress site compilation, rendering, stale-file pruning, or the rh-build-site CLI entry point (INV-7MVB06, INV-01DVB3, and INV-H9CTX9 cover rh-audit, rh-extract, and rh-validate respectively). Together with RH-HO-R05-1, RH-HO-R05-2, and RH-HO-R05-4, this forms a new static-site compiler and publishing family distinct from FAM-AWJSBW, FAM-ZD4QRG, and FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-4",
+      "reasoning": "No live invariant in the snapshot covers VitePress configuration, build-time MathJax 3 SVG math, VITEPRESS_BASE, light-monograph tokens.css, or the four script-off-readable Vue components under site/. Because these shell config and component contracts directly realize the tags, banner, and Pages base path consumed by RH-HO-R05-1..3, it joins the new static-site family rather than FAM-AWJSBW, FAM-ZD4QRG, or FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

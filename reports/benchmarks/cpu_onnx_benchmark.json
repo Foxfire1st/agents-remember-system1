@@ -1,0 +1,108 @@
+{
+  "sizes": {
+    "family_router_v2": {
+      "name": "ar-family-router-v2",
+      "src_fp32_mb": 1077.0,
+      "fp16_mb": 546.7,
+      "onnx_fp32_mb": 1077.2,
+      "onnx_int8_mb": 282.3,
+      "has_token_type_ids": false
+    },
+    "spec_relation_v31": {
+      "name": "ar-spec-relation-v3.1",
+      "src_fp32_mb": 1667.6,
+      "fp16_mb": 837.8,
+      "onnx_fp32_mb": 1669.3,
+      "onnx_int8_mb": 1006.4,
+      "has_token_type_ids": true
+    },
+    "bge_embedder": {
+      "name": "bge-large-en-v1.5",
+      "onnx_fp32_mb": 1275.6,
+      "onnx_int8_mb": 420.6,
+      "cos_parity": 0.971954
+    }
+  },
+  "cpu_latency_d1_d6": {
+    "pytorch_cpu_fp32": {
+      "boot_sec": 3.93,
+      "avg_ms": 3220.7
+    },
+    "onnx_cpu_fp32": {
+      "boot_sec": 14.49,
+      "avg_ms": 4621.2,
+      "avg_emb_ms": 253.5,
+      "avg_fam_ms": 3150.3,
+      "avg_spec_ms": 1217.2
+    },
+    "onnx_cpu_int8": {
+      "boot_sec": 5.85,
+      "avg_ms": 4512.1,
+      "avg_emb_ms": 443.8,
+      "avg_fam_ms": 2593.8,
+      "avg_spec_ms": 1474.3
+    },
+    "gpu_rx7900xtx_bf16_ref": {
+      "boot_sec": 7.3,
+      "avg_ms": 138.9
+    }
+  },
+  "parity_ar_19": {
+    "verdict_match": "18/19",
+    "top1_collision_match": "19/19",
+    "top1_family_match": "17/19",
+    "diffs": [
+      {
+        "item": "CAP-L1-5",
+        "ref": [
+          "NOVEL_CLEAN",
+          null,
+          "FAM-SDS92V"
+        ],
+        "int8": [
+          "NOVEL_CLEAN",
+          null,
+          "FAM-CR0HHJ"
+        ]
+      },
+      {
+        "item": "BUG-L62-4",
+        "ref": [
+          "NOVEL_JOIN_FAMILY",
+          null,
+          "FAM-JY9AN3"
+        ],
+        "int8": [
+          "NOVEL_CLEAN",
+          null,
+          "FAM-JY9AN3"
+        ]
+      },
+      {
+        "item": "BUG-L62-6",
+        "ref": [
+          "NOVEL_CLEAN",
+          null,
+          "FAM-0W20JV"
+        ],
+        "int8": [
+          "NOVEL_CLEAN",
+          null,
+          "FAM-VZ9C23"
+        ]
+      }
+    ]
+  },
+  "parity_rh_26": {
+    "top1_collision_match": "26/26",
+    "updates_top1": "17/17",
+    "mints_clean": "9/9",
+    "diffs": []
+  },
+  "val_live_57_int8": {
+    "acc": 0.4035,
+    "coexists_f1": 0.5806,
+    "true_finding_recall": "13/13",
+    "ms_per_pair": 387.2
+  }
+}

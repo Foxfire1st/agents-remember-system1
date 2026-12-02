@@ -1,0 +1,24 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-BUG-L74-1",
+      "reasoning": "No existing live invariant covers server-child termination across normal shutdown, process-group kill, and kernel parent-death signal for the native stdio bounded-memory test: INV-FZY2XS governs workload completeness and memory/growth limits, while INV-HHZP57 (in FAM-TYKA3T) governs the production reviewer worklist child rather than the test driver. No live family covers this test's lifecycle (FAM-TG3WK0 is scoped to reader/sweep protocol waits and test-owned asyncio selector loops, and FAM-3FTGSA covers module resets and tmux servers). Minting AR-HO-BUG-L74-1 as new and proposing a new family with sibling AR-HO-BUG-L74-2 jointly guarantees bounded, leak-free execution and teardown for the native stdio memory regression.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-BUG-L74-2",
+      "reasoning": "No live invariant governs the native stdio bounded-memory driver's session (1800s), call (300s), and initialize (60s) timeouts or stage-naming expiry failures: INV-FZY2XS only covers workload completeness and Linux memory/growth assertions, while INV-2S0FEY and INV-W4XGR4 govern the separate reader exercise and entry-point sweep. Existing live test families FAM-TG3WK0, FAM-3FTGSA, and FAM-98S8TF do not cover the native stdio memory driver, whereas AR-HO-BUG-L74-2 and sibling AR-HO-BUG-L74-1 jointly guarantee bounded subprocess execution and complete server termination across the same two files.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

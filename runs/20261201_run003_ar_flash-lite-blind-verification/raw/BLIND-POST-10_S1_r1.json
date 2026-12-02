@@ -1,0 +1,104 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-1",
+      "reasoning": "No existing invariant governs certification profile runtime lock digests across all rails. Verified against snapshot invariants in BLIND-POST-10.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-2",
+      "reasoning": "No existing invariant covers separator drag past the collapse threshold as the sidebar hide action restoring pre-drag splits. Verified against snapshot invariants in BLIND-POST-10.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-3",
+      "reasoning": "No existing invariant dictates Panda 2 explicit preset package naming in dashboard config. Verified against snapshot invariants in BLIND-POST-10.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-4",
+      "reasoning": "No existing invariant specifies selecting Coverage.py's ctrace core for Python test runs on CPython 3.14. Verified against snapshot invariants in BLIND-POST-10.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-8P577R",
+      "item_id": "BLIND-POST-10-5",
+      "reasoning": "Extends existing master order / dependency governance under FAM-8P577R by locking specific stable Node dependencies within unchanged caret ranges. Verified against snapshot invariants in BLIND-POST-10.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-8P577R"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-98S8TF",
+      "item_id": "BLIND-POST-10-6",
+      "reasoning": "Refines test observation bootstrapping under FAM-98S8TF by restoring jsdom Storage objects onto the test global when Node shadows them. Verified against snapshot invariants in BLIND-POST-10.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-98S8TF"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-7",
+      "reasoning": "No existing invariant specifies the single source package-data lock for explainer Playwright version. Verified against snapshot invariants in BLIND-POST-10.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-8",
+      "reasoning": "No existing invariant dictates catching host-neutral failure bases outside the Paseo adapter. Verified against snapshot invariants in BLIND-POST-10.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AHHW29",
+      "item_id": "BLIND-POST-10-9",
+      "reasoning": "Expands tool invocation and logging lifecycle details under FAM-AHHW29, complementing INV-HPHVCN without contradicting it. Verified against snapshot invariants in BLIND-POST-10.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-HPHVCN"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-10",
+      "reasoning": "No existing invariant covers fast hook and guard tests failing on stale Playwright carriers. Verified against snapshot invariants in BLIND-POST-10.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZD4QRG-phase1-deterministic-lean-extractor-and-stage00-pipeline.json",
+      "item_id": "RH-R18-1",
+      "reasoning": "Extends INV-0SYK8A by detailing stub emitter's extraction and provenance-preserving skeleton rendering rules.",
+      "secondary_target_inv_ids": [
+        "INV-0WN2N4"
+      ],
+      "target_inv_id": "INV-0SYK8A"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM-deterministic-explainer-and-concept-graph-validator-suite.json",
+      "item_id": "RH-R18-2",
+      "reasoning": "Introduces fail-closed LaTeX token validation for Concept Card attributes and term overrides, complementing INV-D1FB14 and INV-ZN8F2W under FAM-S1B3TM.",
+      "secondary_target_inv_ids": [
+        "INV-D1FB14",
+        "INV-ZN8F2W"
+      ],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM-deterministic-explainer-and-concept-graph-validator-suite.json",
+      "item_id": "RH-R18-3",
+      "reasoning": "Establishes shared concept variant normalization and collision gating across models and validators, reinforcing FAM-S1B3TM alongside INV-ZN8F2W and INV-9NDAGK.",
+      "secondary_target_inv_ids": [
+        "INV-ZN8F2W",
+        "INV-9NDAGK"
+      ],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE-phase4-static-site-compiler-and-vitepress-pipeline.json",
+      "item_id": "RH-R18-4",
+      "reasoning": "Strengthens INV-GXDXCT by specifying dual-repo CI site-build-check, gitignored outputs, and Pages deployment split under FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-GXDXCT"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZD4QRG-phase1-deterministic-lean-extractor-and-stage00-pipeline.json",
+      "item_id": "RH-R18-5",
+      "reasoning": "Introduces deterministic SVG minimap character budget, ellipsis truncation, and unique clipPath/marker IDs under FAM-ZD4QRG.",
+      "secondary_target_inv_ids": [
+        "INV-Y5X0FK"
+      ],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM-deterministic-explainer-and-concept-graph-validator-suite.json",
+      "item_id": "RH-R18-6",
+      "reasoning": "Introduces neutral same-length Markdown masking primitives below validate and site, supporting INV-9NDAGK and INV-HK005W under FAM-S1B3TM.",
+      "secondary_target_inv_ids": [
+        "INV-9NDAGK",
+        "INV-HK005W"
+      ],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE-phase4-static-site-compiler-and-vitepress-pipeline.json",
+      "item_id": "RH-R18-7",
+      "reasoning": "Strengthens INV-VGNZKV with editorial light VitePress shell, MathJax 3 SVG, V8 heap cap, and script-off Vue components under FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

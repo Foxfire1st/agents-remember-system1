@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-4ZNEN9",
+  "item_id": "AR-HO-LRL-BUDGET-6",
+  "reasoning": "No existing live invariant mandates that every review open and cold side build state and preserve the master whose working set it serves across all review routes. Minted as MINT_NEW and attached to FAM-4ZNEN9 governing live reviewer reuse and attribution.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

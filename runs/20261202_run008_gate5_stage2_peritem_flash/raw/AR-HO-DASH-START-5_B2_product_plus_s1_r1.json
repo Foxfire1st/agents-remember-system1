@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-5",
+  "reasoning": "MINT_NEW because no existing live invariant governs a Bootstrap launcher options request running first-run provisioning (scaffold, runtime block once, and host) when the host is absent or unreachable to return the real harness/model/effort/mode catalog while provisioning nothing on other bridge failures; INV-D3VXYX instead governs cold Bootstrap role-start dispatch preparing the retained runtime scaffold without requiring an installed skills directory, INV-QZKWWY/INV-GPC5PN/INV-VNT8DT/INV-ZQV6YN govern other options-request behaviors, and INV-96C24X governs dashboard server startup rather than launcher options requests. UNGROUPED because none of the live families (FAM-QDY93G for build-owned install/dashboard-start/CLI provision, FAM-RT2XDA for launcher control-strip layout/result UX, or FAM-N17BB4 for launch-choice resolution) cover cold Bootstrap options-view provisioning, matching existing ungrouped L188 Bootstrap and L34 launcher-options invariants.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

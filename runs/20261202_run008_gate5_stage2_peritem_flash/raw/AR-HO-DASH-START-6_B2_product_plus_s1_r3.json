@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-6",
+  "reasoning": "No live invariant owns offering Bootstrap in the dashboard role launcher as a free agent with standard harness/model/effort/mode choices, no bound task document or parent, and first-run parentless dispatch (`INV-85VB61` governs unbound MCP `role_start`, `INV-RNPZRD` governs model-only overrides, `INV-MGQ6ES` governs first-run validation/reconciliation, and `INV-63Z0MN`/`INV-6SGHBB`/`INV-AJ0X9B` govern other launcher rules), so this must be minted as new with no conflicting secondary targets. Existing live families (`FAM-AW30YS`, `FAM-N17BB4`, `FAM-RT2XDA`, `FAM-CR0HHJ`) do not genuinely cover this guarantee, and parallel Bootstrap/launcher invariants (`INV-0GPNBS`, `INV-D3VXYX`, `INV-RNPZRD`, `INV-MGQ6ES`, `INV-AJ0X9B`) are standalone, making `UNGROUPED` appropriate.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

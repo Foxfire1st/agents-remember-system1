@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-3",
+  "reasoning": "No existing live invariant covers the fail-closed atomic compilation, rendering, and stale pruning of VitePress static site building across src/rh_pipeline/site/{compiler,renderers}.py and src/rh_pipeline/cli/build_site.py. It introduces a new standalone guarantee for leaf RH-HO-R05 and should be grouped under a new family alongside its sibling drafts.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

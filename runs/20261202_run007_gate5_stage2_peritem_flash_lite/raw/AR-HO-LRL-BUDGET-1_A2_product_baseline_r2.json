@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "reasoning": "No existing live invariant in the snapshot owns the byte-budget eviction policy guaranteeing that eviction removes retired/completed masters first, then least recently used files of active masters above ceiling, then LRU across active masters without breaking an active master's guarantee, and reporting shortfall. Therefore, AR-HO-LRL-BUDGET-1 must be minted as MINT_NEW and remains ungrouped (family_id = null) as no live family genuinely covers this cache byte budget eviction guarantee.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-5",
+  "reasoning": "No existing live invariant covers recording the masters served by each cached index in a bounded sidecar on reuse and build. Verified across the snapshot invariants.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

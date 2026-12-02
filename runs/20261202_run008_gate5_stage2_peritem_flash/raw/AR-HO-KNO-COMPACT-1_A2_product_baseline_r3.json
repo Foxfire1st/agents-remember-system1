@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "reasoning": "No live invariant owns the shared effective_compact defaulting rule (impact and dependent defaulting to compact=true, explicit compact=false returning full shape, and the impact continuation digest binding the resolved boolean): INV-FM7P08 governs the overall bounded view contracts and INV-DGH0R7 governs include_moving_commit defaults/opt-out without conflicting or becoming stale. This introduces a distinct coexisting rule and attaches to live family FAM-ZPQR9K, whose bounded knowledge_read query guarantee (with members INV-FM7P08, INV-KTGZFV, and INV-TT65V5) covers compact default behavior across knowledge_read views.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

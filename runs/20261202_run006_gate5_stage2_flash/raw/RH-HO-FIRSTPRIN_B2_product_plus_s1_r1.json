@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-FIRSTPRIN-1",
+      "reasoning": "INV-VGNZKV already owns the exact VitePress shell, MathJax 3 SVG, editorial light palette, and accessible VerificationBanner/ConceptReveal/ConceptHover/ZoomTabs guarantee across the same 7 files under site/. This draft updates INV-VGNZKV by adding the requirement that ZoomTabs defaults Level 1 to 'first-principles' while preserving legacy 'abitur' URL aliases, and remains in its existing live family FAM-033QTE without rendering any other invariant stale.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

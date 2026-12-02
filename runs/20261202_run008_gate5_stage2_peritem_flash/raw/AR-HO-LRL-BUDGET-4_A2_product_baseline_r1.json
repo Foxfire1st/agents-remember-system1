@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-4",
+  "reasoning": "No live invariant in the snapshot owns the knowledge-index cache's 16 GiB total, 2 GiB active-master guarantee, 4 GiB ceiling, or negative/ordering validation rules (INV-AYMK61 governs index reuse keys, INV-2B865P covers build temp pruning while excluding SQLite age/size eviction, and INV-5SX7YZ / INV-8SMQAE cover locks and in-process build sharing), so AR-HO-LRL-BUDGET-4 must be minted as MINT_NEW without invalidating any existing invariant. None of the live families (such as FAM-4ZNEN9 for live reviewer reuse, FAM-ZPQR9K for knowledge_read queries, or FAM-K65H24 for settings-owned review round budgets) covers knowledge-index cache storage budgets, while AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 jointly define the per-master cache budget and eviction system and belong together in a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

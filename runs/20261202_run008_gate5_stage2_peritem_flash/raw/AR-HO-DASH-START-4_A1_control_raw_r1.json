@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-4",
+  "reasoning": "Live invariant INV-HFREW1 already owns this exact guarantee (reporting per-agent secondCopyLoaded on role-start/leaf-seat-set answers and keeping the two-server sentence in the first message only when the second copy is not kept out), and AR-HO-DASH-START-4 clarifies its derivation to include an ACP instruction that gives the session the request's servers alone alongside the launch's exclusion record. INV-HFREW1 is an active member of live family FAM-QDEPNF, whose per-launch product-tool policy guarantee continues to cover this rule with no other conflicting or stale invariants in the snapshot.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-HFREW1"
+}

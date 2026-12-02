@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-2",
+  "reasoning": "Existing live invariant INV-4BJMGY guarantees the exact same rule verbatim without meaningful change. It is ungrouped (membership:INV-4BJMGY has disposition no_family in history).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-4BJMGY"
+}

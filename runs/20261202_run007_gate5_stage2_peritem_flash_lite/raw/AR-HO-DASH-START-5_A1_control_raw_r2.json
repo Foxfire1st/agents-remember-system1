@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-5",
+  "reasoning": "No existing invariant in the snapshot governs the specific cold Bootstrap view behavior where an absent or unreachable host triggers a first-run provision (scaffold, runtime block, and host) followed by answering with the host's real catalog, with bridge failures provisioning nothing. Therefore, this draft must be minted as a new invariant under a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

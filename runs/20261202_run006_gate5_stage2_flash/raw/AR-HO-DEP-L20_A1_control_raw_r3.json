@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "Live invariant INV-FRMTDQ already owns this exact certification-profile consumer-equality guarantee with identical title and applicability, and only needs its statement clarified/updated from 196 consumers to 197 after L10 added mcp/tests/test_tool_progress.py and commit 9366a2c17 declared it. Companion guard invariant INV-W6KWXS and layers.toml invariant INV-YYFPVG remain accurate without stale counts or digests, and INV-FRMTDQ is ungrouped with no live family (including FAM-DBX1PN) covering it.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

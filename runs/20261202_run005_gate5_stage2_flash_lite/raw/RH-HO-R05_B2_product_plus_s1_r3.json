@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-HO-R05-1",
+      "reasoning": "No existing invariant covers dual-repo CI verification workflows (.github/workflows/quality.yml) or gitignored site build outputs. Verified against snapshot invariants in knowledge/invariants/.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-2",
+      "reasoning": "Markdown transformer functions for concept and term directives in markdown_transforms.py are newly introduced and distinct from validation-only INV-9NDAGK. Proposed as part of a new static site compilation and explainer frontend family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-3",
+      "reasoning": "End-to-end atomic site compilation and stale artifact pruning under src/rh_pipeline/site/compiler.py are not covered by existing invariant models (such as INV-01DVB3 or INV-H9CTX9). Proposed as part of the new site compiler and frontend family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-4",
+      "reasoning": "VitePress configuration, MathJax 3 SVG math setup, CSS tokens, and script-off accessible Vue components constitute a new presentation layer. Proposed alongside site compilation and markdown transforms in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

@@ -1,0 +1,631 @@
+{
+  "head": "071b9d0b744be0802ab3afee65764baab6159547",
+  "train_sec": 135.83,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5782,
+      "val_seen_top1": 0.7165,
+      "val_seen_pr_auc": 0.796,
+      "val_seen_f1": 0.6911,
+      "val_seen_ece": 0.0588
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3563,
+      "val_seen_top1": 0.7402,
+      "val_seen_pr_auc": 0.8193,
+      "val_seen_f1": 0.7414,
+      "val_seen_ece": 0.0496
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2196,
+      "val_seen_top1": 0.748,
+      "val_seen_pr_auc": 0.8406,
+      "val_seen_f1": 0.7692,
+      "val_seen_ece": 0.0338
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.131,
+      "val_seen_top1": 0.7402,
+      "val_seen_pr_auc": 0.8306,
+      "val_seen_f1": 0.747,
+      "val_seen_ece": 0.0518
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0801,
+      "val_seen_top1": 0.7559,
+      "val_seen_pr_auc": 0.8329,
+      "val_seen_f1": 0.755,
+      "val_seen_ece": 0.0457
+    }
+  ],
+  "val_seen": {
+    "bge_cos": {
+      "n_invs": 127,
+      "n_pairs": 1270,
+      "stage1_topk_recall": 0.8740157480314961,
+      "top1_acc": 0.6456692913385826,
+      "top3_acc": 0.7795275590551181,
+      "mrr": 0.7249000124984377,
+      "roc_auc": 0.8869948464426463,
+      "pr_auc": 0.6712322417910652,
+      "best_f1": 0.6382978723404256,
+      "best_thr": 0.7499999999999999,
+      "ece": 0.5915373549217314,
+      "ms_per_pair": 0.0002744063133681853
+    },
+    "bge_reranker_zs": {
+      "n_invs": 127,
+      "n_pairs": 1270,
+      "stage1_topk_recall": 0.8740157480314961,
+      "top1_acc": 0.4881889763779528,
+      "top3_acc": 0.6850393700787402,
+      "mrr": 0.611776652918385,
+      "roc_auc": 0.7143429020046794,
+      "pr_auc": 0.19790169734531876,
+      "best_f1": 0.26746506986027946,
+      "best_thr": 0.59,
+      "ece": 0.278162890332421,
+      "ms_per_pair": 1.8627378559079182
+    },
+    "ar_family_router_v1": {
+      "n_invs": 127,
+      "n_pairs": 1270,
+      "stage1_topk_recall": 0.8740157480314961,
+      "top1_acc": 0.7480314960629921,
+      "top3_acc": 0.8661417322834646,
+      "mrr": 0.8040244969378827,
+      "roc_auc": 0.9763736989793935,
+      "pr_auc": 0.8405873216703827,
+      "best_f1": 0.7692307692307693,
+      "best_thr": 0.27999999999999997,
+      "ece": 0.03382428795333922,
+      "ms_per_pair": 1.8055380771658933
+    }
+  },
+  "val_unseen": {
+    "bge_cos": {
+      "n_invs": 140,
+      "n_pairs": 1400,
+      "stage1_topk_recall": 0.9357142857142857,
+      "top1_acc": 0.65,
+      "top3_acc": 0.8142857142857143,
+      "mrr": 0.7452437641723358,
+      "roc_auc": 0.8449952822070963,
+      "pr_auc": 0.580220336305493,
+      "best_f1": 0.5620437956204379,
+      "best_thr": 0.72,
+      "ece": 0.577035457789898,
+      "ms_per_pair": 0.00012876070936077407
+    },
+    "bge_reranker_zs": {
+      "n_invs": 140,
+      "n_pairs": 1400,
+      "stage1_topk_recall": 0.9357142857142857,
+      "top1_acc": 0.55,
+      "top3_acc": 0.7285714285714285,
+      "mrr": 0.6613605442176871,
+      "roc_auc": 0.697188907549062,
+      "pr_auc": 0.2241238553386744,
+      "best_f1": 0.2710997442455243,
+      "best_thr": 0.09999999999999999,
+      "ece": 0.22724313869939317,
+      "ms_per_pair": 1.733178764989134
+    },
+    "ar_family_router_v1": {
+      "n_invs": 140,
+      "n_pairs": 1400,
+      "stage1_topk_recall": 0.9357142857142857,
+      "top1_acc": 0.7214285714285714,
+      "top3_acc": 0.85,
+      "mrr": 0.7934098639455782,
+      "roc_auc": 0.9268118995199127,
+      "pr_auc": 0.7193723280670201,
+      "best_f1": 0.6591760299625468,
+      "best_thr": 0.25999999999999995,
+      "ece": 0.05111862579826265,
+      "ms_per_pair": 1.790188242136667
+    }
+  },
+  "ungrouped_counts": {
+    "high": 161,
+    "med": 43,
+    "low": 551
+  },
+  "top_recs": [
+    {
+      "inv_id": "INV-NVWE26",
+      "statement": "Rule-8 row: caller context, done/refused(code)/state outcome, target role, unknown values as-is.",
+      "fam_id": "FAM-V8AH28",
+      "fam_title": "Completed host-path tool calls land one bounded, attributed river row; failed writes are counted and restarts promise nothing",
+      "prob": 1.0,
+      "bge_cos": 0.6799
+    },
+    {
+      "inv_id": "INV-AJ0X9B",
+      "statement": "The dashboard's launcher admits a master that no sprint commands: the Sprint field's empty choice is \"No sprint\", the Master field then lists the masters that no sprint commands, and a standalone master and its tasks bind without a sprint.",
+      "fam_id": "FAM-MEH3SB",
+      "fam_title": "A role can be started and can work on a master that no sprint commands",
+      "prob": 0.9999,
+      "bge_cos": 0.8298
+    },
+    {
+      "inv_id": "INV-H7WNWS",
+      "statement": "Install instructions name runtime_install as the host install and dashboard --daemon as the one start, with terminal provision reserved for an explicit transition.",
+      "fam_id": "FAM-QDY93G",
+      "fam_title": "One build-owned host lifecycle",
+      "prob": 0.9999,
+      "bge_cos": 0.683
+    },
+    {
+      "inv_id": "INV-R8BBQC",
+      "statement": "The Operations attention queue publishes the five native kinds beside the operational kinds that survive provider removal, through one server-built interpretation that lists the newest entry first under a stable tie-break. Every row says whether it is an action or a notice and is acknowledged once per occurrence, and a row that carries a task or an agent opens that exact subject.",
+      "fam_id": "FAM-57TZPE",
+      "fam_title": "Operations presents attention without losing task truth or reach",
+      "prob": 0.9999,
+      "bge_cos": 0.8046
+    },
+    {
+      "inv_id": "INV-TYY2XF",
+      "statement": "Every section link in every skill resolves, in source and in the package copy; the l-01 links to the admission criteria and history rows point at curator-handoff-ingestion.md, which holds those sections.",
+      "fam_id": "FAM-8DPMB4",
+      "fam_title": "Delivered l-01 pointers resolve, and each action has one",
+      "prob": 0.9999,
+      "bge_cos": 0.7051
+    },
+    {
+      "inv_id": "INV-1B87DB",
+      "statement": "Finalizing a master decides again that an abandoned row whose enclosure records a completed integration refuses by name, for a master of either nature.",
+      "fam_id": "FAM-E5BHSB",
+      "fam_title": "Abandoned-row truth at master completion",
+      "prob": 0.9998,
+      "bge_cos": 0.7931
+    },
+    {
+      "inv_id": "INV-4T6KSE",
+      "statement": "AR reads the host's usage report in one place and for the limit only: a report holds work solely on an unsuppressed exhausted account-wide window, and enabled extra usage, positive credits, or window-scoped suppression releases covered windows.",
+      "fam_id": "FAM-FD58VB",
+      "fam_title": "Early limit resets and window-scoped suppressions reach seats reliably",
+      "prob": 0.9998,
+      "bge_cos": 0.8451
+    },
+    {
+      "inv_id": "INV-683GA3",
+      "statement": "When a second master starts while a Manager works directly under the Architect, the Architect starts one Orchestrator on the sprint, gives it the existing Manager's exact agent id, canonical master reference and current state, names the Orchestrator's id to that Manager in one message, and the Manager records the instructed Orchestrator as its reporting recipient and routes Architect matters (except direct qualifying skeleton handovers) and developer-needed matters there from then on without changing its fixed launch parent; when the developer answers or gives a ruling, the Architect sends that actual answer or ruling to the requesting Manager or Orchestrator, and a wait result that only repeats the question is not the developer's decision.",
+      "fam_id": "FAM-PNH1QS",
+      "fam_title": "One coordinating agent under the architect",
+      "prob": 0.9998,
+      "bge_cos": 0.7996
+    },
+    {
+      "inv_id": "INV-EXP68S",
+      "statement": "Investigator reports what is and is not with evidence, states no requirement, ruling or duty of its own, and names a proposed change as an open parent question.",
+      "fam_id": "FAM-TYQYTP",
+      "fam_title": "One scoped investigation produces a report without acquiring leaf mutation authority",
+      "prob": 0.9998,
+      "bge_cos": 0.7583
+    },
+    {
+      "inv_id": "INV-JAC809",
+      "statement": "The sandbox README's tool-server section states how an agent drives a sandbox: the request file and its sandbox and port, that the caller's environment is not the server's, that the helper refuses another host, and that the sandbox must be started for its host to answer.",
+      "fam_id": "FAM-R37SRZ",
+      "fam_title": "The sandbox tool-call helper's host admission",
+      "prob": 0.9998,
+      "bge_cos": 0.7553
+    },
+    {
+      "inv_id": "INV-X1ADJP",
+      "statement": "Knowledge has one shared tree, Markdown renderer and code primitive instead of its former private renderers.",
+      "fam_id": "FAM-KYDGK6",
+      "fam_title": "The knowledge document reads in one place",
+      "prob": 0.9998,
+      "bge_cos": 0.7065
+    },
+    {
+      "inv_id": "INV-5KBX7C",
+      "statement": "Under delegation the Manager owns one master's leaf-diff, evidence and gate loop and gives aggregate evidence to its supervisor: it inspects the complete changed-file diff, both verdicts and applicable final-check evidence, keeps closeout, integration, explicit status correction, organizational-master completion, acceptance and landing order; native start/finalize/abandon operations own ordinary task-stage publication and mirroring without a redundant Manager status write, and relays no freeze, finding, verdict or memory change, while the leaf's Worker, Reviewer and Curator run the repair loop directly between their seats, the Architect's direct Worker duties apply only to the developer-chosen direct-coordination case, the Orchestrator verifies Manager deliveries and may inspect supplied actual diffs for its acceptance duty without taking over the loop, and every coordinating agent follows assignments until the work is complete, blocked or a true developer decision is needed instead of stopping after starting a role.",
+      "fam_id": "FAM-83BTBD",
+      "fam_title": "The leaf's seats run their loop directly",
+      "prob": 0.9997,
+      "bge_cos": 0.7125
+    },
+    {
+      "inv_id": "INV-JXQQF4",
+      "statement": "The server answers one notes folder per request in a stable total order (directories first, case-folded name, exact name breaking ties) and in parts of 200, opens folders through held descriptors without following symlinks, and the whole-tree answer stays removed with no caller.",
+      "fam_id": "FAM-4V4GSQCS",
+      "fam_title": "Bounded notes listing with unchanged meaning",
+      "prob": 0.9997,
+      "bge_cos": 0.795
+    },
+    {
+      "inv_id": "INV-XJ42YM",
+      "statement": "The sprint Order preview groups supplied unfinished graph units by producer dependency wave, resolving each against its native task entry and the shared status table for task state, tone and activity. Only units with works entry activity stand in now; paused or host-unknown started units remain once in their wave. Graph-derived done/abandoned totals are absent; the complete projected graph with every unit, task and edge reason remains one link away.",
+      "fam_id": "FAM-8P577R",
+      "fam_title": "One derived master order across authoring and readers",
+      "prob": 0.9997,
+      "bge_cos": 0.8404
+    },
+    {
+      "inv_id": "INV-4MGFDR",
+      "statement": "Archiving a sprint names every blocked commanded master in one refusal instead of stopping at the first.",
+      "fam_id": "FAM-KVC8JB",
+      "fam_title": "A sprint archive is admitted, bounded and custodial as one operation",
+      "prob": 0.9996,
+      "bge_cos": 0.7838
+    },
+    {
+      "inv_id": "INV-JS6GJ7",
+      "statement": "The bundled Paseo host contract, host manifest and complete npm lock pin @getpaseo/cli to 0.16.2. The plugin development SDK pins the same release and the plugin manifest requires Paseo >=0.15.0.",
+      "fam_id": "FAM-QDY93G",
+      "fam_title": "One build-owned host lifecycle",
+      "prob": 0.9996,
+      "bge_cos": 0.7794
+    },
+    {
+      "inv_id": "INV-M0ZQNJ",
+      "statement": "A refused first phase of a master that no sprint commands leaves no directory it made for the record.",
+      "fam_id": "FAM-MEH3SB",
+      "fam_title": "A role can be started and can work on a master that no sprint commands",
+      "prob": 0.9996,
+      "bge_cos": 0.7156
+    },
+    {
+      "inv_id": "INV-2ANNY5",
+      "statement": "A running provider subagent is work while its seat's session is open: it is counted, its age runs from when it started, and a seat that holds one is not idle.",
+      "fam_id": "FAM-14NZRC",
+      "fam_title": "One host-driven native task entry",
+      "prob": 0.9995,
+      "bge_cos": 0.6617
+    },
+    {
+      "inv_id": "INV-7XYFX3",
+      "statement": "At forty rem and narrower Browse shows a full-screen tree and selecting a row returns to the document.",
+      "fam_id": "FAM-AWDGE2",
+      "fam_title": "Recorded-comparison page with open main review",
+      "prob": 0.9995,
+      "bge_cos": 0.6432
+    },
+    {
+      "inv_id": "INV-MTRR08",
+      "statement": "The instruction class states individual ordinary leaf starts and the refusing resolver coherently: the Manager starts Worker at build, Reviewer at freeze and Curator after code PASS; direct peer handovers follow the required Manager notice and the recipient start. The resolver reaches a seat\u2019s single live agent and refuses ambiguous occupancy; the three obsolete sentences remain registered retired with source-confined guards on all copies.",
+      "fam_id": "FAM-83BTBD",
+      "fam_title": "The leaf's seats run their loop directly",
+      "prob": 0.9995,
+      "bge_cos": 0.6981
+    },
+    {
+      "inv_id": "INV-GWMA1V",
+      "statement": "An explainer authors its page in one environment per leaf, kept outside every worktree, memory repository and task folder. Product-owned environment metadata and publication writers admit their target paths before writing, holding a symlinked or escaping target rather than following it. Publication goes through the frame store only after one model-free load of the prospective revision and a readiness check over that revision\u2019s exact bytes.",
+      "fam_id": "FAM-MS7NC5",
+      "fam_title": "Comparison-scoped explainer authoring",
+      "prob": 0.9994,
+      "bge_cos": 0.7274
+    },
+    {
+      "inv_id": "INV-W977KH",
+      "statement": "Workspace-river lock with optional bounded wait; existing blocking behavior unchanged.",
+      "fam_id": "FAM-V8AH28",
+      "fam_title": "Completed host-path tool calls land one bounded, attributed river row; failed writes are counted and restarts promise nothing",
+      "prob": 0.9994,
+      "bge_cos": 0.7451
+    },
+    {
+      "inv_id": "INV-JZD1F5",
+      "statement": "The closeout docstring states that a partial publication with failed expected-old takeback may retain a reachable commit while preparations restore, whereas proof failure after successful publication return leaves preparations in place.",
+      "fam_id": "FAM-61DY2V",
+      "fam_title": "Gated leaf publication",
+      "prob": 0.9993,
+      "bge_cos": 0.7081
+    },
+    {
+      "inv_id": "INV-Q1GFQS",
+      "statement": "The launcher and caller documentation admit a master that no sprint commands.",
+      "fam_id": "FAM-MEH3SB",
+      "fam_title": "A role can be started and can work on a master that no sprint commands",
+      "prob": 0.9993,
+      "bge_cos": 0.7006
+    },
+    {
+      "inv_id": "INV-Y6YAT0",
+      "statement": "The explainer is the only current authoring route: each retired canvas Generate, regenerate, publish, cancel, replace and attempt-operation POST returns canvas-authoring-replaced before starting any process, opening a session or writing. Retained frame/revision/session reads remain available; missing native host or application composition refuses explainer routes by name rather than claiming a seat.",
+      "fam_id": "FAM-MS7NC5",
+      "fam_title": "Comparison-scoped explainer authoring",
+      "prob": 0.9993,
+      "bge_cos": 0.6733
+    },
+    {
+      "inv_id": "INV-YN12TG",
+      "statement": "The helper's report keeps ok, packageRoot, results and error with their meanings and adds host, and the tooling's own requests carry the sandbox and its port so the sandbox's corpus and host install are admitted and behave as before.",
+      "fam_id": "FAM-R37SRZ",
+      "fam_title": "The sandbox tool-call helper's host admission",
+      "prob": 0.9993,
+      "bge_cos": 0.7465
+    },
+    {
+      "inv_id": "INV-2MWAYK",
+      "statement": "The Paseo host release is one exact version named by the packaged build contract together with the whole npm lock, every reader takes that version from the contract, and the retired settings-selected version never changes it.",
+      "fam_id": "FAM-QDY93G",
+      "fam_title": "One build-owned host lifecycle",
+      "prob": 0.9992,
+      "bge_cos": 0.801
+    },
+    {
+      "inv_id": "INV-5TT40M",
+      "statement": "Who may start what is decided from the caller\u2019s binding: an Architect may start every native role except Architect; an Orchestrator may start Manager, Worker, Reviewer, Curator, Consolidator and Investigator only under its own sprint; a Manager may start Worker, Reviewer, Curator, Consolidator and Investigator only under its own master and sprint; Worker, Reviewer, Curator, Consolidator and Investigator start none. Investigator accepts Projects, sprint or sprint/master selections and refuses a leaf before launch; anything else is refused with the rule in words.",
+      "fam_id": "FAM-PNH1QS",
+      "fam_title": "One coordinating agent under the architect",
+      "prob": 0.9992,
+      "bge_cos": 0.6886
+    },
+    {
+      "inv_id": "INV-64M4A6",
+      "statement": "Repository, memory selection and record lookup stay in one header line, while index problems remain fully visible in the document.",
+      "fam_id": "FAM-KYDGK6",
+      "fam_title": "The knowledge document reads in one place",
+      "prob": 0.9992,
+      "bge_cos": 0.7124
+    },
+    {
+      "inv_id": "INV-BCXFH9",
+      "statement": "A limit comes from the host's usage report only: one reader, one locked file pair (provider-limits.json v1 and its sibling provider-limit-suppressions.json sidecar), one projected answer at a time, and no assumption that produces a limit.",
+      "fam_id": "FAM-FD58VB",
+      "fam_title": "Early limit resets and window-scoped suppressions reach seats reliably",
+      "prob": 0.9992,
+      "bge_cos": 0.8032
+    },
+    {
+      "inv_id": "INV-D0QATN",
+      "statement": "Chats keeps one persistent native frame across dashboard view/result changes and supported ready-channel execution steering. It adds no stronger draft/scroll guarantee than native application behavior. Explicit Retry while unavailable (ready Retry resends ar.open without reload), host return, silence after an open-request deadline plus unanswered ping, subsequent unavailable selection after load timeout, and explicit lack of open-agent capability are the qualified new-generation paths; a responsive late answer, a post-onLoad readiness timeout, and the 45 s outer cold-load cap settle without reloading while accepting late ready or pong. When control is unavailable without an explicit plug-in report lacking open-agent, an unconfirmed URL-landed agent is not in reach and keeps the waiting notice with Retry.",
+      "fam_id": "FAM-8GST1A",
+      "fam_title": "Native chat navigation and scoped review-seat selection",
+      "prob": 0.9992,
+      "bge_cos": 0.7839
+    },
+    {
+      "inv_id": "INV-PH30YW",
+      "statement": "A granted direct leaf uses its master series checkouts without a leaf enclosure, while role reports and scratch remain in the separate admitted group; reader and revival scope derive from its canonical leaf and current grant/master contract, never caller or environment roots.",
+      "fam_id": "FAM-GJYFFP",
+      "fam_title": "Granted leaf publication and recovery",
+      "prob": 0.9992,
+      "bge_cos": 0.8204
+    },
+    {
+      "inv_id": "INV-R3NNHK",
+      "statement": "The whole tracked Python tree (2,654 files) checks at zero Pyrefly errors with zero bad-argument-type suppressions, unbound-name enabled across all files, per-path missing-argument sub-configs restricted to four model_construct partial-fixture test files, and two pinpoint inline unexpected-keyword ignores on intentional pytest.raises ValidationError calls.",
+      "fam_id": "FAM-WDBEQS",
+      "fam_title": "Bare and file-list Pyrefly runs keep excludes disjoint from tracked Python",
+      "prob": 0.9992,
+      "bge_cos": 0.8183
+    },
+    {
+      "inv_id": "INV-22N6MM",
+      "statement": "The tool sweep validates each returned call's whole result, read back from the file the delivered answer names in `log`, under the tool's registered model; an answer that names no file, or whose file cannot be read as this call's result, is unvalidatable with the situation named, and the delivered answer is never taken for the whole result.",
+      "fam_id": "FAM-8SX6BT",
+      "fam_title": "One bounded answer with its record",
+      "prob": 0.9991,
+      "bge_cos": 0.7008
+    },
+    {
+      "inv_id": "INV-JQ1WC6",
+      "statement": "`scripts/measure-ar-server-start.py` measures a server start as a seat launches it, through the forwarder of the launch's definition, timing a first thread that starts the seat's server and a second thread that joins it, and waits for the servers it started to end. Its record takes the best times and `within_bound` over all its runs, and sets `route_observed` only when in every run each thread's own `server_info` showed the route measured (on the forwarder route both threads still forward and are served by the seat's one server); it exits 0 only when the best time is within the bound and the route was observed in every run.",
+      "fam_id": "FAM-120T9N",
+      "fam_title": "A seat's threads share one seat server of their build",
+      "prob": 0.9989,
+      "bge_cos": 0.7315
+    },
+    {
+      "inv_id": "INV-Z17EHY",
+      "statement": "A new Codex seat receives per-tool approval for every tool its starting build offers on its own task server.",
+      "fam_id": "FAM-120T9N",
+      "fam_title": "A seat's threads share one seat server of their build",
+      "prob": 0.9987,
+      "bge_cos": 0.7217
+    },
+    {
+      "inv_id": "INV-6P47B6",
+      "statement": "A leaf review selects its explainer or its no-seat placeholder by default, never its Worker, and the header lists only the exact task\u2019s chats with the explainer first while other pages retain their own document chat.",
+      "fam_id": "FAM-8GST1A",
+      "fam_title": "Native chat navigation and scoped review-seat selection",
+      "prob": 0.9986,
+      "bge_cos": 0.8162
+    },
+    {
+      "inv_id": "INV-AK4QYH",
+      "statement": "A master whose rows are all abandoned and of which none has a document has a review scope with no child, and a master without any row has none.",
+      "fam_id": "FAM-E5BHSB",
+      "fam_title": "Abandoned-row truth at master completion",
+      "prob": 0.9986,
+      "bge_cos": 0.7136
+    },
+    {
+      "inv_id": "INV-E2XQHS",
+      "statement": "The master-to-architect record is written by Manager start or by a hosted architect claim, with the last successful whole-record write naming the owner. Manager start records its Architect starter or the verified Architect parent of its Orchestrator starter, never the Orchestrator or an invented launcher owner. Update and Retire accept only the recorded agent; when no record names an agent, both actions refuse. A hosted architect claim writes the record before transferring held reports, and tool caller identity comes from the server binding rather than an argument. Failure to write the Manager-start record does not fail an otherwise admitted seat.",
+      "fam_id": "FAM-PNH1QS",
+      "fam_title": "One coordinating agent under the architect",
+      "prob": 0.9986,
+      "bge_cos": 0.7026
+    },
+    {
+      "inv_id": "INV-KEJ5TN",
+      "statement": "The review opening reads one comparison model with cards only for the opening shown-subject set, in chunks of at most 500 invariant identities, and a subsequent selection reuses those cards.",
+      "fam_id": "FAM-A3YKR5",
+      "fam_title": "The reviewer's outline navigation tree",
+      "prob": 0.9985,
+      "bge_cos": 0.75
+    },
+    {
+      "inv_id": "INV-Z5M5WQ",
+      "statement": "Explainer frame targeting is gated on showFrame (Boolean(selectedRow) || phase === 'live' || phase === 'closed') so hidden phases with no non-explainer row selected never steer PaseoFrameControl, revealing an unshown target re-syncs via ar.open without reload when ready, and paseo-frame-agent-problem provides an explicit Retry button that re-sends ar.open when ready or reloads when unavailable while preserving INV-M71W78, INV-S3NMAZ, and INV-1PVR72.",
+      "fam_id": "FAM-0W20JV",
+      "fam_title": "One loaded sidebar chat switches by message and hides without unloading",
+      "prob": 0.9984,
+      "bge_cos": 0.7621
+    },
+    {
+      "inv_id": "INV-ZJ2JX8",
+      "statement": "The frame's document loads again only when a ping stayed unanswered for the deadline (after a load's missing ready report, or after a request's missing answer), on Retry, and when a host that was gone is back; a plug-in that says it cannot show an agent on request has every agent loaded by its URL; after such a load the next change is a switch again.",
+      "fam_id": "FAM-JY9AN3",
+      "fam_title": "The selected document's agent chat appears, or the pane names its problem",
+      "prob": 0.9984,
+      "bge_cos": 0.7833
+    },
+    {
+      "inv_id": "INV-N7SK8E",
+      "statement": "A frame request is validated against its session's binding \u2014 protocol version, session, comparison, revision, size and replay \u2014 and is debited from the session's rate before the caller parses it, because the route charges the token before the parse; a repeated identity is refused by the request ledger, not by the parser.",
+      "fam_id": "FAM-GPNRVQ",
+      "fam_title": "Comparison-bound evidence and its durable frames",
+      "prob": 0.9982,
+      "bge_cos": 0.6594
+    },
+    {
+      "inv_id": "INV-RWH9W9",
+      "statement": "A package installation fetches Playwright and its Chromium at the first explanation that publishes a page, through the Node the product already installs, into a folder the product owns and the user can remove; nothing is fetched at package or host install, and later explanations fetch nothing.",
+      "fam_id": "FAM-QDY93G",
+      "fam_title": "One build-owned host lifecycle",
+      "prob": 0.9982,
+      "bge_cos": 0.6527
+    },
+    {
+      "inv_id": "INV-AG8G8C",
+      "statement": "The mounted writer is the command's writer: knowledge_write runs the same leaf, crossing and wave functions as the CLI under the same contract guard, authorization reference and refusals, and only --commit writes.",
+      "fam_id": "FAM-7B6N3Y4Q",
+      "fam_title": "knowledge-write-and-publication-foundation",
+      "prob": 0.998,
+      "bge_cos": 0.8377
+    },
+    {
+      "inv_id": "INV-AKRZAN",
+      "statement": "Approval, review, memory-at-closeout, post-PASS faults, word-for-word closeout, coordination rules, never-touch list, recovery, and product facts all kept.",
+      "fam_id": "FAM-7NBVYB",
+      "fam_title": "Review credit follows the retained revision",
+      "prob": 0.9979,
+      "bge_cos": 0.6776
+    },
+    {
+      "inv_id": "INV-T8FDTX",
+      "statement": "A delivered tool answer holds none of the four envelope fields, and any other key the whole result does not hold at the same place and the shaping's framework keys do not add makes the call unvalidatable with the key named; whether a caller can act on a refusal is read from the delivered answer.",
+      "fam_id": "FAM-8SX6BT",
+      "fam_title": "One bounded answer with its record",
+      "prob": 0.9978,
+      "bge_cos": 0.7034
+    },
+    {
+      "inv_id": "INV-ZD9BK1",
+      "statement": "A request whose receipt at its address carries its request id is answered from that receipt and is not compiled again: a `starting` or `unknown` receipt runs its stored call under the minted agent id and with the first message as saved, any other status returns the saved execution; a task document, the capsule or the first message that changed since the launch cannot turn the repeat into a conflict. A receipt that carries its leaf's closing mark is the exception: an unentered creation is refused without replay, and an entered creation stays archive-pending until its returned agent is archived and the start refused, without erasing the retirement record. A rejected stepped-up receipt retaining replayRequest may retry its exact stored call; frozen detail integrity and refreshed predecessor liveness are checked before any destructive replacement.",
+      "fam_id": "FAM-VNK792",
+      "fam_title": "Closing tasks archive in-group seats, settle stores, and fence launches",
+      "prob": 0.9976,
+      "bge_cos": 0.6825
+    },
+    {
+      "inv_id": "INV-CZV6J3",
+      "statement": "Bootstrap performs memory/baseline setup without onboarding authorship or citation repair and hands foundation work to a user-started Architect.",
+      "fam_id": "FAM-VDDPC6",
+      "fam_title": "converted-first-baseline-with-truthful-handoff",
+      "prob": 0.9975,
+      "bge_cos": 0.78
+    },
+    {
+      "inv_id": "INV-J0B614",
+      "statement": "The curation operation directs publication after healthy memory requests coherence and preparation succeeds, with one judgment per candidate or none for an empty set.",
+      "fam_id": "FAM-ZVFPWJ",
+      "fam_title": "Finite memory work with bounded status and complete corpus",
+      "prob": 0.9974,
+      "bge_cos": 0.7044
+    }
+  ],
+  "top_overrides": [
+    {
+      "inv_id": "INV-K6HXG4",
+      "statement": "When control is unavailable without an explicit plug-in report lacking open-agent capability, an unconfirmed URL-landed agent is not treated as in-reach and instead displays a bounded waiting notice with Retry while late ready still opens the chat and restores document-page mode via ar.page.",
+      "fam_id": "FAM-JY9AN3",
+      "fam_title": "The selected document's agent chat appears, or the pane names its problem",
+      "prob": 0.0434,
+      "bge_cos": 0.7946
+    },
+    {
+      "inv_id": "INV-D0AHQA",
+      "statement": "A leaf compares the candidate memory against the tree of the recorded memory base in its worktree contract.",
+      "fam_id": "FAM-AWDGE2",
+      "fam_title": "Recorded-comparison page with open main review",
+      "prob": 0.0695,
+      "bge_cos": 0.7854
+    },
+    {
+      "inv_id": "INV-7AAS8F",
+      "statement": "The task's timing- and setting-sensitive tests wait for the event they need, or drive the clock they measure, so each passes on correct code in every setting its checks run it in, and every repaired node passes alone twenty times in each setting where it failed.",
+      "fam_id": "FAM-98S8TF",
+      "fam_title": "Test observations use guards, controlled time and real producer opportunities",
+      "prob": 0.2713,
+      "bge_cos": 0.7847
+    },
+    {
+      "inv_id": "INV-5ATS9T",
+      "statement": "A shared role start prepares its leaf enclosure using the parent the master's contract names when that name is a sprint's folder, the master's own folder when no sprint commands the master, and repeats the same request without a second enclosure.",
+      "fam_id": "FAM-MEH3SB",
+      "fam_title": "A role can be started and can work on a master that no sprint commands",
+      "prob": 0.1656,
+      "bge_cos": 0.7815
+    },
+    {
+      "inv_id": "INV-X22A1K",
+      "statement": "Closeout may carry a leaf's recorded route review over a changed candidate tree only when its plane-stamped base is ancestral, incoming and reviewed paths are disjoint, and the current delta exactly preserves the reviewed pathname bytes, blobs and modes.",
+      "fam_id": "FAM-61DY2V",
+      "fam_title": "Gated leaf publication",
+      "prob": 0.0097,
+      "bge_cos": 0.7781
+    },
+    {
+      "inv_id": "INV-P1QKHK",
+      "statement": "A selected subject carries each side's own recorded revision display version, and visible revision numbers and statement labels use only those versions, including when an invariant has no family rows.",
+      "fam_id": "FAM-A3YKR5",
+      "fam_title": "The reviewer's outline navigation tree",
+      "prob": 0.0057,
+      "bge_cos": 0.7753
+    },
+    {
+      "inv_id": "INV-6A3N48",
+      "statement": "Curator repairs each false current claim across every encountered carrier found by a bounded search, preserves true wording, and records past accounts in history after the final edit.",
+      "fam_id": "FAM-ZVFPWJ",
+      "fam_title": "Finite memory work with bounded status and complete corpus",
+      "prob": 0.0145,
+      "bge_cos": 0.7741
+    },
+    {
+      "inv_id": "INV-BDYV4D",
+      "statement": "Every path that ends an enclosure generation \u2014 cleanup, abandon, finalize and their completed fast paths \u2014 removes the generation's recorded outside scratch root or refuses to answer while it remains, lists the removal or the blocker in the cleanup report, and answers a root another remover already took as already-absent rather than as a failure.",
+      "fam_id": "FAM-WA0ZNX",
+      "fam_title": "Whole-folder terminal cleanup, move-out, seat closure, and generation fencing",
+      "prob": 0.0216,
+      "bge_cos": 0.771
+    },
+    {
+      "inv_id": "INV-Y9RR2B",
+      "statement": "The dashboard role launcher offers Bootstrap as a free agent with the same harness, model, effort and mode choices as the other roles, binds no task document and no parent, and starts through the same first-run dispatch and parentless selection table as every free seat.",
+      "fam_id": "FAM-GDXSJG",
+      "fam_title": "onboarding-propagation-to-every-shipped-surface",
+      "prob": 0.0385,
+      "bge_cos": 0.7679
+    },
+    {
+      "inv_id": "INV-A6571D",
+      "statement": "Leaf Writer rows must agree with the genuine persisted worklist and governing changed-row predicates, while waves and crossing owners have no leaf-worklist prerequisite and raise needs no item.",
+      "fam_id": "FAM-DGPZ0R",
+      "fam_title": "A row that answers the worklist answers every gate",
+      "prob": 0.0103,
+      "bge_cos": 0.7669
+    },
+    {
+      "inv_id": "INV-CEM7AB",
+      "statement": "For each examined member of a family history row, knowledge_write resolves the member from the candidate's stored invariants first and, only when it is absent there, accepts it at its base revision of 1 or more from the reached_family worklist item's facts.members, refusing names found in neither place with the existing message.",
+      "fam_id": "FAM-A3YKR5",
+      "fam_title": "The reviewer's outline navigation tree",
+      "prob": 0.0086,
+      "bge_cos": 0.7619
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-TBXG7G",
+  "item_id": "AR-HO-KNO-COMPACT-6",
+  "reasoning": "No existing live invariant explicitly governs the default resolution of memoryRoot from contractPath or configured repo_id and the leaf-enclosure guard refusal of a bare repo_id, requiring MINT_NEW. This invariant joins live family FAM-TBXG7G as it extends the automatic pairing and leaf isolation semantics established by INV-4NNXH1.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

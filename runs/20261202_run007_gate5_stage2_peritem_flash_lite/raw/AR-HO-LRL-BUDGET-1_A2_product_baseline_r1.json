@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QH2SJV",
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "reasoning": "No existing invariant covers the detailed eviction order over the byte budget (retired masters first, active masters above ceiling, active masters LRU, respecting active master guarantees, and reporting shortfalls). It fits within family FAM-QH2SJV governing budget declarations and rails.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

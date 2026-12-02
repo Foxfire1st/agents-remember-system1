@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZD4QRG",
+      "item_id": "RH-R18-1",
+      "reasoning": "Verified against INV-0SYK8A in FAM-ZD4QRG; this candidate draft clarifies and refines the deterministic Lean stub emitter statement.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0SYK8A"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R18-2",
+      "reasoning": "No existing live invariant covers the exact fail-closed plain-text LaTeX gate for card attributes and term overrides; minted as a new invariant joining FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R18-3",
+      "reasoning": "No existing live invariant covers shared concept_variants normalization and fail-closed collision gates; minted as a new invariant joining FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R18-4",
+      "reasoning": "Verified against INV-GXDXCT in FAM-033QTE; this candidate clarifies dual-repo CI site-build-check and Pages split.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-GXDXCT"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-R18-5",
+      "reasoning": "No existing live invariant covers deterministic stage minimap SVG width budgets, tooltips, and unique SVG IDs; minted as an ungrouped new invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-R18-6",
+      "reasoning": "No existing live invariant covers neutral same-length Markdown masking primitives below validate and site; minted as an ungrouped new invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R18-7",
+      "reasoning": "Verified against INV-VGNZKV in FAM-033QTE; this candidate clarifies editorial light VitePress shell configuration and component options.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

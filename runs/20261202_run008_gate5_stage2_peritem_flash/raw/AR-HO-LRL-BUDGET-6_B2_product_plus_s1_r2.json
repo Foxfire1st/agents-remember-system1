@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-6",
+  "reasoning": "No live invariant owns master-claim attribution across review-open routes and cold side builds: INV-AYMK61 governs persistent index reuse identity (tree key, format, and record-model revision), INV-8JNQJQ governs cold-pair child-process building and SIDES failure order, and INV-1VRJ6K governs stage-table instrumentation, leaving all three intact with no stale or conflicting entries. Existing families such as FAM-2HBJREC2 (unchanged realization context), FAM-4ZNEN9 (exact live reviewer reuse), FAM-EASWS6 (generation-qualified content reuse), and FAM-XZ5BR65G (reproducible review history) do not cover cache-budget master attribution, whereas AR-HO-LRL-BUDGET-6 belongs with siblings AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 in a new master-attributed knowledge-index cache-budgeting family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

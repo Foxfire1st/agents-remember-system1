@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "RH-HO-R05-3",
+  "reasoning": "No existing live invariant covers the end-to-end fail-closed site compilation, in-memory validation of audit/DAG/concepts/jargon/stages/SVG, atomic VitePress page generation, .vitepress/ preservation, and stale file pruning across src/rh_pipeline/site/ and build_site.py. Verified against all existing INV-IDs and FAM-IDs in the RH-HO-R05 snapshot.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

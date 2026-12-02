@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "reasoning": "No existing live invariant owns tool-layer compact projection of knowledge_read view='record' inside 5,000 tokens: INV-FM7P08 covers impact, search, verbatim batch records, and compact dependent (and is updated by sibling AR-HO-KNO-COMPACT-4), INV-AJBF9F covers record-view anchor/route link assessment, INV-KTGZFV covers MCP registration and the 5,000-token ceiling, INV-HYYYX5 covers legacy tree_read 4,000-token paging, and INV-DGH0R7 covers include_moving_commit in compact dependent reads. Existing live family FAM-ZPQR9K specifically guarantees v8 ix_fts search, impact, verbatim 20-record batches, and compact dependent rows rather than record_compact.py shaping, and FAM-8SX6BT governs generic tool_answer overflow/logging; together with sibling new draft AR-HO-KNO-COMPACT-1 (shared effective_compact defaults in mcp/tools/knowledge.py), this warrants PROPOSE_NEW_FAMILY with no stale or conflicting secondary_target_inv_ids.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

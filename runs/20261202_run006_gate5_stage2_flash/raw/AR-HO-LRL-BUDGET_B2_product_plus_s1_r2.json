@@ -1,0 +1,54 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-1",
+      "reasoning": "No live invariant governs tiered master-aware byte-budget eviction (retired/completed first, active above ceiling LRU, active LRU with guarantee floor, shortfall reporting); INV-2B865P covers only build temporary files, INV-5SX7YZ covers .evict.lock ordering, INV-6WXVEA covers concurrent OSError tolerance, and INV-AYMK61 covers reuse identity. Existing cache invariants are ungrouped and no live family (including FAM-SDS92V, FAM-4ZNEN9, FAM-ZPQR9K) covers knowledge-index budget management, so this joins the new working-set cache budget family with AR-HO-LRL-BUDGET-2..5.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-2",
+      "reasoning": "No live invariant covers read-only working-set budget/master-usage/decision reporting or structured eviction-pass logging for the knowledge-index cache; INV-QQGSAN governs partial-index enumerationComplete reporting in CLI/pager answers and INV-1VRJ6K governs Intent review stage-table logging. No live family (including FAM-CAG581, FAM-4ZNEN9, FAM-ZPQR9K) covers this cache reporting contract, so it joins the new working-set cache budget family with the sibling AR-HO-LRL-BUDGET items.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-3",
+      "reasoning": "No live invariant governs re-deriving each attributed master's active/completed/retired state from its own task document at eviction-plan and report-read time (keeping unreadable documents active); INV-AYMK61 covers tree/format/model reuse keys and INV-H88VNZ/FAM-HBNM5A govern sprint-level master retirement archival rather than cache master-state lookup. No live family covers this cache attribution rule, so it joins the new working-set cache budget family with the sibling AR-HO-LRL-BUDGET items.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-4",
+      "reasoning": "No live invariant declares the 16 GiB total, 2 GiB per-master guarantee, and 4 GiB per-master ceiling budget and validation errors for KnowledgeIndexCache; INV-ANKVYJ governs log-folder byte budgets (256/64/8 MiB) and INV-PHS9T7 governs the workspace river, while INV-AYMK61 only requires one eviction across SQLite files. No live family (including FAM-ZPQR9K, FAM-8SX6BT) covers knowledge-index cache sizing, so this joins the new working-set cache budget family with the sibling AR-HO-LRL-BUDGET items.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-5",
+      "reasoning": "No live invariant covers recording the served repository/sprint master in a bounded sidecar on both index reuse and build so shared trees count once in total and once per master; INV-8SMQAE covers cold-miss joining, INV-AYMK61 covers reuse keys/serving digest metadata, and INV-1VRJ6K/INV-P0XV33 cover review stage tables. No live family covers knowledge-index master attribution, so this joins the new working-set cache budget family with AR-HO-LRL-BUDGET-1..4.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

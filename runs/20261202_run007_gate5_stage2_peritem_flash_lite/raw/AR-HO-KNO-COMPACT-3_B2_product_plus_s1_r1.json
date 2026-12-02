@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "reasoning": "Mints a new invariant covering record(compact=true) bounding large records inside 5,000 tokens via record_compact.py, joining live family FAM-ZPQR9K (Bounded drafting and verification queries on knowledge_read).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

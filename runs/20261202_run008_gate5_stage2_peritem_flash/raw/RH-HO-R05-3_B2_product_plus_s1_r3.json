@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-3",
+  "reasoning": "No live invariant in the snapshot covers static-site compilation or rh-build-site: INV-01DVB3 governs rh-extract, INV-7MVB06 governs rh-audit, and INV-H9CTX9 governs rh-validate, while INV-EWYG1N, INV-ZN8F2W, and INV-9NDAGK only validate inputs rather than compile VitePress pages or prune stale outputs. None of the live families (FAM-AWJSBW for Phase 0 audit, FAM-ZD4QRG for Phase 1 Lean extraction, FAM-S1B3TM for rh-validate gates) cover VitePress site building, and RH-HO-R05-3 belongs together with its RH-HO-R05 sibling drafts (RH-HO-R05-1, RH-HO-R05-2, RH-HO-R05-4) in a new site-compilation and deployment family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

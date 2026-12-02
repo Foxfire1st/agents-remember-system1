@@ -1,0 +1,54 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-6VTYRH-canonical-recurring-prose-with-historical-compatibility.json",
+      "item_id": "BLIND-BUG-L77-1",
+      "reasoning": "Core acceptance relay paragraph and authority text governing parent-line rules are newly codified here, joining FAM-6VTYRH.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N6S3XT-a-started-seat-works-only-under-its-own-identity.json",
+      "item_id": "BLIND-BUG-L77-2",
+      "reasoning": "Paseo plugin parent notification rules for specific turn-end types join FAM-N6S3XT.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-Y44NA4-provider-limited-held-message-reset-delivery.json",
+      "item_id": "BLIND-BUG-L77-3",
+      "reasoning": "Silent role-agent turn-end notification, provider limit holding, and reset scheduler rules join FAM-Y44NA4.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S140B6-native-held-delivery-order-recovery-and-bounded-rotation.json",
+      "item_id": "BLIND-BUG-L77-4",
+      "reasoning": "Logging turn ends with parentLine 'none' when no line is owed joins FAM-S140B6.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QH2SJV-current-budget-declarations-and-screens-agree.json",
+      "item_id": "BLIND-BUG-L77-5",
+      "reasoning": "Declared helper and background wait checks and their caps join FAM-QH2SJV.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

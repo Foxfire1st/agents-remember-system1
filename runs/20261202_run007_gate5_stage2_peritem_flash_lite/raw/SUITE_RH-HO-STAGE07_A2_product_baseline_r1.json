@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-STAGE07-1",
+      "reasoning": "Existing live invariant INV-VGNZKV under family FAM-033QTE already guarantees the exact same rule verbatim for the VitePress site configuration, MathJax 3, VITEPRESS_BASE, navbar title, editorial light palette, and the four Vue components.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

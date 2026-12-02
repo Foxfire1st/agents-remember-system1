@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-2",
+  "reasoning": "No live invariant in the snapshot owns read-only reporting of the knowledge-index cache's working-set budget, per-master usage/guarantee/ceiling/state, and last eviction-pass decisions or structured eviction-pass logging: INV-AYMK61 (reuse keying), INV-5SX7YZ (build/eviction locks), INV-2B865P (dead-builder temp pruning), INV-6WXVEA (concurrent deletion tolerance), INV-8SMQAE (miss joining), INV-QQGSAN (partial enumeration reporting), and INV-1VRJ6K (Intent review stage table) govern orthogonal guarantees and are not conflicted or rendered stale. None of the live families\u2014including FAM-4ZNEN9 (live reviewer reuse), FAM-K65H24 (settings-owned review budget), FAM-ZPQR9K (knowledge_read queries), or FAM-CAG581 (dashboard background work)\u2014cover master-scoped working-set cache budgeting and eviction, whereas sibling drafts AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 belong together in a new family for that shared guarantee.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

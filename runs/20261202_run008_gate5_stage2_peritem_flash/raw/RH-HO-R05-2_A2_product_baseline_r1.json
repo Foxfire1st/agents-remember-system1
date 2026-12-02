@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-2",
+  "reasoning": "No live invariant in the snapshot covers Markdown-to-Vue site compilation in src/rh_pipeline/site/markdown_transforms.py (expand_concept_directives, ZoomTabs, page glossaries, SiteDirectiveError); INV-9NDAGK owns the distinct pre-build validation gate in src/rh_pipeline/validate/jargon.py and neither conflicts nor goes stale, so MINT_NEW applies. None of the three live families (FAM-AWJSBW for Phase 0 rh-audit, FAM-ZD4QRG for Phase 1 rh-extract, FAM-S1B3TM for rh-validate) covers the explainer site build and VitePress pipeline. Because RH-HO-R05-2 forms a cohesive end-to-end site compilation and deployment guarantee alongside siblings RH-HO-R05-1, RH-HO-R05-3, and RH-HO-R05-4, PROPOSE_NEW_FAMILY is warranted.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

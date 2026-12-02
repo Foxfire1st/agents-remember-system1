@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "INV-FRMTDQ already guarantees that the certification profile's declared test consumers equal the source-observed set (updated to 196/197 after repair). The candidate draft refines this exact rule with the updated count and tip maintenance commit details, so it updates INV-FRMTDQ as a clarification/narrowing. There are no conflicting live invariants, and as a standalone certification-profile consumer invariant, it remains ungrouped.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

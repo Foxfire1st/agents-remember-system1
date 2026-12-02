@@ -1,0 +1,13 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-3",
+  "reasoning": "No live invariant owns the receipt-derived second-copy warning rule (or the no-task-server -> no-warning branch), whereas INV-HFREW1 owns the sibling secondCopyLoaded finding (matching AR-HO-DASH-START-4) and first-message server-choice sentence, so AR-HO-DASH-START-3 must be minted as MINT_NEW. It belongs in live family FAM-QDEPNF, whose per-launch product-tool policy guarantee covers keeping ambient AR servers out and reporting second-copy exceptions. Its ACP-instruction suppression clause renders stale the blanket ACP exception claims in INV-ZKEF8F and INV-EMEW6K.",
+  "secondary_target_inv_ids": [
+    "INV-ZKEF8F",
+    "INV-EMEW6K"
+  ],
+  "target_inv_id": null
+}

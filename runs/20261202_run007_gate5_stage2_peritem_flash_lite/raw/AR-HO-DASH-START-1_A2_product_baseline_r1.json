@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-CAG581",
+  "item_id": "AR-HO-DASH-START-1",
+  "reasoning": "Candidate draft AR-HO-DASH-START-1 is fully covered by existing live invariant INV-0GPNBS, which guarantees that the registered Bootstrap success response preserves its actual seat identity and dashboard/chat continuation addresses. It belongs to live family FAM-CAG581 (Truthful paced dashboard background work).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-0GPNBS"
+}

@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DEP-L20-1",
+  "reasoning": "Live invariant INV-FRMTDQ already owns this exact guarantee and applicability for mcp/certification-profile-v1.json and DependencyOwnershipGraph, and the draft only updates the current source-observed consumer count from 196 to 197 (reflecting mcp/tests/test_tool_progress.py from L10 and tip commit 9366a2c17). Companion guard INV-W6KWXS and unrelated invariants INV-YYFPVG and INV-BXWQRD remain valid without conflict, and INV-FRMTDQ remains UNGROUPED since neither FAM-DBX1PN nor FAM-Z69A94 covers the certification-profile consumer declaration.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-FRMTDQ"
+}

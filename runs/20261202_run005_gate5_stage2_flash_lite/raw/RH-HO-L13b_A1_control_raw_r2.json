@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "Minted new invariant for post-13b live explainer corpus validation, stage 05-07 thesis anchor / ledger token checks, and 56-card VitePress sidebar alignment tested by tests/unit/test_post_13b_corpus_invariants.py and run_memory_checks, joining FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

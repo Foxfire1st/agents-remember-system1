@@ -1,0 +1,16 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-FD58VB",
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "The draft statement specifies that the serving lifespan reads usage and turn ends via the injected host port without importing bridge modules, asserted by the provider-limit layering test. This refines and covers the exact architectural boundary established by INV-QBWBNV and belongs within family FAM-FD58VB (Early limit resets and window-scoped suppressions reach seats reliably) alongside provider limit and layering guarantees.",
+      "secondary_target_inv_ids": [
+        "INV-QBWBNV"
+      ],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ]
+}

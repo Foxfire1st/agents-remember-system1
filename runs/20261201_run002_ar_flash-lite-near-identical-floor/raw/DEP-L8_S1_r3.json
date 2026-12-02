@@ -1,0 +1,76 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-1",
+      "reasoning": "Introduces Pyrefly execution across hooks, quality planner, and certification rails, joining family FAM-WDBEQS and rendering legacy Pyright checks stale (INV-45HR10).",
+      "secondary_target_inv_ids": [
+        "INV-45HR10"
+      ],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-2",
+      "reasoning": "Replaces INV-EQMWCB configuration for Pyright with Pyrefly under [tool.pyrefly] within family FAM-WDBEQS, maintaining zero-drop exclusion guarantees.",
+      "secondary_target_inv_ids": [
+        "INV-EQMWCB",
+        "INV-45HR10"
+      ],
+      "target_inv_id": "INV-EQMWCB"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-3",
+      "reasoning": "Replaces INV-45HR10 to define Pyrefly CLI file list invocation with --force-exclude under family FAM-WDBEQS.",
+      "secondary_target_inv_ids": [
+        "INV-45HR10"
+      ],
+      "target_inv_id": "INV-45HR10"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "DEP-L8-4",
+      "reasoning": "Establishes zero Pyrefly errors across the entire tracked Python tree with bounded suppressions as an independent ungrouped invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-5",
+      "reasoning": "Mints new configuration specifications for Pyrefly in pyproject.toml replacing Pyright, joining family FAM-WDBEQS.",
+      "secondary_target_inv_ids": [
+        "INV-EQMWCB",
+        "INV-45HR10"
+      ],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "DEP-L8-6",
+      "reasoning": "Strengthens existing ungrouped invariant INV-AFVK1G to incorporate Pyrefly hook invocation parameters (--min-severity error --force-exclude --python-interpreter-path).",
+      "secondary_target_inv_ids": [
+        "INV-AFVK1G"
+      ],
+      "target_inv_id": "INV-AFVK1G"
+    }
+  ]
+}

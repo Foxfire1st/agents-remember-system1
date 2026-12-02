@@ -1,0 +1,12 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-FD58VB",
+  "item_id": "AR-HO-DEP-L25-1",
+  "reasoning": "The candidate draft refines and strengthens the serving tick usage reads rule established by INV-QBWBNV and family FAM-FD58VB, confirming that usage and turn-end reads reach the host through the injected port without importing bridge modules, as tested by test_provider_limit_layering.py.",
+  "secondary_target_inv_ids": [
+    "INV-QBWBNV"
+  ],
+  "target_inv_id": "INV-QBWBNV"
+}

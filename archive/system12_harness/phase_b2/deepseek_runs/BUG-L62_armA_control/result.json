@@ -1,0 +1,125 @@
+{
+  "arm_id": "BUG-L62_armA_control",
+  "suite_key": "BUG-L62",
+  "with_system1": false,
+  "model": "opencode-go:deepseek-v4.1-flash",
+  "reasoning": "high",
+  "returncode": 0,
+  "elapsed_sec": 248.21,
+  "system1_preflight_ms": 0.0,
+  "tool_calls": 0,
+  "usage": {},
+  "scored": {
+    "suite": "BUG-L62",
+    "items_returned": 6,
+    "updates_exact_id": "3/3",
+    "updates_action": "3/3",
+    "mints_match": "3/3",
+    "existing_family_match": "1/1",
+    "caught_z17ehy": false,
+    "bug_l62_stale_caught": [
+      "INV-8P06Y0",
+      "INV-Y7WR54",
+      "INV-ZJ2JX8"
+    ],
+    "bug_l62_orphans_grouped": 3,
+    "rows": [
+      {
+        "item_id": "BUG-L62-1",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-KSCJ1Q",
+        "hist_fams": [
+          "FAM-JY9AN3"
+        ],
+        "action": "UPDATE_EXISTING",
+        "target": "INV-KSCJ1Q",
+        "secondary": [
+          "INV-ZJ2JX8",
+          "INV-EJ38J1",
+          "INV-8P06Y0",
+          "INV-YFAHQM"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-JY9AN3",
+        "reasoning": "INV-KSCJ1Q already owns the timeout-probe-and-truthful-copy rule with the same applicability ('ready-after-load or request answer is overdue, on document and Chats pages'); the draft refines it so only open-request ping silence permits the fallback load and the post-load ping/45 s cap settles with different copy. The withdrawn post-load reload contradicts INV-ZJ2JX8, INV-EJ38J1, INV-8P06Y0 and INV-YFAHQM, which all still permit another load after that load's unanswered ping. INV-KSCJ1Q is a member of live FAM-JY9AN3, whose guarantee states the probe-and-one-fallback rule."
+      },
+      {
+        "item_id": "BUG-L62-2",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-D0QATN",
+        "hist_fams": [],
+        "action": "UPDATE_EXISTING",
+        "target": "INV-D0QATN",
+        "secondary": [
+          "INV-ZJ2JX8",
+          "INV-Y7WR54"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-0W20JV",
+        "reasoning": "INV-D0QATN (revision 3) already carries the persistent-native-frame statement, the no-stronger-draft/scroll exclusion and the qualified new-generation paths; the draft narrows those paths (ready Retry resends ar.open without reload, post-onLoad timeout and 45 s cap settle without reloading). That narrowing makes the reload lists in INV-ZJ2JX8 and INV-Y7WR54 stale. Live FAM-0W20JV owns the retained-frame warranty and 'one-generation-per-document-load' via members INV-Y7WR54 and INV-8P06Y0."
+      },
+      {
+        "item_id": "BUG-L62-3",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-Z5M5WQ",
+        "hist_fams": [],
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [
+          "INV-72AP2W",
+          "INV-GY49SV"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-0W20JV",
+        "reasoning": "No live invariant mentions showFrame; the grep for showFrame over knowledge/invariants returned zero hits, so the phase gate (Boolean(selectedRow) || phase === 'live' || phase === 'closed') is unowned. INV-72AP2W owns only explainer-frame retry without reloading, and INV-GY49SV owns explainer-or-placeholder default targeting, so both are touched but not superseded. Live FAM-0W20JV already guarantees the review column defaults to the bound leaf's explainer and may steer that same frame."
+      },
+      {
+        "item_id": "BUG-L62-4",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-K6HXG4",
+        "hist_fams": [],
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [
+          "INV-GY49SV",
+          "INV-AE8ZGP",
+          "INV-C71CTF"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-JY9AN3",
+        "reasoning": "The in-reach rule for an unconfirmed URL-landed agent under unavailable control (bounded notice with Retry, late ready opening the chat and restoring document-page mode via ar.page) has no owner: no invariant mentions ar.page, and INV-GY49SV covers only known-no-agent/unknown-discovery presentation. INV-AE8ZGP and INV-C71CTF establish the adjacent facts (shown only from real frame observation; URL and acknowledgements do not establish selection) but do not state the wait-state verdict. Live FAM-JY9AN3 already promises 'shown requires ... mounted nonloading chat' and that a responsive late answer stays a named wait."
+      },
+      {
+        "item_id": "BUG-L62-5",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-EJ38J1",
+        "hist_fams": [],
+        "action": "UPDATE_EXISTING",
+        "target": "INV-EJ38J1",
+        "secondary": [
+          "INV-8P06Y0",
+          "INV-YFAHQM",
+          "INV-ZJ2JX8"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-0W20JV",
+        "reasoning": "INV-EJ38J1 has the identical applicability ('selection changes during the readiness wait started by a document load') and keeps the held-until-ready/pong half, but its 'it loads only when the ping after that load stays unanswered too' is replaced by settling unavailable without reloading, with late ready or explicit Retry as recovery. That clause change also makes INV-8P06Y0 ('only silence after that load's ping permits another fallback load'), INV-YFAHQM and INV-ZJ2JX8 stale. INV-EJ38J1's sibling rule lives in live FAM-0W20JV through member INV-8P06Y0."
+      },
+      {
+        "item_id": "BUG-L62-6",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-KVEKXR",
+        "hist_fams": [],
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [
+          "INV-ZJ2JX8",
+          "INV-EJ38J1"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-JY9AN3",
+        "reasoning": "No live invariant anchors the post-load window on iframe onLoad or bounds missing onLoad with a 45 s cold-load cap; INV-ZJ2JX8 states only that a missing ready or open answer is followed by a ping with its own deadline, and its load-after-ready-silence clause is rendered stale by the cap settling without reload. INV-EJ38J1's load-on-post-load-ping clause is likewise contradicted. The probe/settle timing belongs with live FAM-JY9AN3, whose guarantee already covers a missing ready answer being probed and a late answer staying a named wait."
+      }
+    ]
+  }
+}

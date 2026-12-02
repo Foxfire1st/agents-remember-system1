@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-2",
+  "reasoning": "Live invariant INV-4BJMGY already owns the exact core guarantee that all eight non-Bootstrap Tier-1 role capsules name knowledge_read and their role-appropriate views within all 37 compiled capsule ceilings and wire token ceilings without touching Bootstrap, core/every-role.md, or operations/coordination.md; AR-HO-KNO-COMPACT-2 updates its view parenthetical to reflect the compact default, Reviewer's single code-lane impact sweep plus dependent(staleOnly=true), and Curator's batched recordIds up to 25 in records. INV-4BJMGY is ungrouped and no live family (including FAM-ZPQR9K for MCP/SQLite knowledge_read query implementation or FAM-GDXSJG for runtime copy propagation) covers Tier-1 role capsule retrieval cues, so it remains UNGROUPED with no stale or conflicting secondary invariants.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-4BJMGY"
+}

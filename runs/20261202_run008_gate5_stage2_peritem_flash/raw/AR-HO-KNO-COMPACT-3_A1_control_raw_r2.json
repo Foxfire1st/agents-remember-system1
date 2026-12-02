@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "reasoning": "No live invariant in the snapshot owns tool-layer compaction for knowledge_read view='record' when effective_compact resolves True: INV-FM7P08 covers impact, search, verbatim records, and compact dependent views, INV-KTGZFV covers registration selectors and the 5,000-token exception ceiling, INV-AJBF9F covers record-view link assessment, and INV-HYYYX5 covers legacy tree_read 4,000-token paging. Because live family FAM-ZPQR9K's guarantee only covers FTS5 search, family-grouped impact, 20-record batch retrieval, and compact dependent rows rather than view='record' compaction, AR-HO-KNO-COMPACT-3 should be minted as a new invariant and grouped via PROPOSE_NEW_FAMILY alongside its sibling new default-compaction rules (such as AR-HO-KNO-COMPACT-1 and AR-HO-KNO-COMPACT-6).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

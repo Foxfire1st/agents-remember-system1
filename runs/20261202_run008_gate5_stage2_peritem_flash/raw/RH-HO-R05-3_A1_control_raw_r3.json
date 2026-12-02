@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-3",
+  "reasoning": "No live invariant in the snapshot owns rh-build-site / compile_site VitePress compilation, rendering, .vitepress/ preservation, or stale file pruning; existing invariants govern distinct pipelines such as rh-audit (INV-7MVB06), rh-extract (INV-01DVB3), artifact schema validation (INV-EWYG1N), concept/jargon validation (INV-ZN8F2W, INV-9NDAGK), and rh-validate (INV-H9CTX9) without conflict or staleness. None of the live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) cover static-site compilation and VitePress deployment, whereas RH-HO-R05-3 jointly belongs with its RH-HO-R05 siblings (RH-HO-R05-1, RH-HO-R05-2, RH-HO-R05-4) in a new static-site build and deployment family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

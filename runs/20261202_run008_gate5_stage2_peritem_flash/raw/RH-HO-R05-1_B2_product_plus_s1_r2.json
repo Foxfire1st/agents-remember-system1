@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-1",
+  "reasoning": "No live invariant in the snapshot owns .github/workflows/quality.yml site-build-check, .gitignore exclusions for generated site/docs outputs, or splitting GitHub Pages deployment to ar-rh-proof-skeleton/.github/workflows/pages.yml; the closest CI invariant, INV-H9CTX9, only governs rh-validate and scripts/check-quality.sh gate parity without conflicting with this rule. Existing live families FAM-AWJSBW (Phase 0 audit), FAM-ZD4QRG (Phase 1 extractor), and FAM-S1B3TM (rh-validate suite) do not cover static-site compilation or Pages publishing, whereas RH-HO-R05-1 belongs together with sibling drafts RH-HO-R05-2, RH-HO-R05-3, and RH-HO-R05-4 in a new VitePress site-build and deployment family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

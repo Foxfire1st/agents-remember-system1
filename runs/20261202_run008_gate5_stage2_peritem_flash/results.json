@@ -1,0 +1,862 @@
+{
+  "schema": "ar-stage2-blind-eval-results/v2-per-item",
+  "run_id": "20261202_run008_gate5_stage2_peritem_flash",
+  "run_classification": "HARNESS_REPAIR_RERUN_FROZEN_WEIGHTS_PRIOR_TO_RUN005",
+  "model": "flash",
+  "repeats": 3,
+  "concurrency": 10,
+  "max_prompt_chars_by_arm": {
+    "A1_control_raw": 5058,
+    "A2_product_baseline": 23040,
+    "B2_product_plus_s1": 24950
+  },
+  "scorer_version": "strict_scorer/v2.0",
+  "dataset_sha256": "d161c9b8b5d56e2510fd7907289ca8dd8584e328deac508aef76d20db95757eb",
+  "prereg_sha256": "a7737b81895c36d0257bdd1d8301e429c28a2aaa25799931579c083cb61c5f86",
+  "spec_model_checkpoint_sha256": "5d84ac73468b023a3d5952018d59ccd22699b4658d7b02ef6086d480cfacf50c",
+  "fam_model_checkpoint_sha256": "c0fa4af5a4ff54ee3d6bf80e09a20ce1a81ba109c0cc5a43f1b6667f74459af0",
+  "prompt_hashes": {
+    "AR-HO-BUG-L74-1:A1_control_raw": "91fb4a736c642c0881b3bb03f0a60f37d60b4e4b9ffe025fa523c8a83c51a16b",
+    "AR-HO-BUG-L74-1:A2_product_baseline": "8557653b8fae2ded7b727ca1cedb3442d709e73335f5340eaf53647ae862a871",
+    "AR-HO-BUG-L74-1:B2_product_plus_s1": "66e6bd89da3bb929745fe1885bdd5535e5159dda29fd97826ca7386e4ae50e87",
+    "AR-HO-BUG-L74-2:A1_control_raw": "ee4bcd10ff74db4afd216dd1a3f013879fa00b1300d36970cf8d94a6b3759f90",
+    "AR-HO-BUG-L74-2:A2_product_baseline": "e6a6218ea380ed1b314a051975b7897404e2027670ca68506d3658c3876d0ea2",
+    "AR-HO-BUG-L74-2:B2_product_plus_s1": "2441921091ba671688560c8bb5aa67eeb6b2b017e3e1cf99c0e29fe3aee33767",
+    "AR-HO-DASH-START-1:A1_control_raw": "987b236b1a1ffe737320a311ea719be2fb4bc7c21bdb6365f2507d92aed1366c",
+    "AR-HO-DASH-START-1:A2_product_baseline": "3b6a6976ecc4d4946da2a43f54d5874deed9fc60f94dc48693c72fbaabc825e9",
+    "AR-HO-DASH-START-1:B2_product_plus_s1": "f29332f8e158b26fa0ae107ea1eabfa85e5a096cb2bf89fa9dbd03bb64a45048",
+    "AR-HO-DASH-START-2:A1_control_raw": "96e8b5c5d8b88c6df29a456ec8d34387a70176e095628ea3ad4cc4de03ed7390",
+    "AR-HO-DASH-START-2:A2_product_baseline": "8d041427997d66a0887a2ffda0ddc543ef6e0a656e728ee386a9caf410ee209a",
+    "AR-HO-DASH-START-2:B2_product_plus_s1": "a81b7dd9d02ede68cfcb3bfa32ad99c7c3c6fc6cbadd3118e63505328b5374d3",
+    "AR-HO-DASH-START-3:A1_control_raw": "8e684778c16308988cf0224c99c66681851274c1fedc4da783126941771183e3",
+    "AR-HO-DASH-START-3:A2_product_baseline": "bb857fdb61f4d074f1cf06bb20e9724091ccd8039ef2adc47c87910dba092230",
+    "AR-HO-DASH-START-3:B2_product_plus_s1": "74021b417019b8b40aa00eb3a065de7c26d558e13598939f6de0d197854c81ae",
+    "AR-HO-DASH-START-4:A1_control_raw": "19f421e74129285fea6d69d7c7571a43f710fb0718d18e0e1ddfbe007c83f6c6",
+    "AR-HO-DASH-START-4:A2_product_baseline": "9037fa2d97096b76ee4fb783f3e7aac06cfcb5ac732a0127e2617eec6fb13b01",
+    "AR-HO-DASH-START-4:B2_product_plus_s1": "40d6d78498d0e231885793c69dabce6b8b1ebb8179e33b95cdd0274c4e52772f",
+    "AR-HO-DASH-START-5:A1_control_raw": "8c0482585675b1c226447fcdc82dd365da991ead63314904833fd18862a4ac75",
+    "AR-HO-DASH-START-5:A2_product_baseline": "8dc5067cb55ac9feab56fed372852019d7a569cd7c5cf9e8787df8fec3888db6",
+    "AR-HO-DASH-START-5:B2_product_plus_s1": "bd4f87b8cf4cb3122c52aeeffb7a253e33e32f2b57fc67e5571d0ca1ef2e9267",
+    "AR-HO-DASH-START-6:A1_control_raw": "b25d5651ad844dfe84496771091172d78a9e283c86358cf819d37060d72d3792",
+    "AR-HO-DASH-START-6:A2_product_baseline": "c8a9ed1779a42d58ba79f9c0a5b7d160464879fc62c5e8f27fe71e3406cb9883",
+    "AR-HO-DASH-START-6:B2_product_plus_s1": "f2dde95d8f47f185cce45e1ec2877f7560d9ff68a002865fe93c3ff04bbb7330",
+    "AR-HO-DEP-L20-1:A1_control_raw": "7e9c8931a25a21f8acec368c25cc3633938f1d44f687e5c77a234ce84a86820d",
+    "AR-HO-DEP-L20-1:A2_product_baseline": "081463518cb7d07c504b1b2c21e9cb4b5154330b040f05c0cc555253c15655a2",
+    "AR-HO-DEP-L20-1:B2_product_plus_s1": "c3147147b4bd62f898c6c6cd6c47e9a6ed4ba53acf406f52a31de95e03300e9d",
+    "AR-HO-DEP-L25-1:A1_control_raw": "fdb6ed389d44787bf5aa5cc3df0d129fb18a93006c668c1e65480ec8a50f3766",
+    "AR-HO-DEP-L25-1:A2_product_baseline": "7fdb43068acac24d55e300e73985da18081fe1044cfe5a0a08255d2b407351a7",
+    "AR-HO-DEP-L25-1:B2_product_plus_s1": "e047fc697ae4eca4df4b91d0c902079a62f1a7963bd7cdd2e79558e3a8d15fa2",
+    "AR-HO-KNO-COMPACT-1:A1_control_raw": "2f1fc742ee69986d582166e2cd9ce227db4906b3ef0a11d449acfd4bbd7e54cc",
+    "AR-HO-KNO-COMPACT-1:A2_product_baseline": "ea3c76ae1026413bb001fa2182d711f4fe4d52d2ab15cb9f78005808d3aeecb2",
+    "AR-HO-KNO-COMPACT-1:B2_product_plus_s1": "34aeec2693b675f6d7da9a11fd37e522f1fc719fb5b4c3421a28c4fa0e2363c6",
+    "AR-HO-KNO-COMPACT-2:A1_control_raw": "8f1dcd9cd6037b16d4d5838a3419fb2368f1d5fdb82098b575ebb455b9d46b4c",
+    "AR-HO-KNO-COMPACT-2:A2_product_baseline": "fa3d3bf871a61282f21cc6bda1a8b29f5da495c55e0611b6394f8b2257340822",
+    "AR-HO-KNO-COMPACT-2:B2_product_plus_s1": "1fd7b465ab5d0d85fb2b90c806a031a2e214b8cfe4f21ffcd4716e0337dca11e",
+    "AR-HO-KNO-COMPACT-3:A1_control_raw": "f145a7a794ef5dbd15c1881964447225b3d53d3af758c260bd010bf97e7579b5",
+    "AR-HO-KNO-COMPACT-3:A2_product_baseline": "307241600048172d8ecdb6da9d92d8e7e19b100e081729203ddcb9b218fc34e0",
+    "AR-HO-KNO-COMPACT-3:B2_product_plus_s1": "513464cf3288f8de7ac220a6724dc078e1d649957a081c517c70fa44f50804b5",
+    "AR-HO-KNO-COMPACT-4:A1_control_raw": "ba2835346753c2876d07837a503160037c214c21bd0a4e9c28c43f24f51ef560",
+    "AR-HO-KNO-COMPACT-4:A2_product_baseline": "806514c92411bf6996312c6662a687ce75a82804772b7e0a926064654630d2c4",
+    "AR-HO-KNO-COMPACT-4:B2_product_plus_s1": "9b4db7870913753e5bf74ff6d16dc9d561275df86fc90e2ba78dcdb7cf5b22d2",
+    "AR-HO-KNO-COMPACT-5:A1_control_raw": "340c8ed5965a8d10c1d7bea4b646f6196cad431685fb191b39c9774dadc21dad",
+    "AR-HO-KNO-COMPACT-5:A2_product_baseline": "455b44835bf0ac7e327478ff6da31f18c7b8adbcbb90e83bf0d46e2fa3127b21",
+    "AR-HO-KNO-COMPACT-5:B2_product_plus_s1": "31b858a7e8a417ebb1264a87282119e002850b9f20fe6fb5936c101a934ceef6",
+    "AR-HO-KNO-COMPACT-6:A1_control_raw": "e7a11ad2fbce2623bc96ec7abf750bac31aba0cdab9664010222673c8c4f4ed8",
+    "AR-HO-KNO-COMPACT-6:A2_product_baseline": "31aeb1a225ee93728b7e077eda301b1c5b608d59015940184d328ba6e229e2d2",
+    "AR-HO-KNO-COMPACT-6:B2_product_plus_s1": "829342b1e3d0edac0acc0e8e021d138639bfe3704464f329b0d186cc33ea1289",
+    "AR-HO-KNO-COMPACT-7:A1_control_raw": "e5c2eb18e73b7559448e1601fa3d232eb2273cf001e97caaffc98c9d9849783e",
+    "AR-HO-KNO-COMPACT-7:A2_product_baseline": "4f4949b45bd03dab8c85997a7e4337bb9d22d579690b9a3f5599f2b4dcfc585a",
+    "AR-HO-KNO-COMPACT-7:B2_product_plus_s1": "921b13b32d32d65016a46baf4936b721d2749db95966b6d669fe0072a8fa6e2e",
+    "AR-HO-LRL-BUDGET-1:A1_control_raw": "533447fd4efabe87258633a9b5be441acdd7d57de20e56f1164c1afcc6895a9e",
+    "AR-HO-LRL-BUDGET-1:A2_product_baseline": "45fb6aade6d9646f78a63c65b292af87096df43ac074175aa09feb004f999708",
+    "AR-HO-LRL-BUDGET-1:B2_product_plus_s1": "db3bb78e07495cc51efb69897e492a0317ece5db559cd14cd4b02f6af53417ee",
+    "AR-HO-LRL-BUDGET-2:A1_control_raw": "fea06720db5a0c092ad84b88d3f76e97068d4a836c311870cafd22ed08a5c019",
+    "AR-HO-LRL-BUDGET-2:A2_product_baseline": "5b1f25f828830c58e2b75f9d5071d6b35ef1f4c282c40fa7bc78f58441405e07",
+    "AR-HO-LRL-BUDGET-2:B2_product_plus_s1": "28dcfbf55b83312f85dac33d8b1abfc2bdf667dc292b2ad8ed3b8a7876c2cece",
+    "AR-HO-LRL-BUDGET-3:A1_control_raw": "9dcd760c0d17784c96878cbbb18b1c7e609469fd0c91d9f161534b5074f39484",
+    "AR-HO-LRL-BUDGET-3:A2_product_baseline": "5b8ff2be2b0572806da69bc3c4999debaebd73bee0caa31151e6eeca9c62f5d3",
+    "AR-HO-LRL-BUDGET-3:B2_product_plus_s1": "28f8d3ab7201c58eb2a17779142268d797e1d77be45bf44ee77152e5511fabec",
+    "AR-HO-LRL-BUDGET-4:A1_control_raw": "9afa9a21da635e32aafa469875cc4f90a9996fbce409c63b25416d0961efa52c",
+    "AR-HO-LRL-BUDGET-4:A2_product_baseline": "f26944a6f2bb4bba4177adabc599ee3cfc6099a70ce28f450aebc56ead40343a",
+    "AR-HO-LRL-BUDGET-4:B2_product_plus_s1": "ec1d8219219f4b3e3ad5f68edc21e179d3e6ae9f9827dc5cab2a8a7f233bed64",
+    "AR-HO-LRL-BUDGET-5:A1_control_raw": "76a69847df5e4305caa85fb71c6ae5951433c37e60fe37f9cb5cacd0d64d611f",
+    "AR-HO-LRL-BUDGET-5:A2_product_baseline": "96449041348179c08a6d9ecd920f73699e3814ac4c171a79516871dc0e114e9c",
+    "AR-HO-LRL-BUDGET-5:B2_product_plus_s1": "adf412cfa5b5706b2777334f96bbfd61aea67d0718df6d193a06973fe791d613",
+    "AR-HO-LRL-BUDGET-6:A1_control_raw": "caef111fa8ba1bd2503dd12c8eab50c449f119d1e416e4fa20187b2b92ec08e2",
+    "AR-HO-LRL-BUDGET-6:A2_product_baseline": "ab4d904a95272f81be5351df4acda90ff33a44930dd8444fca431da4aba4fb62",
+    "AR-HO-LRL-BUDGET-6:B2_product_plus_s1": "3a0291b402910c481a98163d3eb823d42a378017ea0eb1a57f8b1665e477ff81",
+    "AR-HO-LRL-BUDGET-7:A1_control_raw": "fa800267f6d31fae9ce0b59fc51c6001951b5750b0b9772095351eb31c25f2b9",
+    "AR-HO-LRL-BUDGET-7:A2_product_baseline": "22bffe3bc07509cf2ca1e5c2b6f858ab9c9ba324054057bdf533f0cd910404d1",
+    "AR-HO-LRL-BUDGET-7:B2_product_plus_s1": "6cd2a26cd3df7a6ebf070eb73c9ce74173a89ef46b4764f4154ca8ae3c8d685e",
+    "RH-HO-FIRSTPRIN-1:A1_control_raw": "1468215b0a93609dcf80f1bedb04706c3c8b8ec6fdfac9e7a7c321055f444ed5",
+    "RH-HO-FIRSTPRIN-1:A2_product_baseline": "9b243c3eb2820827d6ff9c5f50d95a54a1982990d30c3263d4e60beef311a2da",
+    "RH-HO-FIRSTPRIN-1:B2_product_plus_s1": "5920fc4f5cc2da8939a0273de1fee333850ffd597964b319913383da44cbc05c",
+    "RH-HO-L13a-1:A1_control_raw": "2e51b98b51a27b35dfd4e67a08d51debaf0bd6c9145a481194bfb7b851ea475f",
+    "RH-HO-L13a-1:A2_product_baseline": "b98f1d63648280bf7e714ba79f09fa6d9f9e91cf034b1564bc4595e5610fb10e",
+    "RH-HO-L13a-1:B2_product_plus_s1": "3d9e8504f8ccf88188b2d0f898fd0f492ceb1cd6c8bc635fa203d25528cd5d0d",
+    "RH-HO-L13b-1:A1_control_raw": "5e7feab013522e9360618f151fdf926b180de1cefd919a5154cbc685a7ce57c9",
+    "RH-HO-L13b-1:A2_product_baseline": "7f2bd7da107c3fa136a951469db60c29a9e4030b6095b411058b51aa464659be",
+    "RH-HO-L13b-1:B2_product_plus_s1": "0d49234b9777d68ad38ca9939013f2b93c4fd7e24a8b55d1ae4b5a8bb730609c",
+    "RH-HO-L14b1-1:A1_control_raw": "99672192cb3fb782dd2912e37ace94dcb1690114d28b790cefd7611da04cb4e2",
+    "RH-HO-L14b1-1:A2_product_baseline": "0d5783a8e2cb99c04edf338717c211f2a8aa1ec217efa5eb54967a43fe4f1960",
+    "RH-HO-L14b1-1:B2_product_plus_s1": "e04b1cd52208e4e4b673de64e60e3b840b3e891bca42e2de1d844d1c62ce1e16",
+    "RH-HO-L14b2-1:A1_control_raw": "48b3535d5e865babca6831d41ddd631fd5cbc26bc5c073eb18bd63ec11ace86f",
+    "RH-HO-L14b2-1:A2_product_baseline": "cd24ed75fdeb835b0ad1e3275672e3b61a539a21a3e84a448ee1583b696055a6",
+    "RH-HO-L14b2-1:B2_product_plus_s1": "bb1d8cac9f1b009921d67b5ac03d118c7592ba7c03adc5eafed7ead00d4663ac",
+    "RH-HO-R05-1:A1_control_raw": "0e1875d1eb842e5a8e542ddda3216c3a6626a0be20aaf99f76d77d7e2f9d3575",
+    "RH-HO-R05-1:A2_product_baseline": "653eb3ad03437e2676023969e67818c9d979d692825534d1e266adff23ff2777",
+    "RH-HO-R05-1:B2_product_plus_s1": "f971a69737a0c3e7782a5bd9447c9f98cffac7c2b795ce15ce11f2083d2cc0ae",
+    "RH-HO-R05-2:A1_control_raw": "6308ae10b037971e80e6350e259bb5403e08f7e78e0b14fa0d0e69d80d930c90",
+    "RH-HO-R05-2:A2_product_baseline": "8ebd148aaaa48837d0f5afb4804ca6a3f415728bdfcf8e81c7a492f15ab6b25e",
+    "RH-HO-R05-2:B2_product_plus_s1": "871795ecdd81e127fdc386957ed5b6ef4a4e49758a06c3f0fc118d925212258a",
+    "RH-HO-R05-3:A1_control_raw": "3cf0b6ae43cd78704bcc2307253dd22068ba646c3dc16c2dc6238eeb9be9aee9",
+    "RH-HO-R05-3:A2_product_baseline": "085c3e492008be4c72d404d4cf104a1ce43b68630cad19bd238e9da095adc8c6",
+    "RH-HO-R05-3:B2_product_plus_s1": "62e755995bdcd8065c171124295cfb03158b03cc35030284989d3fb39508b3af",
+    "RH-HO-R05-4:A1_control_raw": "44c50fe0c1471abbc6d7a7fcc8c13fb85c9072ee40d1f6a6083c7ea6fca99115",
+    "RH-HO-R05-4:A2_product_baseline": "f177280559dcfa13aab3789bf4fc0119b7e2fa28168c2d691c9e2021a143068b",
+    "RH-HO-R05-4:B2_product_plus_s1": "86e018b90e51493e1d2b1ce61c2156119165d43981c4b647d6654a82e9f76185",
+    "RH-HO-README-1:A1_control_raw": "e7910657ea2824e94b7bcc5093931ed22fcdbee3072e690e0aaa945dcabc1ca3",
+    "RH-HO-README-1:A2_product_baseline": "e7b3c549db4b232a6ce35607b1d55eac0a2668bf07066a99dc69378d23406982",
+    "RH-HO-README-1:B2_product_plus_s1": "a44dc3adcd538441d438d398fcb855a2555cd06d0df85d262e3a5b9b77dddc43",
+    "RH-HO-STAGE07-1:A1_control_raw": "a1fb0a5b7ccfee066a9eb13cede30bb5992b57a0d618d35c86d92f05db40b0bf",
+    "RH-HO-STAGE07-1:A2_product_baseline": "990035f9a9ffa188505f8570748c23232eb7a4b8e16564ecb57c721946eb9a0b",
+    "RH-HO-STAGE07-1:B2_product_plus_s1": "ab30122bd205e54a7ffa9c260f378ced59291032a3a4800d844b0c92d4bef6c8"
+  },
+  "retrieval_diagnostics": {
+    "updates_total": 15,
+    "a2_impact_or_fts_target_recall": 15,
+    "s1_top6_target_recall": 14,
+    "s1_top1_target_hit": 14,
+    "s1_top1_target_p_ge_050": 14,
+    "mints_total": 20,
+    "s1_mint_top1_p_ge_070_fp": 1,
+    "s1_mint_top1_p_ge_050_fp": 2
+  },
+  "aggregate_by_arm": {
+    "A1_control_raw": {
+      "strict_at_reps": [
+        33,
+        32,
+        32
+      ],
+      "strict_at_mean": 32.33,
+      "updates_reps": [
+        14,
+        13,
+        13
+      ],
+      "updates_mean": 13.33,
+      "updates_total": 15,
+      "mints_reps": [
+        19,
+        19,
+        19
+      ],
+      "mints_mean": 19.0,
+      "mints_total": 20,
+      "existing_fam_mean": 12.67,
+      "existing_fam_total": 13,
+      "ungrouped_strict_mean": 7.33,
+      "ungrouped_total": 18,
+      "hallucinated_id_violations_total3": 0,
+      "retired_fam_violations_total3": 0,
+      "retired_inv_violations_total3": 0,
+      "skip_duplicate_on_update_total3": 2,
+      "formatting_normalized_total3": 0,
+      "formatting_normalized_by_field_total3": {
+        "target_inv_id": 0,
+        "family_id": 0,
+        "secondary_target_inv_ids": 0
+      },
+      "writer_would_refuse_raw_total3": 0,
+      "fam_action_consistency_violations_total3": 0,
+      "missing_item_violations_total3": 0,
+      "mean_total_wall_sec_per_repeat_incl_preflight": 3459.33
+    },
+    "A2_product_baseline": {
+      "strict_at_reps": [
+        32,
+        32,
+        32
+      ],
+      "strict_at_mean": 32.0,
+      "updates_reps": [
+        13,
+        13,
+        13
+      ],
+      "updates_mean": 13.0,
+      "updates_total": 15,
+      "mints_reps": [
+        19,
+        19,
+        19
+      ],
+      "mints_mean": 19.0,
+      "mints_total": 20,
+      "existing_fam_mean": 12.0,
+      "existing_fam_total": 13,
+      "ungrouped_strict_mean": 7.33,
+      "ungrouped_total": 18,
+      "hallucinated_id_violations_total3": 0,
+      "retired_fam_violations_total3": 0,
+      "retired_inv_violations_total3": 0,
+      "skip_duplicate_on_update_total3": 3,
+      "formatting_normalized_total3": 0,
+      "formatting_normalized_by_field_total3": {
+        "target_inv_id": 0,
+        "family_id": 0,
+        "secondary_target_inv_ids": 0
+      },
+      "writer_would_refuse_raw_total3": 0,
+      "fam_action_consistency_violations_total3": 0,
+      "missing_item_violations_total3": 0,
+      "mean_total_wall_sec_per_repeat_incl_preflight": 2472.08
+    },
+    "B2_product_plus_s1": {
+      "strict_at_reps": [
+        33,
+        32,
+        32
+      ],
+      "strict_at_mean": 32.33,
+      "updates_reps": [
+        14,
+        13,
+        13
+      ],
+      "updates_mean": 13.33,
+      "updates_total": 15,
+      "mints_reps": [
+        19,
+        19,
+        19
+      ],
+      "mints_mean": 19.0,
+      "mints_total": 20,
+      "existing_fam_mean": 13.0,
+      "existing_fam_total": 13,
+      "ungrouped_strict_mean": 7.67,
+      "ungrouped_total": 18,
+      "hallucinated_id_violations_total3": 0,
+      "retired_fam_violations_total3": 0,
+      "retired_inv_violations_total3": 0,
+      "skip_duplicate_on_update_total3": 2,
+      "formatting_normalized_total3": 0,
+      "formatting_normalized_by_field_total3": {
+        "target_inv_id": 0,
+        "family_id": 0,
+        "secondary_target_inv_ids": 0
+      },
+      "writer_would_refuse_raw_total3": 0,
+      "fam_action_consistency_violations_total3": 0,
+      "missing_item_violations_total3": 0,
+      "mean_total_wall_sec_per_repeat_incl_preflight": 2386.3
+    }
+  },
+  "stratified_slices": [
+    {
+      "slice": "POOLED_ALL_BLIND (35)",
+      "n_items": 35,
+      "n_clusters": 14,
+      "majority_correct": {
+        "A1_control_raw": 32,
+        "A2_product_baseline": 32,
+        "B2_product_plus_s1": 32
+      },
+      "mean_correct_across_reps": {
+        "A1_control_raw": 32.33,
+        "A2_product_baseline": 32.0,
+        "B2_product_plus_s1": 32.33
+      },
+      "B2_vs_A2_mcnemar": {
+        "n_items": 35,
+        "both_correct": 32,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 3,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "B2_vs_A2_cluster_boot_diff": {
+        "n_items": 35,
+        "n_clusters": 14,
+        "mean_diff_b_minus_a": {
+          "point": 0.0095,
+          "ci95": [
+            0.0,
+            0.0278
+          ]
+        },
+        "sum_diff_b_minus_a": {
+          "point": 0.3333,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "B2_vs_A1_mcnemar": {
+        "n_items": 35,
+        "both_correct": 32,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 3,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "A2_vs_A1_mcnemar": {
+        "n_items": 35,
+        "both_correct": 32,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 3,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      }
+    },
+    {
+      "slice": "AR-BLIND_ALL (24)",
+      "n_items": 24,
+      "n_clusters": 6,
+      "majority_correct": {
+        "A1_control_raw": 21,
+        "A2_product_baseline": 21,
+        "B2_product_plus_s1": 21
+      },
+      "mean_correct_across_reps": {
+        "A1_control_raw": 21.33,
+        "A2_product_baseline": 21.0,
+        "B2_product_plus_s1": 21.33
+      },
+      "B2_vs_A2_mcnemar": {
+        "n_items": 24,
+        "both_correct": 21,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 3,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "B2_vs_A2_cluster_boot_diff": {
+        "n_items": 24,
+        "n_clusters": 6,
+        "mean_diff_b_minus_a": {
+          "point": 0.0139,
+          "ci95": [
+            0.0,
+            0.0392
+          ]
+        },
+        "sum_diff_b_minus_a": {
+          "point": 0.3333,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "B2_vs_A1_mcnemar": {
+        "n_items": 24,
+        "both_correct": 21,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 3,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "A2_vs_A1_mcnemar": {
+        "n_items": 24,
+        "both_correct": 21,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 3,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      }
+    },
+    {
+      "slice": "AR-BLIND_UNSEEN_TARGET_ONLY (23)",
+      "n_items": 23,
+      "n_clusters": 6,
+      "majority_correct": {
+        "A1_control_raw": 20,
+        "A2_product_baseline": 20,
+        "B2_product_plus_s1": 20
+      },
+      "mean_correct_across_reps": {
+        "A1_control_raw": 20.33,
+        "A2_product_baseline": 20.0,
+        "B2_product_plus_s1": 20.33
+      },
+      "B2_vs_A2_mcnemar": {
+        "n_items": 23,
+        "both_correct": 20,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 3,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "B2_vs_A2_cluster_boot_diff": {
+        "n_items": 23,
+        "n_clusters": 6,
+        "mean_diff_b_minus_a": {
+          "point": 0.0145,
+          "ci95": [
+            0.0,
+            0.0392
+          ]
+        },
+        "sum_diff_b_minus_a": {
+          "point": 0.3333,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "B2_vs_A1_mcnemar": {
+        "n_items": 23,
+        "both_correct": 20,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 3,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "A2_vs_A1_mcnemar": {
+        "n_items": 23,
+        "both_correct": 20,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 3,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      }
+    },
+    {
+      "slice": "AR-BLIND_UPDATES_ALL (9)",
+      "n_items": 9,
+      "n_clusters": 3,
+      "majority_correct": {
+        "A1_control_raw": 7,
+        "A2_product_baseline": 7,
+        "B2_product_plus_s1": 7
+      },
+      "mean_correct_across_reps": {
+        "A1_control_raw": 7.33,
+        "A2_product_baseline": 7.0,
+        "B2_product_plus_s1": 7.33
+      },
+      "B2_vs_A2_mcnemar": {
+        "n_items": 9,
+        "both_correct": 7,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 2,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "B2_vs_A2_cluster_boot_diff": {
+        "n_items": 9,
+        "n_clusters": 3,
+        "mean_diff_b_minus_a": {
+          "point": 0.037,
+          "ci95": [
+            0.0,
+            0.0833
+          ]
+        },
+        "sum_diff_b_minus_a": {
+          "point": 0.3333,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "B2_vs_A1_mcnemar": {
+        "n_items": 9,
+        "both_correct": 7,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 2,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "A2_vs_A1_mcnemar": {
+        "n_items": 9,
+        "both_correct": 7,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 2,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      }
+    },
+    {
+      "slice": "AR-BLIND_UPDATES_NON_NEAR_COPY (cos<0.94)",
+      "n_items": 5,
+      "n_clusters": 3,
+      "majority_correct": {
+        "A1_control_raw": 3,
+        "A2_product_baseline": 3,
+        "B2_product_plus_s1": 3
+      },
+      "mean_correct_across_reps": {
+        "A1_control_raw": 3.33,
+        "A2_product_baseline": 3.0,
+        "B2_product_plus_s1": 3.33
+      },
+      "B2_vs_A2_mcnemar": {
+        "n_items": 5,
+        "both_correct": 3,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 2,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "B2_vs_A2_cluster_boot_diff": {
+        "n_items": 5,
+        "n_clusters": 3,
+        "mean_diff_b_minus_a": {
+          "point": 0.0667,
+          "ci95": [
+            0.0,
+            0.1111
+          ]
+        },
+        "sum_diff_b_minus_a": {
+          "point": 0.3333,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "B2_vs_A1_mcnemar": {
+        "n_items": 5,
+        "both_correct": 3,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 2,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "A2_vs_A1_mcnemar": {
+        "n_items": 5,
+        "both_correct": 3,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 2,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      }
+    },
+    {
+      "slice": "AR-BLIND_MINTS (15)",
+      "n_items": 15,
+      "n_clusters": 5,
+      "majority_correct": {
+        "A1_control_raw": 14,
+        "A2_product_baseline": 14,
+        "B2_product_plus_s1": 14
+      },
+      "mean_correct_across_reps": {
+        "A1_control_raw": 14.0,
+        "A2_product_baseline": 14.0,
+        "B2_product_plus_s1": 14.0
+      },
+      "B2_vs_A2_mcnemar": {
+        "n_items": 15,
+        "both_correct": 14,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 1,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "B2_vs_A2_cluster_boot_diff": {
+        "n_items": 15,
+        "n_clusters": 5,
+        "mean_diff_b_minus_a": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sum_diff_b_minus_a": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "B2_vs_A1_mcnemar": {
+        "n_items": 15,
+        "both_correct": 14,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 1,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "A2_vs_A1_mcnemar": {
+        "n_items": 15,
+        "both_correct": 14,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 1,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      }
+    },
+    {
+      "slice": "RH-BLIND-POST-R18 (4)",
+      "n_items": 4,
+      "n_clusters": 4,
+      "majority_correct": {
+        "A1_control_raw": 4,
+        "A2_product_baseline": 4,
+        "B2_product_plus_s1": 4
+      },
+      "mean_correct_across_reps": {
+        "A1_control_raw": 4.0,
+        "A2_product_baseline": 4.0,
+        "B2_product_plus_s1": 4.0
+      },
+      "B2_vs_A2_mcnemar": {
+        "n_items": 4,
+        "both_correct": 4,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 0,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "B2_vs_A2_cluster_boot_diff": {
+        "n_items": 4,
+        "n_clusters": 4,
+        "mean_diff_b_minus_a": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sum_diff_b_minus_a": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "B2_vs_A1_mcnemar": {
+        "n_items": 4,
+        "both_correct": 4,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 0,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "A2_vs_A1_mcnemar": {
+        "n_items": 4,
+        "both_correct": 4,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 0,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      }
+    },
+    {
+      "slice": "RH-ZERO-SHOT-PRE-R18_ALL (7)",
+      "n_items": 7,
+      "n_clusters": 4,
+      "majority_correct": {
+        "A1_control_raw": 7,
+        "A2_product_baseline": 7,
+        "B2_product_plus_s1": 7
+      },
+      "mean_correct_across_reps": {
+        "A1_control_raw": 7.0,
+        "A2_product_baseline": 7.0,
+        "B2_product_plus_s1": 7.0
+      },
+      "B2_vs_A2_mcnemar": {
+        "n_items": 7,
+        "both_correct": 7,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 0,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "B2_vs_A2_cluster_boot_diff": {
+        "n_items": 7,
+        "n_clusters": 4,
+        "mean_diff_b_minus_a": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sum_diff_b_minus_a": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "B2_vs_A1_mcnemar": {
+        "n_items": 7,
+        "both_correct": 7,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 0,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "A2_vs_A1_mcnemar": {
+        "n_items": 7,
+        "both_correct": 7,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 0,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      }
+    },
+    {
+      "slice": "RH-ZERO-SHOT-PRE-R18_DEDUP_INV (4)",
+      "n_items": 4,
+      "n_clusters": 1,
+      "majority_correct": {
+        "A1_control_raw": 4,
+        "A2_product_baseline": 4,
+        "B2_product_plus_s1": 4
+      },
+      "mean_correct_across_reps": {
+        "A1_control_raw": 4.0,
+        "A2_product_baseline": 4.0,
+        "B2_product_plus_s1": 4.0
+      },
+      "B2_vs_A2_mcnemar": {
+        "n_items": 4,
+        "both_correct": 4,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 0,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "B2_vs_A2_cluster_boot_diff": {
+        "n_items": 4,
+        "n_clusters": 1,
+        "mean_diff_b_minus_a": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sum_diff_b_minus_a": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "B2_vs_A1_mcnemar": {
+        "n_items": 4,
+        "both_correct": 4,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 0,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      },
+      "A2_vs_A1_mcnemar": {
+        "n_items": 4,
+        "both_correct": 4,
+        "arm_b_wins": 0,
+        "arm_a_wins": 0,
+        "both_wrong": 0,
+        "net_gain_b_minus_a": 0,
+        "mcnemar_p_exact": 1.0,
+        "mcnemar_chi2_cc": 0.0,
+        "mcnemar_p_chi2_cc": 1.0
+      }
+    }
+  ],
+  "prereg_verdict": {
+    "verdict": "NOT_SHOWN_OR_GUARDRAIL_UNMET",
+    "pooled_net_gain_B2_minus_A2_majority": 0,
+    "pooled_exact_mcnemar_p": 1.0,
+    "wall_reduction_B2_vs_A2_pct": 3.47,
+    "guard_safety": true,
+    "guard_mints": true,
+    "guard_fams": true
+  }
+}

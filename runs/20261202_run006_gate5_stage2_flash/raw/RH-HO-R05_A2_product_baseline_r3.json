@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-1",
+      "reasoning": "No existing live invariant covers CI site-build verification, generated site/docs gitignore rules, or the GitHub Pages deployment split (INV-H9CTX9 only covers rh-validate packaging and scripts/check-quality.sh gate parity, and INV-N55EQ7 excludes repository scripts and CI). None of the live families (FAM-AWJSBW, FAM-S1B3TM, FAM-ZD4QRG) cover static-site compilation or deployment, so this joins RH-HO-R05-2, RH-HO-R05-3, and RH-HO-R05-4 in a new site-compilation/VitePress family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-2",
+      "reasoning": "While INV-9NDAGK (in FAM-S1B3TM) governs validation of {{concept:...}} and {{term:...}} directives and Level-1 jargon order in rh_pipeline.validate.jargon, this draft introduces a distinct compilation-phase Markdown transformation rule in rh_pipeline.site.markdown_transforms (expanding directives into escaped <ConceptReveal>/<ConceptHover>, ZoomTabs, and glossaries, failing closed with SiteDirectiveError). Because none of FAM-AWJSBW, FAM-S1B3TM, or FAM-ZD4QRG cover site compilation/rendering, it belongs with RH-HO-R05-1, RH-HO-R05-3, and RH-HO-R05-4 in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-3",
+      "reasoning": "Existing CLI invariants INV-7MVB06 (rh-audit), INV-01DVB3 (rh-extract), and INV-H9CTX9 (rh-validate) govern separate Phase 0/Phase 1/validator entry points, and no live invariant owns fail-closed in-memory validation and atomic VitePress page compilation with stale pruning in rh-build-site. Because FAM-AWJSBW, FAM-S1B3TM, and FAM-ZD4QRG do not cover static-site generation, this item belongs with RH-HO-R05-1, RH-HO-R05-2, and RH-HO-R05-4 in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-4",
+      "reasoning": "No live invariant in the snapshot governs the VitePress site configuration, MathJax 3 SVG math setup, VITEPRESS_BASE, light CSS tokens, or the four script-off Vue components (VerificationBanner, ConceptReveal, ConceptHover, ZoomTabs). None of the live families (FAM-AWJSBW, FAM-S1B3TM, FAM-ZD4QRG) cover the static VitePress frontend, so this forms a new family together with RH-HO-R05-1, RH-HO-R05-2, and RH-HO-R05-3.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

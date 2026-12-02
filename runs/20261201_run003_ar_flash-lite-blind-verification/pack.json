@@ -1,0 +1,2880 @@
+{
+  "suites": {
+    "BLIND-POST-10": {
+      "suite_key": "BLIND-POST-10",
+      "base_ref": "071b9d0b744b",
+      "target_ref": "13b501e30",
+      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run003_ar_flash-lite-blind-verification/snapshots/BLIND-POST-10",
+      "snapshot_live_fams": [
+        "FAM-04M3Z0",
+        "FAM-06ZJJ0",
+        "FAM-0BVSZB",
+        "FAM-0TR1G5",
+        "FAM-0W20JV",
+        "FAM-120T9N",
+        "FAM-14NZRC",
+        "FAM-1SEJYW",
+        "FAM-1ZDJXHP4",
+        "FAM-23CS4N",
+        "FAM-25BD8H",
+        "FAM-26BYAY",
+        "FAM-2BRZW7",
+        "FAM-2HBJREC2",
+        "FAM-33YQGFXE",
+        "FAM-3FTGSA",
+        "FAM-3GN42V",
+        "FAM-3NG1K9",
+        "FAM-40M4RD",
+        "FAM-4RPJEY",
+        "FAM-4V4GSQCS",
+        "FAM-4ZNEN9",
+        "FAM-57TZPE",
+        "FAM-61DY2V",
+        "FAM-68H10P",
+        "FAM-6M4B49",
+        "FAM-6VTYRH",
+        "FAM-71PC5P",
+        "FAM-7AEA19",
+        "FAM-7B6N3Y4Q",
+        "FAM-7EBNVZ",
+        "FAM-7NBVYB",
+        "FAM-7ZPFMC",
+        "FAM-83BTBD",
+        "FAM-8DPMB4",
+        "FAM-8GST1A",
+        "FAM-8P577R",
+        "FAM-8SX6BT",
+        "FAM-98S8TF",
+        "FAM-9KZ4P4",
+        "FAM-A3YKR5",
+        "FAM-AHHW29",
+        "FAM-AW30YS",
+        "FAM-AWDGE2",
+        "FAM-B7GVSN",
+        "FAM-BWQ4XYF9",
+        "FAM-C20KNR",
+        "FAM-CAG581",
+        "FAM-CR0HHJ",
+        "FAM-CSVQBJ",
+        "FAM-CZZ8N4",
+        "FAM-DB8S4B",
+        "FAM-DBX1PN",
+        "FAM-DGPZ0R",
+        "FAM-E5BHSB",
+        "FAM-E740SD",
+        "FAM-EASWS6",
+        "FAM-EHW6V4",
+        "FAM-FAK38P",
+        "FAM-FD58VB",
+        "FAM-FQ8TF2",
+        "FAM-GDXSJG",
+        "FAM-GE1MEV",
+        "FAM-GJYFFP",
+        "FAM-GPNRVQ",
+        "FAM-H734XJ",
+        "FAM-HBNM5A",
+        "FAM-HJDGAQ",
+        "FAM-JSCKZX",
+        "FAM-JY9AN3",
+        "FAM-K65H24",
+        "FAM-KQQE74ZT",
+        "FAM-KVC8JB",
+        "FAM-KYDGK6",
+        "FAM-M36XBW",
+        "FAM-MEH3SB",
+        "FAM-MS7NC5",
+        "FAM-N17BB4",
+        "FAM-N1K4XP",
+        "FAM-N36SWD",
+        "FAM-N6S3XT",
+        "FAM-NQQP2T",
+        "FAM-NTRHET",
+        "FAM-P7XS4J",
+        "FAM-PBAB60",
+        "FAM-PNH1QS",
+        "FAM-Q0MQAE",
+        "FAM-Q5J2ZC",
+        "FAM-QDEPNF",
+        "FAM-QDY93G",
+        "FAM-QGHGXQ",
+        "FAM-QH2SJV",
+        "FAM-QWVGDSYX",
+        "FAM-R37SRZ",
+        "FAM-R6R095RW",
+        "FAM-RT2XDA",
+        "FAM-S140B6",
+        "FAM-SDS92V",
+        "FAM-SZ4B70",
+        "FAM-TBXG7G",
+        "FAM-TE2628",
+        "FAM-TG3WK0",
+        "FAM-TYKA3T",
+        "FAM-TYQYTP",
+        "FAM-V05YXP",
+        "FAM-V8AH28",
+        "FAM-VDDPC6",
+        "FAM-VJ5Q3S",
+        "FAM-VNK792",
+        "FAM-VZ9C23",
+        "FAM-WA0ZNX",
+        "FAM-WDBEQS",
+        "FAM-WEF4M4H1",
+        "FAM-XZ5BR65G",
+        "FAM-Y44NA4",
+        "FAM-Z69A94",
+        "FAM-ZPQR9K",
+        "FAM-ZVFPWJ",
+        "FAM-ZWJ8XR"
+      ],
+      "snapshot_retired_fams": [
+        "FAM-27AEW1",
+        "FAM-8FH7A8RH",
+        "FAM-A43781",
+        "FAM-M9QBG39Z",
+        "FAM-SK1BFPE2",
+        "FAM-XX4TGY",
+        "FAM-XYPE7N",
+        "FAM-YGXZTQ"
+      ],
+      "system1_total_preflight_ms": 1229.2,
+      "system1_only_updates_top1": "0/0",
+      "system1_only_mints_clean": "9/10",
+      "in_v31_train_pool_count": 0,
+      "items": [
+        {
+          "item_id": "BLIND-POST-10-1",
+          "title": "Certification rail lock digests cover both runtime locks",
+          "draft_statement": "The certification profile carries one content digest over both runtime lockfiles at every rail (and in profileDigest), so any dashboard lock change must regenerate all 28 lockDigest values and the profile digest with the product's own models.",
+          "applicability": "Every rail of mcp/certification-profile-v1.json and the profile's outer profileDigest.",
+          "touched_files": [
+            "mcp/certification-profile-v1.json",
+            "mcp/tests/test_dependency_refresh_automation.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-JFXH4G",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": false
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 25.7,
+              "family_router_v2": 61.6,
+              "spec_relation_v3": 21.8,
+              "total": 109.4
+            },
+            "candidates_scored": {
+              "families": 14,
+              "invariants": 1
+            },
+            "family_decision": {
+              "action": "REVIEW_FAMILY",
+              "recommended": {
+                "id": "FAM-7EBNVZ",
+                "title": "After an install an old running build knows it, says it and lands nothing",
+                "prob": 0.3937,
+                "cosine": 0.5713,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-7EBNVZ",
+                  "title": "After an install an old running build knows it, says it and lands nothing",
+                  "prob": 0.3937,
+                  "cosine": 0.5713,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-Z69A94",
+                  "title": "One Python runtime stated and enforced",
+                  "prob": 0.1077,
+                  "cosine": 0.4653,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-98S8TF",
+                  "title": "Test observations use guards, controlled time and real producer opportunities",
+                  "prob": 0.0335,
+                  "cosine": 0.5647,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-BXWQRD",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7625,
+              "p_action": 0.2375,
+              "cosine": 0.635,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7625,
+                "EQUIVALENT": 0.0624,
+                "DRAFT_STRONGER": 0.0613,
+                "EXISTING_STRONGER": 0.058,
+                "CONTRADICTS": 0.0558
+              },
+              "existing_statement": "Tests and certification match the surviving operations: the shipped rail list no longer declares the provider-runtime integration rail, the profile's digests are renewed against the sources they measure rather than left stale, and the lane catalogs list only test modules that exist on this tree."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-POST-10-2",
+          "title": "A separator drag past the collapse threshold is the sidebar hide",
+          "draft_statement": "A sidebar panel collapsed by a separator drag is the shared toggle's hide: the sidebar reports closed, its panel is aria-hidden and inert, the pre-drag split is restored and kept, and no collapsed layout is stored.",
+          "applicability": "Every collapsible dashboard sidebar panel whose group reports a user-interaction layout change: the File Viewer explorer, the change-set rail, the Knowledge tree and aside, and the notes rail.",
+          "touched_files": [
+            "dashboard/src/cockpit/sidebarToggle.pages.test.tsx",
+            "dashboard/src/grammar/SidebarToggle.tsx",
+            "dashboard/src/panels/changeset/ChangeSetViewer.tsx",
+            "dashboard/src/panels/file-viewer/FileViewer.tsx",
+            "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx",
+            "dashboard/src/panels/notes-reader/NotesReaderViewer.tsx"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-G4CKZ7",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": false
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 23.9,
+              "family_router_v2": 68.5,
+              "spec_relation_v3": 21.2,
+              "total": 113.8
+            },
+            "candidates_scored": {
+              "families": 20,
+              "invariants": 2
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-KYDGK6",
+                "title": "The knowledge document reads in one place",
+                "prob": 0.0889,
+                "cosine": 0.4997,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-KYDGK6",
+                  "title": "The knowledge document reads in one place",
+                  "prob": 0.0889,
+                  "cosine": 0.4997,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-8GST1A",
+                  "title": "Native chat navigation and scoped review-seat selection",
+                  "prob": 0.0289,
+                  "cosine": 0.6541,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-0W20JV",
+                  "title": "One loaded sidebar chat switches by message and hides without unloading",
+                  "prob": 0.0289,
+                  "cosine": 0.6385,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-7QYXJP",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.784,
+              "p_action": 0.216,
+              "cosine": 0.7237,
+              "shared_files": 6,
+              "probs": {
+                "COEXISTS": 0.784,
+                "EQUIVALENT": 0.0603,
+                "DRAFT_STRONGER": 0.0533,
+                "EXISTING_STRONGER": 0.0583,
+                "CONTRADICTS": 0.0441
+              },
+              "existing_statement": "The admitted page sidebars use the shared toggle outside the panel they hide and release their sidebar track to the main content; the review chat occupies a track only when its open placement is in the grid."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-POST-10-3",
+          "title": "Panda 2 codegen names both presets explicitly",
+          "draft_statement": "A Panda 2 configuration must name its preset packages explicitly: a config that names none keeps the compiler's built-in utilities but loses every preset condition and token, so _hover, _focusVisible, _disabled, _selected and the rest silently emit no CSS.",
+          "applicability": "Every Panda code generation for the dashboard: the `codegen`, `prepare` and `build` npm scripts and any direct `panda codegen` run.",
+          "touched_files": [
+            "dashboard/panda.config.ts"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-R5SYZY",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": false
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 25.0,
+              "family_router_v2": 86.1,
+              "spec_relation_v3": 22.0,
+              "total": 133.2
+            },
+            "candidates_scored": {
+              "families": 16,
+              "invariants": 1
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-98S8TF",
+                "title": "Test observations use guards, controlled time and real producer opportunities",
+                "prob": 0.043,
+                "cosine": 0.5787,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-98S8TF",
+                  "title": "Test observations use guards, controlled time and real producer opportunities",
+                  "prob": 0.043,
+                  "cosine": 0.5787,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-QGHGXQ",
+                  "title": "Unified server-computed tree-sitter syntax highlighting for dashboard viewers",
+                  "prob": 0.035,
+                  "cosine": 0.6151,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-QDEPNF",
+                  "title": "Truthful per-launch product-tool policy without changing user configuration",
+                  "prob": 0.0172,
+                  "cosine": 0.6051,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-X132KY",
+              "families": [
+                "FAM-QGHGXQ"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7774,
+              "p_action": 0.2226,
+              "cosine": 0.6841,
+              "shared_files": 0,
+              "probs": {
+                "COEXISTS": 0.7774,
+                "EQUIVALENT": 0.0642,
+                "DRAFT_STRONGER": 0.057,
+                "EXISTING_STRONGER": 0.0643,
+                "CONTRADICTS": 0.0372
+              },
+              "existing_statement": "Every catalog or custom tree-sitter highlight query bundle is smoke-compiled out-of-process before in-process use, resolves ; inherits: directives with cycle protection, runs a deterministic O(M log M) precedence sweep handling @none suppression and JSON key suppression, enforces HIGHLIGHT_MAX_BYTES and HIGHLIGHT_MAX_SPANS caps, and emits \\n-normalized UTF-16 code-unit spans."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-POST-10-4",
+          "title": "Python test runs select Coverage's ctrace core",
+          "draft_statement": "The repository selects Coverage.py's ctrace core for Python test runs, so dynamic test contexts remain supported on CPython 3.14 and the pytest report log carries test evidence without per-test sysmon-context warning tracebacks.",
+          "applicability": "Python test runs in this repository that measure coverage and write a pytest report log, including the clean-room certification runs.",
+          "touched_files": [
+            "pyproject.toml"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-VGWQF7",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": false
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 23.5,
+              "family_router_v2": 57.6,
+              "spec_relation_v3": 36.3,
+              "total": 117.5
+            },
+            "candidates_scored": {
+              "families": 14,
+              "invariants": 6
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-Z69A94",
+                "title": "One Python runtime stated and enforced",
+                "prob": 0.2726,
+                "cosine": 0.6315,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-Z69A94",
+                  "title": "One Python runtime stated and enforced",
+                  "prob": 0.2726,
+                  "cosine": 0.6315,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-WDBEQS",
+                  "title": "Bare and file-list Pyrefly runs keep excludes disjoint from tracked Python",
+                  "prob": 0.1168,
+                  "cosine": 0.6425,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-N1K4XP",
+                  "title": "Shared support protects live user settings outside pytest too",
+                  "prob": 0.0534,
+                  "cosine": 0.7086,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-R3NNHK",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7779,
+              "p_action": 0.2221,
+              "cosine": 0.7255,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7779,
+                "EQUIVALENT": 0.0587,
+                "DRAFT_STRONGER": 0.0583,
+                "EXISTING_STRONGER": 0.0624,
+                "CONTRADICTS": 0.0427
+              },
+              "existing_statement": "The whole tracked Python tree (2,654 files) checks at zero Pyrefly errors with zero bad-argument-type suppressions, unbound-name enabled across all files, per-path missing-argument sub-configs restricted to four model_construct partial-fixture test files, and two pinpoint inline unexpected-keyword ignores on intentional pytest.raises ValidationError calls."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-POST-10-5",
+          "title": "The dashboard lock resolves six Node dependencies inside unchanged ranges",
+          "draft_statement": "The dashboard's six named Node dependencies resolve to their latest stable builds inside their declared caret ranges (vite 8.4.0, @codemirror/view 6.44.2, @tanstack/react-virtual 3.14.31, @types/node 26.6.11, knip 6.49.0, tinykeys 4.0.1) while every declaration in dashboard/package.json stays an unchanged caret range.",
+          "applicability": "The dashboard's six named Node dependencies and the lock the dashboard installs from.",
+          "touched_files": [
+            "dashboard/package-lock.json",
+            "dashboard/package.json"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-GNEXD9",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": false
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-8P577R ('One derived master order across authoring and readers', P=0.85).",
+            "latency_ms": {
+              "embed_hybrid": 49.4,
+              "family_router_v2": 75.0,
+              "spec_relation_v3": 19.8,
+              "total": 144.3
+            },
+            "candidates_scored": {
+              "families": 15,
+              "invariants": 2
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-8P577R",
+                "title": "One derived master order across authoring and readers",
+                "prob": 0.85,
+                "cosine": 0.632,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-8P577R",
+                  "title": "One derived master order across authoring and readers",
+                  "prob": 0.85,
+                  "cosine": 0.632,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-QDY93G",
+                  "title": "One build-owned host lifecycle",
+                  "prob": 0.3806,
+                  "cosine": 0.638,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-QGHGXQ",
+                  "title": "Unified server-computed tree-sitter syntax highlighting for dashboard viewers",
+                  "prob": 0.159,
+                  "cosine": 0.7194,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-C9JJFK",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7732,
+              "p_action": 0.2268,
+              "cosine": 0.7019,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7732,
+                "EQUIVALENT": 0.0607,
+                "DRAFT_STRONGER": 0.0564,
+                "EXISTING_STRONGER": 0.0585,
+                "CONTRADICTS": 0.0512
+              },
+              "existing_statement": "Dashboard type checking and builds run on TypeScript 7.0.2 with explicit types:['node'] in tsconfig.app.json, tsconfig.node.json, and tsconfig.driver.json (preserving BUG-L29 incremental .tsbuildinfo caches), while only the three JS compiler-API test files import the TypeScript 6.0.3 compatibility alias typescript-compiler-api enforced by oxlint no-restricted-imports."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-POST-10-6",
+          "title": "Dashboard test bootstrap restores jsdom Storage",
+          "draft_statement": "The dashboard test bootstrap restores jsdom's own localStorage and sessionStorage onto the test global when Node defines shadowing accessors, so the jsdom environment's storage is available to test modules.",
+          "applicability": "Dashboard Vitest runs under the jsdom environment on Node versions that define global localStorage or sessionStorage.",
+          "touched_files": [
+            "dashboard/src/test/setup.ts"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-1R7N0A",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": false
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-98S8TF ('Test observations use guards, controlled time and real producer opportunities', P=0.86).",
+            "latency_ms": {
+              "embed_hybrid": 24.8,
+              "family_router_v2": 71.7,
+              "spec_relation_v3": 22.1,
+              "total": 118.7
+            },
+            "candidates_scored": {
+              "families": 15,
+              "invariants": 2
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-98S8TF",
+                "title": "Test observations use guards, controlled time and real producer opportunities",
+                "prob": 0.8612,
+                "cosine": 0.6481,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-98S8TF",
+                  "title": "Test observations use guards, controlled time and real producer opportunities",
+                  "prob": 0.8612,
+                  "cosine": 0.6481,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-QDY93G",
+                  "title": "One build-owned host lifecycle",
+                  "prob": 0.1183,
+                  "cosine": 0.6095,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-H734XJ",
+                  "title": "Candidate environments are local without owning the product runtime",
+                  "prob": 0.0829,
+                  "cosine": 0.5994,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-K5MG2M",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7842,
+              "p_action": 0.2158,
+              "cosine": 0.6961,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7842,
+                "EQUIVALENT": 0.0608,
+                "DRAFT_STRONGER": 0.0574,
+                "EXISTING_STRONGER": 0.066,
+                "CONTRADICTS": 0.0316
+              },
+              "existing_statement": "The jsdom CSS.escape stand-in in dashboard/src/test/setup.ts implements CSSOM identifier serialization including leading digits, hyphen followed by a digit, standalone hyphen, NULL, and ASCII control characters, covered by dashboard/src/test/cssEscape.test.ts."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-POST-10-7",
+          "title": "The explainer Playwright version has one source in the dashboard lock",
+          "draft_statement": "The explainer's Playwright version is read at import from a generated package-data lock derived from dashboard/package-lock.json, no version literal remains in the module, and the generator plus the fast hook carry that single source.",
+          "applicability": "The explainer's browser fetch and every task that changes the Playwright version.",
+          "touched_files": [
+            "mcp/src/agents_remember/canvas/explainer_browser.py",
+            "mcp/src/agents_remember/package_data/canvas/explainer-browser.lock.json",
+            "mcp/tests/test_agents_remember_quality.py",
+            "mcp/tests/test_explainer_browser.py",
+            "scripts/sync-playwright-version.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-8SQBRK",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": false
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 27.4,
+              "family_router_v2": 54.9,
+              "spec_relation_v3": 35.3,
+              "total": 117.8
+            },
+            "candidates_scored": {
+              "families": 18,
+              "invariants": 4
+            },
+            "family_decision": {
+              "action": "REVIEW_FAMILY",
+              "recommended": {
+                "id": "FAM-MS7NC5",
+                "title": "Comparison-scoped explainer authoring",
+                "prob": 0.3541,
+                "cosine": 0.5864,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-MS7NC5",
+                  "title": "Comparison-scoped explainer authoring",
+                  "prob": 0.3541,
+                  "cosine": 0.5864,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-Z69A94",
+                  "title": "One Python runtime stated and enforced",
+                  "prob": 0.0607,
+                  "cosine": 0.6024,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-98S8TF",
+                  "title": "Test observations use guards, controlled time and real producer opportunities",
+                  "prob": 0.0423,
+                  "cosine": 0.6407,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-RWH9W9",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": true,
+              "confidence": 0.626,
+              "p_action": 0.374,
+              "cosine": 0.7176,
+              "shared_files": 2,
+              "probs": {
+                "COEXISTS": 0.626,
+                "EQUIVALENT": 0.0692,
+                "DRAFT_STRONGER": 0.0667,
+                "EXISTING_STRONGER": 0.0854,
+                "CONTRADICTS": 0.1527
+              },
+              "existing_statement": "A package installation fetches Playwright and its Chromium at the first explanation that publishes a page, through the Node the product already installs, into a folder the product owns and the user can remove; nothing is fetched at package or host install, and later explanations fetch nothing."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-POST-10-8",
+          "title": "Callers catch host-neutral failures, not adapter-specific ones",
+          "draft_statement": "Callers outside the adapter catch the host-neutral failure bases (HostCallFailure, HostRuntimeFailure, SeatRefusal, HostAuthorityRefusal) that the Paseo failures subclass, and an unbound port raises HostPortUnbound.",
+          "applicability": "Every caller outside the Paseo adapter that handles a host failure.",
+          "touched_files": [
+            "mcp/src/agents_remember/cli/role_launch_first_run.py",
+            "mcp/src/agents_remember/errors.py",
+            "mcp/src/agents_remember/models/host/port.py",
+            "mcp/tests/test_paseo_host.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-A5SQPQ",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": false
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 24.3,
+              "family_router_v2": 63.8,
+              "spec_relation_v3": 32.0,
+              "total": 120.4
+            },
+            "candidates_scored": {
+              "families": 15,
+              "invariants": 2
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-QDEPNF",
+                "title": "Truthful per-launch product-tool policy without changing user configuration",
+                "prob": 0.1491,
+                "cosine": 0.614,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-QDEPNF",
+                  "title": "Truthful per-launch product-tool policy without changing user configuration",
+                  "prob": 0.1491,
+                  "cosine": 0.614,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-QDY93G",
+                  "title": "One build-owned host lifecycle",
+                  "prob": 0.0939,
+                  "cosine": 0.5801,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-N17BB4",
+                  "title": "launch-choices-resolve-against-host-offerings",
+                  "prob": 0.0817,
+                  "cosine": 0.6357,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-TMKPZR",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7757,
+              "p_action": 0.2243,
+              "cosine": 0.7356,
+              "shared_files": 0,
+              "probs": {
+                "COEXISTS": 0.7757,
+                "EQUIVALENT": 0.0686,
+                "DRAFT_STRONGER": 0.0526,
+                "EXISTING_STRONGER": 0.0564,
+                "CONTRADICTS": 0.0466
+              },
+              "existing_statement": "chat_address_for performs its lazy import of PaseoBridgeFailure and bridge_call before entering try/except PaseoBridgeFailure so a failed import surfaces its own ImportError rather than UnboundLocalError."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-POST-10-9",
+          "title": "The tool call log carries ordered phase durations",
+          "draft_statement": "A completed or failed tool call's log record carries the ordered duration of every progress phase the call completed.",
+          "applicability": "Every tool call whose progress completed at least one named phase.",
+          "touched_files": [
+            "mcp/src/agents_remember/application/tool_answer_log.py",
+            "mcp/src/agents_remember/application/tool_response.py",
+            "mcp/src/agents_remember/mcp/server.py",
+            "mcp/tests/test_tool_progress.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-MJD5ND",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": false
+          },
+          "system1_preflight": {
+            "verdict": "OVERLAP_VERIFY_DISPOSITION",
+            "guidance": "Strong overlap with INV-HPHVCN (P(action)=0.86; tentative split: CONTRADICTS=0.59 / EXISTING_STRONGER=0.10). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+            "latency_ms": {
+              "embed_hybrid": 26.0,
+              "family_router_v2": 97.1,
+              "spec_relation_v3": 23.7,
+              "total": 147.0
+            },
+            "candidates_scored": {
+              "families": 17,
+              "invariants": 7
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-8SX6BT",
+                "title": "One bounded answer with its record",
+                "prob": 0.2128,
+                "cosine": 0.5665,
+                "shared_files": 2
+              },
+              "top3": [
+                {
+                  "id": "FAM-8SX6BT",
+                  "title": "One bounded answer with its record",
+                  "prob": 0.2128,
+                  "cosine": 0.5665,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-V8AH28",
+                  "title": "Completed host-path tool calls land one bounded, attributed river row; failed writes are counted and restarts promise nothing",
+                  "prob": 0.0889,
+                  "cosine": 0.5938,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-0BVSZB",
+                  "title": "A role seat sees, calls and is granted one ordered tool list",
+                  "prob": 0.0504,
+                  "cosine": 0.5134,
+                  "shared_files": 1
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-HPHVCN",
+                "families": [
+                  "FAM-AHHW29"
+                ],
+                "relation": "CONTRADICTS",
+                "tentative": true,
+                "confidence": 0.5934,
+                "p_action": 0.8594,
+                "cosine": 0.6434,
+                "shared_files": 1,
+                "probs": {
+                  "COEXISTS": 0.1406,
+                  "EQUIVALENT": 0.0701,
+                  "DRAFT_STRONGER": 0.0947,
+                  "EXISTING_STRONGER": 0.1012,
+                  "CONTRADICTS": 0.5934
+                },
+                "existing_statement": "A tool invocation releases its request-owned computation state when it completes, including on refusal, error, or cancellation."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "BLIND-POST-10-10",
+          "title": "The fast hook and guard tests fail on a stale Playwright carrier",
+          "draft_statement": "The fast hook runs the generated Playwright lock check, the fallback dependency refresh regenerates and commits that file, and the guard tests fail if a stale carrier or a returned version literal drifts from the lock.",
+          "applicability": "The repository's fast hook, the fallback dependency-refresh workflow and the Playwright carrier guard tests.",
+          "touched_files": [
+            ".githooks/_gate.sh",
+            ".github/workflows/dependency-refresh.yml",
+            "mcp/tests/test_agents_remember_quality.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-7509VZ",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": false
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-Z69A94 ('One Python runtime stated and enforced', P=0.67).",
+            "latency_ms": {
+              "embed_hybrid": 21.8,
+              "family_router_v2": 49.7,
+              "spec_relation_v3": 35.4,
+              "total": 107.1
+            },
+            "candidates_scored": {
+              "families": 14,
+              "invariants": 4
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-Z69A94",
+                "title": "One Python runtime stated and enforced",
+                "prob": 0.6715,
+                "cosine": 0.4763,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-Z69A94",
+                  "title": "One Python runtime stated and enforced",
+                  "prob": 0.6715,
+                  "cosine": 0.4763,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-FQ8TF2",
+                  "title": "Dependent deferrals and pre-base staleness flags across writes, syncs and gates",
+                  "prob": 0.16,
+                  "cosine": 0.607,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-C20KNR",
+                  "title": "Single-open, pre-filtered, per-call-cached dependent and impact reads",
+                  "prob": 0.0662,
+                  "cosine": 0.6042,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-AFVK1G",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7764,
+              "p_action": 0.2236,
+              "cosine": 0.6544,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7764,
+                "EQUIVALENT": 0.0661,
+                "DRAFT_STRONGER": 0.0578,
+                "EXISTING_STRONGER": 0.0532,
+                "CONTRADICTS": 0.0465
+              },
+              "existing_statement": "The repository hook dispatches all tracked Python files in one 256 KiB GNU xargs batch on Linux, emits hook-tier scope banners in one Python invocation with lazy python_files_under, runs Python and Dashboard rails concurrently with fixed Python-then-Dashboard output order, runs cache-free oxlint linting and caches incremental tsc -b outputs (*.tsbuildinfo) in gitignored files invisible to closeout, and invokes Pyrefly with --min-severity error --force-exclude --python-interpreter-path without altering any tier verdict."
+            }
+          }
+        }
+      ]
+    },
+    "BLIND-BUG-L77": {
+      "suite_key": "BLIND-BUG-L77",
+      "base_ref": "893ae2f48~1",
+      "target_ref": "893ae2f48",
+      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run003_ar_flash-lite-blind-verification/snapshots/BLIND-BUG-L77",
+      "snapshot_live_fams": [
+        "FAM-04M3Z0",
+        "FAM-06ZJJ0",
+        "FAM-0BVSZB",
+        "FAM-0TR1G5",
+        "FAM-0W20JV",
+        "FAM-14NZRC",
+        "FAM-1SEJYW",
+        "FAM-1ZDJXHP4",
+        "FAM-23CS4N",
+        "FAM-25BD8H",
+        "FAM-26BYAY",
+        "FAM-2BRZW7",
+        "FAM-2HBJREC2",
+        "FAM-33YQGFXE",
+        "FAM-3FTGSA",
+        "FAM-3GN42V",
+        "FAM-3NG1K9",
+        "FAM-40M4RD",
+        "FAM-4RPJEY",
+        "FAM-4V4GSQCS",
+        "FAM-4ZNEN9",
+        "FAM-57TZPE",
+        "FAM-61DY2V",
+        "FAM-68H10P",
+        "FAM-6M4B49",
+        "FAM-6VTYRH",
+        "FAM-71PC5P",
+        "FAM-7AEA19",
+        "FAM-7B6N3Y4Q",
+        "FAM-7EBNVZ",
+        "FAM-7NBVYB",
+        "FAM-7ZPFMC",
+        "FAM-83BTBD",
+        "FAM-8DPMB4",
+        "FAM-8GST1A",
+        "FAM-8P577R",
+        "FAM-8SX6BT",
+        "FAM-98S8TF",
+        "FAM-9KZ4P4",
+        "FAM-A3YKR5",
+        "FAM-AHHW29",
+        "FAM-AW30YS",
+        "FAM-AWDGE2",
+        "FAM-B7GVSN",
+        "FAM-BWQ4XYF9",
+        "FAM-CAG581",
+        "FAM-CR0HHJ",
+        "FAM-CSVQBJ",
+        "FAM-CZZ8N4",
+        "FAM-DB8S4B",
+        "FAM-DBX1PN",
+        "FAM-DGPZ0R",
+        "FAM-E5BHSB",
+        "FAM-E740SD",
+        "FAM-EASWS6",
+        "FAM-EHW6V4",
+        "FAM-FAK38P",
+        "FAM-FD58VB",
+        "FAM-FQ8TF2",
+        "FAM-GDXSJG",
+        "FAM-GE1MEV",
+        "FAM-GJYFFP",
+        "FAM-GPNRVQ",
+        "FAM-H734XJ",
+        "FAM-HBNM5A",
+        "FAM-HJDGAQ",
+        "FAM-JSCKZX",
+        "FAM-JY9AN3",
+        "FAM-K65H24",
+        "FAM-KQQE74ZT",
+        "FAM-KVC8JB",
+        "FAM-KYDGK6",
+        "FAM-M36XBW",
+        "FAM-MEH3SB",
+        "FAM-MS7NC5",
+        "FAM-N17BB4",
+        "FAM-N1K4XP",
+        "FAM-N36SWD",
+        "FAM-N6S3XT",
+        "FAM-NQQP2T",
+        "FAM-NTRHET",
+        "FAM-P7XS4J",
+        "FAM-PBAB60",
+        "FAM-PNH1QS",
+        "FAM-Q0MQAE",
+        "FAM-Q5J2ZC",
+        "FAM-QDEPNF",
+        "FAM-QDY93G",
+        "FAM-QGHGXQ",
+        "FAM-QH2SJV",
+        "FAM-QWVGDSYX",
+        "FAM-R37SRZ",
+        "FAM-R6R095RW",
+        "FAM-RT2XDA",
+        "FAM-S140B6",
+        "FAM-SDS92V",
+        "FAM-SZ4B70",
+        "FAM-TBXG7G",
+        "FAM-TE2628",
+        "FAM-TG3WK0",
+        "FAM-TYKA3T",
+        "FAM-TYQYTP",
+        "FAM-V05YXP",
+        "FAM-V8AH28",
+        "FAM-VDDPC6",
+        "FAM-VJ5Q3S",
+        "FAM-VNK792",
+        "FAM-VZ9C23",
+        "FAM-WA0ZNX",
+        "FAM-WDBEQS",
+        "FAM-WEF4M4H1",
+        "FAM-XZ5BR65G",
+        "FAM-Y44NA4",
+        "FAM-Z69A94",
+        "FAM-ZPQR9K",
+        "FAM-ZVFPWJ",
+        "FAM-ZWJ8XR"
+      ],
+      "snapshot_retired_fams": [
+        "FAM-27AEW1",
+        "FAM-8FH7A8RH",
+        "FAM-A43781",
+        "FAM-M9QBG39Z",
+        "FAM-SK1BFPE2",
+        "FAM-XX4TGY",
+        "FAM-XYPE7N",
+        "FAM-YGXZTQ"
+      ],
+      "system1_total_preflight_ms": 1100.1,
+      "system1_only_updates_top1": "2/2",
+      "system1_only_mints_clean": "3/3",
+      "in_v31_train_pool_count": 4,
+      "items": [
+        {
+          "item_id": "BLIND-BUG-L77-1",
+          "title": "The relay paragraph names which turn ends reach the waiting owner",
+          "draft_statement": "The acceptance relay paragraph says the host sends the waiting owner a line only for the ends that concern it, and that a hand-off, a reply to a waiting sender and every other end give the owner no line; the authority text says other roles give the parent a line at a silent end and none for a hand-off or a reply.",
+          "applicability": "The relay paragraph of core/acceptance.md, the hand-over paragraph of core/authority.md and the owed-statement table that pins the relay sentences.",
+          "touched_files": [
+            "mcp/tests/test_lifecycle_turn_truth_handovers.py",
+            "skills/l-01-agent-lifecycles/core/acceptance.md",
+            "skills/l-01-agent-lifecycles/core/authority.md"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-X3PCSC",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": true
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-83BTBD (\"The leaf's seats run their loop directly\", P=0.92).",
+            "latency_ms": {
+              "embed_hybrid": 30.9,
+              "family_router_v2": 73.2,
+              "spec_relation_v3": 65.6,
+              "total": 170.0
+            },
+            "candidates_scored": {
+              "families": 17,
+              "invariants": 6
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-83BTBD",
+                "title": "The leaf's seats run their loop directly",
+                "prob": 0.9171,
+                "cosine": 0.4741,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-83BTBD",
+                  "title": "The leaf's seats run their loop directly",
+                  "prob": 0.9171,
+                  "cosine": 0.4741,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-CZZ8N4",
+                  "title": "Final validation follows the code pass",
+                  "prob": 0.1452,
+                  "cosine": 0.4904,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-8DPMB4",
+                  "title": "Delivered l-01 pointers resolve, and each action has one",
+                  "prob": 0.0616,
+                  "cosine": 0.5391,
+                  "shared_files": 2
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-1ZKP4R",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7847,
+              "p_action": 0.2153,
+              "cosine": 0.7413,
+              "shared_files": 0,
+              "probs": {
+                "COEXISTS": 0.7847,
+                "EQUIVALENT": 0.0616,
+                "DRAFT_STRONGER": 0.0523,
+                "EXISTING_STRONGER": 0.0561,
+                "CONTRADICTS": 0.0453
+              },
+              "existing_statement": "A silent role-agent turn end \u2014 a completed turn that hands off to no one, does not end with an `IDENTITY MISMATCH:` line, declares no helper, background or agent wait, that nothing holds and that is not a reply to a waiting sender \u2014 wakes the agent that waits, its recorded parent or the current Manager of its master when that parent is archived or missing, with one line naming the role, agent, task, the ended turn's own last line of text and the newest report, except that a Worker, Reviewer, Curator or Consolidator is sent back to its work at the first two silent ends in a row and only from the third gives its parent that line, marked with the count; a delivered return to the parent in that turn suppresses the line wherever the row shows the recipient, a turn with no text says so, and a recipient that is in a turn is told when that turn ends rather than steered into it, unless the product knows that provider keeps its turn under a steer. A seat whose publication shows a running subagent is not a silent end and is left alone at that end, and a provider limit delays the send-back: a seat the limit file names as limited gets neither the seat message nor the counted line until its reset. A limited parent's line is held and flushed once that parent is no longer limited. A provider-limited recipient\u2019s held messages stay queued unless confirmed archive or absence resolves them undelivered. After reset, eligible provider-limited messages are delivered in order through the durable reset index and independent 16-worker reset scheduler (within about 30 seconds up to about 300 due recipients, and at about 11 recipients per second beyond), without waiting for the bounded rotating receipt cursor. A role seat on any provider may declare a helper or background-process wait. A declaration alone adds no silent-end count and sends no ordinary parent line; a capped end and an unrequested agent wait each give their own line. A handoff in the same turn retains the ordinary recipient and suppression rules. A current declaration can arm one check after that path returns. A later undeclared end, close or archive ends the wait. A seat may also declare a wait on another agent, and that wait is not a silent end: it arms no check, adds no silent-end count and the seat wakes on the next message it receives. At most once per open wait, the parent gets one line when the seat has sent the named agent nothing: no line goes out when the named agent is the seat's own child by its `paseo.parent-agent-id` label, when the seat delivered a `role_message` or a non-refused `role_start` to it in any turn of the same open wait, or when the name is `developer`; a name that resolves to no agent gives the line, which says so. `manager` resolves to the seat's recorded parent, or the current Manager of its master when that parent is archived or missing; any other role resolves to that role's agents on the seat's task and the seat's own children of that role; an agent id is taken as given. A silent-end wake whose own send starts the seat's turn before that send resolves is still counted and writes its seat-message row when the only boundary is that one still-running start \u2014 the same epoch, the seat's turn and work each one up, the seat in turn and not archived \u2014 while a close, an archive, a shutdown or a second start restores no count and writes no row, and a turn opened by anything else still resets the run at its end. The plug-in provider verdict still determines the ACP launch instruction and the wake message's closing sentence."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-BUG-L77-2",
+          "title": "A parent hears of a child's turn end only when the end concerns it",
+          "draft_statement": "The Paseo plugin sends a parent a line about a child's turn end only for a leaf seat's counted third-or-later silent end, a silent end of a role that is never sent back, a turn that did not complete, an IDENTITY MISMATCH: last line, a declared wait's capped or unrequested mark, or an end whose host facts are unavailable and that holds no hand-off; a hand-off to anyone, a reply to a waiting sender, a running subagent, a child in a turn, a closed or archived seat, a permission wait and a declared wait with a hand-off give the parent nothing.",
+          "applicability": "Every role-agent turn end the AR Paseo plugin handles, and the line it may send the agent's recorded parent or the current Manager standing in for it.",
+          "touched_files": [
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/parent_line_policy.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/subagent_wait.test.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-QN22D9",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-83BTBD"
+            ],
+            "existing_target_fams": [
+              "FAM-83BTBD"
+            ],
+            "in_v31_train_pool": true
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 36.4,
+              "family_router_v2": 70.0,
+              "spec_relation_v3": 112.6,
+              "total": 219.2
+            },
+            "candidates_scored": {
+              "families": 13,
+              "invariants": 11
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-7AEA19",
+                "title": "The developer question chain",
+                "prob": 0.1232,
+                "cosine": 0.7054,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-7AEA19",
+                  "title": "The developer question chain",
+                  "prob": 0.1232,
+                  "cosine": 0.7054,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-0W20JV",
+                  "title": "One loaded sidebar chat switches by message and hides without unloading",
+                  "prob": 0.0298,
+                  "cosine": 0.7105,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-N17BB4",
+                  "title": "launch-choices-resolve-against-host-offerings",
+                  "prob": 0.0257,
+                  "cosine": 0.699,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-VD1BVN",
+              "families": [
+                "FAM-N6S3XT"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7551,
+              "p_action": 0.2449,
+              "cosine": 0.8458,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7551,
+                "EQUIVALENT": 0.0539,
+                "DRAFT_STRONGER": 0.0635,
+                "EXISTING_STRONGER": 0.0689,
+                "CONTRADICTS": 0.0586
+              },
+              "existing_statement": "When a seat ends its turn with an IDENTITY MISMATCH: line, the Paseo turn-end plug-in skips silent-end waits and wake messages and delivers that line verbatim (at most 300 characters) to the parent, and Architect, Orchestrator, and Manager role instructions direct the parent to archive the seat, check both task folders for writes, and start a replacement."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-BUG-L77-3",
+          "title": "Silent role-agent turn-end notification and wake policy",
+          "draft_statement": "A silent role-agent turn end \u2014 a completed turn that hands off to no one, does not end with an `IDENTITY MISMATCH:` line, declares no helper, background or agent wait, that nothing holds and that is not a reply to a waiting sender \u2014 wakes the agent that waits, its recorded parent or the current Manager of its master when that parent is archived or missing, with one line naming the role, agent, task, the ended turn's own last line of text and the newest report, except that a Worker, Reviewer, Curator or Consolidator is sent back to its work at the first two silent ends in a row and only from the third gives its parent that line, marked with the count; a delivered return to the parent in that turn suppresses the line wherever the row shows the recipient, a turn with no text says so, and a recipient that is in a turn is told when that turn ends rather than steered into it, unless the product knows that provider keeps its turn under a steer. A seat whose publication shows a running subagent is not a silent end and is left alone at that end, and a provider limit delays the send-back: a seat the limit file names as limited gets neither the seat message nor the counted line until its reset. A limited parent's line is held and flushed once that parent is no longer limited. A provider-limited recipient\u2019s held messages stay queued unless confirmed archive or absence resolves them undelivered. After reset, eligible provider-limited messages are delivered in order through the durable reset index and independent 16-worker reset scheduler (within about 30 seconds up to about 300 due recipients, and at about 11 recipients per second beyond), without waiting for the bounded rotating receipt cursor. A role seat on any provider may declare a helper or background-process wait. A declaration alone adds no silent-end count and sends no ordinary parent line; a capped end and an unrequested agent wait each give their own line, and a declaring turn that did not complete gives the line. A hand-off in the same turn gives the parent no line when the turn completed and the declaration carries no capped or unrequested mark, as the parent-line rule sets out. A current declaration can arm one check after that path returns. A later undeclared end, close or archive ends the wait. A seat may also declare a wait on another agent, and that wait is not a silent end: it arms no check, adds no silent-end count and the seat wakes on the next message it receives. At most once per open wait, the parent gets one line when the seat has sent the named agent nothing: no line goes out when the named agent is the seat's own child by its `paseo.parent-agent-id` label, when the seat delivered a `role_message` or a non-refused `role_start` to it in any turn of the same open wait, or when the name is `developer`; a name that resolves to no agent gives the line, which says so. `manager` resolves to the seat's recorded parent, or the current Manager of its master when that parent is archived or missing; any other role resolves to that role's agents on the seat's task and the seat's own children of that role; an agent id is taken as given. A silent-end wake whose own send starts the seat's turn before that send resolves is still counted and writes its seat-message row when the only boundary is that one still-running start \u2014 the same epoch, the seat's turn and work each one up, the seat in turn and not archived \u2014 while a close, an archive, a shutdown or a second start restores no count and writes no row, and a turn opened by anything else still resets the run at its end. The plug-in provider verdict still determines the ACP launch instruction and the wake message's closing sentence.",
+          "applicability": "Every `agent.turn_ended` event the AR Paseo plugin handles for a role agent the product's agent list holds, and every role launch whose agent the plugin's own provider verdict puts on an ACP connection.",
+          "touched_files": [
+            "mcp/src/agents_remember/cli/paseo_role_tools.py",
+            "mcp/src/agents_remember/cli/provider_limit_hold.py",
+            "mcp/src/agents_remember/cli/role_held_messages.py",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/acp_providers.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/awaited_agents.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/role_agents.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.test.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_log.ts",
+            "mcp/src/agents_remember/serving/paseo/paseo_plugin_files.py",
+            "mcp/tests/evidence-lifecycle.toml",
+            "mcp/tests/test-evidence-lanes.toml",
+            "mcp/tests/test_held_delivery_tick_cost.py",
+            "mcp/tests/test_provider_limit_hold.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-1ZKP4R",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": true
+          },
+          "system1_preflight": {
+            "verdict": "CONFLICT_OR_REPLACE",
+            "guidance": "Conflicts with INV-1ZKP4R (conf=0.72). Update INV-1ZKP4R with effect=replace or resolve.",
+            "latency_ms": {
+              "embed_hybrid": 95.3,
+              "family_router_v2": 75.3,
+              "spec_relation_v3": 164.8,
+              "total": 335.7
+            },
+            "candidates_scored": {
+              "families": 13,
+              "invariants": 14
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-57TZPE",
+                "title": "Operations presents attention without losing task truth or reach",
+                "prob": 0.1343,
+                "cosine": 0.6678,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-57TZPE",
+                  "title": "Operations presents attention without losing task truth or reach",
+                  "prob": 0.1343,
+                  "cosine": 0.6678,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-VNK792",
+                  "title": "Closing tasks archive in-group seats, settle stores, and fence launches",
+                  "prob": 0.0662,
+                  "cosine": 0.6563,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-7AEA19",
+                  "title": "The developer question chain",
+                  "prob": 0.034,
+                  "cosine": 0.6777,
+                  "shared_files": 1
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-1ZKP4R",
+                "families": [],
+                "relation": "CONTRADICTS",
+                "tentative": false,
+                "confidence": 0.7184,
+                "p_action": 0.9669,
+                "cosine": 0.9904,
+                "shared_files": 19,
+                "probs": {
+                  "COEXISTS": 0.0331,
+                  "EQUIVALENT": 0.0523,
+                  "DRAFT_STRONGER": 0.1162,
+                  "EXISTING_STRONGER": 0.0799,
+                  "CONTRADICTS": 0.7184
+                },
+                "existing_statement": "A silent role-agent turn end \u2014 a completed turn that hands off to no one, does not end with an `IDENTITY MISMATCH:` line, declares no helper, background or agent wait, that nothing holds and that is not a reply to a waiting sender \u2014 wakes the agent that waits, its recorded parent or the current Manager of its master when that parent is archived or missing, with one line naming the role, agent, task, the ended turn's own last line of text and the newest report, except that a Worker, Reviewer, Curator or Consolidator is sent back to its work at the first two silent ends in a row and only from the third gives its parent that line, marked with the count; a delivered return to the parent in that turn suppresses the line wherever the row shows the recipient, a turn with no text says so, and a recipient that is in a turn is told when that turn ends rather than steered into it, unless the product knows that provider keeps its turn under a steer. A seat whose publication shows a running subagent is not a silent end and is left alone at that end, and a provider limit delays the send-back: a seat the limit file names as limited gets neither the seat message nor the counted line until its reset. A limited parent's line is held and flushed once that parent is no longer limited. A provider-limited recipient\u2019s held messages stay queued unless confirmed archive or absence resolves them undelivered. After reset, eligible provider-limited messages are delivered in order through the durable reset index and independent 16-worker reset scheduler (within about 30 seconds up to about 300 due recipients, and at about 11 recipients per second beyond), without waiting for the bounded rotating receipt cursor. A role seat on any provider may declare a helper or background-process wait. A declaration alone adds no silent-end count and sends no ordinary parent line; a capped end and an unrequested agent wait each give their own line. A handoff in the same turn retains the ordinary recipient and suppression rules. A current declaration can arm one check after that path returns. A later undeclared end, close or archive ends the wait. A seat may also declare a wait on another agent, and that wait is not a silent end: it arms no check, adds no silent-end count and the seat wakes on the next message it receives. At most once per open wait, the parent gets one line when the seat has sent the named agent nothing: no line goes out when the named agent is the seat's own child by its `paseo.parent-agent-id` label, when the seat delivered a `role_message` or a non-refused `role_start` to it in any turn of the same open wait, or when the name is `developer`; a name that resolves to no agent gives the line, which says so. `manager` resolves to the seat's recorded parent, or the current Manager of its master when that parent is archived or missing; any other role resolves to that role's agents on the seat's task and the seat's own children of that role; an agent id is taken as given. A silent-end wake whose own send starts the seat's turn before that send resolves is still counted and writes its seat-message row when the only boundary is that one still-running start \u2014 the same epoch, the seat's turn and work each one up, the seat in turn and not archived \u2014 while a close, an archive, a shutdown or a second start restores no count and writes no row, and a turn opened by anything else still resets the run at its end. The plug-in provider verdict still determines the ACP launch instruction and the wake message's closing sentence."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "BLIND-BUG-L77-4",
+          "title": "A turn end that gives the parent no line still writes its row, saying so",
+          "draft_statement": "Every turn end that gives the parent no line still writes its left-alone row to turn-ends.jsonl with its reason, and that row carries parentLine \"none\".",
+          "applicability": "Every turn end the AR Paseo plugin decides owes the parent no line, as it writes it to turn-ends.jsonl: a left-alone end the parent-line rule does not owe, and a completed declaring end with a hand-off and no capped or unrequested mark.",
+          "touched_files": [
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_log.ts"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-QJTQ98",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": false
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 22.2,
+              "family_router_v2": 53.6,
+              "spec_relation_v3": 80.1,
+              "total": 156.0
+            },
+            "candidates_scored": {
+              "families": 14,
+              "invariants": 7
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-DGPZ0R",
+                "title": "A row that answers the worklist answers every gate",
+                "prob": 0.0662,
+                "cosine": 0.6105,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-DGPZ0R",
+                  "title": "A row that answers the worklist answers every gate",
+                  "prob": 0.0662,
+                  "cosine": 0.6105,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-7AEA19",
+                  "title": "The developer question chain",
+                  "prob": 0.0625,
+                  "cosine": 0.5945,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-N6S3XT",
+                  "title": "A started seat works only under its own identity",
+                  "prob": 0.0599,
+                  "cosine": 0.5415,
+                  "shared_files": 1
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-1ZKP4R",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.771,
+              "p_action": 0.229,
+              "cosine": 0.6952,
+              "shared_files": 4,
+              "probs": {
+                "COEXISTS": 0.771,
+                "EQUIVALENT": 0.0676,
+                "DRAFT_STRONGER": 0.0573,
+                "EXISTING_STRONGER": 0.0577,
+                "CONTRADICTS": 0.0464
+              },
+              "existing_statement": "A silent role-agent turn end \u2014 a completed turn that hands off to no one, does not end with an `IDENTITY MISMATCH:` line, declares no helper, background or agent wait, that nothing holds and that is not a reply to a waiting sender \u2014 wakes the agent that waits, its recorded parent or the current Manager of its master when that parent is archived or missing, with one line naming the role, agent, task, the ended turn's own last line of text and the newest report, except that a Worker, Reviewer, Curator or Consolidator is sent back to its work at the first two silent ends in a row and only from the third gives its parent that line, marked with the count; a delivered return to the parent in that turn suppresses the line wherever the row shows the recipient, a turn with no text says so, and a recipient that is in a turn is told when that turn ends rather than steered into it, unless the product knows that provider keeps its turn under a steer. A seat whose publication shows a running subagent is not a silent end and is left alone at that end, and a provider limit delays the send-back: a seat the limit file names as limited gets neither the seat message nor the counted line until its reset. A limited parent's line is held and flushed once that parent is no longer limited. A provider-limited recipient\u2019s held messages stay queued unless confirmed archive or absence resolves them undelivered. After reset, eligible provider-limited messages are delivered in order through the durable reset index and independent 16-worker reset scheduler (within about 30 seconds up to about 300 due recipients, and at about 11 recipients per second beyond), without waiting for the bounded rotating receipt cursor. A role seat on any provider may declare a helper or background-process wait. A declaration alone adds no silent-end count and sends no ordinary parent line; a capped end and an unrequested agent wait each give their own line. A handoff in the same turn retains the ordinary recipient and suppression rules. A current declaration can arm one check after that path returns. A later undeclared end, close or archive ends the wait. A seat may also declare a wait on another agent, and that wait is not a silent end: it arms no check, adds no silent-end count and the seat wakes on the next message it receives. At most once per open wait, the parent gets one line when the seat has sent the named agent nothing: no line goes out when the named agent is the seat's own child by its `paseo.parent-agent-id` label, when the seat delivered a `role_message` or a non-refused `role_start` to it in any turn of the same open wait, or when the name is `developer`; a name that resolves to no agent gives the line, which says so. `manager` resolves to the seat's recorded parent, or the current Manager of its master when that parent is archived or missing; any other role resolves to that role's agents on the seat's task and the seat's own children of that role; an agent id is taken as given. A silent-end wake whose own send starts the seat's turn before that send resolves is still counted and writes its seat-message row when the only boundary is that one still-running start \u2014 the same epoch, the seat's turn and work each one up, the seat in turn and not archived \u2014 while a close, an archive, a shutdown or a second start restores no count and writes no row, and a turn opened by anything else still resets the run at its end. The plug-in provider verdict still determines the ACP launch instruction and the wake message's closing sentence."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-BUG-L77-5",
+          "title": "Declared helper and background wait checks and their cap",
+          "draft_statement": "A turn end with a line starting `WAITING FOR BACKGROUND:` declares a process wait. The declaration instructions ask for each process, its PID or log, and its expected end. A declaration alone adds no silent-end count and sends no ordinary parent line; a capped end gives the parent one counted line, and a declaring turn that did not complete gives it the line. A same-turn hand-off in a completed turn whose declaration carries no capped or unrequested mark gives the parent no line and writes a row saying so. A still-current declaration may arm one check after the handoff path returns. The default is three minutes and a declared delay is clamped to 1\u201330 minutes. One check can ask about both an open helper and background declaration. A later end that omits the background declaration, close or archive ends that wait.",
+          "applicability": "A seat's turn that ends with a background-process wait, or with a helper wait it re-declares.",
+          "touched_files": [
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/background_wait.test.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/background_wait.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_wait_state.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-CAAWDR",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": true
+          },
+          "system1_preflight": {
+            "verdict": "CONFLICT_OR_REPLACE",
+            "guidance": "Conflicts with INV-CAAWDR (conf=0.79). Update INV-CAAWDR with effect=replace or resolve.",
+            "latency_ms": {
+              "embed_hybrid": 41.9,
+              "family_router_v2": 53.2,
+              "spec_relation_v3": 123.9,
+              "total": 219.2
+            },
+            "candidates_scored": {
+              "families": 15,
+              "invariants": 11
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-8SX6BT",
+                "title": "One bounded answer with its record",
+                "prob": 0.072,
+                "cosine": 0.592,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-8SX6BT",
+                  "title": "One bounded answer with its record",
+                  "prob": 0.072,
+                  "cosine": 0.592,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-QH2SJV",
+                  "title": "The current selected-case rails and their screens agree",
+                  "prob": 0.0076,
+                  "cosine": 0.6031,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-TG3WK0",
+                  "title": "The reader and sweep protocol waits end at a limit",
+                  "prob": 0.007,
+                  "cosine": 0.6478,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-CAAWDR",
+                "families": [],
+                "relation": "CONTRADICTS",
+                "tentative": false,
+                "confidence": 0.7948,
+                "p_action": 0.9727,
+                "cosine": 0.9862,
+                "shared_files": 7,
+                "probs": {
+                  "COEXISTS": 0.0273,
+                  "EQUIVALENT": 0.0449,
+                  "DRAFT_STRONGER": 0.0814,
+                  "EXISTING_STRONGER": 0.0516,
+                  "CONTRADICTS": 0.7948
+                },
+                "existing_statement": "A turn end with a line starting `WAITING FOR BACKGROUND:` declares a process wait. The declaration instructions ask for each process, its PID or log, and its expected end. A declaration alone adds no silent-end count and sends no ordinary parent line; a capped end gives the parent one counted line. A same-turn handoff keeps the ordinary parent rules. A still-current declaration may arm one check after the handoff path returns. The default is three minutes and a declared delay is clamped to 1\u201330 minutes. One check can ask about both an open helper and background declaration. A later end that omits the background declaration, close or archive ends that wait."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        }
+      ]
+    },
+    "BLIND-BUG-L32": {
+      "suite_key": "BLIND-BUG-L32",
+      "base_ref": "4efebd85a~1",
+      "target_ref": "4efebd85a",
+      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run003_ar_flash-lite-blind-verification/snapshots/BLIND-BUG-L32",
+      "snapshot_live_fams": [
+        "FAM-04M3Z0",
+        "FAM-06ZJJ0",
+        "FAM-0BVSZB",
+        "FAM-0TR1G5",
+        "FAM-0W20JV",
+        "FAM-14NZRC",
+        "FAM-1SEJYW",
+        "FAM-1ZDJXHP4",
+        "FAM-23CS4N",
+        "FAM-25BD8H",
+        "FAM-26BYAY",
+        "FAM-2BRZW7",
+        "FAM-2HBJREC2",
+        "FAM-33YQGFXE",
+        "FAM-3FTGSA",
+        "FAM-3GN42V",
+        "FAM-3NG1K9",
+        "FAM-40M4RD",
+        "FAM-4RPJEY",
+        "FAM-4V4GSQCS",
+        "FAM-4ZNEN9",
+        "FAM-57TZPE",
+        "FAM-61DY2V",
+        "FAM-68H10P",
+        "FAM-6M4B49",
+        "FAM-6VTYRH",
+        "FAM-71PC5P",
+        "FAM-7AEA19",
+        "FAM-7B6N3Y4Q",
+        "FAM-7EBNVZ",
+        "FAM-7NBVYB",
+        "FAM-7ZPFMC",
+        "FAM-83BTBD",
+        "FAM-8DPMB4",
+        "FAM-8GST1A",
+        "FAM-8P577R",
+        "FAM-8SX6BT",
+        "FAM-98S8TF",
+        "FAM-9KZ4P4",
+        "FAM-A3YKR5",
+        "FAM-AHHW29",
+        "FAM-AW30YS",
+        "FAM-AWDGE2",
+        "FAM-B7GVSN",
+        "FAM-BWQ4XYF9",
+        "FAM-CAG581",
+        "FAM-CR0HHJ",
+        "FAM-CZZ8N4",
+        "FAM-DB8S4B",
+        "FAM-DBX1PN",
+        "FAM-DGPZ0R",
+        "FAM-E5BHSB",
+        "FAM-E740SD",
+        "FAM-EASWS6",
+        "FAM-EHW6V4",
+        "FAM-FAK38P",
+        "FAM-FD58VB",
+        "FAM-FQ8TF2",
+        "FAM-GDXSJG",
+        "FAM-GE1MEV",
+        "FAM-GJYFFP",
+        "FAM-GPNRVQ",
+        "FAM-H734XJ",
+        "FAM-HBNM5A",
+        "FAM-HJDGAQ",
+        "FAM-JSCKZX",
+        "FAM-JY9AN3",
+        "FAM-K65H24",
+        "FAM-KQQE74ZT",
+        "FAM-KVC8JB",
+        "FAM-KYDGK6",
+        "FAM-M36XBW",
+        "FAM-MEH3SB",
+        "FAM-MS7NC5",
+        "FAM-N17BB4",
+        "FAM-N1K4XP",
+        "FAM-N36SWD",
+        "FAM-N6S3XT",
+        "FAM-NQQP2T",
+        "FAM-NTRHET",
+        "FAM-P7XS4J",
+        "FAM-PBAB60",
+        "FAM-PNH1QS",
+        "FAM-Q0MQAE",
+        "FAM-Q5J2ZC",
+        "FAM-QDEPNF",
+        "FAM-QDY93G",
+        "FAM-QH2SJV",
+        "FAM-QWVGDSYX",
+        "FAM-R37SRZ",
+        "FAM-R6R095RW",
+        "FAM-RT2XDA",
+        "FAM-S140B6",
+        "FAM-SDS92V",
+        "FAM-SZ4B70",
+        "FAM-TBXG7G",
+        "FAM-TE2628",
+        "FAM-TG3WK0",
+        "FAM-TYKA3T",
+        "FAM-TYQYTP",
+        "FAM-V05YXP",
+        "FAM-V8AH28",
+        "FAM-VDDPC6",
+        "FAM-VJ5Q3S",
+        "FAM-VNK792",
+        "FAM-VZ9C23",
+        "FAM-WA0ZNX",
+        "FAM-WDBEQS",
+        "FAM-WEF4M4H1",
+        "FAM-XZ5BR65G",
+        "FAM-Z69A94",
+        "FAM-ZPQR9K",
+        "FAM-ZVFPWJ",
+        "FAM-ZWJ8XR"
+      ],
+      "snapshot_retired_fams": [
+        "FAM-27AEW1",
+        "FAM-8FH7A8RH",
+        "FAM-A43781",
+        "FAM-M9QBG39Z",
+        "FAM-SK1BFPE2",
+        "FAM-XX4TGY",
+        "FAM-XYPE7N",
+        "FAM-YGXZTQ"
+      ],
+      "system1_total_preflight_ms": 910.4,
+      "system1_only_updates_top1": "2/2",
+      "system1_only_mints_clean": "4/4",
+      "in_v31_train_pool_count": 2,
+      "items": [
+        {
+          "item_id": "BLIND-BUG-L32-1",
+          "title": "Documented held-queue bounds and D987 reset-delivery ceiling",
+          "draft_statement": "The texts describe the sweep's bounds, the cursor and the queue's bounds, and the reset delivery timing states D987's measured ceiling.",
+          "applicability": "Public MCP tool reference, held-message delivery module docstring, and held-queue bound constants describing post-reset delivery timing and queue limits.",
+          "touched_files": [
+            "docs/reference/mcp-tools.md",
+            "mcp/src/agents_remember/cli/role_held_messages.py",
+            "mcp/src/agents_remember/controlplane/held_store_layout.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-W48HES",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-Y44NA4"
+            ],
+            "existing_target_fams": [],
+            "in_v31_train_pool": true
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-TE2628 ('Closed-seat held-store fence and opt-in shared-store reconciliation', P=0.97).",
+            "latency_ms": {
+              "embed_hybrid": 23.8,
+              "family_router_v2": 83.8,
+              "spec_relation_v3": 21.3,
+              "total": 129.0
+            },
+            "candidates_scored": {
+              "families": 18,
+              "invariants": 3
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-TE2628",
+                "title": "Closed-seat held-store fence and opt-in shared-store reconciliation",
+                "prob": 0.9655,
+                "cosine": 0.4815,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-TE2628",
+                  "title": "Closed-seat held-store fence and opt-in shared-store reconciliation",
+                  "prob": 0.9655,
+                  "cosine": 0.4815,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-S140B6",
+                  "title": "Native held delivery preserves order through recovery and bounded rotation",
+                  "prob": 0.7742,
+                  "cosine": 0.5244,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-7NBVYB",
+                  "title": "Review credit follows the retained revision",
+                  "prob": 0.1424,
+                  "cosine": 0.4279,
+                  "shared_files": 1
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-SB6HQS",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7763,
+              "p_action": 0.2237,
+              "cosine": 0.5483,
+              "shared_files": 2,
+              "probs": {
+                "COEXISTS": 0.7763,
+                "EQUIVALENT": 0.0682,
+                "DRAFT_STRONGER": 0.057,
+                "EXISTING_STRONGER": 0.0581,
+                "CONTRADICTS": 0.0403
+              },
+              "existing_statement": "A drain that fails writes one line naming the recipient and the reason, a receipt's waiting count is recounted from its own store rather than published stale while the store cannot be read, and malformed or non-receipt JSON read or write rejections warn once naming the path and return cleanly without aborting a held-message sweep tick."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-BUG-L32-2",
+          "title": "Bounded post-reset held-message delivery pass",
+          "draft_statement": "Every provider-limited recipient whose reset has passed is delivered in order through one bounded due pass rather than the ordinary rotating sweep: within about 30 seconds while up to about 300 recipients wait, and for a larger backlog at the host's measured rate of about 11 recipients a second (the physical witness measured 512 at 46.5 s).",
+          "applicability": "Provider-limited recipients with a recorded reset timestamp whose reset time has passed.",
+          "touched_files": [
+            "mcp/src/agents_remember/cli/held_reset_delivery.py",
+            "mcp/src/agents_remember/controlplane/held_store_layout.py",
+            "mcp/src/agents_remember/serving/held_reset_scheduler.py",
+            "mcp/tests/test_held_reset_delivery.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-6NJ5ZH",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-Y44NA4"
+            ],
+            "existing_target_fams": [],
+            "in_v31_train_pool": false
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 32.5,
+              "family_router_v2": 76.4,
+              "spec_relation_v3": 25.4,
+              "total": 134.5
+            },
+            "candidates_scored": {
+              "families": 15,
+              "invariants": 3
+            },
+            "family_decision": {
+              "action": "REVIEW_FAMILY",
+              "recommended": {
+                "id": "FAM-S140B6",
+                "title": "Native held delivery preserves order through recovery and bounded rotation",
+                "prob": 0.5027,
+                "cosine": 0.6457,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-S140B6",
+                  "title": "Native held delivery preserves order through recovery and bounded rotation",
+                  "prob": 0.5027,
+                  "cosine": 0.6457,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-V05YXP",
+                  "title": "One truthful bounded host-start loading pass",
+                  "prob": 0.1062,
+                  "cosine": 0.5185,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-FD58VB",
+                  "title": "Early limit resets and window-scoped suppressions reach seats reliably",
+                  "prob": 0.07,
+                  "cosine": 0.552,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-4DQMNE",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7415,
+              "p_action": 0.2585,
+              "cosine": 0.6551,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7415,
+                "EQUIVALENT": 0.068,
+                "DRAFT_STRONGER": 0.0596,
+                "EXISTING_STRONGER": 0.0592,
+                "CONTRADICTS": 0.0717
+              },
+              "existing_statement": "A held message can be delivered after the activity publication reports the recipient idle, closed or ended and ordinary delivery gates allow it, with unstamped turn-end entries deduplicated per reader once per plugin boot without fabricating event timestamps. The product\u2019s own tick visits bounded units without a whole per-tick census. A provider-limit hold carries its reset time and applies only once a host agent exists: a reserved deferred held seat bypasses pre-open provider-limit holds and ended-stamp absence reads on its first message, while post-open messages are held normally. An ended observation during a live recipient's hold can be confirmed as archive or absence, resolving its waiting messages undelivered."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-BUG-L32-3",
+          "title": "Silent role-agent turn-end notification and wake policy",
+          "draft_statement": "A silent role-agent turn end \u2014 a completed turn that hands off to no one, does not end with an `IDENTITY MISMATCH:` line, declares no helper or background wait, that nothing holds and that is not a reply to a waiting sender \u2014 wakes the agent that waits, its recorded parent or the current Manager of its master when that parent is archived or missing, with one line naming the role, agent, task, the ended turn's own last line of text and the newest report, except that a Worker, Reviewer, Curator or Consolidator is sent back to its work at the first two silent ends in a row and only from the third gives its parent that line, marked with the count; a delivered return to the parent in that turn suppresses the line wherever the row shows the recipient, a turn with no text says so, and a recipient that is in a turn is told when that turn ends rather than steered into it, unless the product knows that provider keeps its turn under a steer. A seat whose publication shows a running subagent is not a silent end and is left alone at that end, and a provider limit delays the send-back: a seat the limit file names as limited gets neither the seat message nor the counted line until its reset. A limited parent's line is held and flushed once that parent is no longer limited. A provider-limited recipient\u2019s held messages stay queued unless confirmed archive or absence resolves them undelivered. After reset, eligible provider-limited messages are delivered in order through the durable reset index and independent 16-worker reset scheduler (within about 30 seconds up to about 300 due recipients, and at about 11 recipients per second beyond), without waiting for the bounded rotating receipt cursor. A role seat on any provider may declare a helper or background-process wait. A declaration alone sends no parent line. A handoff in the same turn retains the ordinary recipient and suppression rules. A current declaration can arm one check after that path returns. A later undeclared end, close or archive ends the wait. The plug-in provider verdict still determines the ACP launch instruction and the wake message's closing sentence.",
+          "applicability": "Every `agent.turn_ended` event the AR Paseo plugin handles for a role agent the product's agent list holds, and every role launch whose agent the plugin's own provider verdict puts on an ACP connection.",
+          "touched_files": [
+            "mcp/src/agents_remember/cli/paseo_role_tools.py",
+            "mcp/src/agents_remember/cli/provider_limit_hold.py",
+            "mcp/src/agents_remember/cli/role_held_messages.py",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/acp_providers.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/role_agents.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.test.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts",
+            "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_log.ts",
+            "mcp/src/agents_remember/serving/paseo/paseo_plugin_files.py",
+            "mcp/tests/evidence-lifecycle.toml",
+            "mcp/tests/test-evidence-lanes.toml",
+            "mcp/tests/test_held_delivery_tick_cost.py",
+            "mcp/tests/test_provider_limit_hold.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-1ZKP4R",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": true
+          },
+          "system1_preflight": {
+            "verdict": "CONFLICT_OR_REPLACE",
+            "guidance": "Conflicts with INV-1ZKP4R (conf=0.71). Update INV-1ZKP4R with effect=replace or resolve.",
+            "latency_ms": {
+              "embed_hybrid": 91.8,
+              "family_router_v2": 66.3,
+              "spec_relation_v3": 127.9,
+              "total": 286.3
+            },
+            "candidates_scored": {
+              "families": 13,
+              "invariants": 12
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-57TZPE",
+                "title": "Operations presents attention without losing task truth or reach",
+                "prob": 0.0901,
+                "cosine": 0.6554,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-57TZPE",
+                  "title": "Operations presents attention without losing task truth or reach",
+                  "prob": 0.0901,
+                  "cosine": 0.6554,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-VNK792",
+                  "title": "Closing tasks archive in-group seats, settle stores, and fence launches",
+                  "prob": 0.0599,
+                  "cosine": 0.6563,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-7AEA19",
+                  "title": "The developer question chain",
+                  "prob": 0.0249,
+                  "cosine": 0.6847,
+                  "shared_files": 1
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-1ZKP4R",
+                "families": [],
+                "relation": "CONTRADICTS",
+                "tentative": false,
+                "confidence": 0.7141,
+                "p_action": 0.9651,
+                "cosine": 0.9941,
+                "shared_files": 16,
+                "probs": {
+                  "COEXISTS": 0.0349,
+                  "EQUIVALENT": 0.0547,
+                  "DRAFT_STRONGER": 0.1178,
+                  "EXISTING_STRONGER": 0.0785,
+                  "CONTRADICTS": 0.7141
+                },
+                "existing_statement": "A silent role-agent turn end \u2014 a completed turn that hands off to no one, does not end with an `IDENTITY MISMATCH:` line, declares no helper or background wait, that nothing holds and that is not a reply to a waiting sender \u2014 wakes the agent that waits, its recorded parent or the current Manager of its master when that parent is archived or missing, with one line naming the role, agent, task, the ended turn's own last line of text and the newest report, except that a Worker, Reviewer, Curator or Consolidator is sent back to its work at the first two silent ends in a row and only from the third gives its parent that line, marked with the count; a delivered return to the parent in that turn suppresses the line wherever the row shows the recipient, a turn with no text says so, and a recipient that is in a turn is told when that turn ends rather than steered into it, unless the product knows that provider keeps its turn under a steer. A seat whose publication shows a running subagent is not a silent end and is left alone at that end, and a provider limit delays the send-back: a seat the limit file names as limited gets neither the seat message nor the counted line until its reset. A limited parent's line is held and flushed once that parent is no longer limited. A provider-limited recipient\u2019s held messages stay queued unless confirmed archive or absence resolves them undelivered. After reset, eligible messages drain when the bounded receipt cursor reaches the recipient. A role seat on any provider may declare a helper or background-process wait. A declaration alone sends no parent line. A handoff in the same turn retains the ordinary recipient and suppression rules. A current declaration can arm one check after that path returns. A later undeclared end, close or archive ends the wait. The plug-in provider verdict still determines the ACP launch instruction and the wake message's closing sentence."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "BLIND-BUG-L32-4",
+          "title": "Durable reset index and independent wake scheduler",
+          "draft_statement": "The reset schedule is a durable control-plane index that survives restarts and wakes delivery independently of the ordinary receipt cursor.",
+          "applicability": "Provider-limited held messages with a known reset timestamp persisted across dashboard restarts and separate MCP/CLI writers.",
+          "touched_files": [
+            "mcp/src/agents_remember/controlplane/held_reset_index.py",
+            "mcp/src/agents_remember/serving/_app_lifespan.py",
+            "mcp/src/agents_remember/serving/held_reset_scheduler.py",
+            "mcp/tests/test_held_reset_delivery.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-0SSZQM",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-Y44NA4"
+            ],
+            "existing_target_fams": [],
+            "in_v31_train_pool": false
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 23.2,
+              "family_router_v2": 76.4,
+              "spec_relation_v3": 20.0,
+              "total": 119.7
+            },
+            "candidates_scored": {
+              "families": 18,
+              "invariants": 1
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-GPNRVQ",
+                "title": "Comparison-bound evidence and its durable frames",
+                "prob": 0.0436,
+                "cosine": 0.484,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-GPNRVQ",
+                  "title": "Comparison-bound evidence and its durable frames",
+                  "prob": 0.0436,
+                  "cosine": 0.484,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-S140B6",
+                  "title": "Native held delivery preserves order through recovery and bounded rotation",
+                  "prob": 0.0366,
+                  "cosine": 0.6808,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-FD58VB",
+                  "title": "Early limit resets and window-scoped suppressions reach seats reliably",
+                  "prob": 0.0139,
+                  "cosine": 0.5352,
+                  "shared_files": 1
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-AV4AMJ",
+              "families": [
+                "FAM-40M4RD"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7971,
+              "p_action": 0.2029,
+              "cosine": 0.6567,
+              "shared_files": 0,
+              "probs": {
+                "COEXISTS": 0.7971,
+                "EQUIVALENT": 0.0581,
+                "DRAFT_STRONGER": 0.0452,
+                "EXISTING_STRONGER": 0.0487,
+                "CONTRADICTS": 0.0509
+              },
+              "existing_statement": "Each launch request names its immutable report-adjacent handover through one durable directory locator whose path does not depend on report-folder depth."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-BUG-L32-5",
+          "title": "Startup adoption of saved provider-limited held waits",
+          "draft_statement": "The dashboard start enrolls each recipient's existing provider-limited holds into the reset index before the next due pass.",
+          "applicability": "Dashboard startup whenever live launch receipts reference held stores containing waiting rows with non-null limitedUntil timestamps.",
+          "touched_files": [
+            "mcp/src/agents_remember/cli/held_reset_adoption.py",
+            "mcp/src/agents_remember/cli/held_reset_delivery.py",
+            "mcp/src/agents_remember/cli/paseo_role_tools.py",
+            "mcp/tests/test_held_reset_delivery.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-GV3950",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-Y44NA4"
+            ],
+            "existing_target_fams": [],
+            "in_v31_train_pool": false
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 21.2,
+              "family_router_v2": 67.3,
+              "spec_relation_v3": 20.0,
+              "total": 108.7
+            },
+            "candidates_scored": {
+              "families": 17,
+              "invariants": 1
+            },
+            "family_decision": {
+              "action": "REVIEW_FAMILY",
+              "recommended": {
+                "id": "FAM-FD58VB",
+                "title": "Early limit resets and window-scoped suppressions reach seats reliably",
+                "prob": 0.5852,
+                "cosine": 0.5707,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-FD58VB",
+                  "title": "Early limit resets and window-scoped suppressions reach seats reliably",
+                  "prob": 0.5852,
+                  "cosine": 0.5707,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-98S8TF",
+                  "title": "Test observations use guards, controlled time and real producer opportunities",
+                  "prob": 0.0671,
+                  "cosine": 0.5216,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-3NG1K9",
+                  "title": "Selected Investigator execution remains bounded and exactly addressable",
+                  "prob": 0.0616,
+                  "cosine": 0.4566,
+                  "shared_files": 1
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-RGGEX3",
+              "families": [
+                "FAM-CAG581"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7764,
+              "p_action": 0.2236,
+              "cosine": 0.6078,
+              "shared_files": 0,
+              "probs": {
+                "COEXISTS": 0.7764,
+                "EQUIVALENT": 0.0625,
+                "DRAFT_STRONGER": 0.0541,
+                "EXISTING_STRONGER": 0.0525,
+                "CONTRADICTS": 0.0545
+              },
+              "existing_statement": "Every recurring dashboard owner and each conversation/event/startup callback contributes its actual unit and every projector wake retains contributing domains, paths and counts."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-BUG-L32-6",
+          "title": "Provider-limited held-message waiting and post-reset delivery",
+          "draft_statement": "A message to a limited seat waits for reset. When a reset time is known, the durable reset index and independent 16-worker reset scheduler deliver held messages in order once the recipient is ready at reset: within about 30 seconds for up to about 300 due recipients, and at about 11 recipients per second for larger backlogs.",
+          "applicability": "Every message to a limited recipient on role_message, the developer's tray send and report_to_architect.",
+          "touched_files": [
+            "mcp/src/agents_remember/cli/developer_delivery.py",
+            "mcp/tests/test_provider_limit_hold.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-E27J2R",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-Y44NA4"
+            ],
+            "existing_target_fams": [],
+            "in_v31_train_pool": false
+          },
+          "system1_preflight": {
+            "verdict": "OVERLAP_VERIFY_DISPOSITION",
+            "guidance": "Strong overlap with INV-E27J2R (P(action)=0.97; tentative split: DRAFT_STRONGER=0.48 / EXISTING_STRONGER=0.34). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+            "latency_ms": {
+              "embed_hybrid": 31.6,
+              "family_router_v2": 80.0,
+              "spec_relation_v3": 20.4,
+              "total": 132.2
+            },
+            "candidates_scored": {
+              "families": 13,
+              "invariants": 2
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-FD58VB",
+                "title": "Early limit resets and window-scoped suppressions reach seats reliably",
+                "prob": 0.1943,
+                "cosine": 0.6126,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-FD58VB",
+                  "title": "Early limit resets and window-scoped suppressions reach seats reliably",
+                  "prob": 0.1943,
+                  "cosine": 0.6126,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-S140B6",
+                  "title": "Native held delivery preserves order through recovery and bounded rotation",
+                  "prob": 0.0293,
+                  "cosine": 0.6543,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-14NZRC",
+                  "title": "One host-driven native task entry",
+                  "prob": 0.0257,
+                  "cosine": 0.6034,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-E27J2R",
+                "families": [],
+                "relation": "DRAFT_STRONGER",
+                "tentative": true,
+                "confidence": 0.481,
+                "p_action": 0.9727,
+                "cosine": 0.8407,
+                "shared_files": 2,
+                "probs": {
+                  "COEXISTS": 0.0273,
+                  "EQUIVALENT": 0.0666,
+                  "DRAFT_STRONGER": 0.481,
+                  "EXISTING_STRONGER": 0.3431,
+                  "CONTRADICTS": 0.0821
+                },
+                "existing_statement": "A message to a limited seat waits for reset. When the recipient is ready, the first post-reset sweep delivers held messages in order. Eligible messages left by the sweep's bound are due within 30 seconds of reset."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        }
+      ]
+    },
+    "BLIND-BUG-L78": {
+      "suite_key": "BLIND-BUG-L78",
+      "base_ref": "934debc1a~1",
+      "target_ref": "934debc1a",
+      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run003_ar_flash-lite-blind-verification/snapshots/BLIND-BUG-L78",
+      "snapshot_live_fams": [
+        "FAM-04M3Z0",
+        "FAM-06ZJJ0",
+        "FAM-0BVSZB",
+        "FAM-0TR1G5",
+        "FAM-0W20JV",
+        "FAM-14NZRC",
+        "FAM-1SEJYW",
+        "FAM-1ZDJXHP4",
+        "FAM-23CS4N",
+        "FAM-25BD8H",
+        "FAM-26BYAY",
+        "FAM-2BRZW7",
+        "FAM-2HBJREC2",
+        "FAM-33YQGFXE",
+        "FAM-3FTGSA",
+        "FAM-3GN42V",
+        "FAM-3NG1K9",
+        "FAM-40M4RD",
+        "FAM-4RPJEY",
+        "FAM-4V4GSQCS",
+        "FAM-4ZNEN9",
+        "FAM-57TZPE",
+        "FAM-61DY2V",
+        "FAM-68H10P",
+        "FAM-6M4B49",
+        "FAM-6VTYRH",
+        "FAM-71PC5P",
+        "FAM-7AEA19",
+        "FAM-7B6N3Y4Q",
+        "FAM-7EBNVZ",
+        "FAM-7NBVYB",
+        "FAM-7ZPFMC",
+        "FAM-83BTBD",
+        "FAM-8DPMB4",
+        "FAM-8GST1A",
+        "FAM-8P577R",
+        "FAM-8SX6BT",
+        "FAM-98S8TF",
+        "FAM-9KZ4P4",
+        "FAM-A3YKR5",
+        "FAM-AHHW29",
+        "FAM-AW30YS",
+        "FAM-AWDGE2",
+        "FAM-B7GVSN",
+        "FAM-BWQ4XYF9",
+        "FAM-CAG581",
+        "FAM-CR0HHJ",
+        "FAM-CSVQBJ",
+        "FAM-CZZ8N4",
+        "FAM-DB8S4B",
+        "FAM-DBX1PN",
+        "FAM-DGPZ0R",
+        "FAM-E5BHSB",
+        "FAM-E740SD",
+        "FAM-EASWS6",
+        "FAM-EHW6V4",
+        "FAM-FAK38P",
+        "FAM-FD58VB",
+        "FAM-FQ8TF2",
+        "FAM-GDXSJG",
+        "FAM-GE1MEV",
+        "FAM-GJYFFP",
+        "FAM-GPNRVQ",
+        "FAM-H734XJ",
+        "FAM-HBNM5A",
+        "FAM-HJDGAQ",
+        "FAM-JSCKZX",
+        "FAM-JY9AN3",
+        "FAM-K65H24",
+        "FAM-KQQE74ZT",
+        "FAM-KVC8JB",
+        "FAM-KYDGK6",
+        "FAM-M36XBW",
+        "FAM-MEH3SB",
+        "FAM-MS7NC5",
+        "FAM-N17BB4",
+        "FAM-N1K4XP",
+        "FAM-N36SWD",
+        "FAM-N6S3XT",
+        "FAM-NQQP2T",
+        "FAM-NTRHET",
+        "FAM-P7XS4J",
+        "FAM-PBAB60",
+        "FAM-PNH1QS",
+        "FAM-Q0MQAE",
+        "FAM-Q5J2ZC",
+        "FAM-QDEPNF",
+        "FAM-QDY93G",
+        "FAM-QGHGXQ",
+        "FAM-QH2SJV",
+        "FAM-QWVGDSYX",
+        "FAM-R37SRZ",
+        "FAM-R6R095RW",
+        "FAM-RT2XDA",
+        "FAM-S140B6",
+        "FAM-SDS92V",
+        "FAM-SZ4B70",
+        "FAM-TBXG7G",
+        "FAM-TE2628",
+        "FAM-TG3WK0",
+        "FAM-TYKA3T",
+        "FAM-TYQYTP",
+        "FAM-V05YXP",
+        "FAM-V8AH28",
+        "FAM-VDDPC6",
+        "FAM-VJ5Q3S",
+        "FAM-VNK792",
+        "FAM-VZ9C23",
+        "FAM-WA0ZNX",
+        "FAM-WDBEQS",
+        "FAM-WEF4M4H1",
+        "FAM-XZ5BR65G",
+        "FAM-Y44NA4",
+        "FAM-Z69A94",
+        "FAM-ZPQR9K",
+        "FAM-ZVFPWJ",
+        "FAM-ZWJ8XR"
+      ],
+      "snapshot_retired_fams": [
+        "FAM-27AEW1",
+        "FAM-8FH7A8RH",
+        "FAM-A43781",
+        "FAM-M9QBG39Z",
+        "FAM-SK1BFPE2",
+        "FAM-XX4TGY",
+        "FAM-XYPE7N",
+        "FAM-YGXZTQ"
+      ],
+      "system1_total_preflight_ms": 645.8,
+      "system1_only_updates_top1": "1/1",
+      "system1_only_mints_clean": "4/4",
+      "in_v31_train_pool_count": 5,
+      "items": [
+        {
+          "item_id": "BLIND-BUG-L78-1",
+          "title": "Commit-check isolation recovery takes back only its own run's gate entry",
+          "draft_statement": "The commit check's isolation recovery takes back only the gate stash entry its own hook run provably created: new since the run started, carrying the gate message, with the run's head as first parent, the run's index tree as index parent and the run's tracked worktree bytes as its tree; it applies and drops that entry by its commit, names and leaves alone any entry it cannot prove its own, and where its own entry was applied back but the drop failed it refuses with stash-undropped, saying the work is back and the entry must not be applied again.",
+          "applicability": "Recovery of the gate's isolation stash after a stopped commit-check hook run in any worktree of the repository.",
+          "touched_files": [
+            "mcp/src/agents_remember/worktrees/modules/commit_check_isolation_stash.py",
+            "mcp/src/agents_remember/worktrees/modules/landing_commit_check.py",
+            "mcp/tests/test_landing_commit_check.py",
+            "mcp/tests/test_sync_stash_ownership.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-ZZ9R1B",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": [],
+            "in_v31_train_pool": true
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-61DY2V ('Gated leaf publication', P=0.78).",
+            "latency_ms": {
+              "embed_hybrid": 40.2,
+              "family_router_v2": 67.8,
+              "spec_relation_v3": 27.7,
+              "total": 135.8
+            },
+            "candidates_scored": {
+              "families": 17,
+              "invariants": 3
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-61DY2V",
+                "title": "Gated leaf publication",
+                "prob": 0.7821,
+                "cosine": 0.6994,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-61DY2V",
+                  "title": "Gated leaf publication",
+                  "prob": 0.7821,
+                  "cosine": 0.6994,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-QWVGDSYX",
+                  "title": "attribution-and-landing-pairing",
+                  "prob": 0.0423,
+                  "cosine": 0.6428,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-26BYAY",
+                  "title": "Bounded state and executable addressed recovery",
+                  "prob": 0.0209,
+                  "cosine": 0.6418,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-0YBX5E",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7473,
+              "p_action": 0.2527,
+              "cosine": 0.7286,
+              "shared_files": 2,
+              "probs": {
+                "COEXISTS": 0.7473,
+                "EQUIVALENT": 0.0779,
+                "DRAFT_STRONGER": 0.0568,
+                "EXISTING_STRONGER": 0.0627,
+                "CONTRADICTS": 0.0554
+              },
+              "existing_statement": "A sync merge commit whose runnable pre-commit hook passed records Commit-Check-Pass: tree=<tree> hook=<actual hook>, and no stamp is written when the repository has no runnable hook or the hook is disabled; a commit check running in a temporary or linked checkout borrows the primary checkout's dashboard/node_modules only when the candidate and primary dashboard/package-lock.json are byte-identical and dashboard/node_modules/ is gitignored, unlinking the symlink in finally, and otherwise refuses pre-spawn as unrunnable with no npm install and no leftover link."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-BUG-L78-2",
+          "title": "Restore and cancel refuse a recorded stash this sync did not park",
+          "draft_statement": "Before a sync re-applies or proves its parked work, and before a cancel moves anything, it checks that the recorded stash is its own (subject is this side's park message for the journal's task and contract, first parent is the side's pre-sync head); on a mismatch it refuses naming the recorded entry and its own entry, re-applies nothing, keeps every stash entry and leaves the journal unchanged.",
+          "applicability": "Restoration of parked work and the cancel precheck of a sync whose journal records a parked stash.",
+          "touched_files": [
+            "mcp/src/agents_remember/worktrees/sync_transaction_authority.py",
+            "mcp/src/agents_remember/worktrees/sync_transaction_git/_stash.py",
+            "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py",
+            "mcp/tests/test_sync_stash_ownership.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-AADV7Q",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-1SEJYW"
+            ],
+            "existing_target_fams": [
+              "FAM-1SEJYW"
+            ],
+            "in_v31_train_pool": true
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-1SEJYW ('Parked work restoration and safe sync cancellation', P=0.95).",
+            "latency_ms": {
+              "embed_hybrid": 36.8,
+              "family_router_v2": 59.7,
+              "spec_relation_v3": 41.8,
+              "total": 138.6
+            },
+            "candidates_scored": {
+              "families": 15,
+              "invariants": 8
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-1SEJYW",
+                "title": "Parked work restoration and safe sync cancellation",
+                "prob": 0.951,
+                "cosine": 0.7492,
+                "shared_files": 2
+              },
+              "top3": [
+                {
+                  "id": "FAM-1SEJYW",
+                  "title": "Parked work restoration and safe sync cancellation",
+                  "prob": 0.951,
+                  "cosine": 0.7492,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-NTRHET",
+                  "title": "One reapply expectation for safe ownership and diagnosis",
+                  "prob": 0.0311,
+                  "cosine": 0.6724,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-WEF4M4H1",
+                  "title": "Honest changed-intent entry",
+                  "prob": 0.007,
+                  "cosine": 0.6891,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-D637WA",
+              "families": [
+                "FAM-NTRHET"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7667,
+              "p_action": 0.2333,
+              "cosine": 0.7715,
+              "shared_files": 0,
+              "probs": {
+                "COEXISTS": 0.7667,
+                "EQUIVALENT": 0.0586,
+                "DRAFT_STRONGER": 0.0574,
+                "EXISTING_STRONGER": 0.0554,
+                "CONTRADICTS": 0.0619
+              },
+              "existing_statement": "The cancel of a sync judges each parked path with the proof's own construction: a path that holds exactly what the reapply gave back is the transaction's own and is never named as later work, and a path that holds anything else, also what git's merge would give under another diff algorithm, is later work and is kept."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-BUG-L78-3",
+          "title": "Restoration is proven over the complete own-park recorded stash",
+          "draft_statement": "A sync proves restoration across the complete live recorded stash, an entry first proven to be this sync side's own park, including entries beyond the journal sample, by comparing every substantive entry with its computable prescribed native reapply result; already-held edits pass, while mismatch, unreadable inventory and uncomputable expectations fail without sample acceptance.",
+          "applicability": "Restoration of substantive tracked and untracked parked work onto an admitted carried code or memory head.",
+          "touched_files": [
+            "mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py",
+            "mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py",
+            "mcp/tests/test_sync_parked_candidate.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-70577K",
+            "pre_fams": [
+              "FAM-1SEJYW"
+            ],
+            "post_fams": [
+              "FAM-1SEJYW"
+            ],
+            "existing_target_fams": [
+              "FAM-1SEJYW"
+            ],
+            "in_v31_train_pool": true
+          },
+          "system1_preflight": {
+            "verdict": "STRENGTHEN_EXISTING",
+            "guidance": "Draft strengthens INV-70577K (conf=0.80). Update INV-70577K with effect=strengthen.",
+            "latency_ms": {
+              "embed_hybrid": 33.5,
+              "family_router_v2": 43.2,
+              "spec_relation_v3": 42.6,
+              "total": 119.6
+            },
+            "candidates_scored": {
+              "families": 14,
+              "invariants": 8
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-1SEJYW",
+                "title": "Parked work restoration and safe sync cancellation",
+                "prob": 0.951,
+                "cosine": 0.666,
+                "shared_files": 3
+              },
+              "top3": [
+                {
+                  "id": "FAM-1SEJYW",
+                  "title": "Parked work restoration and safe sync cancellation",
+                  "prob": 0.951,
+                  "cosine": 0.666,
+                  "shared_files": 3
+                },
+                {
+                  "id": "FAM-AWDGE2",
+                  "title": "Recorded-comparison page with open main review",
+                  "prob": 0.0979,
+                  "cosine": 0.6179,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-NTRHET",
+                  "title": "One reapply expectation for safe ownership and diagnosis",
+                  "prob": 0.0542,
+                  "cosine": 0.6331,
+                  "shared_files": 1
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-70577K",
+                "families": [
+                  "FAM-1SEJYW"
+                ],
+                "relation": "DRAFT_STRONGER",
+                "tentative": false,
+                "confidence": 0.7988,
+                "p_action": 0.9696,
+                "cosine": 0.9623,
+                "shared_files": 3,
+                "probs": {
+                  "COEXISTS": 0.0304,
+                  "EQUIVALENT": 0.0366,
+                  "DRAFT_STRONGER": 0.7988,
+                  "EXISTING_STRONGER": 0.0937,
+                  "CONTRADICTS": 0.0405
+                },
+                "existing_statement": "A sync proves restoration across the complete live recorded stash, including entries beyond the journal sample, by comparing every substantive entry with its computable prescribed native reapply result; already-held edits pass, while mismatch, unreadable inventory and uncomputable expectations fail without sample acceptance."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "BLIND-BUG-L78-4",
+          "title": "A sync park records only the stash entry its own push created",
+          "draft_statement": "A sync records as its parked work only the stash entry its own push created: the entry was not on the shared stack before the push, its subject is the park message naming the side, task and contract, its first parent is the head the push ran on and its index parent holds the index tree the push saw; the park never reads the shared refs/stash top, and an entry it cannot prove (none or more than one) refuses naming the new entries with that message.",
+          "applicability": "Parking of a dirty sync side's candidate in a repository whose worktrees share one stash stack.",
+          "touched_files": [
+            "mcp/src/agents_remember/worktrees/sync_transaction_git/_stash.py",
+            "mcp/src/agents_remember/worktrees/sync_transaction_parking.py",
+            "mcp/tests/test_sync_stash_ownership.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-83SQ72",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-1SEJYW"
+            ],
+            "existing_target_fams": [
+              "FAM-1SEJYW"
+            ],
+            "in_v31_train_pool": true
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-1SEJYW ('Parked work restoration and safe sync cancellation', P=0.94).",
+            "latency_ms": {
+              "embed_hybrid": 39.3,
+              "family_router_v2": 68.4,
+              "spec_relation_v3": 21.2,
+              "total": 129.0
+            },
+            "candidates_scored": {
+              "families": 16,
+              "invariants": 1
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-1SEJYW",
+                "title": "Parked work restoration and safe sync cancellation",
+                "prob": 0.9426,
+                "cosine": 0.6984,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-1SEJYW",
+                  "title": "Parked work restoration and safe sync cancellation",
+                  "prob": 0.9426,
+                  "cosine": 0.6984,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-14NZRC",
+                  "title": "One host-driven native task entry",
+                  "prob": 0.007,
+                  "cosine": 0.6816,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-V8AH28",
+                  "title": "Completed host-path tool calls land one bounded, attributed river row; failed writes are counted and restarts promise nothing",
+                  "prob": 0.007,
+                  "cosine": 0.6606,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-D637WA",
+              "families": [
+                "FAM-NTRHET"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7439,
+              "p_action": 0.2561,
+              "cosine": 0.7353,
+              "shared_files": 0,
+              "probs": {
+                "COEXISTS": 0.7439,
+                "EQUIVALENT": 0.0724,
+                "DRAFT_STRONGER": 0.0627,
+                "EXISTING_STRONGER": 0.0605,
+                "CONTRADICTS": 0.0604
+              },
+              "existing_statement": "The cancel of a sync judges each parked path with the proof's own construction: a path that holds exactly what the reapply gave back is the transaction's own and is never named as later work, and a path that holds anything else, also what git's merge would give under another diff algorithm, is later work and is kept."
+            }
+          }
+        },
+        {
+          "item_id": "BLIND-BUG-L78-5",
+          "title": "Stash entries are dropped by commit, one product drop per repository at a time",
+          "draft_statement": "Every drop of a sync's or commit check's own stash entry names the entry by its commit and runs under one lock per repository in the common git directory, so two AR drops never interleave inside git's two-step drop; against movers that take no lock, the position is read again before the drop, a refused drop after the stack changed is retried, an entry git dropped in place of this one is stored back under its own subject, and an entry still listed after git reported it dropped is dropped again; a refusal or a no-op on an unchanged stack is raised.",
+          "applicability": "Every drop of a sync's or a commit check's own stash entry on the stack the repository's worktrees share.",
+          "touched_files": [
+            "mcp/src/agents_remember/worktrees/modules/git_stash.py",
+            "mcp/src/agents_remember/worktrees/sync_transaction_git/_stash.py",
+            "mcp/tests/test_sync_stash_ownership.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-2FMHMB",
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-1SEJYW"
+            ],
+            "existing_target_fams": [
+              "FAM-1SEJYW"
+            ],
+            "in_v31_train_pool": true
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 33.5,
+              "family_router_v2": 69.9,
+              "spec_relation_v3": 19.1,
+              "total": 122.8
+            },
+            "candidates_scored": {
+              "families": 16,
+              "invariants": 1
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-1SEJYW",
+                "title": "Parked work restoration and safe sync cancellation",
+                "prob": 0.0841,
+                "cosine": 0.6212,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-1SEJYW",
+                  "title": "Parked work restoration and safe sync cancellation",
+                  "prob": 0.0841,
+                  "cosine": 0.6212,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-DB8S4B",
+                  "title": "Attributable developer Send and recoverable picked payload",
+                  "prob": 0.007,
+                  "cosine": 0.648,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-DBX1PN",
+                  "title": "Shared test catalogs merge without conflict and without an unchecked result",
+                  "prob": 0.007,
+                  "cosine": 0.6474,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-D637WA",
+              "families": [
+                "FAM-NTRHET"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.77,
+              "p_action": 0.23,
+              "cosine": 0.7174,
+              "shared_files": 0,
+              "probs": {
+                "COEXISTS": 0.77,
+                "EQUIVALENT": 0.0688,
+                "DRAFT_STRONGER": 0.0596,
+                "EXISTING_STRONGER": 0.0543,
+                "CONTRADICTS": 0.0473
+              },
+              "existing_statement": "The cancel of a sync judges each parked path with the proof's own construction: a path that holds exactly what the reapply gave back is the transaction's own and is never named as later work, and a path that holds anything else, also what git's merge would give under another diff algorithm, is later work and is kept."
+            }
+          }
+        }
+      ]
+    }
+  }
+}

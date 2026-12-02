@@ -1,0 +1,34 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "weaken",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "INV-0GPNBS in the snapshot already owns the registered Bootstrap success response's seat identity and continuation addresses, and this draft narrows that promise from both dashboardAddress and chatAddress to dashboardAddress only (reporting a non-answering dashboard instead of publishing it). INV-0GPNBS is ungrouped in the snapshot and does not belong to FAM-CAG581 (dashboard background-work pacing) or any other live family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "INV-85VB61 in the snapshot owns unbound MCP role_start and role_message plus parentless dashboard starts, and this draft replaces unbound role_start execution with a caller-has-no-binding refusal pointing to the dashboard role launcher while keeping unbound role_message refused. INV-85VB61 remains a member of live FAM-CR0HHJ, whose guarantee preserves one host-owned parentless launch plane without a second MCP dispatch path.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "INV-HFREW1 in the snapshot already owns receipt-derived second-copy status and warning/instruction behavior on role starts, and this draft clarifies that the warning applies only to seats started with a task server and is omitted when either the launch's exclusion record or an ACP instruction keeps the ambient copy out. INV-HFREW1 remains a member of live FAM-QDEPNF, which governs per-launch product-tool exclusion and truthful second-copy warnings.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-HFREW1"
+    }
+  ]
+}

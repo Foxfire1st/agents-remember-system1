@@ -1,0 +1,13 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-S1B3TM",
+  "item_id": "RH-HO-L13b-1",
+  "reasoning": "Existing live invariants INV-9NDAGK, INV-ZN8F2W, and INV-VGNZKV already fully guarantee explainer corpus validation, Concept Card sourcing, Level-1 jargon ordering, and 1:1 VitePress sidebar alignment with all 56 Concept Cards. Therefore, draft RH-HO-L13b-1 is a duplicate and is skipped under FAM-S1B3TM.",
+  "secondary_target_inv_ids": [
+    "INV-ZN8F2W",
+    "INV-VGNZKV"
+  ],
+  "target_inv_id": "INV-9NDAGK"
+}

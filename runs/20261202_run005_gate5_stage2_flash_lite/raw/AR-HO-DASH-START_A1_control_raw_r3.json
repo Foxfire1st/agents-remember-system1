@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "Updates live invariant INV-0GPNBS by specifying that the Bootstrap success response preserves seat identity and dashboard address while reporting an unanswering dashboard instead of false publication.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "Updates live invariant INV-85VB61 specifying that unbound tool servers calling role_start refuse with caller-has-no-binding and a dashboard pointer, while role_message remains refused.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "Mints a new invariant governing receipt-derived second-copy warnings on role seats started with task servers, as no existing live invariant covers this exact warning rule.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-4",
+      "reasoning": "Updates live invariant INV-HFREW1 by extending second-copy determination from launch exclusion records to include ACP instructions governing request servers.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-HFREW1"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-5",
+      "reasoning": "Updates live invariant INV-D3VXYX by specifying that cold bootstrap provisioning runs on absent or unreachable hosts to supply the real catalog of harness, model, effort, and mode choices.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-D3VXYX"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-6",
+      "reasoning": "Mints a new invariant establishing that the dashboard role launcher offers Bootstrap as a free agent with standard choices, no task document, and parentless selection.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b2-1",
+      "reasoning": "Candidate draft RH-HO-L14b2-1 updates existing invariant INV-QDCDJD by permanently removing the temporary allowlist for SVG font sizes, strengthening the SVG quality gate to 100% enforcement. It remains under live family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ]
+}

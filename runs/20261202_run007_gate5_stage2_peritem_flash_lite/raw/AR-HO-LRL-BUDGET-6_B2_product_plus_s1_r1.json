@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-4ZNEN9",
+  "item_id": "AR-HO-LRL-BUDGET-6",
+  "reasoning": "No existing live invariant uniquely owns the master working set claim requirement across review open, side build, and realization routes. It properly joins FAM-4ZNEN9 (Exact live reviewer reuse) which governs review source resolution, execution-keyed reuse, and exact path/tree anchoring.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

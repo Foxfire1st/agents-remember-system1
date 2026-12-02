@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-033QTE",
+  "item_id": "RH-HO-README-1",
+  "reasoning": "INV-VGNZKV already owns the exact core guarantee for the VitePress shell, MathJax 3 SVG configuration, VITEPRESS_BASE, light palette, and script-off-readable Vue components; RH-HO-README-1 strengthens INV-VGNZKV by adding the compact navbar siteTitle ('RH Proof Explainer') vs full HTML title ('Riemann Hypothesis Proof Explainer') requirement. INV-VGNZKV belongs to live family FAM-033QTE, which continues to cover this guarantee, and no other live invariants conflict.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-VGNZKV"
+}

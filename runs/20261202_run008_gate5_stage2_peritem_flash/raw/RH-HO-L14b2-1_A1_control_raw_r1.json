@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-S1B3TM",
+  "item_id": "RH-HO-L14b2-1",
+  "reasoning": "INV-QDCDJD already owns the XML-parsed SVG quality gate under docs/assets/**/*.svg across src/rh_pipeline/validate/svg.py, rh-validate, and compile_site, and explicitly noted its six-entry Stage 06-07 allowlist was temporary and expiring in Leaf 14b2. This draft removes those allowlist exemptions to strengthen INV-QDCDJD to permanent 100% enforcement while keeping it in its existing live validator family FAM-S1B3TM (no other live invariants reference the temporary SVG allowlist).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-QDCDJD"
+}

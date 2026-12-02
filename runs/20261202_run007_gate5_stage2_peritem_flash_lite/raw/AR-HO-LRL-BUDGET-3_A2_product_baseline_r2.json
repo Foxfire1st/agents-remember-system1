@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-3",
+  "reasoning": "No existing live invariant (such as INV-6WXVEA or INV-AYMK61) specifies that each master's state is re-derived from its task document during planning or report reading. Therefore, AR-HO-LRL-BUDGET-3 is minted as MINT_NEW and proposed under a new family alongside its AR-HO-LRL-BUDGET leaf siblings.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

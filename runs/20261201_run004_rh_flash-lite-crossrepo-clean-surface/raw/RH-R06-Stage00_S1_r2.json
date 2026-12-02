@@ -1,0 +1,84 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R06-Stage00-1",
+      "reasoning": "Draft strengthens existing invariant INV-V207JN in family FAM-033QTE by specifying layout-aware VerificationBanner repo-layout props during site compilation.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-V207JN"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZD4QRG",
+      "item_id": "RH-R06-Stage00-2",
+      "reasoning": "Draft replaces existing invariant INV-Y5X0FK in family FAM-ZD4QRG to transition from 21-stage layout to the versioned 8-stage condensed map and 3 live Stage 00 files.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-Y5X0FK"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-3",
+      "reasoning": "Draft replaces existing invariant INV-MVJ01Q in family FAM-AWJSBW to broaden upstream provenance collection rules for root comparator.json, optional comparator config, and documentation note requirements.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-MVJ01Q"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-4",
+      "reasoning": "Draft strengthens existing invariant INV-ZSMC71 in family FAM-AWJSBW by specifying paired-optional verification-note digest rules in VerificationStatus assembly.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-ZSMC71"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-5",
+      "reasoning": "Draft strengthens existing invariant INV-YAHFY5 in family FAM-AWJSBW to support both condensed and legacy static scan scope layouts.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-YAHFY5"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-6",
+      "reasoning": "Draft strengthens existing invariant INV-VAZE4Y in family FAM-AWJSBW to account for optional condensed ComparatorSummary fields and nullable verification-note digests.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VAZE4Y"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R06-Stage00-7",
+      "reasoning": "Draft strengthens existing invariant INV-VGNZKV in family FAM-033QTE by adding condensed and legacy repoLayout link support to VerificationBanner.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-8",
+      "reasoning": "Mint new invariant for the read-only pre-leaf upstream freshness triage CLI (rh-check-upstream) in family FAM-AWJSBW, as no existing invariant governs upstream commit classification and exit-code triage.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

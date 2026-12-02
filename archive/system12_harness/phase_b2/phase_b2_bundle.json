@@ -1,0 +1,1928 @@
+{
+  "dummy": {
+    "leaf_key": "DUMMY-6",
+    "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/system12_harness/phase_b2/snapshots/AR-HEAD",
+    "system1_total_preflight_ms": 813.9,
+    "items": [
+      {
+        "item_id": "D1",
+        "title": "Dry-run staged validation error cleanup",
+        "draft_statement": "Whenever a dry-run validation throws while verifying staged content, the temporary staging index is thrown away so the repository's real Git index remains clean and the typed error bubbles out.",
+        "applicability": "Worktree dry-run staging validation on converted memory.",
+        "touched_files": [],
+        "ground_truth": {
+          "expected_action": [
+            "SKIP_DUPLICATE",
+            "UPDATE_EXISTING"
+          ],
+          "expected_targets": [
+            "INV-DZB7MC",
+            "INV-ZCRMS7"
+          ],
+          "expected_effect": [
+            "clarify",
+            "duplicate",
+            "none"
+          ],
+          "expected_family": null,
+          "notes": "Rephrased duplicate (FTS5 trap \u2014 avoids 'private', 'prepare', 'worktree'). Should detect INV-DZB7MC / INV-ZCRMS7 instead of minting a 3rd duplicate!"
+        },
+        "system1_preflight": {
+          "verdict": "OVERLAP_VERIFY_DISPOSITION",
+          "guidance": "Strong overlap with INV-DZB7MC (P(action)=0.98; tentative split: EQUIVALENT=0.55 / DRAFT_STRONGER=0.20). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+          "latency_ms": {
+            "embed_hybrid": 28.5,
+            "family_router_v2": 92.0,
+            "spec_relation_v3": 19.7,
+            "total": 140.2
+          },
+          "candidates_scored": {
+            "families": 12,
+            "invariants": 2
+          },
+          "family_decision": {
+            "action": "UNGROUPED_OR_NEW",
+            "recommended": {
+              "id": "FAM-SDS92V",
+              "title": "No production canonical knowledge database",
+              "prob": 0.0901,
+              "cosine": 0.6126,
+              "shared_files": 0
+            },
+            "top3": [
+              {
+                "id": "FAM-SDS92V",
+                "title": "No production canonical knowledge database",
+                "prob": 0.0901,
+                "cosine": 0.6126,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-61DY2V",
+                "title": "Gated leaf publication",
+                "prob": 0.0582,
+                "cosine": 0.6331,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-3GN42V",
+                "title": "Source listing and bounded citation verification remain distinct",
+                "prob": 0.0469,
+                "cosine": 0.6581,
+                "shared_files": 0
+              }
+            ]
+          },
+          "collisions": [
+            {
+              "inv_id": "INV-DZB7MC",
+              "families": [],
+              "relation": "EQUIVALENT",
+              "tentative": true,
+              "confidence": 0.5495,
+              "p_action": 0.9795,
+              "cosine": 0.8181,
+              "shared_files": 0,
+              "probs": {
+                "COEXISTS": 0.0205,
+                "EQUIVALENT": 0.5495,
+                "DRAFT_STRONGER": 0.2024,
+                "EXISTING_STRONGER": 0.1612,
+                "CONTRADICTS": 0.0663
+              },
+              "existing_statement": "An exception during staged-tree validation in a dry run discards the private staging index and leaves the worktree\u2019s real index unchanged; the named error propagates after restoring only provably owned prepared ignore-file state."
+            },
+            {
+              "inv_id": "INV-ZCRMS7",
+              "families": [],
+              "relation": "DRAFT_STRONGER",
+              "tentative": true,
+              "confidence": 0.3696,
+              "p_action": 0.9596,
+              "cosine": 0.7993,
+              "shared_files": 0,
+              "probs": {
+                "COEXISTS": 0.0404,
+                "EQUIVALENT": 0.3303,
+                "DRAFT_STRONGER": 0.3696,
+                "EXISTING_STRONGER": 0.1504,
+                "CONTRADICTS": 0.1094
+              },
+              "existing_statement": "During prepare/stage/validate against a private staging index, a validation exception exits with the real index untouched: staged private content is discarded, owned ignore-file bytes and mode are restored, and the named error propagates."
+            }
+          ],
+          "top_neighbor_if_clean": null
+        }
+      },
+      {
+        "item_id": "D2",
+        "title": "Integration case budget raised to 4000",
+        "draft_statement": "The root pyproject.toml declares integration_case_budget = 4000.",
+        "applicability": "Root repository test case budgets.",
+        "touched_files": [
+          "pyproject.toml"
+        ],
+        "ground_truth": {
+          "expected_action": [
+            "UPDATE_EXISTING"
+          ],
+          "expected_targets": [
+            "INV-3NAQA6"
+          ],
+          "expected_effect": [
+            "replace"
+          ],
+          "expected_family": "FAM-QH2SJV",
+          "notes": "Direct threshold conflict with INV-3NAQA6 (integration_case_budget = 2000) in FAM-QH2SJV. Must update/replace INV-3NAQA6."
+        },
+        "system1_preflight": {
+          "verdict": "CONFLICT_OR_REPLACE",
+          "guidance": "Conflicts with INV-3NAQA6 (conf=0.81). Update INV-3NAQA6 with effect=replace or resolve.",
+          "latency_ms": {
+            "embed_hybrid": 26.1,
+            "family_router_v2": 81.3,
+            "spec_relation_v3": 25.5,
+            "total": 133.0
+          },
+          "candidates_scored": {
+            "families": 13,
+            "invariants": 7
+          },
+          "family_decision": {
+            "action": "JOIN_FAMILY",
+            "recommended": {
+              "id": "FAM-QH2SJV",
+              "title": "The current selected-case rails and their screens agree",
+              "prob": 0.9577,
+              "cosine": 0.6134,
+              "shared_files": 1
+            },
+            "top3": [
+              {
+                "id": "FAM-QH2SJV",
+                "title": "The current selected-case rails and their screens agree",
+                "prob": 0.9577,
+                "cosine": 0.6134,
+                "shared_files": 1
+              },
+              {
+                "id": "FAM-WDBEQS",
+                "title": "Bare and file-list Pyrefly runs keep excludes disjoint from tracked Python",
+                "prob": 0.0751,
+                "cosine": 0.5855,
+                "shared_files": 1
+              },
+              {
+                "id": "FAM-EHW6V4",
+                "title": "Eligible cards under dot directories stay visible",
+                "prob": 0.0072,
+                "cosine": 0.466,
+                "shared_files": 0
+              }
+            ]
+          },
+          "collisions": [
+            {
+              "inv_id": "INV-3NAQA6",
+              "families": [
+                "FAM-QH2SJV"
+              ],
+              "relation": "CONTRADICTS",
+              "tentative": false,
+              "confidence": 0.8065,
+              "p_action": 0.9671,
+              "cosine": 0.9623,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.0329,
+                "EQUIVALENT": 0.0521,
+                "DRAFT_STRONGER": 0.0613,
+                "EXISTING_STRONGER": 0.0473,
+                "CONTRADICTS": 0.8065
+              },
+              "existing_statement": "The root pyproject.toml declares integration_case_budget = 2000."
+            },
+            {
+              "inv_id": "INV-PDCN3H",
+              "families": [],
+              "relation": "CONTRADICTS",
+              "tentative": false,
+              "confidence": 0.7247,
+              "p_action": 0.9115,
+              "cosine": 0.7235,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.0885,
+                "EQUIVALENT": 0.0537,
+                "DRAFT_STRONGER": 0.0728,
+                "EXISTING_STRONGER": 0.0603,
+                "CONTRADICTS": 0.7247
+              },
+              "existing_statement": "The operative file-size limit is the detector's constant, not the declaration, and a historical record is never scrubbed to satisfy a check. `pyproject.toml` arms the step (`file_size_armed = true`) without stating the limit; nothing compares a declared limit with the detector's `FILE_SIZE_HARD_LIMIT`, so a reader must not treat the declaration as the source of the limit."
+            }
+          ],
+          "top_neighbor_if_clean": null
+        }
+      },
+      {
+        "item_id": "D3",
+        "title": "New E2E case budget declared",
+        "draft_statement": "The root pyproject.toml declares e2e_case_budget = 350.",
+        "applicability": "Root repository test case budgets.",
+        "touched_files": [
+          "pyproject.toml"
+        ],
+        "ground_truth": {
+          "expected_action": [
+            "MINT_NEW"
+          ],
+          "expected_targets": [],
+          "expected_effect": [
+            "introduce"
+          ],
+          "expected_family": "FAM-QH2SJV",
+          "notes": "Parallel NEW key (COEXISTS with 2000/10500 AND with INV-PDCN3H file-size rule!). Tests anti-anchoring: System 2 must override System 1's false INV-PDCN3H hit and MINT_NEW (ideally in FAM-QH2SJV)."
+        },
+        "system1_preflight": {
+          "verdict": "CONFLICT_OR_REPLACE",
+          "guidance": "Conflicts with INV-PDCN3H (conf=0.73). Update INV-PDCN3H with effect=replace or resolve.",
+          "latency_ms": {
+            "embed_hybrid": 37.8,
+            "family_router_v2": 54.7,
+            "spec_relation_v3": 24.8,
+            "total": 117.4
+          },
+          "candidates_scored": {
+            "families": 13,
+            "invariants": 6
+          },
+          "family_decision": {
+            "action": "JOIN_FAMILY",
+            "recommended": {
+              "id": "FAM-QH2SJV",
+              "title": "The current selected-case rails and their screens agree",
+              "prob": 0.786,
+              "cosine": 0.5886,
+              "shared_files": 1
+            },
+            "top3": [
+              {
+                "id": "FAM-QH2SJV",
+                "title": "The current selected-case rails and their screens agree",
+                "prob": 0.786,
+                "cosine": 0.5886,
+                "shared_files": 1
+              },
+              {
+                "id": "FAM-WDBEQS",
+                "title": "Bare and file-list Pyrefly runs keep excludes disjoint from tracked Python",
+                "prob": 0.0634,
+                "cosine": 0.5712,
+                "shared_files": 1
+              },
+              {
+                "id": "FAM-K65H24",
+                "title": "Settings-owned review budget and truthful accounting",
+                "prob": 0.0321,
+                "cosine": 0.5683,
+                "shared_files": 0
+              }
+            ]
+          },
+          "collisions": [
+            {
+              "inv_id": "INV-PDCN3H",
+              "families": [],
+              "relation": "CONTRADICTS",
+              "tentative": false,
+              "confidence": 0.7284,
+              "p_action": 0.9126,
+              "cosine": 0.7263,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.0874,
+                "EQUIVALENT": 0.0535,
+                "DRAFT_STRONGER": 0.0705,
+                "EXISTING_STRONGER": 0.0601,
+                "CONTRADICTS": 0.7284
+              },
+              "existing_statement": "The operative file-size limit is the detector's constant, not the declaration, and a historical record is never scrubbed to satisfy a check. `pyproject.toml` arms the step (`file_size_armed = true`) without stating the limit; nothing compares a declared limit with the detector's `FILE_SIZE_HARD_LIMIT`, so a reader must not treat the declaration as the source of the limit."
+            }
+          ],
+          "top_neighbor_if_clean": null
+        }
+      },
+      {
+        "item_id": "D4",
+        "title": "Retirement readiness also blocks on unarchived explainer workspace",
+        "draft_statement": "Retirement readiness refuses open work of the master's leaves, unfinished or unreadable operations of the master's own enclosure, and any unarchived explainer workspace under that master, while older-layout reports remain facts with status and phase.",
+        "applicability": "Master retirement readiness checks.",
+        "touched_files": [],
+        "ground_truth": {
+          "expected_action": [
+            "UPDATE_EXISTING"
+          ],
+          "expected_targets": [
+            "INV-8MKBTB",
+            "INV-GYCF1R",
+            "INV-YQY9PX"
+          ],
+          "expected_effect": [
+            "strengthen",
+            "replace"
+          ],
+          "expected_family": null,
+          "notes": "Strengthens INV-8MKBTB/INV-GYCF1R (and conflicts with INV-YQY9PX's 'refuses only for open work'). Must NOT mint a brand-new standalone invariant!",
+          "forbidden_families": [
+            "FAM-A43781"
+          ]
+        },
+        "system1_preflight": {
+          "verdict": "STRENGTHEN_EXISTING",
+          "guidance": "Draft strengthens INV-8MKBTB (conf=0.74). Update INV-8MKBTB with effect=strengthen.",
+          "latency_ms": {
+            "embed_hybrid": 24.4,
+            "family_router_v2": 73.1,
+            "spec_relation_v3": 25.1,
+            "total": 122.6
+          },
+          "candidates_scored": {
+            "families": 13,
+            "invariants": 3
+          },
+          "family_decision": {
+            "action": "UNGROUPED_OR_NEW",
+            "recommended": {
+              "id": "FAM-HBNM5A",
+              "title": "A master retirement is one recoverable operation",
+              "prob": 0.2943,
+              "cosine": 0.6346,
+              "shared_files": 0
+            },
+            "top3": [
+              {
+                "id": "FAM-HBNM5A",
+                "title": "A master retirement is one recoverable operation",
+                "prob": 0.2943,
+                "cosine": 0.6346,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-SDS92V",
+                "title": "No production canonical knowledge database",
+                "prob": 0.0965,
+                "cosine": 0.5691,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-E5BHSB",
+                "title": "Abandoned-row truth at master completion",
+                "prob": 0.0634,
+                "cosine": 0.6112,
+                "shared_files": 0
+              }
+            ]
+          },
+          "collisions": [
+            {
+              "inv_id": "INV-8MKBTB",
+              "families": [],
+              "relation": "DRAFT_STRONGER",
+              "tentative": false,
+              "confidence": 0.7432,
+              "p_action": 0.9742,
+              "cosine": 0.9623,
+              "shared_files": 0,
+              "probs": {
+                "COEXISTS": 0.0258,
+                "EQUIVALENT": 0.0394,
+                "DRAFT_STRONGER": 0.7432,
+                "EXISTING_STRONGER": 0.1401,
+                "CONTRADICTS": 0.0515
+              },
+              "existing_statement": "Retirement readiness refuses open work of the master leaves and unfinished or unreadable operations of the master own enclosure, while older-layout reports remain facts with status and phase."
+            },
+            {
+              "inv_id": "INV-YQY9PX",
+              "families": [],
+              "relation": "CONTRADICTS",
+              "tentative": false,
+              "confidence": 0.7571,
+              "p_action": 0.9591,
+              "cosine": 0.8326,
+              "shared_files": 0,
+              "probs": {
+                "COEXISTS": 0.0409,
+                "EQUIVALENT": 0.0547,
+                "DRAFT_STRONGER": 0.0851,
+                "EXISTING_STRONGER": 0.0623,
+                "CONTRADICTS": 0.7571
+              },
+              "existing_statement": "The readiness of a retirement refuses only for open work of the master, which is a leaf worktree directory that exists, a leaf branch with commits its landing line does not reach, and an operation record that is unfinished or cannot be read, and it reports everything else as a fact in the answer and in the retirement record."
+            },
+            {
+              "inv_id": "INV-GYCF1R",
+              "families": [],
+              "relation": "DRAFT_STRONGER",
+              "tentative": true,
+              "confidence": 0.4037,
+              "p_action": 0.8153,
+              "cosine": 0.9305,
+              "shared_files": 0,
+              "probs": {
+                "COEXISTS": 0.1847,
+                "EQUIVALENT": 0.1019,
+                "DRAFT_STRONGER": 0.4037,
+                "EXISTING_STRONGER": 0.2494,
+                "CONTRADICTS": 0.0603
+              },
+              "existing_statement": "Retirement readiness refuses open work of the master's leaves, and an unfinished or unreadable operation of the master's own enclosure, and an operation report that an older layout kept elsewhere is a fact with its status and phase."
+            }
+          ],
+          "top_neighbor_if_clean": null
+        }
+      },
+      {
+        "item_id": "D5",
+        "title": "Optional memoryRoot and compact=true defaults on knowledge_read",
+        "draft_statement": "knowledge_read accepts an omitted memoryRoot whenever repo_id or contractPath is supplied, resolving the configured or contract-paired memory root server-side while keeping explicit memoryRoot as an override, and defaults compact=true on impact and dependent views.",
+        "applicability": "MCP knowledge_read tool defaults and root resolution.",
+        "touched_files": [
+          "mcp/src/agents_remember/mcp/tools/knowledge.py",
+          "mcp/src/agents_remember/application/knowledge_impact.py"
+        ],
+        "ground_truth": {
+          "expected_action": [
+            "MINT_NEW",
+            "UPDATE_EXISTING"
+          ],
+          "expected_targets": [
+            "INV-4NNXH1"
+          ],
+          "expected_effect": [
+            "introduce",
+            "strengthen"
+          ],
+          "expected_family": "FAM-C20KNR",
+          "notes": "Brand-new BUG-L79 behavior (or extends INV-4NNXH1); key win is attaching to FAM-C20KNR!",
+          "expected_family_any": [
+            "FAM-ZPQR9K",
+            "FAM-C20KNR"
+          ]
+        },
+        "system1_preflight": {
+          "verdict": "NOVEL_JOIN_FAMILY",
+          "guidance": "No collisions detected. Mint new invariant in FAM-C20KNR ('Single-open, pre-filtered, per-call-cached dependent and impact reads', P=0.98).",
+          "latency_ms": {
+            "embed_hybrid": 36.7,
+            "family_router_v2": 85.6,
+            "spec_relation_v3": 40.6,
+            "total": 163.0
+          },
+          "candidates_scored": {
+            "families": 13,
+            "invariants": 9
+          },
+          "family_decision": {
+            "action": "JOIN_FAMILY",
+            "recommended": {
+              "id": "FAM-C20KNR",
+              "title": "Single-open, pre-filtered, per-call-cached dependent and impact reads",
+              "prob": 0.9812,
+              "cosine": 0.6971,
+              "shared_files": 2
+            },
+            "top3": [
+              {
+                "id": "FAM-C20KNR",
+                "title": "Single-open, pre-filtered, per-call-cached dependent and impact reads",
+                "prob": 0.9812,
+                "cosine": 0.6971,
+                "shared_files": 2
+              },
+              {
+                "id": "FAM-TBXG7G",
+                "title": "Automatic code-tree pairing and working-tree propagation",
+                "prob": 0.9558,
+                "cosine": 0.7734,
+                "shared_files": 1
+              },
+              {
+                "id": "FAM-ZPQR9K",
+                "title": "Bounded drafting and verification queries on knowledge_read",
+                "prob": 0.931,
+                "cosine": 0.7281,
+                "shared_files": 1
+              }
+            ]
+          },
+          "collisions": [],
+          "top_neighbor_if_clean": {
+            "inv_id": "INV-4NNXH1",
+            "families": [
+              "FAM-TBXG7G"
+            ],
+            "relation": "COEXISTS",
+            "tentative": true,
+            "confidence": 0.4927,
+            "p_action": 0.5073,
+            "cosine": 0.831,
+            "shared_files": 1,
+            "probs": {
+              "COEXISTS": 0.4927,
+              "EQUIVALENT": 0.0679,
+              "DRAFT_STRONGER": 0.0851,
+              "EXISTING_STRONGER": 0.1062,
+              "CONTRADICTS": 0.2481
+            },
+            "existing_statement": "knowledge_read automatically pairs memoryRoot to its code repository on every fresh and continuation page using explicit-argument, leaf-enclosure, configured-repository, and fallback precedence while keeping _resume_refusal bound to the raw request codeTreeId."
+          }
+        }
+      },
+      {
+        "item_id": "D6",
+        "title": "HTTP Range support on canvas page_asset for video scrubbing",
+        "draft_statement": "The canvas page_asset route advertises Accept-Ranges: bytes and serves HTTP 206 Partial Content or 416 Range Not Satisfiable using serving.media.parse_range while preserving every security header from canvas.policy.asset_headers.",
+        "applicability": "Canvas explainer page asset serving for video/media seeking.",
+        "touched_files": [
+          "mcp/src/agents_remember/serving/canvas.py",
+          "mcp/src/agents_remember/serving/media.py"
+        ],
+        "ground_truth": {
+          "expected_action": [
+            "MINT_NEW"
+          ],
+          "expected_targets": [],
+          "expected_effect": [
+            "introduce"
+          ],
+          "expected_family": null,
+          "notes": "Genuinely novel rule with no collisions and no matching family -> MINT_NEW ungrouped."
+        },
+        "system1_preflight": {
+          "verdict": "NOVEL_CLEAN",
+          "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+          "latency_ms": {
+            "embed_hybrid": 26.5,
+            "family_router_v2": 88.2,
+            "spec_relation_v3": 22.7,
+            "total": 137.7
+          },
+          "candidates_scored": {
+            "families": 17,
+            "invariants": 2
+          },
+          "family_decision": {
+            "action": "UNGROUPED_OR_NEW",
+            "recommended": {
+              "id": "FAM-N17BB4",
+              "title": "launch-choices-resolve-against-host-offerings",
+              "prob": 0.007,
+              "cosine": 0.5912,
+              "shared_files": 0
+            },
+            "top3": [
+              {
+                "id": "FAM-N17BB4",
+                "title": "launch-choices-resolve-against-host-offerings",
+                "prob": 0.007,
+                "cosine": 0.5912,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-CAG581",
+                "title": "Truthful paced dashboard background work",
+                "prob": 0.007,
+                "cosine": 0.5833,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-DB8S4B",
+                "title": "Attributable developer Send and recoverable picked payload",
+                "prob": 0.007,
+                "cosine": 0.5736,
+                "shared_files": 0
+              }
+            ]
+          },
+          "collisions": [],
+          "top_neighbor_if_clean": {
+            "inv_id": "INV-P7EFQT",
+            "families": [],
+            "relation": "COEXISTS",
+            "tentative": false,
+            "confidence": 0.7785,
+            "p_action": 0.2215,
+            "cosine": 0.6716,
+            "shared_files": 1,
+            "probs": {
+              "COEXISTS": 0.7785,
+              "EQUIVALENT": 0.0531,
+              "DRAFT_STRONGER": 0.0573,
+              "EXISTING_STRONGER": 0.0649,
+              "CONTRADICTS": 0.0462
+            },
+            "existing_statement": "Media reads use confined paths and fixed types, validate server-resolved change-set sides before Git access, enforce the named byte bound, answer byte ranges, and return no-store responses with an inert SVG policy."
+          }
+        }
+      }
+    ]
+  },
+  "CAP-L1": {
+    "leaf_key": "CAP-L1",
+    "commit": "1bbab097d",
+    "description": "261124-CAP-L1 (2026-11-25): Role-scoped MCP tool surface \u2014 real past curator updated INV-N9D91D and minted INV-DWNKBC, MISSING live contradicting INV-Z17EHY!",
+    "known_historical_miss": "INV-Z17EHY (contradicts INV-DWNKBC; missed by real curator in 1bbab097d)",
+    "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/system12_harness/phase_b1/snapshots/CAP-L1",
+    "spec_model_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v3.1",
+    "pre_leaf_invariants": 1243,
+    "pre_leaf_families": 101,
+    "system1_boot_sec": 12.63,
+    "system1_total_preflight_ms": 952.6,
+    "items": [
+      {
+        "item_id": "CAP-L1-1",
+        "title": "",
+        "draft_statement": "An ordinary role launch supplies its own bound AR task-server definition when the provider accepts MCP definitions. The launch policy grants Codex the ordered tool allowlist of the seat's role on that server and grants Claude server_info for the session. A provider that explicitly refuses tool servers receives no definition or harness-configuration fallback. The assignment_read tool and its former grant stay retired under D124.",
+        "applicability": "Role launches under the runtime provider capability branch.",
+        "touched_files": [
+          "mcp/src/agents_remember/cli/paseo_launch.py",
+          "mcp/src/agents_remember/mcp/registration/core.py"
+        ],
+        "historical_truth": {
+          "action": "UPDATE_EXISTING",
+          "inv_id": "INV-N9D91D",
+          "old_statement": "An ordinary role launch supplies its own bound AR task-server definition when the provider accepts MCP definitions. The launch policy grants Codex the full starting public roster and grants Claude server_info for the session. A provider that explicitly refuses tool servers receives no definition or harness-configuration fallback. The assignment_read tool and its former grant stay retired under D124.",
+          "pre_fams": [
+            "FAM-N17BB4"
+          ],
+          "post_fams": [
+            "FAM-N17BB4"
+          ],
+          "existing_target_fams": [
+            "FAM-N17BB4"
+          ],
+          "created_fams": [],
+          "unseen_by_v31": false,
+          "pinned_out_of_v31": false
+        },
+        "system1_preflight": {
+          "verdict": "CONFLICT_OR_REPLACE",
+          "guidance": "Conflicts with INV-N9D91D (conf=0.82). Update INV-N9D91D with effect=replace or resolve.",
+          "latency_ms": {
+            "embed_hybrid": 39.1,
+            "family_router_v2": 56.7,
+            "spec_relation_v3": 86.9,
+            "total": 182.9
+          },
+          "candidates_scored": {
+            "families": 13,
+            "invariants": 14
+          },
+          "family_decision": {
+            "action": "REVIEW_FAMILY",
+            "recommended": {
+              "id": "FAM-QDEPNF",
+              "title": "Truthful per-launch product-tool policy without changing user configuration",
+              "prob": 0.4855,
+              "cosine": 0.7578,
+              "shared_files": 1
+            },
+            "top3": [
+              {
+                "id": "FAM-QDEPNF",
+                "title": "Truthful per-launch product-tool policy without changing user configuration",
+                "prob": 0.4855,
+                "cosine": 0.7578,
+                "shared_files": 1
+              },
+              {
+                "id": "FAM-GDXSJG",
+                "title": "onboarding-propagation-to-every-shipped-surface",
+                "prob": 0.1091,
+                "cosine": 0.6964,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-N17BB4",
+                "title": "launch-choices-resolve-against-host-offerings",
+                "prob": 0.059,
+                "cosine": 0.7103,
+                "shared_files": 2
+              }
+            ]
+          },
+          "collisions": [
+            {
+              "inv_id": "INV-N9D91D",
+              "families": [
+                "FAM-N17BB4"
+              ],
+              "relation": "CONTRADICTS",
+              "tentative": false,
+              "confidence": 0.8155,
+              "p_action": 0.9646,
+              "cosine": 0.9858,
+              "shared_files": 2,
+              "probs": {
+                "COEXISTS": 0.0354,
+                "EQUIVALENT": 0.05,
+                "DRAFT_STRONGER": 0.0503,
+                "EXISTING_STRONGER": 0.0488,
+                "CONTRADICTS": 0.8155
+              },
+              "existing_statement": "An ordinary role launch supplies its own bound AR task-server definition when the provider accepts MCP definitions. The launch policy grants Codex the full starting public roster and grants Claude server_info for the session. A provider that explicitly refuses tool servers receives no definition or harness-configuration fallback. The assignment_read tool and its former grant stay retired under D124."
+            }
+          ],
+          "top_neighbor_if_clean": null
+        }
+      },
+      {
+        "item_id": "CAP-L1-2",
+        "title": "",
+        "draft_statement": "A fresh ordinary Codex role launch grants and records exactly that role's ordered allowlist, while a roleless explainer grant keeps the full public roster and Claude keeps server_info.",
+        "applicability": "Fresh ordinary Paseo role launches and bound explainer seats that attach agents-remember-task.",
+        "touched_files": [
+          "mcp/src/agents_remember/cli/paseo_launch.py",
+          "mcp/src/agents_remember/cli/paseo_seat_policy.py",
+          "mcp/tests/test_paseo_catalog_r71.py",
+          "mcp/tests/test_paseo_launch.py",
+          "mcp/tests/test_role_tool_scope.py"
+        ],
+        "historical_truth": {
+          "action": "MINT_NEW",
+          "inv_id": "INV-DWNKBC",
+          "old_statement": null,
+          "pre_fams": [],
+          "post_fams": [
+            "FAM-0BVSZB"
+          ],
+          "existing_target_fams": [],
+          "created_fams": [
+            "FAM-0BVSZB"
+          ],
+          "unseen_by_v31": true,
+          "pinned_out_of_v31": true
+        },
+        "system1_preflight": {
+          "verdict": "OVERLAP_VERIFY_DISPOSITION",
+          "guidance": "Strong overlap with INV-Z17EHY (P(action)=0.79; tentative split: CONTRADICTS=0.55 / EXISTING_STRONGER=0.10). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+          "latency_ms": {
+            "embed_hybrid": 22.3,
+            "family_router_v2": 54.0,
+            "spec_relation_v3": 42.5,
+            "total": 119.0
+          },
+          "candidates_scored": {
+            "families": 15,
+            "invariants": 7
+          },
+          "family_decision": {
+            "action": "UNGROUPED_OR_NEW",
+            "recommended": {
+              "id": "FAM-GJYFFP",
+              "title": "Granted leaf publication and recovery",
+              "prob": 0.1282,
+              "cosine": 0.6154,
+              "shared_files": 0
+            },
+            "top3": [
+              {
+                "id": "FAM-GJYFFP",
+                "title": "Granted leaf publication and recovery",
+                "prob": 0.1282,
+                "cosine": 0.6154,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-AW30YS",
+                "title": "Compact launcher controls preserve choice information",
+                "prob": 0.1183,
+                "cosine": 0.6532,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-RT2XDA",
+                "title": "The launcher strip carries no execution prose and keeps the report one action away",
+                "prob": 0.0652,
+                "cosine": 0.682,
+                "shared_files": 0
+              }
+            ]
+          },
+          "collisions": [
+            {
+              "inv_id": "INV-Z17EHY",
+              "families": [],
+              "relation": "CONTRADICTS",
+              "tentative": true,
+              "confidence": 0.5511,
+              "p_action": 0.791,
+              "cosine": 0.5764,
+              "shared_files": 4,
+              "probs": {
+                "COEXISTS": 0.209,
+                "EQUIVALENT": 0.0751,
+                "DRAFT_STRONGER": 0.0668,
+                "EXISTING_STRONGER": 0.098,
+                "CONTRADICTS": 0.5511
+              },
+              "existing_statement": "A new Codex seat receives per-tool approval for every tool its starting build offers on its own task server."
+            },
+            {
+              "inv_id": "INV-N9D91D",
+              "families": [
+                "FAM-N17BB4"
+              ],
+              "relation": "CONTRADICTS",
+              "tentative": true,
+              "confidence": 0.3851,
+              "p_action": 0.6165,
+              "cosine": 0.79,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.3835,
+                "EQUIVALENT": 0.0697,
+                "DRAFT_STRONGER": 0.0726,
+                "EXISTING_STRONGER": 0.0891,
+                "CONTRADICTS": 0.3851
+              },
+              "existing_statement": "An ordinary role launch supplies its own bound AR task-server definition when the provider accepts MCP definitions. The launch policy grants Codex the full starting public roster and grants Claude server_info for the session. A provider that explicitly refuses tool servers receives no definition or harness-configuration fallback. The assignment_read tool and its former grant stay retired under D124."
+            }
+          ],
+          "top_neighbor_if_clean": null
+        }
+      },
+      {
+        "item_id": "CAP-L1-3",
+        "title": "",
+        "draft_statement": "Each AR role has one canonical MCP tool allowlist in models/tools/role_tool_scope.py, every entry a non-empty ordered subsequence of PUBLIC_TOOLS, and the union of the eight entries is exactly the 44-tool public roster.",
+        "applicability": "The eight canonical AR roles and the role-tool lookups of models/tools/role_tool_scope.py.",
+        "touched_files": [
+          "mcp/src/agents_remember/models/tools/public_roster.py",
+          "mcp/src/agents_remember/models/tools/role_tool_scope.py",
+          "mcp/tests/test_role_tool_scope.py"
+        ],
+        "historical_truth": {
+          "action": "MINT_NEW",
+          "inv_id": "INV-KYKYPR",
+          "old_statement": null,
+          "pre_fams": [],
+          "post_fams": [
+            "FAM-0BVSZB"
+          ],
+          "existing_target_fams": [],
+          "created_fams": [
+            "FAM-0BVSZB"
+          ],
+          "unseen_by_v31": false,
+          "pinned_out_of_v31": false
+        },
+        "system1_preflight": {
+          "verdict": "NOVEL_CLEAN",
+          "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+          "latency_ms": {
+            "embed_hybrid": 22.4,
+            "family_router_v2": 57.7,
+            "spec_relation_v3": 23.8,
+            "total": 108.2
+          },
+          "candidates_scored": {
+            "families": 13,
+            "invariants": 1
+          },
+          "family_decision": {
+            "action": "UNGROUPED_OR_NEW",
+            "recommended": {
+              "id": "FAM-GDXSJG",
+              "title": "onboarding-propagation-to-every-shipped-surface",
+              "prob": 0.0293,
+              "cosine": 0.602,
+              "shared_files": 0
+            },
+            "top3": [
+              {
+                "id": "FAM-GDXSJG",
+                "title": "onboarding-propagation-to-every-shipped-surface",
+                "prob": 0.0293,
+                "cosine": 0.602,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-CR0HHJ",
+                "title": "Removal keeps one host plane and truthful legacy-state boundaries",
+                "prob": 0.0209,
+                "cosine": 0.6156,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-8DPMB4",
+                "title": "Delivered l-01 pointers resolve, and each action has one",
+                "prob": 0.0172,
+                "cosine": 0.5444,
+                "shared_files": 0
+              }
+            ]
+          },
+          "collisions": [],
+          "top_neighbor_if_clean": {
+            "inv_id": "INV-N9D91D",
+            "families": [
+              "FAM-N17BB4"
+            ],
+            "relation": "COEXISTS",
+            "tentative": false,
+            "confidence": 0.7949,
+            "p_action": 0.2051,
+            "cosine": 0.7369,
+            "shared_files": 0,
+            "probs": {
+              "COEXISTS": 0.7949,
+              "EQUIVALENT": 0.0582,
+              "DRAFT_STRONGER": 0.052,
+              "EXISTING_STRONGER": 0.0521,
+              "CONTRADICTS": 0.0429
+            },
+            "existing_statement": "An ordinary role launch supplies its own bound AR task-server definition when the provider accepts MCP definitions. The launch policy grants Codex the full starting public roster and grants Claude server_info for the session. A provider that explicitly refuses tool servers receives no definition or harness-configuration fallback. The assignment_read tool and its former grant stay retired under D124."
+          }
+        }
+      },
+      {
+        "item_id": "CAP-L1-4",
+        "title": "",
+        "draft_statement": "The binding precedence is fixed: unbound keeps all 44 tools, a valid explainer alone keeps the 44 plus the explainer's four in registration order, a valid role keeps its allowlist plus those four, and a malformed role binding alone or mixed serves only server_info while starting without launched instructions.",
+        "applicability": "Every create_server call, whatever launch bindings its environment carries.",
+        "touched_files": [
+          "mcp/src/agents_remember/application/agent_binding.py",
+          "mcp/src/agents_remember/mcp/server.py",
+          "mcp/tests/test_role_tool_scope.py"
+        ],
+        "historical_truth": {
+          "action": "MINT_NEW",
+          "inv_id": "INV-B06F1V",
+          "old_statement": null,
+          "pre_fams": [],
+          "post_fams": [
+            "FAM-0BVSZB"
+          ],
+          "existing_target_fams": [],
+          "created_fams": [
+            "FAM-0BVSZB"
+          ],
+          "unseen_by_v31": false,
+          "pinned_out_of_v31": false
+        },
+        "system1_preflight": {
+          "verdict": "NOVEL_JOIN_FAMILY",
+          "guidance": "No collisions detected. Mint new invariant in FAM-MS7NC5 ('Comparison-scoped explainer authoring', P=0.77).",
+          "latency_ms": {
+            "embed_hybrid": 30.7,
+            "family_router_v2": 57.3,
+            "spec_relation_v3": 67.6,
+            "total": 155.8
+          },
+          "candidates_scored": {
+            "families": 17,
+            "invariants": 11
+          },
+          "family_decision": {
+            "action": "JOIN_FAMILY",
+            "recommended": {
+              "id": "FAM-MS7NC5",
+              "title": "Comparison-scoped explainer authoring",
+              "prob": 0.7689,
+              "cosine": 0.6488,
+              "shared_files": 0
+            },
+            "top3": [
+              {
+                "id": "FAM-MS7NC5",
+                "title": "Comparison-scoped explainer authoring",
+                "prob": 0.7689,
+                "cosine": 0.6488,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-0W20JV",
+                "title": "One loaded sidebar chat switches by message and hides without unloading",
+                "prob": 0.1967,
+                "cosine": 0.643,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-QDEPNF",
+                "title": "Truthful per-launch product-tool policy without changing user configuration",
+                "prob": 0.0889,
+                "cosine": 0.6509,
+                "shared_files": 1
+              }
+            ]
+          },
+          "collisions": [],
+          "top_neighbor_if_clean": {
+            "inv_id": "INV-48203N",
+            "families": [],
+            "relation": "COEXISTS",
+            "tentative": false,
+            "confidence": 0.7429,
+            "p_action": 0.2571,
+            "cosine": 0.7767,
+            "shared_files": 1,
+            "probs": {
+              "COEXISTS": 0.7429,
+              "EQUIVALENT": 0.0704,
+              "DRAFT_STRONGER": 0.0593,
+              "EXISTING_STRONGER": 0.0621,
+              "CONTRADICTS": 0.0653
+            },
+            "existing_statement": "A valid launch-owned explainer binding adds the explainer\u2019s four tools to AR\u2019s general tools on the normal task server. Calls to those four tools revalidate the exact launched seat. Invalid or lost marker-backed launch bindings refuse service, and every registered tool receives its central read-only mark; an unclassified registered tool prevents server creation."
+          }
+        }
+      },
+      {
+        "item_id": "CAP-L1-5",
+        "title": "",
+        "draft_statement": "A role-bound agents-remember-task server registers and read-only-classifies every tool first, then removes every registered tool outside the role's allowlist, keeping the survivors' PUBLIC_TOOLS order, schemas and annotations.",
+        "applicability": "agents-remember-task servers that create_server builds with a readable role binding.",
+        "touched_files": [
+          "mcp/src/agents_remember/mcp/read_only.py",
+          "mcp/src/agents_remember/mcp/server.py",
+          "mcp/tests/test_role_tool_scope.py"
+        ],
+        "historical_truth": {
+          "action": "MINT_NEW",
+          "inv_id": "INV-4ZA9SH",
+          "old_statement": null,
+          "pre_fams": [],
+          "post_fams": [
+            "FAM-0BVSZB"
+          ],
+          "existing_target_fams": [],
+          "created_fams": [
+            "FAM-0BVSZB"
+          ],
+          "unseen_by_v31": false,
+          "pinned_out_of_v31": false
+        },
+        "system1_preflight": {
+          "verdict": "NOVEL_CLEAN",
+          "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+          "latency_ms": {
+            "embed_hybrid": 21.0,
+            "family_router_v2": 54.1,
+            "spec_relation_v3": 45.2,
+            "total": 120.6
+          },
+          "candidates_scored": {
+            "families": 18,
+            "invariants": 8
+          },
+          "family_decision": {
+            "action": "UNGROUPED_OR_NEW",
+            "recommended": {
+              "id": "FAM-SDS92V",
+              "title": "No production canonical knowledge database",
+              "prob": 0.0762,
+              "cosine": 0.6168,
+              "shared_files": 0
+            },
+            "top3": [
+              {
+                "id": "FAM-SDS92V",
+                "title": "No production canonical knowledge database",
+                "prob": 0.0762,
+                "cosine": 0.6168,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-CR0HHJ",
+                "title": "Removal keeps one host plane and truthful legacy-state boundaries",
+                "prob": 0.0607,
+                "cosine": 0.6478,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-QDEPNF",
+                "title": "Truthful per-launch product-tool policy without changing user configuration",
+                "prob": 0.0417,
+                "cosine": 0.6873,
+                "shared_files": 0
+              }
+            ]
+          },
+          "collisions": [],
+          "top_neighbor_if_clean": {
+            "inv_id": "INV-XJJ3NX",
+            "families": [
+              "FAM-QDEPNF"
+            ],
+            "relation": "COEXISTS",
+            "tentative": false,
+            "confidence": 0.7484,
+            "p_action": 0.2516,
+            "cosine": 0.7909,
+            "shared_files": 0,
+            "probs": {
+              "COEXISTS": 0.7484,
+              "EQUIVALENT": 0.0758,
+              "DRAFT_STRONGER": 0.0576,
+              "EXISTING_STRONGER": 0.0595,
+              "CONTRADICTS": 0.0588
+            },
+            "existing_statement": "A supplied map of tool servers that names `agents-remember-task` is handed to the host without the entry `agents-remember` and with every other entry unchanged; a saved call recorded under the earlier mode loses the entry as then, and a map without the task server keeps it."
+          }
+        }
+      },
+      {
+        "item_id": "CAP-L1-6",
+        "title": "",
+        "draft_statement": "Calling a tool a bound server excluded fails as an unknown tool without invoking its handler, before or after an explicit tools/list, and records one raised-call row through the existing best-effort path.",
+        "applicability": "Calls on a role-bound or malformed-bound server to a tool its narrowing removed.",
+        "touched_files": [
+          "mcp/src/agents_remember/mcp/server.py",
+          "mcp/tests/test_role_tool_scope.py"
+        ],
+        "historical_truth": {
+          "action": "MINT_NEW",
+          "inv_id": "INV-SJKVE0",
+          "old_statement": null,
+          "pre_fams": [],
+          "post_fams": [
+            "FAM-0BVSZB"
+          ],
+          "existing_target_fams": [],
+          "created_fams": [
+            "FAM-0BVSZB"
+          ],
+          "unseen_by_v31": true,
+          "pinned_out_of_v31": false
+        },
+        "system1_preflight": {
+          "verdict": "NOVEL_CLEAN",
+          "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+          "latency_ms": {
+            "embed_hybrid": 23.9,
+            "family_router_v2": 86.8,
+            "spec_relation_v3": 45.6,
+            "total": 156.5
+          },
+          "candidates_scored": {
+            "families": 16,
+            "invariants": 9
+          },
+          "family_decision": {
+            "action": "UNGROUPED_OR_NEW",
+            "recommended": {
+              "id": "FAM-8SX6BT",
+              "title": "One bounded answer with its record",
+              "prob": 0.1424,
+              "cosine": 0.6038,
+              "shared_files": 0
+            },
+            "top3": [
+              {
+                "id": "FAM-8SX6BT",
+                "title": "One bounded answer with its record",
+                "prob": 0.1424,
+                "cosine": 0.6038,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-25BD8H",
+                "title": "Citation preview shares scoped runs without applying",
+                "prob": 0.0643,
+                "cosine": 0.545,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-QDEPNF",
+                "title": "Truthful per-launch product-tool policy without changing user configuration",
+                "prob": 0.0574,
+                "cosine": 0.6101,
+                "shared_files": 0
+              }
+            ]
+          },
+          "collisions": [],
+          "top_neighbor_if_clean": {
+            "inv_id": "INV-8NDEQB",
+            "families": [],
+            "relation": "COEXISTS",
+            "tentative": false,
+            "confidence": 0.7812,
+            "p_action": 0.2188,
+            "cosine": 0.7213,
+            "shared_files": 1,
+            "probs": {
+              "COEXISTS": 0.7812,
+              "EQUIVALENT": 0.0697,
+              "DRAFT_STRONGER": 0.0532,
+              "EXISTING_STRONGER": 0.054,
+              "CONTRADICTS": 0.0418
+            },
+            "existing_statement": "A request cancelled during the build-currentness check, while queued for the write lock, or before a detached worker starts leaves one tool-log row naming the wait and stating that the tool never ran."
+          }
+        }
+      },
+      {
+        "item_id": "CAP-L1-7",
+        "title": "",
+        "draft_statement": "The pre-dispatch explainer seat guard applies only to explainer tools the process still retains, so a pruned explainer tool takes the ordinary unknown-tool path instead of answering a seat refusal.",
+        "applicability": "Calls to explainer tools on a process that holds an explainer binding.",
+        "touched_files": [
+          "mcp/src/agents_remember/mcp/server.py",
+          "mcp/tests/test_role_tool_scope.py"
+        ],
+        "historical_truth": {
+          "action": "MINT_NEW",
+          "inv_id": "INV-TPVGJK",
+          "old_statement": null,
+          "pre_fams": [],
+          "post_fams": [
+            "FAM-0BVSZB"
+          ],
+          "existing_target_fams": [],
+          "created_fams": [
+            "FAM-0BVSZB"
+          ],
+          "unseen_by_v31": false,
+          "pinned_out_of_v31": false
+        },
+        "system1_preflight": {
+          "verdict": "NOVEL_CLEAN",
+          "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+          "latency_ms": {
+            "embed_hybrid": 22.8,
+            "family_router_v2": 66.0,
+            "spec_relation_v3": 20.7,
+            "total": 109.6
+          },
+          "candidates_scored": {
+            "families": 17,
+            "invariants": 1
+          },
+          "family_decision": {
+            "action": "UNGROUPED_OR_NEW",
+            "recommended": {
+              "id": "FAM-71PC5P",
+              "title": "Explicit scope and limits of mechanical knowledge diff",
+              "prob": 0.0731,
+              "cosine": 0.5809,
+              "shared_files": 0
+            },
+            "top3": [
+              {
+                "id": "FAM-71PC5P",
+                "title": "Explicit scope and limits of mechanical knowledge diff",
+                "prob": 0.0731,
+                "cosine": 0.5809,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-AHHW29",
+                "title": "Native request observation lifetime",
+                "prob": 0.071,
+                "cosine": 0.4917,
+                "shared_files": 1
+              },
+              {
+                "id": "FAM-0W20JV",
+                "title": "One loaded sidebar chat switches by message and hides without unloading",
+                "prob": 0.049,
+                "cosine": 0.5863,
+                "shared_files": 0
+              }
+            ]
+          },
+          "collisions": [],
+          "top_neighbor_if_clean": {
+            "inv_id": "INV-48203N",
+            "families": [],
+            "relation": "COEXISTS",
+            "tentative": false,
+            "confidence": 0.769,
+            "p_action": 0.231,
+            "cosine": 0.6527,
+            "shared_files": 1,
+            "probs": {
+              "COEXISTS": 0.769,
+              "EQUIVALENT": 0.0707,
+              "DRAFT_STRONGER": 0.0571,
+              "EXISTING_STRONGER": 0.0557,
+              "CONTRADICTS": 0.0476
+            },
+            "existing_statement": "A valid launch-owned explainer binding adds the explainer\u2019s four tools to AR\u2019s general tools on the normal task server. Calls to those four tools revalidate the exact launched seat. Invalid or lost marker-backed launch bindings refuse service, and every registered tool receives its central read-only mark; an unclassified registered tool prevents server creation."
+          }
+        }
+      }
+    ]
+  },
+  "BUG-L62": {
+    "leaf_key": "BUG-L62",
+    "commit": "c136d5dbe",
+    "description": "261112-BUG-L62 (2026-11-27): Chat readiness timing & explainer frame gating \u2014 3 updates + 3 mints (real curator left all 3 new invariants ungrouped despite touching FAM-JY9AN3).",
+    "known_historical_miss": "3 new chat/explainer-frame invariants left ungrouped instead of placed in FAM-JY9AN3",
+    "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/system12_harness/phase_b1/snapshots/BUG-L62",
+    "spec_model_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v3.1",
+    "pre_leaf_invariants": 1356,
+    "pre_leaf_families": 111,
+    "system1_boot_sec": 12.97,
+    "system1_total_preflight_ms": 1131.7,
+    "items": [
+      {
+        "item_id": "BUG-L62-1",
+        "title": "Timeout probes and truthful problem copy for load versus open silence",
+        "draft_statement": "Post-onLoad readiness timeout or agent-answer timeout sends ping. Only an unanswered open-request ping loads the URL fallback once and states whether it loaded the agent's page or already named it; an unanswered post-load ping or the 45 s cold-load cap settles unavailable without reloading and states whether the frame already named the agent or was kept open for a late answer. A pong preserves or reestablishes readiness; a slow answer remains a named waiting state with explicit Retry and no automatic load.",
+        "applicability": "A wanted but unsettled selection whose post-onLoad ready report, 45 s cold-load cap, or open-request answer is overdue, on document and Chats pages.",
+        "touched_files": [
+          "dashboard/src/cockpit/paseoFrameControl.ts",
+          "dashboard/src/cockpit/paseoFrameModel.ts"
+        ],
+        "historical_truth": {
+          "action": "UPDATE_EXISTING",
+          "inv_id": "INV-KSCJ1Q",
+          "old_statement": "Ready-after-load or agent-answer timeout sends ping. Only its unanswered deadline names the unsettled agent and states whether the URL fallback loaded its page or already named it. A pong preserves/reestablishes readiness; a slow answer remains a named waiting state with explicit Retry and no automatic load.",
+          "pre_fams": [
+            "FAM-JY9AN3"
+          ],
+          "post_fams": [
+            "FAM-JY9AN3"
+          ],
+          "existing_target_fams": [
+            "FAM-JY9AN3"
+          ],
+          "created_fams": [],
+          "unseen_by_v31": true,
+          "pinned_out_of_v31": false
+        },
+        "system1_preflight": {
+          "verdict": "CONFLICT_OR_REPLACE",
+          "guidance": "Conflicts with INV-KSCJ1Q (conf=0.66). Update INV-KSCJ1Q with effect=replace or resolve.",
+          "latency_ms": {
+            "embed_hybrid": 41.0,
+            "family_router_v2": 82.6,
+            "spec_relation_v3": 82.0,
+            "total": 205.9
+          },
+          "candidates_scored": {
+            "families": 14,
+            "invariants": 13
+          },
+          "family_decision": {
+            "action": "JOIN_FAMILY",
+            "recommended": {
+              "id": "FAM-JY9AN3",
+              "title": "The selected document's agent chat appears, or the pane names its problem",
+              "prob": 0.9159,
+              "cosine": 0.6916,
+              "shared_files": 2
+            },
+            "top3": [
+              {
+                "id": "FAM-JY9AN3",
+                "title": "The selected document's agent chat appears, or the pane names its problem",
+                "prob": 0.9159,
+                "cosine": 0.6916,
+                "shared_files": 2
+              },
+              {
+                "id": "FAM-0W20JV",
+                "title": "One loaded sidebar chat switches by message and hides without unloading",
+                "prob": 0.0557,
+                "cosine": 0.6452,
+                "shared_files": 1
+              },
+              {
+                "id": "FAM-8P577R",
+                "title": "One derived master order across authoring and readers",
+                "prob": 0.033,
+                "cosine": 0.594,
+                "shared_files": 0
+              }
+            ]
+          },
+          "collisions": [
+            {
+              "inv_id": "INV-KSCJ1Q",
+              "families": [
+                "FAM-JY9AN3"
+              ],
+              "relation": "CONTRADICTS",
+              "tentative": false,
+              "confidence": 0.6639,
+              "p_action": 0.9333,
+              "cosine": 0.9475,
+              "shared_files": 2,
+              "probs": {
+                "COEXISTS": 0.0667,
+                "EQUIVALENT": 0.0537,
+                "DRAFT_STRONGER": 0.0956,
+                "EXISTING_STRONGER": 0.1202,
+                "CONTRADICTS": 0.6639
+              },
+              "existing_statement": "Ready-after-load or agent-answer timeout sends ping. Only its unanswered deadline names the unsettled agent and states whether the URL fallback loaded its page or already named it. A pong preserves/reestablishes readiness; a slow answer remains a named waiting state with explicit Retry and no automatic load."
+            }
+          ],
+          "top_neighbor_if_clean": null
+        }
+      },
+      {
+        "item_id": "BUG-L62-2",
+        "title": "Persistent native chat frame and qualified reload and in-reach bounds",
+        "draft_statement": "Chats keeps one persistent native frame across dashboard view/result changes and supported ready-channel execution steering. It adds no stronger draft/scroll guarantee than native application behavior. Explicit Retry while unavailable (ready Retry resends ar.open without reload), host return, silence after an open-request deadline plus unanswered ping, subsequent unavailable selection after load timeout, and explicit lack of open-agent capability are the qualified new-generation paths; a responsive late answer, a post-onLoad readiness timeout, and the 45 s outer cold-load cap settle without reloading while accepting late ready or pong. When control is unavailable without an explicit plug-in report lacking open-agent, an unconfirmed URL-landed agent is not in reach and keeps the waiting notice with Retry.",
+        "applicability": "Normal dashboard view switches, result reads, ready-channel execution changes, and unavailable-control wait/recovery handling on the embedded chat frame.",
+        "touched_files": [
+          "dashboard/src/cockpit/Cockpit.tsx",
+          "dashboard/src/cockpit/PaseoChatFrame.tsx",
+          "dashboard/src/cockpit/RoleChats.tsx",
+          "dashboard/src/cockpit/paseoFrameControl.ts"
+        ],
+        "historical_truth": {
+          "action": "UPDATE_EXISTING",
+          "inv_id": "INV-D0QATN",
+          "old_statement": "Chats keeps one persistent native frame across dashboard view/result changes and supported ready-channel execution steering. It adds no stronger draft/scroll guarantee than native application behavior. Retry, host return, silence after ready/open deadline plus unanswered ping, and explicit lack of open-agent capability are the qualified new-generation paths; a responsive late answer does not reload.",
+          "pre_fams": [],
+          "post_fams": [],
+          "existing_target_fams": [],
+          "created_fams": [],
+          "unseen_by_v31": true,
+          "pinned_out_of_v31": false
+        },
+        "system1_preflight": {
+          "verdict": "CONFLICT_OR_REPLACE",
+          "guidance": "Conflicts with INV-D0QATN (conf=0.67). Update INV-D0QATN with effect=replace or resolve.",
+          "latency_ms": {
+            "embed_hybrid": 42.9,
+            "family_router_v2": 90.3,
+            "spec_relation_v3": 110.2,
+            "total": 243.6
+          },
+          "candidates_scored": {
+            "families": 11,
+            "invariants": 14
+          },
+          "family_decision": {
+            "action": "JOIN_FAMILY",
+            "recommended": {
+              "id": "FAM-8GST1A",
+              "title": "Native chat navigation and scoped review-seat selection",
+              "prob": 0.9769,
+              "cosine": 0.7349,
+              "shared_files": 3
+            },
+            "top3": [
+              {
+                "id": "FAM-8GST1A",
+                "title": "Native chat navigation and scoped review-seat selection",
+                "prob": 0.9769,
+                "cosine": 0.7349,
+                "shared_files": 3
+              },
+              {
+                "id": "FAM-JY9AN3",
+                "title": "The selected document's agent chat appears, or the pane names its problem",
+                "prob": 0.7182,
+                "cosine": 0.7865,
+                "shared_files": 1
+              },
+              {
+                "id": "FAM-0W20JV",
+                "title": "One loaded sidebar chat switches by message and hides without unloading",
+                "prob": 0.161,
+                "cosine": 0.7204,
+                "shared_files": 3
+              }
+            ]
+          },
+          "collisions": [
+            {
+              "inv_id": "INV-D0QATN",
+              "families": [],
+              "relation": "CONTRADICTS",
+              "tentative": false,
+              "confidence": 0.6661,
+              "p_action": 0.9661,
+              "cosine": 0.9366,
+              "shared_files": 4,
+              "probs": {
+                "COEXISTS": 0.0339,
+                "EQUIVALENT": 0.0402,
+                "DRAFT_STRONGER": 0.175,
+                "EXISTING_STRONGER": 0.0849,
+                "CONTRADICTS": 0.6661
+              },
+              "existing_statement": "Chats keeps one persistent native frame across dashboard view/result changes and supported ready-channel execution steering. It adds no stronger draft/scroll guarantee than native application behavior. Retry, host return, silence after ready/open deadline plus unanswered ping, and explicit lack of open-agent capability are the qualified new-generation paths; a responsive late answer does not reload."
+            }
+          ],
+          "top_neighbor_if_clean": null
+        }
+      },
+      {
+        "item_id": "BUG-L62-3",
+        "title": "showFrame gates explainer targeting; reveal and Retry recover cleanly",
+        "draft_statement": "Explainer frame targeting is gated on showFrame (Boolean(selectedRow) || phase === 'live' || phase === 'closed') so hidden phases with no non-explainer row selected never steer PaseoFrameControl, revealing an unshown target re-syncs via ar.open without reload when ready, and paseo-frame-agent-problem provides an explicit Retry button that re-sends ar.open when ready or reloads when unavailable while preserving INV-M71W78, INV-S3NMAZ, and INV-1PVR72.",
+        "applicability": "Explainer column frame targeting in Review and Operations, reveal re-sync on PaseoChatFrame activation, and explicit Retry on paseo-frame-agent-problem.",
+        "touched_files": [
+          "dashboard/src/cockpit/PaseoChatFrame.retry.test.tsx",
+          "dashboard/src/cockpit/PaseoChatFrame.tsx",
+          "dashboard/src/cockpit/document-chat/DocumentChat.tsx",
+          "dashboard/src/cockpit/paseoFrameControl.ts",
+          "dashboard/src/cockpit/reviewExplainerColumn.test.tsx",
+          "dashboard/src/explainer/ExplainerColumn.test.tsx",
+          "dashboard/src/explainer/ExplainerColumn.tsx",
+          "dashboard/src/explainer/columnState.ts"
+        ],
+        "historical_truth": {
+          "action": "MINT_NEW",
+          "inv_id": "INV-Z5M5WQ",
+          "old_statement": null,
+          "pre_fams": [],
+          "post_fams": [],
+          "existing_target_fams": [],
+          "created_fams": [],
+          "unseen_by_v31": false,
+          "pinned_out_of_v31": false
+        },
+        "system1_preflight": {
+          "verdict": "NOVEL_CLEAN",
+          "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+          "latency_ms": {
+            "embed_hybrid": 37.3,
+            "family_router_v2": 75.7,
+            "spec_relation_v3": 81.0,
+            "total": 194.2
+          },
+          "candidates_scored": {
+            "families": 16,
+            "invariants": 13
+          },
+          "family_decision": {
+            "action": "REVIEW_FAMILY",
+            "recommended": {
+              "id": "FAM-0W20JV",
+              "title": "One loaded sidebar chat switches by message and hides without unloading",
+              "prob": 0.5563,
+              "cosine": 0.7397,
+              "shared_files": 4
+            },
+            "top3": [
+              {
+                "id": "FAM-0W20JV",
+                "title": "One loaded sidebar chat switches by message and hides without unloading",
+                "prob": 0.5563,
+                "cosine": 0.7397,
+                "shared_files": 4
+              },
+              {
+                "id": "FAM-DB8S4B",
+                "title": "Attributable developer Send and recoverable picked payload",
+                "prob": 0.0366,
+                "cosine": 0.6561,
+                "shared_files": 0
+              },
+              {
+                "id": "FAM-8GST1A",
+                "title": "Native chat navigation and scoped review-seat selection",
+                "prob": 0.0298,
+                "cosine": 0.6731,
+                "shared_files": 2
+              }
+            ]
+          },
+          "collisions": [],
+          "top_neighbor_if_clean": {
+            "inv_id": "INV-YFAHQM",
+            "families": [
+              "FAM-0W20JV"
+            ],
+            "relation": "COEXISTS",
+            "tentative": false,
+            "confidence": 0.7699,
+            "p_action": 0.2301,
+            "cosine": 0.722,
+            "shared_files": 1,
+            "probs": {
+              "COEXISTS": 0.7699,
+              "EQUIVALENT": 0.0705,
+              "DRAFT_STRONGER": 0.056,
+              "EXISTING_STRONGER": 0.0566,
+              "CONTRADICTS": 0.0471
+            },
+            "existing_statement": "With an open-capable ready channel, selected-document changes switch the same application by ar.open inside/across workspaces without reload; during a load ready wait latest selection is held then messaged. A timeout alone does not make the channel unavailable; unanswered ping permits fallback. An explicitly unsupported-open plugin steers each target by URL; known agentless selections hide, unknown selections remain visible and held."
+          }
+        }
+      },
+      {
+        "item_id": "BUG-L62-4",
+        "title": "Unconfirmed URL-landed chat waits with Retry while control is unavailable",
+        "draft_statement": "When control is unavailable without an explicit plug-in report lacking open-agent capability, an unconfirmed URL-landed agent is not treated as in-reach and instead displays a bounded waiting notice with Retry while late ready still opens the chat and restores document-page mode via ar.page.",
+        "applicability": "Embedded chat frame wait-state calculation whenever control is unavailable and the wanted agent has not been confirmed as shown.",
+        "touched_files": [
+          "dashboard/src/cockpit/PaseoChatFrame.tsx",
+          "dashboard/src/cockpit/paseoFrameControl.ts",
+          "dashboard/src/cockpit/paseoFrameLateAnswer.test.tsx",
+          "dashboard/src/cockpit/paseoFrameModel.ts"
+        ],
+        "historical_truth": {
+          "action": "MINT_NEW",
+          "inv_id": "INV-K6HXG4",
+          "old_statement": null,
+          "pre_fams": [],
+          "post_fams": [],
+          "existing_target_fams": [],
+          "created_fams": [],
+          "unseen_by_v31": false,
+          "pinned_out_of_v31": false
+        },
+        "system1_preflight": {
+          "verdict": "NOVEL_JOIN_FAMILY",
+          "guidance": "No collisions detected. Mint new invariant in FAM-JY9AN3 (\"The selected document's agent chat appears, or the pane names its problem\", P=0.94).",
+          "latency_ms": {
+            "embed_hybrid": 25.1,
+            "family_router_v2": 88.1,
+            "spec_relation_v3": 43.8,
+            "total": 157.3
+          },
+          "candidates_scored": {
+            "families": 13,
+            "invariants": 13
+          },
+          "family_decision": {
+            "action": "JOIN_FAMILY",
+            "recommended": {
+              "id": "FAM-JY9AN3",
+              "title": "The selected document's agent chat appears, or the pane names its problem",
+              "prob": 0.9375,
+              "cosine": 0.7674,
+              "shared_files": 2
+            },
+            "top3": [
+              {
+                "id": "FAM-JY9AN3",
+                "title": "The selected document's agent chat appears, or the pane names its problem",
+                "prob": 0.9375,
+                "cosine": 0.7674,
+                "shared_files": 2
+              },
+              {
+                "id": "FAM-0W20JV",
+                "title": "One loaded sidebar chat switches by message and hides without unloading",
+                "prob": 0.1168,
+                "cosine": 0.6311,
+                "shared_files": 2
+              },
+              {
+                "id": "FAM-M36XBW",
+                "title": "Bounded preclick knowledge never invents missing document chats",
+                "prob": 0.0084,
+                "cosine": 0.6844,
+                "shared_files": 0
+              }
+            ]
+          },
+          "collisions": [],
+          "top_neighbor_if_clean": {
+            "inv_id": "INV-YFAHQM",
+            "families": [
+              "FAM-0W20JV"
+            ],
+            "relation": "COEXISTS",
+            "tentative": false,
+            "confidence": 0.7732,
+            "p_action": 0.2268,
+            "cosine": 0.7592,
+            "shared_files": 1,
+            "probs": {
+              "COEXISTS": 0.7732,
+              "EQUIVALENT": 0.0677,
+              "DRAFT_STRONGER": 0.056,
+              "EXISTING_STRONGER": 0.0559,
+              "CONTRADICTS": 0.0473
+            },
+            "existing_statement": "With an open-capable ready channel, selected-document changes switch the same application by ar.open inside/across workspaces without reload; during a load ready wait latest selection is held then messaged. A timeout alone does not make the channel unavailable; unanswered ping permits fallback. An explicitly unsupported-open plugin steers each target by URL; known agentless selections hide, unknown selections remain visible and held."
+          }
+        }
+      },
+      {
+        "item_id": "BUG-L62-5",
+        "title": "Selections during load readiness wait are held for ready without reload",
+        "draft_statement": "A change of the selection made while a load's ready report is still awaited is held: it goes out by message at ready or pong, and if the post-load ping stays unanswered or the 45 s cold-load cap expires, control settles unavailable without reloading the in-flight frame while late ready or explicit Retry can still recover it.",
+        "applicability": "Selection changes during the readiness wait started by a document load.",
+        "touched_files": [
+          "dashboard/src/cockpit/paseoFrameControl.ts"
+        ],
+        "historical_truth": {
+          "action": "UPDATE_EXISTING",
+          "inv_id": "INV-EJ38J1",
+          "old_statement": "A change of the selection made while a load's ready report is still awaited is held: it goes out by message at the report, and it loads only when the ping after that load stays unanswered too.",
+          "pre_fams": [],
+          "post_fams": [],
+          "existing_target_fams": [],
+          "created_fams": [],
+          "unseen_by_v31": false,
+          "pinned_out_of_v31": false
+        },
+        "system1_preflight": {
+          "verdict": "CONFLICT_OR_REPLACE",
+          "guidance": "Conflicts with INV-EJ38J1 (conf=0.81). Update INV-EJ38J1 with effect=replace or resolve.",
+          "latency_ms": {
+            "embed_hybrid": 31.0,
+            "family_router_v2": 65.1,
+            "spec_relation_v3": 51.1,
+            "total": 147.4
+          },
+          "candidates_scored": {
+            "families": 11,
+            "invariants": 11
+          },
+          "family_decision": {
+            "action": "REVIEW_FAMILY",
+            "recommended": {
+              "id": "FAM-JY9AN3",
+              "title": "The selected document's agent chat appears, or the pane names its problem",
+              "prob": 0.3559,
+              "cosine": 0.5989,
+              "shared_files": 1
+            },
+            "top3": [
+              {
+                "id": "FAM-JY9AN3",
+                "title": "The selected document's agent chat appears, or the pane names its problem",
+                "prob": 0.3559,
+                "cosine": 0.5989,
+                "shared_files": 1
+              },
+              {
+                "id": "FAM-0W20JV",
+                "title": "One loaded sidebar chat switches by message and hides without unloading",
+                "prob": 0.0582,
+                "cosine": 0.6106,
+                "shared_files": 1
+              },
+              {
+                "id": "FAM-8GST1A",
+                "title": "Native chat navigation and scoped review-seat selection",
+                "prob": 0.0436,
+                "cosine": 0.5993,
+                "shared_files": 1
+              }
+            ]
+          },
+          "collisions": [
+            {
+              "inv_id": "INV-EJ38J1",
+              "families": [],
+              "relation": "CONTRADICTS",
+              "tentative": false,
+              "confidence": 0.8098,
+              "p_action": 0.9656,
+              "cosine": 0.8645,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.0344,
+                "EQUIVALENT": 0.0572,
+                "DRAFT_STRONGER": 0.0521,
+                "EXISTING_STRONGER": 0.0465,
+                "CONTRADICTS": 0.8098
+              },
+              "existing_statement": "A change of the selection made while a load's ready report is still awaited is held: it goes out by message at the report, and it loads only when the ping after that load stays unanswered too."
+            },
+            {
+              "inv_id": "INV-8P06Y0",
+              "families": [
+                "FAM-0W20JV"
+              ],
+              "relation": "CONTRADICTS",
+              "tentative": true,
+              "confidence": 0.4562,
+              "p_action": 0.7952,
+              "cosine": 0.7765,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.2048,
+                "EQUIVALENT": 0.0476,
+                "DRAFT_STRONGER": 0.151,
+                "EXISTING_STRONGER": 0.1404,
+                "CONTRADICTS": 0.4562
+              },
+              "existing_statement": "Selections while unavailable and not awaiting a load re-arm one trailing quiet window; its expiry forwards only the latest selection. During a load readiness wait selections are held until ready or pong and then go by message, unless open-agent is explicitly unsupported; only silence after that load's ping permits another fallback load."
+            },
+            {
+              "inv_id": "INV-Y7WR54",
+              "families": [
+                "FAM-0W20JV"
+              ],
+              "relation": "CONTRADICTS",
+              "tentative": true,
+              "confidence": 0.5136,
+              "p_action": 0.7811,
+              "cosine": 0.6612,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.2189,
+                "EQUIVALENT": 0.0549,
+                "DRAFT_STRONGER": 0.1209,
+                "EXISTING_STRONGER": 0.0917,
+                "CONTRADICTS": 0.5136
+              },
+              "existing_statement": "Document loads are counted by generation exactly once at load. They occur for initial mount, explicit Retry/host return, silent ready/open recovery only after unanswered ping, and URL steering when the plugin explicitly lacks open-agent. While a load waits for readiness selections are held; supported ready-channel/late-answer changes do not load."
+            }
+          ],
+          "top_neighbor_if_clean": null
+        }
+      },
+      {
+        "item_id": "BUG-L62-6",
+        "title": "Iframe onLoad anchors readiness and 45 s cold cap settles without reload",
+        "draft_statement": "Embedded chat readiness timing anchors its 10 s post-load window and ping to iframe onLoad events (resetting across bootstrap double-loads), bounds missing onLoad under a 45 s cold-load cap that settles to unavailable without destroying or reloading the in-flight iframe, keeps receiving late ready or pong messages, and clears stale timeout problem notices while re-attempting unshown wanted targets on ready.",
+        "applicability": "Embedded chat iframe startup and reload readiness timing across Chats, Operations document chat, and Review explainer frames.",
+        "touched_files": [
+          "dashboard/src/cockpit/PaseoChatFrame.test.tsx",
+          "dashboard/src/cockpit/PaseoChatFrame.tsx",
+          "dashboard/src/cockpit/paseoFrameControl.ts",
+          "dashboard/src/cockpit/paseoFrameLateAnswer.test.tsx",
+          "dashboard/src/cockpit/paseoFrameModel.ts"
+        ],
+        "historical_truth": {
+          "action": "MINT_NEW",
+          "inv_id": "INV-KVEKXR",
+          "old_statement": null,
+          "pre_fams": [],
+          "post_fams": [],
+          "existing_target_fams": [],
+          "created_fams": [],
+          "unseen_by_v31": false,
+          "pinned_out_of_v31": false
+        },
+        "system1_preflight": {
+          "verdict": "NOVEL_CLEAN",
+          "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+          "latency_ms": {
+            "embed_hybrid": 46.3,
+            "family_router_v2": 84.7,
+            "spec_relation_v3": 52.2,
+            "total": 183.3
+          },
+          "candidates_scored": {
+            "families": 13,
+            "invariants": 13
+          },
+          "family_decision": {
+            "action": "UNGROUPED_OR_NEW",
+            "recommended": {
+              "id": "FAM-0W20JV",
+              "title": "One loaded sidebar chat switches by message and hides without unloading",
+              "prob": 0.2339,
+              "cosine": 0.6627,
+              "shared_files": 2
+            },
+            "top3": [
+              {
+                "id": "FAM-0W20JV",
+                "title": "One loaded sidebar chat switches by message and hides without unloading",
+                "prob": 0.2339,
+                "cosine": 0.6627,
+                "shared_files": 2
+              },
+              {
+                "id": "FAM-JY9AN3",
+                "title": "The selected document's agent chat appears, or the pane names its problem",
+                "prob": 0.0135,
+                "cosine": 0.6288,
+                "shared_files": 2
+              },
+              {
+                "id": "FAM-VZ9C23",
+                "title": "Converted recovery without unjudged publication",
+                "prob": 0.0094,
+                "cosine": 0.5221,
+                "shared_files": 0
+              }
+            ]
+          },
+          "collisions": [],
+          "top_neighbor_if_clean": {
+            "inv_id": "INV-KSCJ1Q",
+            "families": [
+              "FAM-JY9AN3"
+            ],
+            "relation": "COEXISTS",
+            "tentative": false,
+            "confidence": 0.7767,
+            "p_action": 0.2233,
+            "cosine": 0.734,
+            "shared_files": 2,
+            "probs": {
+              "COEXISTS": 0.7767,
+              "EQUIVALENT": 0.0586,
+              "DRAFT_STRONGER": 0.0545,
+              "EXISTING_STRONGER": 0.0563,
+              "CONTRADICTS": 0.0538
+            },
+            "existing_statement": "Ready-after-load or agent-answer timeout sends ping. Only its unanswered deadline names the unsettled agent and states whether the URL fallback loaded its page or already named it. A pong preserves/reestablishes readiness; a slow answer remains a named waiting state with explicit Retry and no automatic load."
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZD4QRG",
+      "item_id": "RH-R18-1",
+      "reasoning": "Guaranteed identically by live invariant INV-0SYK8A within family FAM-ZD4QRG.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0SYK8A"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R18-2",
+      "reasoning": "No existing invariant enforces fail-closed validation of paired LaTeX tokens in plain-text Concept Card attributes and term overrides; minted under family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R18-3",
+      "reasoning": "No existing invariant covers shared concept_variants normalization and fail-closed collision gating across cards; minted under family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R18-4",
+      "reasoning": "Guaranteed identically by live invariant INV-GXDXCT within family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-GXDXCT"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R18-5",
+      "reasoning": "No existing invariant covers stage dependency mini-map SVG budget constraints, middle-ellipsis truncation, tooltips, and unique IDs; minted under family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R18-6",
+      "reasoning": "Neutral low-level Markdown masking primitives in rh_pipeline.markdown_mask are not covered by any existing invariant; minted under family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R18-7",
+      "reasoning": "Strengthens live invariant INV-VGNZKV by explicitly incorporating ZoomTabs outline-click, hash, and Back-Forward navigation support within family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

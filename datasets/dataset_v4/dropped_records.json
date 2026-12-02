@@ -1,0 +1,713 @@
+[
+  {
+    "key": "INV-1ZKP4R__INV-CAAWDR",
+    "r2_pair_id": "V4R3-RPO-2008",
+    "adjudication_source": "r3_final_tie_drop",
+    "reason": "2-vs-2 tie (Opus+pro=1 vs DeepSeek+flash=0): silent turn end with no background wait waking parent vs WAITING FOR BACKGROUND declaration sending no parent line -> dropped (-1).",
+    "cosine": 0.7617,
+    "shared_files_count": 1,
+    "votes": {
+      "opus": 1,
+      "pro_fwd": 1,
+      "deepseek": 0,
+      "flash_rev": 0
+    },
+    "text_a": "A silent role-agent turn end \u2014 a completed turn that hands off to no one, does not end with an `IDENTITY MISMATCH:` line, declares no helper or background wait, that nothing holds and that is not a reply to a waiting sender \u2014 wakes the agent that waits, its recorded parent or the current Manager of its master when that parent is archived or missing, with one line naming the role, agent, task, the ended turn's own last line of text and the newest report, except that a Worker, Reviewer, Curator or Consolidator is sent back to its work at the first two silent ends in a row and only from the third gives its parent that line, marked with the count; a delivered return to the parent in that turn suppresses the line wherever the row shows the recipient, a turn with no text says so, and a recipient that is in a turn is told when that turn ends rather than steered into it, unless the product knows that provider keeps its turn under a steer. A seat whose publication shows a running subagent is not a silent end and is left alone at that end, and a provider limit delays the send-back: a seat the limit file names as limited gets neither the seat message nor the counted line until its reset. A limited parent's line is held and flushed once that parent is no longer limited. A provider-limited recipient\u2019s held messages stay queued unless confirmed archive or absence resolves them undelivered. After reset, eligible provider-limited messages are delivered in order through the durable reset index and independent 16-worker reset scheduler (within about 30 seconds up to about 300 due recipients, and at about 11 recipients per second beyond), without waiting for the bounded rotating receipt cursor. A role seat on any provider may declare a helper or background-process wait. A declaration alone sends no parent line. A handoff in the same turn retains the ordinary recipient and suppression rules. A current declaration can arm one check after that path returns. A later undeclared end, close or archive ends the wait. The plug-in provider verdict still determines the ACP launch instruction and the wake message's closing sentence.",
+    "text_b": "A turn end with a line starting `WAITING FOR BACKGROUND:` declares a process wait. The declaration instructions ask for each process, its PID or log, and its expected end. A declaration alone sends no parent line. A same-turn handoff keeps the ordinary parent rules. A still-current declaration may arm one check after the handoff path returns. The default is three minutes and a declared delay is clamped to 1\u201330 minutes. One check can ask about both an open helper and background declaration. A later end that omits the background declaration, close or archive ends that wait."
+  },
+  {
+    "key": "INV-S545PW__2to3",
+    "r2_pair_id": "V4R2-TRN-0262",
+    "r1_pair_id": "V4-TRN-0334",
+    "adjudication_source": "3arch_round1_transition_drop",
+    "reason": "Scope hijack (cos=0.4622, overlap=0.078): L37 disclosure rule replaced by unrelated identifier-grouping cardinality rule.",
+    "cosine": 0.4622,
+    "shared_files_count": 3,
+    "votes": {
+      "opus": 1,
+      "riemann": -1,
+      "deepseek": "1 (weakest)"
+    },
+    "text_a": "The L37 tree has no disclosures and each captured main view stays under twenty, including an open full file.",
+    "text_b": "Judgment and proof identifiers are grouped by the selected subject, and leaf-worklist identifiers are grouped by worklist section; adding rows, proofs or work items does not add one identifier disclosure per item."
+  },
+  {
+    "key": "INV-XZYGEB__2to3",
+    "r2_pair_id": "V4R2-TRN-0312",
+    "r1_pair_id": "V4-TRN-0394",
+    "adjudication_source": "3arch_round1_transition_drop",
+    "reason": "2/3 drop (Opus + Riemann): general task-status table replaced by narrow paused-timer tooltip rule (keep rev 1->2 V4R2-TRN-0311 as 1).",
+    "cosine": 0.5698,
+    "shared_files_count": 23,
+    "votes": {
+      "opus": -1,
+      "riemann": -1,
+      "deepseek": 1
+    },
+    "text_a": "Dashboard task-status words and marks format the canonical entry through one presentation table; the Order drawing\u2019s started-stage border, ID and meta accents are the explicit exception, independent of host activity.",
+    "text_b": "One status table gives the limited word paused's tone and the time left in the existing compact unit, with the exact reset kept to the detail and the hover."
+  },
+  {
+    "key": "INV-ZPHKZB__1to2",
+    "r2_pair_id": "V4R2-TRN-0334",
+    "r1_pair_id": "V4-TRN-0425",
+    "adjudication_source": "3arch_round1_transition_drop",
+    "reason": "2/3 drop (Opus + Riemann): retained-asset evidence retention replaced by part-map duplicate/membership schema check.",
+    "cosine": 0.6274,
+    "shared_files_count": 3,
+    "votes": {
+      "opus": -1,
+      "riemann": -1,
+      "deepseek": 1
+    },
+    "text_a": "A durable frame revision must retain the admitted R102 evidence manifest, claim map and exact retained-asset regeneration inputs, not only an optional digest with no retrievable target.",
+    "text_b": "The revision the page shows keeps the part map with its claims beside its own claim map, and a manifest refuses a part id declared twice, a part carrying a claim id its revision does not hold, a claim listed twice in one part, a claim in two parts, and \u2014 when any part carries claims \u2014 a revision claim no part admits."
+  },
+  {
+    "key": "INV-5PPM67__INV-XJ42YM",
+    "r2_pair_id": "V4R2-LIV-0355",
+    "adjudication_source": "opus_ds_r2_override",
+    "reason": "Opus (-1) + DeepSeek (1): same Order-drawing waves/state, differ on master-page reuse & accent -> dropped (-1).",
+    "cosine": 0.8417,
+    "shared_files_count": 2,
+    "text_a": "Master pages reuse the sprint Order drawing after Now, with task-entry state/activity and producer dependency waves/readiness, both dependency directions on pointer rest, and graph-ready planned tasks listed as Can start next in Now. Completed/aborted membership and task progress come from the shared entries; Order adds no independent done/abandoned graph totals. The Order drawing gives each started entry its work accent regardless of host activity; that accent is neither native activity nor start permission.",
+    "text_b": "The sprint Order preview groups supplied unfinished graph units by producer dependency wave, resolving each against its native task entry and the shared status table for task state, tone and activity. Only units with works entry activity stand in now; paused or host-unknown started units remain once in their wave. Graph-derived done/abandoned totals are absent; the complete projected graph with every unit, task and edge reason remains one link away."
+  },
+  {
+    "key": "INV-9S49CW__INV-QZW2X2",
+    "r2_pair_id": "V4R2-RNG-0365",
+    "adjudication_source": "opus_r2_override",
+    "reason": "Opus R2: shares more than one clause including B's main rule -> dropped (-1).",
+    "cosine": 0.827,
+    "shared_files_count": 3,
+    "text_a": "Each delivered parentable role instructs developer questions to the instructed reporting recipient (else the parent), continues independent work without waiting, records an already-sent wait locally in the Manager's end line and status file without sending a second wait message (while other parented roles send what they await with role_message), preserves pending-report recovery for busy delivery, limits own-chat recovery to an unreachable recipient/parent, and records quoted developer answers with the receiving agent ID.",
+    "text_b": "A role agent's hand-over, blocked-outside-authority notice, and non-Manager statement of what it awaits reach the waiting agent with role_message; its own chat text is an answer only for a sender that waits on its own call, except that a Manager awaiting a working child or an already-sent developer question with no independent work left records that wait locally in its end line and status file (declaring a valid named wait) and sends no message for that wait."
+  },
+  {
+    "key": "INV-0VAC47__INV-CQSY2Z",
+    "r2_pair_id": "V4R2-RPO-0366",
+    "adjudication_source": "opus_r2_cluster_fix",
+    "reason": "Opus R2-B3: short-form cluster conflict across 0366/0383/0388/0415 -> dropped (-1).",
+    "cosine": 0.8255,
+    "shared_files_count": 2,
+    "text_a": "Errors in short forms are cut to 600 characters and then end-reduced against the measured 400-token target with errorCut; the error field is retained. The exact recorded-result location and final cut hint take precedence when the recorded path and its hint cannot fit after other droppable content is removed. Whole-result retention remains under the existing detail-recording contract.",
+    "text_b": "The fixed short part keeps ok/code/overflow/answerTokens and any buildCurrentness, and retains the running-operation sentence within its 200-character string limit. An exact recorded-result location is kept without the former 250-token fit test, and the final cut hint names that file; optional scalars and error text make room against the 400-token target, while the recorded path and its hint remain even above it after other droppable content is removed."
+  },
+  {
+    "key": "INV-PB6BZ0__INV-TDHAD1",
+    "r2_pair_id": "V4R2-LIV-0382",
+    "adjudication_source": "deepseek_r2_disputed_drop",
+    "reason": "DeepSeek R2 flag vs prior 0; 3rd-judge=0 (Distinct primary obligations sharing legacy teardown_providers compatibility: A governs re) -> -1 drop (disputed).",
+    "cosine": 0.8089,
+    "shared_files_count": 3,
+    "text_a": "Once a terminal archive is published, retries preserve its saved operation and cleanupArguments, accepting legacy teardown_providers fields when comparing public arguments.",
+    "text_b": "Stored pre-removal terminal cleanup archives carrying teardown_providers continue to validate and verify their cleanupRequestId hash while newly written archives omit teardown_providers and resume nextArgs strip it so post-removal cleanup calls never pass the removed parameter."
+  },
+  {
+    "key": "INV-CQSY2Z__INV-SYBT3F",
+    "r2_pair_id": "V4R2-RNG-0383",
+    "adjudication_source": "opus_r2_cluster_fix",
+    "reason": "Opus R2-B3: short-form cluster (B's main rule is a clause of A) -> dropped (-1).",
+    "cosine": 0.8077,
+    "shared_files_count": 2,
+    "text_a": "The fixed short part keeps ok/code/overflow/answerTokens and any buildCurrentness, and retains the running-operation sentence within its 200-character string limit. An exact recorded-result location is kept without the former 250-token fit test, and the final cut hint names that file; optional scalars and error text make room against the 400-token target, while the recorded path and its hint remain even above it after other droppable content is removed.",
+    "text_b": "An over-budget recorded location is never cut, substituted, capped or omitted: the cut answer retains it exactly and ends with a hint naming the whole-result file. If the whole result could not be recorded, the answer retains logError with resultKept false and ends with a no-file hint that gives the logging reason. Location and hint remain when the recorded path and its hint cannot fit the 400-token target after other droppable content is removed."
+  },
+  {
+    "key": "INV-0VAC47__INV-QN78E9",
+    "r2_pair_id": "V4R2-RNG-0388",
+    "adjudication_source": "opus_r2_cluster_fix",
+    "reason": "Opus R2-B3: short-form cluster sibling harmonized to -1 (resolves 0366/0383/0388/0415 conflict).",
+    "cosine": 0.8058,
+    "shared_files_count": 2,
+    "text_a": "Errors in short forms are cut to 600 characters and then end-reduced against the measured 400-token target with errorCut; the error field is retained. The exact recorded-result location and final cut hint take precedence when the recorded path and its hint cannot fit after other droppable content is removed. Whole-result retention remains under the existing detail-recording contract.",
+    "text_b": "An answer over its bound leaves as a measured short form targeting 400 tokens; the guard measures the final delivered mapping including every log and logError change and re-guards a cut answer against the short-form target rather than its original larger bound. The exact recorded-result location and final cut hint remain even when the recorded path and its hint cannot fit that target after other droppable content is removed."
+  },
+  {
+    "key": "INV-8P06Y0__INV-KSCJ1Q",
+    "r2_pair_id": "V4R2-LIV-0399",
+    "adjudication_source": "deepseek_r2_disputed_drop",
+    "reason": "DeepSeek R2 flag vs prior 0; 3rd-judge=-1 (Partial overlap with direct collision on B's main post-load silence clause ('an unanswered) -> -1 drop (disputed).",
+    "cosine": 0.7978,
+    "shared_files_count": 1,
+    "text_a": "Selections while unavailable and not awaiting a load re-arm one trailing quiet window; its expiry forwards only the latest selection. During a load readiness wait selections are held until ready or pong and then go by message, unless open-agent is explicitly unsupported; only silence after that load's ping permits another fallback load.",
+    "text_b": "Post-onLoad readiness timeout or agent-answer timeout sends ping. Only an unanswered open-request ping loads the URL fallback once and states whether it loaded the agent's page or already named it; an unanswered post-load ping or the 45 s cold-load cap settles unavailable without reloading and states whether the frame already named the agent or was kept open for a late answer. A pong preserves or reestablishes readiness; a slow answer remains a named waiting state with explicit Retry and no automatic load."
+  },
+  {
+    "key": "INV-0VAC47__INV-SYBT3F",
+    "r2_pair_id": "V4R2-RNG-0415",
+    "adjudication_source": "opus_r2_cluster_fix",
+    "reason": "Opus R2-B3: short-form cluster (same as 0383) -> dropped (-1).",
+    "cosine": 0.7907,
+    "shared_files_count": 3,
+    "text_a": "Errors in short forms are cut to 600 characters and then end-reduced against the measured 400-token target with errorCut; the error field is retained. The exact recorded-result location and final cut hint take precedence when the recorded path and its hint cannot fit after other droppable content is removed. Whole-result retention remains under the existing detail-recording contract.",
+    "text_b": "An over-budget recorded location is never cut, substituted, capped or omitted: the cut answer retains it exactly and ends with a hint naming the whole-result file. If the whole result could not be recorded, the answer retains logError with resultKept false and ends with a no-file hint that gives the logging reason. Location and hint remain when the recorded path and its hint cannot fit the 400-token target after other droppable content is removed."
+  },
+  {
+    "key": "INV-EJ38J1__INV-KSCJ1Q",
+    "r2_pair_id": "V4R2-LIV-0424",
+    "adjudication_source": "deepseek_r2_disputed_drop",
+    "reason": "DeepSeek R2 flag vs prior 0; 3rd-judge=-1 (Both explicitly share B's main post-load timeout leg (unanswered post-load ping or 45 s co) -> -1 drop (disputed).",
+    "cosine": 0.7863,
+    "shared_files_count": 1,
+    "text_a": "A change of the selection made while a load's ready report is still awaited is held: it goes out by message at ready or pong, and if the post-load ping stays unanswered or the 45 s cold-load cap expires, control settles unavailable without reloading the in-flight frame while late ready or explicit Retry can still recover it.",
+    "text_b": "Post-onLoad readiness timeout or agent-answer timeout sends ping. Only an unanswered open-request ping loads the URL fallback once and states whether it loaded the agent's page or already named it; an unanswered post-load ping or the 45 s cold-load cap settles unavailable without reloading and states whether the frame already named the agent or was kept open for a late answer. A pong preserves or reestablishes readiness; a slow answer remains a named waiting state with explicit Retry and no automatic load."
+  },
+  {
+    "key": "INV-8CNH3X__INV-VWRJR7",
+    "r2_pair_id": "V4R2-LIV-0439",
+    "adjudication_source": "opus_r2_override",
+    "reason": "Opus R2: two knowledge_write bundles share two of B's three clauses -> dropped (-1).",
+    "cosine": 0.781,
+    "shared_files_count": 0,
+    "text_a": "knowledge_write executes defer, redefer (allowing same-file re-defer with the new blob when due by changed fileBlob and refusing note-only re-deferrals), lift (requiring a deferral_lifted history row so MQC surfaces every lift), and partial resolveDeferrals on confirmations, refuses invalid task/file/passage/reason inputs against coordination task documents, refuses non-crossing confirmations of any unedited dependent document (new or existing) with open deferrals while naming every open deferral, and for crossing writes (gated on owner.kind == 'crossing', used for crossing syncs at code_base == snapshot.commit) skips the leaf-only unedited-confirmation refusals, preserves before['deferrals'] when omitted, clears deferrals on empty list or null, and validates and adopts explicit merged deferrals.",
+    "text_b": "The writer authors both kinds as it authors every record: a dependent confirmation reads each stands_on link value at the task's tip and refuses an unresolvable anchor or an unedited confirmation with open deferrals, while a deferral-only write (defer, redefer or lift on an existing dependent) updates deferrals and advances revision without touching stands_on or confirmed."
+  },
+  {
+    "key": "INV-DWNKBC__INV-N9D91D",
+    "r2_pair_id": "V4R2-LIV-0440",
+    "adjudication_source": "opus_r2_override",
+    "reason": "Opus R2: bundles share only the grant clause; remaining duties independent.",
+    "cosine": 0.7807,
+    "shared_files_count": 1,
+    "text_a": "A fresh ordinary Codex role launch grants and records exactly that role's ordered allowlist, while a roleless explainer grant keeps the full public roster and Claude keeps server_info.",
+    "text_b": "An ordinary role launch supplies its own bound AR task-server definition when the provider accepts MCP definitions. The launch policy grants Codex the ordered tool allowlist of the seat's role on that server and grants Claude server_info for the session. A provider that explicitly refuses tool servers receives no definition or harness-configuration fallback. The assignment_read tool and its former grant stay retired under D124."
+  },
+  {
+    "key": "INV-8P06Y0__INV-YFAHQM",
+    "r2_pair_id": "V4R2-LIV-0453",
+    "adjudication_source": "opus_r2_override",
+    "reason": "Opus R2: A's load-wait sentence lies in B while A owns quiet-window -> dropped (-1).",
+    "cosine": 0.7778,
+    "shared_files_count": 1,
+    "text_a": "Selections while unavailable and not awaiting a load re-arm one trailing quiet window; its expiry forwards only the latest selection. During a load readiness wait selections are held until ready or pong and then go by message, unless open-agent is explicitly unsupported; only silence after that load's ping permits another fallback load.",
+    "text_b": "With an open-capable ready channel, selected-document changes switch the same application by ar.open inside/across workspaces without reload; during a load ready wait latest selection is held then messaged. A timeout alone does not make the channel unavailable; unanswered ping permits fallback. An explicitly unsupported-open plugin steers each target by URL; known agentless selections hide, unknown selections remain visible and held."
+  },
+  {
+    "key": "INV-D0AHQA__INV-YV48D0",
+    "r2_pair_id": "V4R2-LIV-0565",
+    "adjudication_source": "opus_r2_override",
+    "reason": "Opus R2: B adds readable/ancestor condition to A's recorded memory base -> dropped (-1).",
+    "cosine": 0.7501,
+    "shared_files_count": 3,
+    "text_a": "A leaf compares the candidate memory against the tree of the recorded memory base in its worktree contract.",
+    "text_b": "A recorded memory base must be readable and an ancestor of the judged memory commit or live memory HEAD for a leaf comparison to use it."
+  },
+  {
+    "key": "INV-5H5VR2__INV-ZVD184",
+    "r2_pair_id": "V4R2-LOW-0637",
+    "adjudication_source": "r3_lower_2pass_drop",
+    "reason": "R3 2-pass adjudicated lower-band (pro_fwd=-1, flash_rev=1): Borderline partial overlap on a role's first message: B includes A's main trailing handove",
+    "cosine": 0.7384,
+    "shared_files_count": 4,
+    "votes": {
+      "pro_fwd": -1,
+      "flash_rev": 1
+    },
+    "text_a": "A role's first message appends an artifact locator line as its trailing suffix line naming both the hand-over text file and the complete hand-over JSON file by absolute path and digest, and both files are written before the message is sent.",
+    "text_b": "A role first message places its static brief, direction, AR tool guidance, role-filtered shared block, and compiled capsule before the ## Launch Context boundary, keeps its deduplicated inline handover projection within the role token budget while publishing the complete canonical handover immutably, caps direct and held opening appendices by settings.role_message_limit with immutable offload sidecars, appends the handover artifact locator line as a trailing suffix, and stays within the final WIRE_TOKEN_CEILINGS (including heldOpeningPrompt prefixes)."
+  },
+  {
+    "key": "INV-0HTVY3__INV-AT7WXW",
+    "r2_pair_id": "V4R2-LOW-0643",
+    "adjudication_source": "r3_lower_2pass_drop",
+    "reason": "R3 2-pass adjudicated lower-band (pro_fwd=0, flash_rev=1): Distinct lifecycle branches/obligations: A specifies how the expected native merge content",
+    "cosine": 0.7356,
+    "shared_files_count": 2,
+    "votes": {
+      "pro_fwd": 0,
+      "flash_rev": 1
+    },
+    "text_a": "For a path the parked candidate and the carried line both changed, the proof of restored parked work expects the one content git's own merge of the stash onto the carried head gives, with the merge the carried head's attributes prescribe for the path and the carried side first, and compares the worktree with it byte for byte.",
+    "text_b": "A substantive parked path fails restoration when its worktree differs from the computable prescribed native reapply result or the required native result is uncomputable or conflicted; bounded inline diagnosis names failed paths and readable carried-head merge rules, with the complete failed-name population logged."
+  },
+  {
+    "key": "INV-DH5NRM__INV-EFDE52",
+    "r2_pair_id": "V4R2-LOW-0654",
+    "adjudication_source": "r3_lower_2pass_drop",
+    "reason": "R3 2-pass adjudicated lower-band (pro_fwd=-1, flash_rev=-1): Borderline partial overlap on the same Result button trigger: both share execution refresh",
+    "cosine": 0.7328,
+    "shared_files_count": 1,
+    "votes": {
+      "pro_fwd": -1,
+      "flash_rev": -1
+    },
+    "text_a": "Result refreshes selected execution and opens its written report in the existing Notes Reader or names its absence.",
+    "text_b": "Result preserves execution rereading, capability refresh and mounted frame steering before opening the shared reader."
+  },
+  {
+    "key": "INV-7GVWYD__INV-ME6CA1",
+    "r2_pair_id": "V4R2-LOW-0659",
+    "adjudication_source": "r3_lower_2pass_drop",
+    "reason": "R3 2-pass adjudicated lower-band (pro_fwd=-1, flash_rev=0): Partial borderline overlap: both assert Operations row ordering by need band (a secondary ",
+    "cosine": 0.7319,
+    "shared_files_count": 1,
+    "votes": {
+      "pro_fwd": -1,
+      "flash_rev": 0
+    },
+    "text_a": "An Operations row formats its own served task stage and started-task activity through the common status word and mark; need bands order works, other started, planned and terminal tasks. Its hover presents title, unauthored-document notice, state/stage, repository, current step, progress, host event and abandoned/discarded counts when present, not removed lifecycle/worktree reports or an unrendered scope/reference path A limited task keeps that same row: its word becomes `rate limited: <time left>` in one compact unit with paused's tone, and its hover retains every BASE field while adding each limited seat's provider, exhausted window and exact reset.",
+    "text_b": "Under an admitted parent, Operations orders rows by each entry\u2019s own need band and, inside the started band, by the host\u2019s own event time newest first where the host recorded one, keeping stable supplied tree order for the rows it did not time and for every other band. Terminal rows sit behind an in-place fold that is not the chosen task. Selection automatically reveals ancestors and a containing fold until an explicit disclosure click or an existing plain parent arrow that changes state releases that hold; release ends with the current selection episode, including while the list is hidden. Cycle/seen guards still list an entry once."
+  },
+  {
+    "key": "INV-CMQTZF__INV-D637WA",
+    "r2_pair_id": "V4R2-LOW-0664",
+    "adjudication_source": "opus_ds_r2_override",
+    "reason": "Opus (-1) + DeepSeek (1): share proof-construction / sync-cancel clause, main rules differ -> dropped (-1).",
+    "cosine": 0.73,
+    "shared_files_count": 1,
+    "text_a": "Where native merge or effective-configuration acquisition cannot establish a both-changed path, restoration fails without another construction; cancellation retains the actual fault, saves unattributable bytes before rollback, and never treats failed proof as ownership.",
+    "text_b": "The cancel of a sync judges each parked path with the proof's own construction: a path that holds exactly what the reapply gave back is the transaction's own and is never named as later work, and a path that holds anything else, also what git's merge would give under another diff algorithm, is later work and is kept."
+  },
+  {
+    "key": "INV-G841F9__INV-K48GZ2",
+    "r2_pair_id": "V4R2-LOW-0686",
+    "adjudication_source": "r3_lower_2pass_drop",
+    "reason": "R3 2-pass adjudicated lower-band (pro_fwd=0, flash_rev=-1): Different system components and primary obligations: A defines host progress-check timer a",
+    "cosine": 0.7795,
+    "shared_files_count": 0,
+    "votes": {
+      "pro_fwd": 0,
+      "flash_rev": -1
+    },
+    "text_a": "A seat waiting for its helpers declares WAITING FOR SUBAGENTS and reports progress. An eligible declaring end can arm one progress check after three minutes, or earlier if a simultaneous background check is due sooner. A successful check consumes its timer. Another successful check needs another declaring end. The plug-in adds no installed harness component.",
+    "text_b": "The always-on wait line in core/every-role.md tells every seat, on any harness, how to declare a helper wait (WAITING FOR SUBAGENTS:) or a background wait (WAITING FOR BACKGROUND:, naming process, id/log, expected end, check in 1-30 min, default 3), that a harness wake continues its own work, and sends no progress role_message; its canonical authority is AU10.3 in core/authority.md, and recovery counts either declared wait as a wait."
+  },
+  {
+    "key": "INV-97T18K__INV-Q1GFQS",
+    "r2_pair_id": "V4R2-LOW-0700",
+    "adjudication_source": "opus_ds_riemann_r2",
+    "reason": "Opus (-1) + DeepSeek (1) + Riemann (optional -1): standalone-master surface conflict -> dropped (-1).",
+    "cosine": 0.7606,
+    "shared_files_count": 0,
+    "text_a": "A role start may name a master that no sprint commands, and then names no sprint for it.",
+    "text_b": "The launcher and caller documentation admit a master that no sprint commands."
+  },
+  {
+    "key": "INV-97T18K__INV-AJ0X9B",
+    "r2_pair_id": "V4R2-LOW-0705",
+    "adjudication_source": "opus_ds_r2_override",
+    "reason": "Opus (-1) + DeepSeek (1): standalone-master launcher vs role-start surface -> dropped (-1).",
+    "cosine": 0.7577,
+    "shared_files_count": 0,
+    "text_a": "A role start may name a master that no sprint commands, and then names no sprint for it.",
+    "text_b": "The dashboard's launcher admits a master that no sprint commands: the Sprint field's empty choice is \"No sprint\", the Master field then lists the masters that no sprint commands, and a standalone master and its tasks bind without a sprint."
+  },
+  {
+    "key": "INV-49E649__INV-HWAWFT",
+    "r1_pair_id": null,
+    "adjudication_source": "2pass_disagree_drop",
+    "reason": "2-pass consensus (disagree_drop): pro_fwd=0 (Distinct primary obligations: A owns commit-time TOCTOU tree-identity isolation (writing ledger igno); flash_rev=1.",
+    "cosine": 0.8443,
+    "shared_files_count": 2,
+    "votes": {
+      "pro_fwd": 0,
+      "flash_rev": 1
+    },
+    "text_a": "The tree a converted leaf's closeout commits to memory is the tree its gate judged: every write the closeout itself makes to memory content, including the history closing and the ledger cache's ignore rule, is on disk before the tree is read; a working tree or index that changed while the gate ran is refused before the memory commit's Git mutation; and the commit is staged from the judged tree object and proved against it, so a file written after that check stays an uncommitted change and is never committed unjudged.",
+    "text_b": "On converted memory the worktree closeout commits or records a leaf's memory only after the knowledge validator and the mandatory invariant gate have passed over the closeout's verified code commit and the exact memory tree, with the history closing applied: the tree it is about to commit, the HEAD commit it records when nothing is left to commit, and the memory commit a resumed closeout recovers. An open worklist item, an incomplete run or a validator failure refuses and names every finding: no memory is committed, the contract records no closeout, and unchanged owned history/ignore preparations are restored while concurrent content is preserved and named. The candidate verdict the preview and the apply's preflight both read asks the gate over the candidate, and on converted memory it also asks every refusal the memory refresh reaches from the code candidate tree and the memory worktree's tree alone, so a leaf that deletes a file an entity row cites is refused before the approval is claimed and before the code commit, with both sides uncommitted. The closeout commits the code before the memory, so a refusal at the memory commit leaves the code commit made; a rerun takes that commit as it is and completes once the gate passes. Leaf integration rejudges its closeout pair through the leaf validator and recomputed worklist before moving refs. Recorded leaf landing rejudges supplied landed memory with the recorded closeout code when the landed code equals or descends from it, otherwise the landed code, against the recorded memory base before recording."
+  },
+  {
+    "key": "INV-9E86TC__INV-R4DZS7",
+    "r1_pair_id": "V4-NEG-0700",
+    "adjudication_source": "3arch_round1_override",
+    "reason": "2/3 flagged non-0 (Opus -1, DeepSeek 1): guard obligation vs test scan enforcing it; dropped (-1).",
+    "cosine": 0.84,
+    "shared_files_count": 0,
+    "votes": {
+      "opus": -1,
+      "riemann": 0,
+      "deepseek": 1
+    },
+    "text_a": "Under pytest every write of the user's settings path in `mcp/tests` and `mcp/test_support` goes through one guard, which refuses the account's real settings path before anything is written, also with the environment cleared, with patches stopped and in a child process.",
+    "text_b": "The check that every write of the user's settings path goes through the guard reads every Python file under `mcp/tests`, test files at any depth included, and fails on a test file that writes directly."
+  },
+  {
+    "key": "INV-60H3WR__INV-K48GZ2",
+    "r1_pair_id": "V4-NEG-0802",
+    "adjudication_source": "3arch_round1_override",
+    "reason": "2/3 flagged non-0 (Opus -1, DeepSeek 1): wait-declaration product acceptance vs instruction text; dropped (-1).",
+    "cosine": 0.8244,
+    "shared_files_count": 0,
+    "votes": {
+      "opus": -1,
+      "riemann": 0,
+      "deepseek": 1
+    },
+    "text_a": "`WAITING FOR BACKGROUND:` and `WAITING FOR SUBAGENTS:` are accepted from any seat (Claude, Codex, ACP or not); a harness wake is the seat's own continuation and the wait ends at its next undeclared end; MIK-R216's ACP progress check stays as built.",
+    "text_b": "The always-on wait line in core/every-role.md tells every seat, on any harness, how to declare a helper wait (WAITING FOR SUBAGENTS:) or a background wait (WAITING FOR BACKGROUND:, naming process, id/log, expected end, check in 1-30 min, default 3), that a harness wake continues its own work, and sends no progress role_message; its canonical authority is AU10.3 in core/authority.md, and recovery counts either declared wait as a wait."
+  },
+  {
+    "key": "INV-18QNN3__INV-GGF749",
+    "r1_pair_id": "V4-LIV-0458",
+    "adjudication_source": "3arch_round1_override",
+    "reason": "3-way split (Opus -1, Riemann 0, DeepSeek 1): textbook AMBIGUOUS_DROP (-1).",
+    "cosine": 0.8188,
+    "shared_files_count": 0,
+    "votes": {
+      "opus": -1,
+      "riemann": 0,
+      "deepseek": 1
+    },
+    "text_a": "A bounded source read counts only lines that exist: a requested range that runs past the object's end ends at its last line and is present, a remaining count is stated as known only where the read measured it, and no continuation leads at or past the object's end, so a start line no byte can hold is a measured absence rather than an empty line.",
+    "text_b": "A bounded source read must not turn an existing empty file or an unread range beyond a decoded prefix into measured absence, and its continuation must reach the remaining requested source."
+  },
+  {
+    "key": "INV-GAZREV__INV-WK67MP",
+    "r1_pair_id": "V4-NEG-0485",
+    "adjudication_source": "3arch_round1_override",
+    "reason": "3/3 flagged non-0 (Opus -1, Riemann -1, DeepSeek 1): dry-run preview vs real runtime_install overlap; dropped (-1).",
+    "cosine": 0.809,
+    "shared_files_count": 2,
+    "votes": {
+      "opus": -1,
+      "riemann": -1,
+      "deepseek": 1
+    },
+    "text_a": "A configured runtime_install composes exactly one host provision after the existing steps, preserves earlier results on failure, and has a read-only dry run.",
+    "text_b": "For identical host inputs, runtime_install previews the complete ordered host changes and accurate deferrals without executing them, and the real call reports those changes."
+  },
+  {
+    "key": "INV-KKHYCQ__INV-X132KY",
+    "r1_pair_id": "V4-NEG-0902",
+    "adjudication_source": "3arch_round1_override",
+    "reason": "DeepSeek flagged highlight lockfile vs query compilation overlap; dropped (-1) to keep zero disputed 0s.",
+    "cosine": 0.8032,
+    "shared_files_count": 1,
+    "votes": {
+      "opus": 0,
+      "riemann": 0,
+      "deepseek": 1
+    },
+    "text_a": "Tree-sitter syntax highlight queries are provider-matched, SHA-256 pinned in language_catalog.lock.json (with presentation-only highlightLanguages and displaySuffixes separate from anchoring languages), and never alter EXTRACTOR_VERSION.",
+    "text_b": "Every catalog or custom tree-sitter highlight query bundle is smoke-compiled out-of-process before in-process use, resolves ; inherits: directives with cycle protection, runs a deterministic O(M log M) precedence sweep handling @none suppression and JSON key suppression, enforces HIGHLIGHT_MAX_BYTES and HIGHLIGHT_MAX_SPANS caps, and emits \\n-normalized UTF-16 code-unit spans."
+  },
+  {
+    "key": "INV-PVTE0M__INV-ZHTFZ9",
+    "r1_pair_id": "V4-NEG-0492",
+    "adjudication_source": "3arch_round1_override",
+    "reason": "Opus flagged A refines master-end clause inside B's broader bundle; dropped (-1).",
+    "cosine": 0.8011,
+    "shared_files_count": 1,
+    "votes": {
+      "opus": -1,
+      "riemann": 0,
+      "deepseek": 0
+    },
+    "text_a": "At a master's end a document stale at the judged tip refuses only when it was not stale at the newest synced base the judged pair contains, or when one of this master's own integrated leaves made it stale and the tip record's confirmation does not descend from that leaf's landed code commit, and not when it is already current on the parent line's present tip after landing; every other stale document is named only, and an uncomputable or tip-only-unverifiable read refuses.",
+    "text_b": "A change that touches the file of an open weakness raises one advisory row asking whether it still stands, a change to a document that has a record owes its confirmation and only the confirmed record answers it, and a landing's answer names the documents it made stale: an ordinary landing and a checkpoint refuse nothing for them, while a final master's end refuses for the documents this master made stale and for a state it could not compute or observe."
+  },
+  {
+    "key": "INV-8B9XTK__INV-Y212FN",
+    "r1_pair_id": "V4-NEG-0494",
+    "adjudication_source": "3arch_round1_override",
+    "reason": "2/3 flagged non-0 (Riemann -1, DeepSeek 1): Pyright->Pyrefly hooks vs pyproject config; dropped (-1).",
+    "cosine": 0.8006,
+    "shared_files_count": 1,
+    "votes": {
+      "opus": 0,
+      "riemann": -1,
+      "deepseek": 1
+    },
+    "text_a": "Hooks, code-quality scope/planning modules, certification profile rail python-typecheck, replay scenario r17-scenario-04, tests, and contributor documentation execute and document Pyrefly instead of Pyright.",
+    "text_b": "Pyrefly configured in pyproject.toml under [tool.pyrefly] replaces [tool.pyright] across the whole tracked Python tree including .dagger/, with search-path, python-version 3.14, enabled-ignores [type, pyrefly, pyright], infer-with-first-use = false, check-unannotated-defs = false, infer-return-types = annotated, and unbound-name kept enabled."
+  },
+  {
+    "key": "INV-9ZKYWQ__INV-NSG0D4",
+    "r1_pair_id": "V4-NEG-0497",
+    "adjudication_source": "3arch_round1_override",
+    "reason": "3/3 flagged non-0 (Opus -1, Riemann -1, DeepSeek 1): walked family/member tree vs read context overlap; dropped (-1).",
+    "cosine": 0.7975,
+    "shared_files_count": 5,
+    "votes": {
+      "opus": -1,
+      "riemann": -1,
+      "deepseek": 1
+    },
+    "text_a": "Explicit in-tree subject selections preserve the retained walk: an explicit selection inside the tree keeps the tree the reader walked, a selection made elsewhere resets it, and a page-evidence destination the generated page asks for also keeps it \u2014 the Architect's ruling (d2990c9d, MIK-R39/D36) makes that intended behaviour rather than a deviation, so returning to the page finds the review where it was.",
+    "text_b": "An explicit in-tree selection retains the already-read family and member context within the same comparison and adds the selected subject's delivered context. Non-current families remain kept with their last-read subject; pending, failed and refused reads do not erase that retained union."
+  },
+  {
+    "key": "INV-AMJAZT__INV-PJA167",
+    "r1_pair_id": "V4-NEG-0498",
+    "adjudication_source": "3arch_round1_override",
+    "reason": "DeepSeek flagged unanswered-send hold vs stale-claim resume same-send-id tail; dropped (-1) to keep zero disputed 0s.",
+    "cosine": 0.7969,
+    "shared_files_count": 1,
+    "votes": {
+      "opus": 0,
+      "riemann": 0,
+      "deepseek": 1
+    },
+    "text_a": "When the host does not answer a send, the message is held with that reason and the id of the attempt, and a later delivery goes out under that same id so a host that records ids delivers it at most once.",
+    "text_b": "A stale-claim resume reuses the stored claim and resends surviving members under their original member-derived send ids. Before a resend the product reads the recipient's timeline for the attempt's id within the bounded tail it reads; when the copy is there the delivery is recorded with no send, and when the timeline cannot be read the send still goes out under the same id, so a host that records ids keeps it at most once."
+  },
+  {
+    "key": "INV-5TT40M__INV-68QN0P",
+    "r1_pair_id": null,
+    "adjudication_source": "r3_3rd_judge_resolved",
+    "reason": "Opus R2-B1 lean pair resolved by 3rd-judge pro (-1): Both share Investigator start authorization (Architect, Orchestrator, Manager in Projects/sprint/mas",
+    "cosine": 0.7962,
+    "shared_files_count": 2,
+    "votes": {
+      "pro_fwd": -1,
+      "flash_rev": 0
+    },
+    "text_a": "Who may start what is decided from the caller\u2019s binding: an Architect may start every native role except Architect; an Orchestrator may start Manager, Worker, Reviewer, Curator, Consolidator and Investigator only under its own sprint; a Manager may start Worker, Reviewer, Curator, Consolidator and Investigator only under its own master and sprint; Worker, Reviewer, Curator, Consolidator and Investigator start none. Investigator accepts Projects, sprint or sprint/master selections and refuses a leaf before launch; anything else is refused with the rule in words.",
+    "text_b": "Architect, Orchestrator and Manager start an Investigator only in their admitted Projects/sprint/master scopes; a leaf selection refuses before launch and the selected panel keeps its primary Manager or Orchestrator."
+  },
+  {
+    "key": "INV-0MX54D__INV-19YW49",
+    "r1_pair_id": null,
+    "adjudication_source": "2pass_disagree_drop",
+    "reason": "2-pass consensus (disagree_drop): pro_fwd=0 (Distinct startup collaborators/guarantees: Existing governs the Rule-2 caller snapshot construction ); flash_rev=1.",
+    "cosine": 0.796,
+    "shared_files_count": 1,
+    "votes": {
+      "pro_fwd": 0,
+      "flash_rev": 1
+    },
+    "text_a": "Rule-2 caller snapshot read once at server start, with path fallback and chat+harness.",
+    "text_b": "Server start installs the writer with the caller snapshot; unreadable binding falls back to chat."
+  },
+  {
+    "key": "INV-CQSY2Z__INV-QN78E9",
+    "r1_pair_id": "V4-NEG-0903",
+    "adjudication_source": "3arch_round1_override",
+    "reason": "3/3 flagged non-0 (Opus -1, Riemann -1, DeepSeek 1): 400-token short-form target / result location overlap; dropped (-1).",
+    "cosine": 0.7956,
+    "shared_files_count": 1,
+    "votes": {
+      "opus": -1,
+      "riemann": -1,
+      "deepseek": 1
+    },
+    "text_a": "The fixed short part keeps ok/code/overflow/answerTokens and any buildCurrentness, and retains the running-operation sentence within its 200-character string limit. An exact recorded-result location is kept without the former 250-token fit test, and the final cut hint names that file; optional scalars and error text make room against the 400-token target, while the recorded path and its hint remain even above it after other droppable content is removed.",
+    "text_b": "An answer over its bound leaves as a measured short form targeting 400 tokens; the guard measures the final delivered mapping including every log and logError change and re-guards a cut answer against the short-form target rather than its original larger bound. The exact recorded-result location and final cut hint remain even when the recorded path and its hint cannot fit that target after other droppable content is removed."
+  },
+  {
+    "key": "INV-GTM0WS__INV-XYD593",
+    "r1_pair_id": "V4-LIV-0446",
+    "adjudication_source": "3arch_round1_override",
+    "reason": "DeepSeek flagged routes_report / knowledge_integrity_check overlap while Opus/Riemann saw partial bundle overlap; dropped (-1).",
+    "cosine": 0.7939,
+    "shared_files_count": 0,
+    "votes": {
+      "opus": 0,
+      "riemann": 0,
+      "deepseek": 1
+    },
+    "text_a": "knowledge_integrity_check projects routes as summary counts and worklist as path, digest, itemCount, state, owner, and itemsByKind without inlining per-family route rows or worklist items.",
+    "text_b": "The routes report is answered by one routes_report function so the curator's knowledge-routes command and knowledge_integrity_check compute the same routes, route state, and mechanical suggestions, while knowledge_integrity_check summarizes routes into bounded counts inline and preserves the full per-family rows in the validated payload and daily tool log."
+  },
+  {
+    "key": "INV-8W6XYQ__INV-DQ11Q9",
+    "r1_pair_id": "V4-NEG-0502",
+    "adjudication_source": "3arch_round1_override",
+    "reason": "DeepSeek flagged waitsFor write validation vs removed-prereq display overlap; dropped (-1) to keep zero disputed 0s.",
+    "cosine": 0.792,
+    "shared_files_count": 1,
+    "votes": {
+      "opus": 0,
+      "riemann": 0,
+      "deepseek": 1
+    },
+    "text_a": "A task optionally records same-master prerequisite IDs in waitsFor, and ordinary task_doc writes refuse unlisted, self and cyclic references with the offending IDs.",
+    "text_b": "Removed prerequisites remain in existing waitsFor data and display as gone; the next explicit write of that field drops IDs no longer admitted by the master task index. A known abandoned task instead retains its native aborted state, not a fabricated gone marker."
+  },
+  {
+    "key": "INV-D0QATN__INV-YFAHQM",
+    "r1_pair_id": null,
+    "adjudication_source": "2pass_disagree_drop",
+    "reason": "2-pass consensus (disagree_drop): pro_fwd=0 (Two bundles sharing only ready-channel ar.open steering and ping-silence fallback while owning disti); flash_rev=1.",
+    "cosine": 0.7917,
+    "shared_files_count": 1,
+    "votes": {
+      "pro_fwd": 0,
+      "flash_rev": 1
+    },
+    "text_a": "Chats keeps one persistent native frame across dashboard view/result changes and supported ready-channel execution steering. It adds no stronger draft/scroll guarantee than native application behavior. Explicit Retry while unavailable (ready Retry resends ar.open without reload), host return, silence after an open-request deadline plus unanswered ping, subsequent unavailable selection after load timeout, and explicit lack of open-agent capability are the qualified new-generation paths; a responsive late answer, a post-onLoad readiness timeout, and the 45 s outer cold-load cap settle without reloading while accepting late ready or pong. When control is unavailable without an explicit plug-in report lacking open-agent, an unconfirmed URL-landed agent is not in reach and keeps the waiting notice with Retry.",
+    "text_b": "With an open-capable ready channel, selected-document changes switch the same application by ar.open inside/across workspaces without reload; during a load ready wait latest selection is held then messaged. A timeout alone does not make the channel unavailable; unanswered ping permits fallback. An explicitly unsupported-open plugin steers each target by URL; known agentless selections hide, unknown selections remain visible and held."
+  },
+  {
+    "key": "INV-CFECGB__INV-P0643N",
+    "r1_pair_id": null,
+    "adjudication_source": "r3_3rd_judge_resolved",
+    "reason": "Opus R2-B1 lean pair resolved by 3rd-judge pro (-1): Both cover compact single-line UTF-8 JSON with no duplicate structuredContent for early-return trans",
+    "cosine": 0.7879,
+    "shared_files_count": 1,
+    "votes": {
+      "pro_fwd": -1,
+      "flash_rev": 0
+    },
+    "text_a": "Early transport refusals emit single-line compact UTF-8 JSON TextContent with no structuredContent, and knowledge_read retains its 5,000-token exception bound.",
+    "text_b": "The retired compact_content monkeypatch is replaced by build_call_tool_result and build_early_refusal_result in tool_results.py, constructing compact single-line UTF-8 JSON CallToolResult objects in the MCP adapter with no placeholder DictOutput schema or duplicate structuredContent on generic dict tools, bare-dict explainer tools, or early-return transport refusals, while typed BaseModel tools retain outputSchema and validated structuredContent."
+  },
+  {
+    "key": "INV-NW74GN__INV-VWRJR7",
+    "r1_pair_id": null,
+    "adjudication_source": "r3_3rd_judge_resolved",
+    "reason": "Opus R2-B1 lean pair resolved by 3rd-judge pro (-1): Both share the main deferral-only write state rule (defer, re-defer, or lift updates deferrals, incr",
+    "cosine": 0.7837,
+    "shared_files_count": 0,
+    "votes": {
+      "pro_fwd": 0,
+      "flash_rev": -1
+    },
+    "text_a": "Writing, re-deferring or lifting a deferral leaves a dependent record's stands_on and confirmed untouched, increments revision, records a DPD-only RecordRow with disposition deferred, re_deferred or deferral_lifted and no effect, and preserves rule-5 confirmation matching on edited documents.",
+    "text_b": "The writer authors both kinds as it authors every record: a dependent confirmation reads each stands_on link value at the task's tip and refuses an unresolvable anchor or an unedited confirmation with open deferrals, while a deferral-only write (defer, redefer or lift on an existing dependent) updates deferrals and advances revision without touching stands_on or confirmed."
+  },
+  {
+    "key": "INV-E9DYQ7__INV-H2Y6HE",
+    "r1_pair_id": null,
+    "adjudication_source": "2pass_disagree_drop",
+    "reason": "2-pass consensus (disagree_drop): pro_fwd=1 (Same guarantee target (rendering Markdown links on task-page surfaces so no raw Markdown link syntax); flash_rev=0.",
+    "cosine": 0.7822,
+    "shared_files_count": 1,
+    "votes": {
+      "pro_fwd": 1,
+      "flash_rev": 0
+    },
+    "text_a": "A link on a task page is drawn as a link: Markdown in notes and step titles is rendered, a reference row is its words as the link with its path beside it, and the text of the page holds no raw Markdown link.",
+    "text_b": "A Markdown link written in a register cell, in the reason of a skipped nested step, in the scope of a row of the sprint document or in the reason of an edge of the execution graph is drawn as a link, and a click on a link in a register row follows the link without opening the row."
+  },
+  {
+    "key": "INV-VPXD65__INV-ZD9BK1",
+    "r1_pair_id": null,
+    "adjudication_source": "r3_3rd_judge_resolved",
+    "reason": "Opus R2-B1 lean pair resolved by 3rd-judge pro (-1): Both share A's core closing-mark prepared-start rule (unentered creation refused without replay; ent",
+    "cosine": 0.7787,
+    "shared_files_count": 1,
+    "votes": {
+      "pro_fwd": 0,
+      "flash_rev": 1
+    },
+    "text_a": "Under the approved terminal/prepared-start exception, a matching closing mark refuses an unentered leaf creation (settling uncreated deferred held seats as gone with zero host calls and zero owed debt across finalize, cleanup, abandon, and preview) and makes an entered creation or heldOpenPending open archive-only on completion and replay (including any retried agent ID) without erasing the retirement record.",
+    "text_b": "A request whose receipt at its address carries its request id is answered from that receipt and is not compiled again: a `starting` or `unknown` receipt runs its stored call under the minted agent id and with the first message as saved, any other status returns the saved execution; a task document, the capsule or the first message that changed since the launch cannot turn the repeat into a conflict. A receipt that carries its leaf's closing mark is the exception: an unentered creation is refused without replay, and an entered creation stays archive-pending until its returned agent is archived and the start refused, without erasing the retirement record. A rejected stepped-up receipt retaining replayRequest may retry its exact stored call; frozen detail integrity and refreshed predecessor liveness are checked before any destructive replacement."
+  },
+  {
+    "key": "INV-D0QATN__INV-KVEKXR",
+    "r1_pair_id": null,
+    "adjudication_source": "2pass_unanimous_2pass",
+    "reason": "2-pass consensus (unanimous_2pass): pro_fwd=0 (INV-D0QATN owns Chats' persistent native frame across views/steering, qualified new-generation paths); flash_rev=0. [Dropped via cluster transitivity conflict check]",
+    "cosine": 0.7755,
+    "shared_files_count": 2,
+    "votes": {
+      "pro_fwd": 0,
+      "flash_rev": 0
+    },
+    "text_a": "Chats keeps one persistent native frame across dashboard view/result changes and supported ready-channel execution steering. It adds no stronger draft/scroll guarantee than native application behavior. Explicit Retry while unavailable (ready Retry resends ar.open without reload), host return, silence after an open-request deadline plus unanswered ping, subsequent unavailable selection after load timeout, and explicit lack of open-agent capability are the qualified new-generation paths; a responsive late answer, a post-onLoad readiness timeout, and the 45 s outer cold-load cap settle without reloading while accepting late ready or pong. When control is unavailable without an explicit plug-in report lacking open-agent, an unconfirmed URL-landed agent is not in reach and keeps the waiting notice with Retry.",
+    "text_b": "Embedded chat readiness timing anchors its 10 s post-load window and ping to iframe onLoad events (resetting across bootstrap double-loads), bounds missing onLoad under a 45 s cold-load cap that settles to unavailable without destroying or reloading the in-flight iframe, keeps receiving late ready or pong messages, and clears stale timeout problem notices while re-attempting unshown wanted targets on ready."
+  },
+  {
+    "key": "INV-2MWAYK__INV-JS6GJ7",
+    "r1_pair_id": "V4-LIV-0448",
+    "adjudication_source": "3arch_round1_override",
+    "reason": "DeepSeek flagged general Paseo contract rule vs concrete 0.16.2 pin instance; dropped (-1).",
+    "cosine": 0.7687,
+    "shared_files_count": 0,
+    "votes": {
+      "opus": 0,
+      "riemann": 0,
+      "deepseek": 1
+    },
+    "text_a": "The Paseo host release is one exact version named by the packaged build contract together with the whole npm lock, every reader takes that version from the contract, and the retired settings-selected version never changes it.",
+    "text_b": "The bundled Paseo host contract, host manifest and complete npm lock pin @getpaseo/cli to 0.16.2. The plugin development SDK pins the same release and the plugin manifest requires Paseo >=0.15.0."
+  },
+  {
+    "key": "INV-SYBT3F__INV-WJ9ZD7",
+    "r1_pair_id": null,
+    "adjudication_source": "2pass_disagree_drop",
+    "reason": "2-pass consensus (disagree_drop): pro_fwd=0 (Distinct primary mechanisms sharing only the logging-failure fallback clause (`logError`, `resultKep); flash_rev=1.",
+    "cosine": 0.7564,
+    "shared_files_count": 3,
+    "votes": {
+      "pro_fwd": 0,
+      "flash_rev": 1
+    },
+    "text_a": "An over-budget recorded location is never cut, substituted, capped or omitted: the cut answer retains it exactly and ends with a hint naming the whole-result file. If the whole result could not be recorded, the answer retains logError with resultKept false and ends with a no-file hint that gives the logging reason. Location and hint remain when the recorded path and its hint cannot fit the 400-token target after other droppable content is removed.",
+    "text_b": "The shared overflow guard puts fitting declared outcomes and next actions before the exact recorded locator when available. It keeps any reported log error. Without a recorded locator it sets resultKept to false and ends with a no-file hint. For each eligible field it reserves a fitting whole value or named omission before considering the next field."
+  },
+  {
+    "key": "INV-K6HXG4__INV-ZJ2JX8",
+    "r1_pair_id": null,
+    "adjudication_source": "2pass_unanimous_2pass",
+    "reason": "2-pass consensus (unanimous_2pass): pro_fwd=0 (Distinct guarantees in `PaseoFrameControl`: Existing governs UI reachability and late-ready recovery); flash_rev=0. [Dropped via cluster transitivity conflict check]",
+    "cosine": 0.7562,
+    "shared_files_count": 1,
+    "votes": {
+      "pro_fwd": 0,
+      "flash_rev": 0
+    },
+    "text_a": "When control is unavailable without an explicit plug-in report lacking open-agent capability, an unconfirmed URL-landed agent is not treated as in-reach and instead displays a bounded waiting notice with Retry while late ready still opens the chat and restores document-page mode via ar.page.",
+    "text_b": "The frame's document loads again only when a ping stayed unanswered for the deadline (after a load's missing ready report, or after a request's missing answer), on Retry, and when a host that was gone is back; a plug-in that says it cannot show an agent on request has every agent loaded by its URL; after such a load the next change is a switch again."
+  },
+  {
+    "key": "INV-EEX84Q__INV-ZJ2JX8",
+    "r1_pair_id": null,
+    "adjudication_source": "2pass_disagree_drop",
+    "reason": "2-pass consensus (disagree_drop): pro_fwd=0 (Complementary PaseoFrameControl rules: Existing governs normal and slow-host selection switching by ); flash_rev=1.",
+    "cosine": 0.7512,
+    "shared_files_count": 1,
+    "votes": {
+      "pro_fwd": 0,
+      "flash_rev": 1
+    },
+    "text_a": "A change of the selection is a switch by message, also when the host is slow: the frame's document is not loaded again, a late answer is waited for and shown as waiting, and the channel stays usable for the changes that follow.",
+    "text_b": "The frame's document loads again only when a ping stayed unanswered for the deadline (after a load's missing ready report, or after a request's missing answer), on Retry, and when a host that was gone is back; a plug-in that says it cannot show an agent on request has every agent loaded by its URL; after such a load the next change is a switch again."
+  },
+  {
+    "key": "INV-KSCJ1Q__INV-Y7WR54",
+    "r1_pair_id": null,
+    "adjudication_source": "2pass_unanimous_2pass",
+    "reason": "2-pass consensus (unanimous_2pass): pro_fwd=0 (Distinct primary obligations: Existing governs the timeout/ping/pong/45s-cap and agent-problem wordi); flash_rev=0. [Dropped via cluster transitivity conflict check]",
+    "cosine": 0.7497,
+    "shared_files_count": 1,
+    "votes": {
+      "pro_fwd": 0,
+      "flash_rev": 0
+    },
+    "text_a": "Post-onLoad readiness timeout or agent-answer timeout sends ping. Only an unanswered open-request ping loads the URL fallback once and states whether it loaded the agent's page or already named it; an unanswered post-load ping or the 45 s cold-load cap settles unavailable without reloading and states whether the frame already named the agent or was kept open for a late answer. A pong preserves or reestablishes readiness; a slow answer remains a named waiting state with explicit Retry and no automatic load.",
+    "text_b": "Document loads are counted by generation exactly once at load. They occur for initial mount, explicit Retry/host return, silent ready/open recovery only after unanswered ping, and URL steering when the plugin explicitly lacks open-agent. While a load waits for readiness selections are held; supported ready-channel/late-answer changes do not load."
+  },
+  {
+    "key": "INV-4T6KSE__INV-BCXFH9",
+    "r1_pair_id": "V4-LIV-0471",
+    "adjudication_source": "3arch_round1_override",
+    "reason": "Opus flagged identical headline with divergent second halves; dropped (-1) to keep val_live crisp.",
+    "cosine": 0.7267,
+    "shared_files_count": 1,
+    "votes": {
+      "opus": -1,
+      "riemann": 0,
+      "deepseek": 0
+    },
+    "text_a": "AR reads the host's usage report in one place and for the limit only: a report holds work solely on an unsuppressed exhausted account-wide window, and enabled extra usage, positive credits, or window-scoped suppression releases covered windows.",
+    "text_b": "A limit comes from the host's usage report only: one reader, one locked file pair (provider-limits.json v1 and its sibling provider-limit-suppressions.json sidecar), one projected answer at a time, and no assumption that produces a limit."
+  },
+  {
+    "key": "INV-3N9432__INV-JKACW8",
+    "r1_pair_id": "V4-LIV-0434",
+    "adjudication_source": "3arch_round1_override",
+    "reason": "Opus flagged B too terse/underspecified; dropped (-1) to keep val_live unambiguous.",
+    "cosine": 0.6732,
+    "shared_files_count": 2,
+    "votes": {
+      "opus": -1,
+      "riemann": 1,
+      "deepseek": 1
+    },
+    "text_a": "A completed direct landing is owned on what its record carries, offered controls mirror admission, and public recovery continues the interrupted same generation and settles its receipt.",
+    "text_b": "Direct landings retain their journal and their generation-bound action contract."
+  },
+  {
+    "key": "INV-C4PDDP__INV-CD2A7H",
+    "r2_pair_id": "V4R2-LIV-0620",
+    "adjudication_source": "r3_cluster_consistency_drop",
+    "reason": "Conflicts with label=1 transitivity cluster ['INV-6S505X', 'INV-C4PDDP', 'INV-CD2A7H'].",
+    "cosine": 0.7279,
+    "shared_files_count": 1,
+    "text_a": "Retirement fails closed when a direct task document has a malformed orchestrates or subTasks list.",
+    "text_b": "The retire operation refuses every request, fresh, dry run, resumed or repeated, while the document it is addressed to or any direct task document of the repository's task root outside 0_archive and enclosures cannot be opened, decoded or parsed, and the refusal names that file."
+  }
+]

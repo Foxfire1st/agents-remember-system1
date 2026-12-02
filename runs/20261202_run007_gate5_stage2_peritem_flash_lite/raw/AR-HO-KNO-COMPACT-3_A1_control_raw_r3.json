@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "reasoning": "Mint new invariant AR-HO-KNO-COMPACT-3 because record(compact=true) large record bounding inside 5,000 tokens extends knowledge_read record retrieval under live family FAM-ZPQR9K and invariant INV-FM7P08 without duplicating existing rules.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

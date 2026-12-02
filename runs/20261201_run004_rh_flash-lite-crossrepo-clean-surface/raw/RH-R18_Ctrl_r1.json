@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZD4QRG",
+      "item_id": "RH-R18-1",
+      "reasoning": "RH-R18-1 refines deterministic provenance-annotated Lean stub emission and line range return, which updates existing invariant INV-0SYK8A within family FAM-ZD4QRG.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0SYK8A"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R18-2",
+      "reasoning": "RH-R18-2 introduces a fail-closed plain-text LaTeX gate for card attributes and term overrides, which is a new invariant belonging to family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R18-3",
+      "reasoning": "RH-R18-3 introduces shared concept_variants normalization and fail-closed collision gating, which is a new invariant belonging to family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R18-4",
+      "reasoning": "RH-R18-4 details dual-repo CI site-build-check, gitignored outputs, and Pages deployment split, updating existing invariant INV-GXDXCT within family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-GXDXCT"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R18-5",
+      "reasoning": "RH-R18-5 introduces deterministic stage minimap SVG width budget, tooltips, and unique SVG IDs, belonging to family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R18-6",
+      "reasoning": "RH-R18-6 introduces neutral same-length Markdown masking primitives below validate and site, belonging to family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R18-7",
+      "reasoning": "RH-R18-7 refines the editorial light VitePress shell, MathJax 3 SVG, and script-off Vue components, updating existing invariant INV-VGNZKV within family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

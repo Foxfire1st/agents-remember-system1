@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-2",
+  "reasoning": "No live invariant covers site Markdown compilation in src/rh_pipeline/site/markdown_transforms.py: INV-9NDAGK only governs validation of {{concept:...}} and {{term:...}} directives in src/rh_pipeline/validate/jargon.py, while RH-HO-R05-2 governs fail-closed expansion into <ConceptReveal>/<ConceptHover>, ZoomTabs, and page glossaries. None of the existing live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) cover VitePress site compilation\u2014FAM-S1B3TM is scoped strictly to the rh-validate suite\u2014so this belongs in a new site-compilation family alongside its RH-HO-R05 siblings (RH-HO-R05-1, RH-HO-R05-3, RH-HO-R05-4).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

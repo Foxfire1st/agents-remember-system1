@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "INV-FRMTDQ already owns the exact same core guarantee, title, and applicability for the certification-profile consumer declaration and selector digests, but its statement currently hardcodes the stale post-repair count of 196. Updating INV-FRMTDQ with effect clarify revises the count to 197 (reflecting mcp/tests/test_tool_progress.py from L10 and tip commit 9366a2c17), while sibling guard INV-W6KWXS remains valid without conflict and no live family (including FAM-Z69A94) covers this obligation.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

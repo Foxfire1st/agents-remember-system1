@@ -1,0 +1,12 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-3",
+  "reasoning": "The candidate draft specifies the exact receipt-derived second-copy warning condition for a role seat started with a task server, which is already owned by INV-HFREW1 under family FAM-QDEPNF. We update INV-HFREW1 with clarify.",
+  "secondary_target_inv_ids": [
+    "INV-ZKEF8F"
+  ],
+  "target_inv_id": "INV-HFREW1"
+}

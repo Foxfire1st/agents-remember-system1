@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-7",
+  "reasoning": "Existing invariant INV-YSQJ5K already owns the core guarantee covering Tier-2 knowledge references and templates documenting knowledge_read views and defaults. We update INV-YSQJ5K and join existing family FAM-ZPQR9K.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-YSQJ5K"
+}

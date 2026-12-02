@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-CR0HHJ",
+  "item_id": "AR-HO-DASH-START-2",
+  "reasoning": "Existing invariant INV-85VB61 in family FAM-CR0HHJ already establishes that an unbound tool server role_start is handled by the dashboard's start function with strict parentless checks and that role_message stays refused. The candidate draft clarifies this rule by adding the specific error code/pointer ('caller-has-no-binding') and explicitly tying free-seat and bootstrap starts to the dashboard role launcher.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-85VB61"
+}

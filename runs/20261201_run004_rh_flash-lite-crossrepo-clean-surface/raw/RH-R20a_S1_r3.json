@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-1",
+      "reasoning": "No existing invariant covers DESIGN.md calm academic tokens, quiet borders, and mobile diagram scrolling; minted as a new invariant belonging to FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-2",
+      "reasoning": "No existing invariant guarantees conditional flagship asset embedding, Concept Index base-URL rewriting, and unreferenced card fallback; minted under FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-3",
+      "reasoning": "Updates live invariant INV-V207JN in FAM-033QTE to include XML-parsed SVG validation, conditional flagship diagram, and decluttered Concept Index summary in memory compilation.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-V207JN"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R20a-4",
+      "reasoning": "No live invariant specifies shared visual_alt and SVG title alt-text fallback resolution for Concept Card figures and hovers; minted under FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-R20a-5",
+      "reasoning": "XML-parsed SVG quality gate and stale-checked temporary allowlist is distinct from INV-4QG397 minimaps and is minted under validator suite FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R20a-6",
+      "reasoning": "Refines and clarifies live invariant INV-VGNZKV within FAM-033QTE regarding VitePress MathJax 3 configuration, sidebar layout, and Vue component behaviors.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

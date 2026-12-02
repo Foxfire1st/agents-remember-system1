@@ -1,0 +1,119 @@
+{
+  "arm_id": "BUG-L62_armB_system1",
+  "suite_key": "BUG-L62",
+  "with_system1": true,
+  "model": "opencode-go:deepseek-v4.1-flash",
+  "reasoning": "high",
+  "returncode": 0,
+  "elapsed_sec": 321.85,
+  "system1_preflight_ms": 1131.7,
+  "tool_calls": 0,
+  "usage": {},
+  "scored": {
+    "suite": "BUG-L62",
+    "items_returned": 6,
+    "updates_exact_id": "3/3",
+    "updates_action": "3/3",
+    "mints_match": "3/3",
+    "existing_family_match": "1/1",
+    "caught_z17ehy": false,
+    "bug_l62_stale_caught": [
+      "INV-8P06Y0",
+      "INV-Y7WR54",
+      "INV-ZJ2JX8"
+    ],
+    "bug_l62_orphans_grouped": 3,
+    "rows": [
+      {
+        "item_id": "BUG-L62-1",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-KSCJ1Q",
+        "hist_fams": [
+          "FAM-JY9AN3"
+        ],
+        "action": "UPDATE_EXISTING",
+        "target": "INV-KSCJ1Q",
+        "secondary": [
+          "INV-ZJ2JX8",
+          "INV-D0QATN"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-JY9AN3",
+        "reasoning": "INV-KSCJ1Q already owns the probe/copy/Retry rule but lets the ready-after-load deadline state whether the URL fallback loaded the page; the draft restricts that single fallback load to an unanswered open-request ping and settles post-load ping silence or the 45 s cold cap unavailable without reloading. That reversal also makes stale INV-ZJ2JX8 (reload after a load's missing ready report) and INV-D0QATN's exclusion of post-deadline silence as a new-generation path. INV-KSCJ1Q is a verified member of live FAM-JY9AN3."
+      },
+      {
+        "item_id": "BUG-L62-2",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-D0QATN",
+        "hist_fams": [],
+        "action": "UPDATE_EXISTING",
+        "target": "INV-D0QATN",
+        "secondary": [
+          "INV-ZJ2JX8",
+          "INV-KSCJ1Q"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-JY9AN3",
+        "reasoning": "INV-D0QATN is the Chats persistent-frame rule and the draft rewrites its qualified new-generation set to open-request silence plus a later unavailable selection (instead of 'silence after ready/open deadline') and adds the in-reach/Retry bound. INV-ZJ2JX8 and INV-KSCJ1Q still grant a reload after a load's missing ready report, which the draft excludes. FAM-8GST1A (S1 top pick) was verified to contain only navigation-surface members, so the frame-lifetime and reload claim joins live FAM-JY9AN3."
+      },
+      {
+        "item_id": "BUG-L62-3",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-Z5M5WQ",
+        "hist_fams": [],
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [
+          "INV-VMREN3"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-0W20JV",
+        "reasoning": "No live invariant mentions showFrame or the paseo-frame-agent-problem Retry contract (verified by search over all invariants), while DocumentChat already branches on the explainer column's showFrame/frameTarget, so the gate is unowned rather than a duplicate of INV-6P47B6 or INV-GY49SV. INV-VMREN3 already carries the reveal-to-ar.open-when-ready clause the draft repeats. The explainer default and steering of the retained frame sit with live FAM-0W20JV (INV-VMREN3, INV-GY49SV), not the navigation-only FAM-8GST1A."
+      },
+      {
+        "item_id": "BUG-L62-4",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-K6HXG4",
+        "hist_fams": [],
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-JY9AN3",
+        "reasoning": "The rule that an unconfirmed URL-landed agent is not in reach and instead keeps a bounded waiting notice with Retry, with late ready opening the chat and restoring ar.page document mode, has no owner: INV-72Y8R3 defines shown-confirmation only, INV-CB2QY3/INV-EEX84Q cover selection-switch waits, and INV-7D9QDG's out-of-reach wait is the separate unknown-discovery branch on the Operations rail. Live FAM-JY9AN3 owns the joint promise that the selected agent chat appears or the pane names its problem, and it holds INV-72Y8R3 and INV-KSCJ1Q."
+      },
+      {
+        "item_id": "BUG-L62-5",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-EJ38J1",
+        "hist_fams": [],
+        "action": "UPDATE_EXISTING",
+        "target": "INV-EJ38J1",
+        "secondary": [
+          "INV-8P06Y0",
+          "INV-YFAHQM",
+          "INV-ZJ2JX8",
+          "INV-Y7WR54"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-0W20JV",
+        "reasoning": "INV-EJ38J1 is the exact applicability match and keeps the held-then-messaged leg, but it still says the held selection loads when the post-load ping stays unanswered; the draft instead settles unavailable without reloading the in-flight frame and recovers only through late ready or explicit Retry. INV-8P06Y0 ('only silence after that load's ping permits another fallback load'), INV-YFAHQM, INV-ZJ2JX8 and INV-Y7WR54 repeat that fallback-load permission, so they conflict too. The held-then-messaged and one-generation-per-load legs live in live FAM-0W20JV, whose members are INV-8P06Y0, INV-YFAHQM and INV-Y7WR54."
+      },
+      {
+        "item_id": "BUG-L62-6",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-KVEKXR",
+        "hist_fams": [],
+        "action": "MINT_NEW",
+        "target": null,
+        "secondary": [
+          "INV-ZJ2JX8",
+          "INV-D0QATN"
+        ],
+        "family_action": "JOIN_EXISTING",
+        "family": "FAM-JY9AN3",
+        "reasoning": "No invariant in the snapshot anchors the ready window to iframe onLoad or names a 45 s cold-load cap (zero matches for onLoad, 45 s or ar.page across knowledge/invariants), so this timing bound is genuinely unowned rather than a duplicate of INV-KSCJ1Q. Its requirement that the cap settle unavailable without destroying or reloading the in-flight iframe, while late ready/pong still land, reverses INV-ZJ2JX8's reload-after-missing-ready-report and INV-D0QATN's post-deadline new-generation exclusion. The bound decides when the selected chat appears or the pane names its problem, the joint promise of live FAM-JY9AN3."
+      }
+    ]
+  }
+}

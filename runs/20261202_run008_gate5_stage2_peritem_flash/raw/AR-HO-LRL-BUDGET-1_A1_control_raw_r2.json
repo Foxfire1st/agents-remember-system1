@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "reasoning": "No live invariant owns master-tiered byte-budget eviction, active-master guarantee protection, or shortfall reporting: INV-2B865P governs dead-builder temporary file pruning, INV-6WXVEA covers tolerating concurrent deletion during eviction, INV-AYMK61 covers index-reuse identity across namespaces, and INV-5SX7YZ covers build/eviction locking, none of which conflict with or are invalidated by this rule. No live family covers knowledge-index cache budgeting (FAM-EASWS6 excludes eviction and FAM-K65H24 governs task-review count budgets), while AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 jointly define the master-scoped cache byte budget and belong together in a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

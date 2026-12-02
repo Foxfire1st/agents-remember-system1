@@ -1,0 +1,68 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-3GN42V-bounded-source-listing-and-citation-verification.json",
+      "item_id": "BLIND-BUG-L32-1",
+      "reasoning": "Covers the sweep bounds, cursor, queue bounds, and D987 reset delivery timing ceiling, extending the documented reference and store layout invariants (INV-6ZZXV3).",
+      "secondary_target_inv_ids": [
+        "INV-6ZZXV3"
+      ],
+      "target_inv_id": "INV-6ZZXV3"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-2",
+      "reasoning": "Establishes the bounded post-reset held-message delivery pass for expired resets, complementing INV-4DQMNE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-7ZPFMC-consolidator-role-and-consolidation-pass-lifecycle.json",
+      "item_id": "BLIND-BUG-L32-3",
+      "reasoning": "Refines the silent role-agent turn-end notification and wake policy, updating INV-1ZKP4R.",
+      "secondary_target_inv_ids": [
+        "INV-1ZKP4R"
+      ],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-4",
+      "reasoning": "Defines the durable reset index and independent wake scheduler for provider-limited messages, complementing INV-4DQMNE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-5",
+      "reasoning": "Defines startup adoption of saved provider-limited held waits into the reset index, supplementing INV-4DQMNE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-6",
+      "reasoning": "Covers provider-limited held-message waiting and post-reset delivery via the independent reset scheduler, augmenting INV-4DQMNE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-4",
+  "reasoning": "None of the 17 live invariants (including explainer/CLI rules INV-9NDAGK and INV-H9CTX9) govern site/ VitePress configuration, MathJax 3 SVG math, VITEPRESS_BASE, CSS tokens, or the VerificationBanner, ConceptReveal, ConceptHover, and ZoomTabs Vue components, so RH-HO-R05-4 must be minted as MINT_NEW with no stale or conflicting secondary targets. None of the three live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) cover static VitePress site rendering and deployment, whereas RH-HO-R05-4 belongs together with leaf siblings RH-HO-R05-1, RH-HO-R05-2, and RH-HO-R05-3 in a new static-site pipeline family (PROPOSE_NEW_FAMILY).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

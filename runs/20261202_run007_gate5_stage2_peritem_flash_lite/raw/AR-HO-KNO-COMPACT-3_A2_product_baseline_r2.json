@@ -1,0 +1,13 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "reasoning": "The candidate draft for AR-HO-KNO-COMPACT-3 is fully covered by existing live invariant INV-FM7P08 and INV-KTGZFV under family FAM-ZPQR9K, which guarantees that knowledge_read record batch views and compact dependent projections operate within the 5,000-token bound and field contracts.",
+  "secondary_target_inv_ids": [
+    "INV-FM7P08",
+    "INV-KTGZFV"
+  ],
+  "target_inv_id": "INV-FM7P08"
+}

@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-DBX1PN",
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "Candidate AR-HO-DEP-L20-1 revises and extends existing live invariant INV-FRMTDQ by updating the declared test consumer count to 197 following the tip maintenance commit and repair in L10. It properly joins live family FAM-DBX1PN.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

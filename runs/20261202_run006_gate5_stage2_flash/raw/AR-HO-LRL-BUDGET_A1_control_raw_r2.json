@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-1",
+      "reasoning": "No live invariant owns master-attributed byte-budget eviction order, active-master guarantee protection, or shortfall reporting; INV-AYMK61 only requires eviction by age and size across all SQLite namespaces, while INV-2B865P and INV-6WXVEA govern temporary-file PID cleanup and concurrent-deletion OSError tolerance. No live family (including FAM-4ZNEN9, FAM-K65H24, or FAM-SDS92V) covers knowledge-index working-set budgets, so this item belongs in a new working-set cache budget family with its siblings.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-2",
+      "reasoning": "No live invariant owns the cache's read-only working-set budget report or structured eviction-pass log line; INV-1VRJ6K covers per-open intent review stage tables rather than cache working-set usage reporting. None of the existing live families (e.g., FAM-ZPQR9K or FAM-4ZNEN9) govern knowledge-index cache budget reporting, so this belongs in the proposed new cache-budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-3",
+      "reasoning": "No live invariant governs re-deriving a master's active or completed state from its task document during cache eviction planning and working-set reporting (with unreadable task documents defaulting to active). No existing live family covers master-state re-derivation for knowledge-index cache reclamation, so this joins the proposed new cache-budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-4",
+      "reasoning": "No live invariant specifies the 16 GiB total, 2 GiB active-master guarantee, and 4 GiB ceiling budget parameters or their construction-time validation errors; existing budget invariants like INV-4HZG3V/INV-7RHM8E and FAM-K65H24 govern capsule token limits and task review round limits instead. Together with the eviction, attribution, and reporting items, this belongs in the proposed new cache-budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-5",
+      "reasoning": "No live invariant owns recording served repository-and-sprint master claims in a bounded sidecar on index build and reuse so shared trees count once in the cache total and once per serving master; INV-AYMK61 covers only the SQLite filename namespace and ix_meta serving-digest metadata. No existing live family covers cache working-set attribution, so this belongs in the proposed new cache-budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-6",
+      "reasoning": "No live invariant requires all six review-open routes and cold side builds to state and propagate the served master claim; INV-8JNQJQ governs parallel child building in SIDES order, INV-NW4H6C governs delivered-comparison mismatch notices, and INV-XTXZESS6 governs realization-link queries without covering master-claim attribution. Because this supplies the master claims consumed by the new cache-budget attribution and eviction rules, it belongs in the proposed new cache-budget family rather than FAM-4ZNEN9, FAM-XZ5BR65G, or FAM-2HBJREC2.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-7",
+      "reasoning": "No single live invariant guarantees the combined non-regression boundary of the budget change: INV-5SX7YZ owns per-destination build locks and the .evict.lock directory guard and INV-AYMK61 owns format/model/tree-key reuse and no-digest private namespaces, while neither INV-5SX7YZ, INV-AYMK61, nor INV-6WXVEA states the zero-byte usage-marker preservation and protection of the just-built or opened file from budget eviction. Preserving the usage marker and protecting the just-built/opened file directly support safe operation of the new cache budget, so this joins the proposed new cache-budget family without making INV-5SX7YZ or INV-AYMK61 stale.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

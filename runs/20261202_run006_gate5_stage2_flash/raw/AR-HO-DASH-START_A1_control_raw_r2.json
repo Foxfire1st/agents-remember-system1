@@ -1,0 +1,70 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "weaken",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "INV-0GPNBS already owns the registered Bootstrap success response contract with identical applicability; the draft narrows its continuation guarantee by retaining actual seat identity and verified dashboardAddress reporting while dropping chatAddress continuation. INV-0GPNBS is ungrouped and no live family covers registered Bootstrap response addressing, so it stays UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "INV-85VB61 in live FAM-CR0HHJ owns unbound MCP role_start and the dashboard's parentless start selection; the draft replaces unbound role_start execution with caller-has-no-binding refusal pointing to the dashboard while keeping unbound role_message refused and routing free seats including Bootstrap through the dashboard launcher. It stays in FAM-CR0HHJ, whose guarantee preserves one host-owned parentless selection table without a restored dispatch path.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "No live invariant governs the receipt-derived second-copy warning on a role seat started with vs. without a task server (INV-HFREW1 governs secondCopyLoaded on start answers and the first-message two-server sentence, and INV-N9D91D governs supplying the task-server definition). It joins live FAM-QDEPNF alongside INV-HFREW1, while INV-EMEW6K and INV-ZKEF8F are flagged as stale/conflicting because ACP launches can now exclude the ambient copy via an ACP instruction.",
+      "secondary_target_inv_ids": [
+        "INV-EMEW6K",
+        "INV-ZKEF8F"
+      ],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-4",
+      "reasoning": "INV-HFREW1 in live FAM-QDEPNF already owns this exact statement and applicability ('Role-start and leaf-seat-set answers and compiled first messages') for per-agent secondCopyLoaded and the first-message sentence; the draft expands exclusion detection to recognize an ACP instruction limiting the session to the request's servers. INV-EMEW6K and INV-ZKEF8F in FAM-QDEPNF are flagged as stale/conflicting because they state ACP/Hermes lacks per-launch suppression and reports a second copy loaded.",
+      "secondary_target_inv_ids": [
+        "INV-EMEW6K",
+        "INV-ZKEF8F"
+      ],
+      "target_inv_id": "INV-HFREW1"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-5",
+      "reasoning": "No live invariant governs Bootstrap's first launcher options view running cold-start first-run provisioning when the host is absent or unreachable before returning the real catalog (INV-D3VXYX covers Bootstrap role-start dispatch, INV-96C24X in FAM-QDY93G covers dashboard daemon startup, and INV-RQ2ZB8 covers general catalog reads). Together with AR-HO-DASH-START-6, it forms a new Bootstrap dashboard-launcher family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-6",
+      "reasoning": "No live invariant governs offering Bootstrap as a free agent in the dashboard role launcher with the same harness, model, effort, and mode choices and starting it through the shared first-run dispatch and parentless selection table (INV-AJ0X9B covers standalone masters and INV-HPD40B covers Consolidator). Together with AR-HO-DASH-START-5, it belongs in a new Bootstrap dashboard-launcher family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

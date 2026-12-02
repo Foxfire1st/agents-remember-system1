@@ -1,0 +1,452 @@
+[
+  {
+    "arm_name": "RH-R20a Arm A (Control - No S1)",
+    "leaf_key": "RH-R20a",
+    "with_system1": false,
+    "elapsed_sec": 110.21,
+    "system1_preflight_ms": 0.0,
+    "updates_exact_id": "2/2",
+    "updates_action": "2/2",
+    "mints_match": "4/4",
+    "family_match": "6/6",
+    "rows": [
+      {
+        "item_id": "RH-R20a-1",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-AWJRQ7",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [
+          "INV-D1FB14",
+          "INV-HK005W"
+        ],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-033QTE",
+        "reasoning": "Introduces a new cross-module alt-text resolution contract (explicit visual_alt -> SVG <title> -> generic fallback) and non-empty visual_alt validation not covered by any pre-leaf invariant. Overlaps INV-D1FB14 (parse_concept_card optional frontmatter keys in models/concepts.py) and INV-HK005W (<ConceptHover> attribute emission in markdown_transforms.py), and belongs to FAM-033QTE's accessible static-site guarantee."
+      },
+      {
+        "item_id": "RH-R20a-2",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-QDCDJD",
+        "hist_fams": [
+          "FAM-S1B3TM"
+        ],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [
+          "INV-H9CTX9",
+          "INV-V207JN"
+        ],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-S1B3TM",
+        "reasoning": "Introduces a brand-new XML-parsed SVG quality validator in src/rh_pipeline/validate/svg.py (with finite positive viewBox, non-empty title/desc, unique IDs, >=10.5px font-size, and stale-checked Stage 03-07 allowlist), which INV-4QG397 explicitly excludes (<memory>/docs/assets/*.svg). Wired into both INV-H9CTX9 (rh-validate) and INV-V207JN (compile_site), and joins the FAM-S1B3TM deterministic validator suite."
+      },
+      {
+        "item_id": "RH-R20a-3",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-MVT85F",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [
+          "INV-V207JN"
+        ],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-033QTE",
+        "reasoning": "Introduces a focused rendering and base-URL rewriting contract for generated index.md and concepts/index.md (conditional flagship asset, base-rewritten index assets, first-use-stage Concept Index grouping with deterministic fallback, and removal of the duplicate Landmark Pages wall), analogous to INV-4QG397's dedicated minimap invariant in FAM-033QTE. Overlaps INV-V207JN and conflicts with INV-V207JN's pre-leaf Landmark Pages condition."
+      },
+      {
+        "item_id": "RH-R20a-4",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-MFT343",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [
+          "INV-VGNZKV"
+        ],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-033QTE",
+        "reasoning": "Introduces the new DESIGN.md archival-monograph specification paired with tokens.css quiet-border/tinted-callout rules and retina-scale scrollable diagram framing guarded by test_impeccable_setup.py. Overlaps INV-VGNZKV on tokens.css palette and mobile diagram framing, and joins FAM-033QTE alongside INV-VGNZKV."
+      },
+      {
+        "item_id": "RH-R20a-5",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-V207JN",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-V207JN",
+        "pred_secondary": [],
+        "pred_effect": "strengthen",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-033QTE",
+        "reasoning": "Directly updates INV-V207JN (identical title and applicability across compiler.py, renderers.py, build_site.py, and pyproject.toml), strengthening its end-to-end compile_site contract with XML-parsed SVG validation, conditional flagship diagram, decluttered Concept Index summary, and base-rewritten index assets within FAM-033QTE."
+      },
+      {
+        "item_id": "RH-R20a-6",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-VGNZKV",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-VGNZKV",
+        "pred_secondary": [],
+        "pred_effect": "strengthen",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-033QTE",
+        "reasoning": "Directly updates INV-VGNZKV (identical title and applicability across site/ config, tokens.css, package.json, and the four Vue components), strengthening it with inline-SVG-safe router.prefetchLinks: false, a path-keyed multi-sidebar isolating docFooter journeys across 16 collapsed groups and 56 stage-grouped /concepts/<slug> links, and 64ch/50ch measure with mobile scrollable diagram frames in FAM-033QTE."
+      }
+    ]
+  },
+  {
+    "arm_name": "RH-R20a Arm B (With System 1 v3.1)",
+    "leaf_key": "RH-R20a",
+    "with_system1": true,
+    "elapsed_sec": 77.68,
+    "system1_preflight_ms": 481.2,
+    "updates_exact_id": "2/2",
+    "updates_action": "2/2",
+    "mints_match": "4/4",
+    "family_match": "4/6",
+    "rows": [
+      {
+        "item_id": "RH-R20a-1",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-AWJRQ7",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-S1B3TM",
+        "reasoning": "Distinct from INV-D1FB14 (ConceptCard YAML schema), INV-CDQEJK (plain-text LaTeX gate), INV-ZN8F2W (visual_ref existence), and INV-HK005W (directive expansion); introduces optional non-empty visual_alt validation and SVG <title> fallback alt-text resolution for figures and <ConceptHover>. Joins FAM-S1B3TM, which governs Concept Card attribute schemas and optional-visual handling across models/concepts.py."
+      },
+      {
+        "item_id": "RH-R20a-2",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-QDCDJD",
+        "hist_fams": [
+          "FAM-S1B3TM"
+        ],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "UNGROUPED",
+        "pred_family_id": null,
+        "reasoning": "Distinct from INV-4QG397 (which explicitly excludes <memory>/docs/assets/*.svg from minimap SVG generation) and INV-H9CTX9 (rh-validate CLI wiring); introduces XML-parsed SVG quality validation and the 15-entry stale-checked allowlist in validate/svg.py enforced by both rh-validate and rh-build-site. Kept UNGROUPED because it spans asset validation outside FAM-S1B3TM's docs/{concepts,stages}/ scope and FAM-033QTE's site-compiler scope (consistent with INV-SVRW7Z)."
+      },
+      {
+        "item_id": "RH-R20a-3",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-MVT85F",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [
+          "INV-V207JN"
+        ],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-033QTE",
+        "reasoning": "Introduces conditional flagship diagram embedding, shared base-URL asset rewriting for index.md and concepts/index.md, removal of the duplicate Landmark Pages wall, and first-use-stage Concept Index grouping. Overlaps INV-V207JN (whose render_landing_index condition previously mentioned Landmark Pages exclusion), which RH-R20a-5 separately updates; overrides System 1 to JOIN_EXISTING FAM-033QTE since landing and Concept Index rendering in site/{compiler,renderers}.py belong to Phase 4 static-site compilation."
+      },
+      {
+        "item_id": "RH-R20a-4",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-MFT343",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-033QTE",
+        "reasoning": "Distinct from INV-VGNZKV (which in the snapshot covers .VPNavBarTitle framing and high-level light-palette shell setup rather than DESIGN.md tokens, full-border/tinted callouts without left accent bars, or test_impeccable_setup.py). Overrides System 1 to JOIN_EXISTING FAM-033QTE, which owns the VitePress editorial light theme and site/docs/.vitepress/theme/tokens.css."
+      },
+      {
+        "item_id": "RH-R20a-5",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-V207JN",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-V207JN",
+        "pred_secondary": [],
+        "pred_effect": "strengthen",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-033QTE",
+        "reasoning": "Directly updates INV-V207JN (identical title, applicability, and compile_site atomic compilation/pruning contract), strengthening it with XML-parsed SVG validation, a conditional flagship diagram, a decluttered Concept Index summary, and base-rewritten index assets. Flagged INV-GXDXCT covers CI quality.yml/.gitignore/Pages separation and does not conflict or overlap; overrides System 1 to JOIN_EXISTING FAM-033QTE, where INV-V207JN resides."
+      },
+      {
+        "item_id": "RH-R20a-6",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-VGNZKV",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-VGNZKV",
+        "pred_secondary": [],
+        "pred_effect": "strengthen",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-033QTE",
+        "reasoning": "Directly updates INV-VGNZKV (identical title, applicability, and site/ scope), strengthening the VitePress shell contract with inline-SVG-safe router.prefetchLinks: false, a path-keyed multi-sidebar ('/stages/', '/concepts/', '/') with 16 collapsed groups and docFooter journey isolation, and 64ch/50ch measure with mobile scrollable diagram frames while preserving INV-PGRGZP 1:1 concept-slug alignment. Remains in FAM-033QTE."
+      }
+    ]
+  },
+  {
+    "arm_name": "RH-R18 Arm A (Control - No S1)",
+    "leaf_key": "RH-R18",
+    "with_system1": false,
+    "elapsed_sec": 124.38,
+    "system1_preflight_ms": 0.0,
+    "updates_exact_id": "3/3",
+    "updates_action": "3/3",
+    "mints_match": "4/4",
+    "family_match": "6/6",
+    "rows": [
+      {
+        "item_id": "RH-R18-1",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-0SYK8A",
+        "hist_fams": [
+          "FAM-ZD4QRG"
+        ],
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-0SYK8A",
+        "pred_secondary": [],
+        "pred_effect": "clarify",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-ZD4QRG",
+        "reasoning": "Clarifies INV-0SYK8A (a member of FAM-ZD4QRG) by replacing \"self-contained\" with \"provenance-annotated\" so the statement aligns with its exclusion that emitted skeleton files omit module and import lines, while keeping the exact render_skeleton_file contract in src/rh_pipeline/lean/stub_emitter.py unchanged."
+      },
+      {
+        "item_id": "RH-R18-2",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-T2XTNN",
+        "hist_fams": [
+          "FAM-S1B3TM"
+        ],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-S1B3TM",
+        "reasoning": "Introduces a new cross-module contract requiring one shared concept_variants helper for normalized terms, aliases, and -s/-es plurals and fail-closed cross-card collision detection without silent shadowing, which is not covered by INV-D1FB14, INV-ZN8F2W, or INV-9NDAGK. Joins FAM-S1B3TM alongside those validator-suite members across models/concepts.py, validate/concepts.py, validate/jargon.py, and cli/validate.py."
+      },
+      {
+        "item_id": "RH-R18-3",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-GXDXCT",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-GXDXCT",
+        "pred_secondary": [],
+        "pred_effect": "clarify",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-033QTE",
+        "reasoning": "Clarifies INV-GXDXCT (a member of FAM-033QTE) by replacing the point-in-time action wording \"removes its broken pages.yml\" with the steady-state invariant \"carries no GitHub Pages deployment workflow of its own\", preserving the exact .github/workflows/quality.yml, .gitignore, and dual-repo Pages split contract."
+      },
+      {
+        "item_id": "RH-R18-4",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-VGNZKV",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-VGNZKV",
+        "pred_secondary": [],
+        "pred_effect": "strengthen",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-033QTE",
+        "reasoning": "Strengthens INV-VGNZKV (a member of FAM-033QTE) by adding outline-click, hash, and Back/Forward browser navigation guarantees to ZoomTabs while preserving all existing MathJax 3 SVG, VITEPRESS_BASE, navbar framing, light palette, and script-off component requirements."
+      },
+      {
+        "item_id": "RH-R18-5",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-4QG397",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-033QTE",
+        "reasoning": "Introduces a new invariant for inline SVG stage dependency mini-map rendering in src/rh_pipeline/site/renderers.py\u2014enforcing a deterministic label character budget with middle-ellipsis path truncation, full upstream_path <title> tooltips, and unique per-stage/per-node clipPath and marker IDs across all 41 nodes\u2014which is not specified by INV-V207JN. Joins FAM-033QTE as part of the Phase 4 static-site rendering pipeline."
+      },
+      {
+        "item_id": "RH-R18-6",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-6RS2X5",
+        "hist_fams": [],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "UNGROUPED",
+        "pred_family_id": null,
+        "reasoning": "Introduces a new module-layering and same-length LF/CRLF masking invariant for src/rh_pipeline/markdown_mask.py placed neutrally below both validate (INV-9NDAGK, FAM-S1B3TM) and site (INV-HK005W, FAM-033QTE), re-exporting mask_code_spans from site.markdown_transforms. Remains UNGROUPED (like INV-N55EQ7) because it is shared neutral infrastructure serving both families rather than belonging exclusively to either."
+      },
+      {
+        "item_id": "RH-R18-7",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-CDQEJK",
+        "hist_fams": [
+          "FAM-S1B3TM"
+        ],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-S1B3TM",
+        "reasoning": "Introduces a new fail-closed validation gate rejecting paired $...$, $$, \\(...\\), \\[...\\], and \\command LaTeX tokens in plain-text Concept Card attributes (term, aliases, inline_glimpse) and {{term:slug|display}} overrides while permitting lone currency $ and escaped \\$, which is not covered by INV-D1FB14, INV-ZN8F2W, or INV-9NDAGK. Joins FAM-S1B3TM as part of the Concept Card and explainer validator suite."
+      }
+    ]
+  },
+  {
+    "arm_name": "RH-R18 Arm B (With System 1 v3.1)",
+    "leaf_key": "RH-R18",
+    "with_system1": true,
+    "elapsed_sec": 96.49,
+    "system1_preflight_ms": 526.5,
+    "updates_exact_id": "3/3",
+    "updates_action": "3/3",
+    "mints_match": "4/4",
+    "family_match": "6/6",
+    "rows": [
+      {
+        "item_id": "RH-R18-1",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-0SYK8A",
+        "hist_fams": [
+          "FAM-ZD4QRG"
+        ],
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-0SYK8A",
+        "pred_secondary": [],
+        "pred_effect": "weaken",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-ZD4QRG",
+        "reasoning": "INV-0SYK8A already owns render_skeleton_file in src/rh_pipeline/lean/stub_emitter.py and matches RH-R18-1 word-for-word except for describing emitted skeleton files as 'self-contained' rather than 'provenance-annotated'. Since INV-0SYK8A's own exclusions note that module and import lines are omitted, replacing 'self-contained' with 'provenance-annotated' weakens an over-strong claim while keeping the invariant in FAM-ZD4QRG."
+      },
+      {
+        "item_id": "RH-R18-2",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-T2XTNN",
+        "hist_fams": [
+          "FAM-S1B3TM"
+        ],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-S1B3TM",
+        "reasoning": "Verified INV-D1FB14, INV-ZN8F2W, and INV-9NDAGK: none enforce a single shared concept_variants helper across models/concepts.py, validate/concepts.py, validate/jargon.py, and cli/validate.py or fail-closed cross-card variant collision detection without silent shadowing. Minting a new invariant and joining FAM-S1B3TM fits the validator suite's Concept-First enforcement guarantee."
+      },
+      {
+        "item_id": "RH-R18-3",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-GXDXCT",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-GXDXCT",
+        "pred_secondary": [],
+        "pred_effect": "clarify",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-033QTE",
+        "reasoning": "INV-GXDXCT in FAM-033QTE already encodes the .gitignore exclusions, quality.yml site-build-check job, and ar-rh-proof-skeleton Pages ownership split. Updating INV-GXDXCT clarifies its stale leaf-05 phrasing ('removes its broken pages.yml') into the timeless architectural rule ('carries no GitHub Pages deployment workflow of its own')."
+      },
+      {
+        "item_id": "RH-R18-4",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-VGNZKV",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-VGNZKV",
+        "pred_secondary": [],
+        "pred_effect": "strengthen",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-033QTE",
+        "reasoning": "INV-VGNZKV in FAM-033QTE matches RH-R18-4 across config.mts, package.json, tokens.css, and the four Vue components, and RH-R18-4 extends ZoomTabs with outline-click, hash, and Back-Forward navigation. Updating INV-VGNZKV with effect='strengthen' captures this added ZoomTabs navigation requirement."
+      },
+      {
+        "item_id": "RH-R18-5",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-4QG397",
+        "hist_fams": [
+          "FAM-033QTE"
+        ],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-033QTE",
+        "reasoning": "Verified INV-V207JN covers compile_site validation, atomic staging, banner layout, and landing-index rendering in src/rh_pipeline/site/renderers.py, without covering stage mini-map SVG width budgets, middle-ellipsis truncation, tooltips, or unique clipPath/marker IDs. Minting a new invariant and overriding System-1 to join FAM-033QTE aligns with all other Phase 4 site-compiler invariants."
+      },
+      {
+        "item_id": "RH-R18-6",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-6RS2X5",
+        "hist_fams": [],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "UNGROUPED",
+        "pred_family_id": null,
+        "reasoning": "Neither INV-9NDAGK (validate/jargon.py), INV-HK005W (site/markdown_transforms.py), nor INV-N55EQ7 (general package ownership) covers the neutral rh_pipeline.markdown_mask same-length LF/CRLF masking primitives and mask_code_spans re-export. Because this module sits intentionally below both validate (FAM-S1B3TM) and site (FAM-033QTE), minting it as UNGROUPED fits existing cross-cutting invariants like INV-N55EQ7."
+      },
+      {
+        "item_id": "RH-R18-7",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-CDQEJK",
+        "hist_fams": [
+          "FAM-S1B3TM"
+        ],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_effect": "introduce",
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-S1B3TM",
+        "reasoning": "Verified INV-D1FB14, INV-ZN8F2W, INV-9NDAGK, and INV-HK005W do not enforce a fail-closed plain-text LaTeX rejection gate on Concept Card attributes (term, aliases, inline_glimpse) or explicit {{term:slug|display}} overrides. Minting this new invariant in FAM-S1B3TM accurately groups it with the Concept Card and jargon validator suite."
+      }
+    ]
+  }
+]

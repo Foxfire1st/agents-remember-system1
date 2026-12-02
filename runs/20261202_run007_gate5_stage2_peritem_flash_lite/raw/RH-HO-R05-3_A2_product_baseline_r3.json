@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-3",
+  "reasoning": "No existing invariant owns the fail-closed atomic compilation, rendering, and stale pruning guarantees for rh-build-site (verified across invariants and families in snapshot RH-HO-R05). Since this is a new capability/pipeline phase being introduced alongside sibling drafts in leaf RH-HO-R05, it must be minted as MINT_NEW and grouped into a PROPOSE_NEW_FAMILY or UNGROUPED (we propose a new family or keep ungrouped if appropriate, but PROPOSE_NEW_FAMILY matches multi-item leaf additions).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-S1B3TM",
+  "item_id": "RH-HO-R05-2",
+  "reasoning": "Candidate draft RH-HO-R05-2 introduces a pure Markdown transformation invariant for compiling explainer directives and glossaries in src/rh_pipeline/site/markdown_transforms.py. As no existing live invariant owns this rule, it is minted via MINT_NEW and joins live family FAM-S1B3TM, which governs explainer and directive resolution.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

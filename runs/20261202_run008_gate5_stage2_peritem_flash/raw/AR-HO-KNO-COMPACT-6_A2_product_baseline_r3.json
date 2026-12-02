@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-6",
+  "reasoning": "No existing live invariant owns resolving an omitted memoryRoot from contractPath or configured repo_id while refusing a bare repo_id inside a leaf enclosure: INV-4NNXH1 pairs an already-selected memoryRoot to its code repository, INV-KTGZFV governs MCP tool selector registration and token/description ceilings, INV-753SKJFF governs converted canonical root selection over legacy/DB roots, and INV-YHCVE3 governs task-scoped registered file-card reads. Neither FAM-TBXG7G (code-tree pairing/propagation), FAM-ZPQR9K (bounded FTS5/impact/records/dependent query views), nor FAM-7B6N3Y4Q (write/publication canonical root foundation) genuinely covers this standalone memoryRoot defaulting and enclosure-guard invariant, so it should be minted as MINT_NEW and UNGROUPED with no stale secondary targets.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

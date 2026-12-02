@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-L13a-1",
+      "reasoning": "INV-VGNZKV already owns the VitePress editorial light shell, MathJax 3 SVG configuration, VITEPRESS_BASE/title/sidebar header framing, and script-off Vue components under site/. The draft strengthens INV-VGNZKV by adding the 1:1 alignment requirement between unique Foundational Concepts sidebar /concepts/<slug> links and live docs/concepts/*.md (guarded by tests/unit/test_concept_corpus_alignment.py), while keeping its existing membership in FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

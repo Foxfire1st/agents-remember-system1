@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-3",
+  "reasoning": "No existing live invariant covers the re-derivation of each master's state from its task document during plans or reports, nor the rule that masters completed after their indexes were cached are reclaimed first with no guarantee while unreadable documents keep masters active. Verified against live invariants in the snapshot, this is a distinct rule requiring MINT_NEW and UNGROUPED placement.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

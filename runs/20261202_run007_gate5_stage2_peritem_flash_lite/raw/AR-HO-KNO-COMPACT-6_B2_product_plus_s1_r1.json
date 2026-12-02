@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-TBXG7G",
+  "item_id": "AR-HO-KNO-COMPACT-6",
+  "reasoning": "Candidate AR-HO-KNO-COMPACT-6 refines the code-tree auto-pairing and memoryRoot resolution rules established by INV-4NNXH1 under family FAM-TBXG7G by specifying contractPath/repo_id handling and leaf-enclosure guards.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-4NNXH1"
+}

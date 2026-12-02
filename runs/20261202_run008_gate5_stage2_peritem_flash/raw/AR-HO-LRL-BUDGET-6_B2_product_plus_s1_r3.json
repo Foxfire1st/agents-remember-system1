@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-6",
+  "reasoning": "No live invariant owns stating the served master claim across all six review-open routes and forwarding it to cold side-build children for index attribution: INV-8JNQJQ governs cold-pair child process isolation and SIDES error ordering, INV-AYMK61 governs cache identity keys, INV-5SX7YZ governs per-destination build locks, and INV-1VRJ6K governs stage telemetry without affecting cache attribution. No existing live family covers master-scoped index cache budgeting either (FAM-2HBJREC2 governs unchanged-path realization context, FAM-XZ5BR65G governs delivered/historical comparison selection, FAM-4ZNEN9 governs live reviewer input reuse, and FAM-K65H24 governs settings maxRounds rather than index cache eviction). Because AR-HO-LRL-BUDGET-6 feeds master claims into AR-HO-LRL-BUDGET-5 and operates jointly with siblings AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 to define master-attributed cache budgeting and eviction, it should mint a new invariant and propose a new family with its leaf siblings.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

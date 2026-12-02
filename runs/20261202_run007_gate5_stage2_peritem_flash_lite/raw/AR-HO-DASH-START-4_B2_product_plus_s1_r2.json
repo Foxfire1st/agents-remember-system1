@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-4",
+  "reasoning": "The draft clarifies INV-HFREW1 by explicitly noting that the second copy loaded status is derived from the launch's exclusion record or from its ACP instruction giving the session the request's servers alone, while keeping the family FAM-QDEPNF.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-HFREW1"
+}

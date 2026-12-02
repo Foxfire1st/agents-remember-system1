@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "Live invariant INV-FRMTDQ already owns the exact guarantee, title, and applicability for the certification-profile consumer declaration and DependencyOwnershipGraph resolution; the draft updates the post-repair observed/declared consumer count from 196 to 197 after L10 added mcp/tests/test_tool_progress.py and commit 9366a2c17 declared it. Sibling invariants INV-YYFPVG (layers.toml consumers) and INV-W6KWXS (integration guard checks without a hardcoded count) remain current and non-conflicting. INV-FRMTDQ is not a member of any live family, and no existing family (such as FAM-DBX1PN for test-evidence catalogs or FAM-Z69A94 for Python runtime) covers this guarantee, so it stays UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

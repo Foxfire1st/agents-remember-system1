@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-1",
+      "reasoning": "No live invariant owns shared effective_compact defaulting impact and dependent to compact=true, returning full shapes for compact=false, and binding the resolved boolean in the impact continuation digest; INV-DGH0R7 (in FAM-C20KNR) only governs DependentRead.include_moving_commit, and INV-FM7P08 (in FAM-ZPQR9K) governs bounded query view contracts. Propose a new family with AR-HO-KNO-COMPACT-3 around effective_compact and compact tool-layer view shaping in record_compact.py.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-2",
+      "reasoning": "INV-4BJMGY already owns the guarantee that all eight non-Bootstrap roles name knowledge_read and role-appropriate views in Tier-1 capsules within all 37 compiled capsule ceilings and wire token ceilings without touching Bootstrap, core/every-role.md, or operations/coordination.md. This draft strengthens INV-4BJMGY with Reviewer's single code-lane impact sweep (compact default) plus memory-lane dependent(staleOnly=true) and Curator's batched recordIds (up to 25), keeping INV-4BJMGY ungrouped as no live family covers Tier-1 knowledge_read cues.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4BJMGY"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-3",
+      "reasoning": "No live invariant owns record(compact=true) preserving identities, paths, locators, and currentness states while bounding timeline and list sections inside 5,000 tokens in mcp/tools/knowledge.py and record_compact.py; INV-AJBF9F covers record-view link assessment and dashboard parity, INV-AE005N covers named-row projections, and INV-HYYYX5/INV-CFECGB cover legacy tree_read bounds and early transport refusals. Belongs with AR-HO-KNO-COMPACT-1 in a new family governing effective_compact and compact tool-layer shaping.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-4",
+      "reasoning": "INV-FM7P08 (member of live FAM-ZPQR9K) already owns the bounded query view contract for impact, search, verbatim batch records (with inline staleAnchors when stale > 0), and compact dependent. This draft strengthens INV-FM7P08 to reflect compact-by-default impact and dependent (preserving explicit compact=false) and bounded record(compact=true), remaining in FAM-ZPQR9K.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-5",
+      "reasoning": "INV-KTGZFV (member of live FAM-ZPQR9K) already owns keeping knowledge_read as one read-only MCP tool with minimal selector parameters within CAP-L4 role byte budgets, the 500-character raw description ceiling, and the 5,000-token tool-answer exception. This draft clarifies the selector contract by placing view before optional memoryRoot (resolved from contractPath or repo_id) and making compact nullable (bool | None = None) with zero added parameters, remaining in FAM-ZPQR9K.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-KTGZFV"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-6",
+      "reasoning": "Neither INV-4NNXH1 (in FAM-TBXG7G, pairing a known memoryRoot to its code repository) nor INV-753SKJFF (in FAM-7B6N3Y4Q, canonical published-intent root selection) owns knowledge_read's omitted-memoryRoot resolution from contractPath or configured repo_id with a leaf-enclosure guard refusing bare repo_id in knowledge_read_defaults.py. Neither FAM-TBXG7G nor FAM-7B6N3Y4Q covers this input-defaulting and enclosure isolation guarantee, so it is UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-7",
+      "reasoning": "INV-YSQJ5K already owns the guarantee across the exact same Tier-2 references (commands.md, use.md), plan-review criteria, curator family obligations, and brief/impact templates documenting all eleven knowledge_read views and anti-overreach boundaries. This draft strengthens INV-YSQJ5K to document optional memoryRoot, compact=true defaults on impact and dependent (with explicit compact=false overrides), bounded record(compact=true), single impact sweeps, and batched recordIds up to 25, remaining UNGROUPED as no live family covers Tier-2 knowledge_read manuals.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-YSQJ5K"
+    }
+  ]
+}

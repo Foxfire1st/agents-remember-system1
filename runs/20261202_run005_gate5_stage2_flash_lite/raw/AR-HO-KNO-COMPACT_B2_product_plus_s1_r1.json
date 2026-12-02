@@ -1,0 +1,89 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-1",
+      "reasoning": "Verified against INV-FM7P08, INV-DGH0R7, and FAM-ZPQR9K. effective_compact defaults impact and dependent to compact=true, preserving explicit compact=false and binding the resolved boolean in the continuation digest.",
+      "secondary_target_inv_ids": [
+        "INV-DGH0R7"
+      ],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N36SWD",
+      "item_id": "AR-HO-KNO-COMPACT-2",
+      "reasoning": "Verified against INV-4BJMGY and FAM-N36SWD. Tier-1 role capsules for all eight non-Bootstrap roles name knowledge_read and role-appropriate views within all 37 compiled capsule ceilings and wire ceilings without touching Bootstrap, every-role.md, or coordination.md.",
+      "secondary_target_inv_ids": [
+        "INV-7RHM8E"
+      ],
+      "target_inv_id": "INV-4BJMGY"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-3",
+      "reasoning": "No existing invariant explicitly owns record(compact=true) bounding large records inside 5,000 tokens while keeping identities, paths, locators, and currentness states. Minted new under FAM-ZPQR9K.",
+      "secondary_target_inv_ids": [
+        "INV-FM7P08",
+        "INV-KTGZFV"
+      ],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-4",
+      "reasoning": "Verified against INV-FM7P08 and FAM-ZPQR9K. knowledge_read serves bounded impact, search, verbatim batch records, dependent, and record(compact=true) views satisfying token budgets and field contracts.",
+      "secondary_target_inv_ids": [
+        "INV-KTGZFV"
+      ],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-5",
+      "reasoning": "Verified against INV-FM7P08, INV-KTGZFV, and FAM-ZPQR9K. Tool exception ceilings and parameter validation.",
+      "secondary_target_inv_ids": [
+        "INV-KTGZFV"
+      ],
+      "target_inv_id": "INV-KTGZFV"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N36SWD",
+      "item_id": "AR-HO-KNO-COMPACT-6",
+      "reasoning": "Verified against INV-YSQJ5K, INV-A3XH71, and FAM-N36SWD. Documentation and tier-2 templates covering all knowledge_read views.",
+      "secondary_target_inv_ids": [
+        "INV-A3XH71"
+      ],
+      "target_inv_id": "INV-YSQJ5K"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "C20KNR",
+      "item_id": "AR-HO-KNO-COMPACT-7",
+      "reasoning": "Verified against INV-DGH0R7 and FAM-C20KNR. include_moving_commit opt-out skipping history walks in compact reads while preserving attribution.",
+      "secondary_target_inv_ids": [
+        "INV-FM7P08"
+      ],
+      "target_inv_id": "INV-DGH0R7"
+    }
+  ]
+}

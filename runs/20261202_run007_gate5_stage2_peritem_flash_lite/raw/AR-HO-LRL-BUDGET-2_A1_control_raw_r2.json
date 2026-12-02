@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-2",
+  "reasoning": "No existing live invariant in the snapshot covers the cache reporting its total, budget, repository-qualified usage, state, and eviction decisions read-only. Therefore, AR-HO-LRL-BUDGET-2 is minted as a new invariant (MINT_NEW, effect: introduce) and proposed as part of a new family for the AR-HO-LRL-BUDGET leaf.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

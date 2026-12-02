@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DEP-L20-1",
+  "reasoning": "Live invariant INV-FRMTDQ already owns this exact guarantee (title, applicability, and core rule that certification-profile declared test consumers match the source-observed set so DependencyOwnershipGraph resolves it without lifecycle-consumer-mismatch), and the draft revises the observed consumer count and provenance from 196 to 197 after L10 added mcp/tests/test_tool_progress.py. Sibling invariants INV-YYFPVG (layers.toml consumers), INV-W6KWXS (integration guard enforcement), and INV-BXWQRD (surviving rail list and lane catalogs) govern distinct guarantees and remain valid. No live family in the snapshot (including FAM-DBX1PN and FAM-Z69A94) covers this dependency-ownership profile consumer declaration, matching INV-FRMTDQ's ungrouped status.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-FRMTDQ"
+}

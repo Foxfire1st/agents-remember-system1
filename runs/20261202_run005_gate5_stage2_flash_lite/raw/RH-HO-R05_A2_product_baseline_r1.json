@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-HO-R05-1",
+      "reasoning": "No existing live invariant covers dual-repo CI site-build-check, gitignored generated outputs and Pages deployment split across rh-proof-skeleton and ar-rh-proof-skeleton. It joins FAM-AWJSBW as part of pipeline verification and quality checks.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-R05-2",
+      "reasoning": "No existing live invariant covers fail-closed concept directive expansion, ZoomTabs and page glossary transforms in markdown_transforms.py. It joins FAM-S1B3TM as part of explainer and validator suite transforms.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZD4QRG",
+      "item_id": "RH-HO-R05-3",
+      "reasoning": "No existing live invariant covers fail-closed atomic rh-build-site compilation, rendering and stale pruning in compiler.py and renderers.py. It joins FAM-ZD4QRG as part of the deterministic build and extraction pipeline.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-HO-R05-4",
+      "reasoning": "No existing live invariant covers VitePress editorial light shell, MathJax 3 SVG, and script-off Vue components (VerificationBanner, ConceptReveal, ConceptHover, ZoomTabs). Minted as new ungrouped invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

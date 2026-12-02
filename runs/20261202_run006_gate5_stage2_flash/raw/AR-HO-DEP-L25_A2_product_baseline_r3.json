@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "Live invariant INV-QBWBNV already owns the serving-layer injected-port and no-upward-import rule guarded by mcp/tests/test_provider_limit_layering.py for serving/_app_lifespan.py, and AR-HO-DEP-L25-1 strengthens it by routing both usage reads and turn-end reads through the injected host with no bridge module import and asserting both in that test. INV-QBWBNV is standalone in the snapshot and no live family (including FAM-FD58VB or FAM-Y44NA4) covers this layer-port boundary, so it remains UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ]
+}

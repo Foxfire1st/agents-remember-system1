@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-README-1",
+      "reasoning": "Candidate RH-HO-README-1 clarifies live invariant INV-VGNZKV under family FAM-033QTE by detailing the compact navbar siteTitle and 272px sidebar header layout alongside MathJax 3 SVG and Vue components.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

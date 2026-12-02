@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-4",
+  "reasoning": "Candidate draft AR-HO-DASH-START-4 expands the derivation mechanism of existing invariant INV-HFREW1 in family FAM-QDEPNF by incorporating ACP instruction sources. Therefore, it updates INV-HFREW1 under UPDATE_EXISTING with strengthen effect and joins FAM-QDEPNF via JOIN_EXISTING.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-HFREW1"
+}

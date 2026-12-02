@@ -1,0 +1,54 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-61DY2V",
+      "item_id": "BLIND-BUG-L78-1",
+      "reasoning": "Introduces commit-check isolation recovery taking back only its own hook run's gate entry, verified against FAM-61DY2V for gated leaf publication.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-1SEJYW",
+      "item_id": "BLIND-BUG-L78-2",
+      "reasoning": "Introduces restoration and cancel precheck refusal of a recorded stash not parked by the current sync side, extending FAM-1SEJYW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-1SEJYW",
+      "item_id": "BLIND-BUG-L78-3",
+      "reasoning": "Introduces complete own-park recorded stash restoration proof comparison against computable native reapply results, aligning with FAM-1SEJYW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-1SEJYW",
+      "item_id": "BLIND-BUG-L78-4",
+      "reasoning": "Introduces sync push parking recording rules ensuring only the push's created stash entry is recorded, fitting FAM-1SEJYW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-1SEJYW",
+      "item_id": "BLIND-BUG-L78-5",
+      "reasoning": "Introduces repository-locked single-product stash drop execution by commit with stack consistency retries, supported by FAM-1SEJYW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

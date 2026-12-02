@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-5",
+  "reasoning": "No live invariant owns cold-host provisioning on Bootstrap's launcher options view: INV-D3VXYX governs cold Bootstrap role-start dispatch scaffold/host preparation, INV-RQ2ZB8 governs catalog resolution and saved-part fallback, INV-QZKWWY governs options disconnect cancellation, and INV-96C24X governs dashboard CLI start commands, all of which remain valid alongside this rule. Neither FAM-QDY93G (build-owned host lifecycle across install/dashboard CLI/explicit provision), FAM-N17BB4 (choice resolution against host offerings), nor FAM-RT2XDA (launcher strip layout, error line, and result/capacity behavior) covers first-run provisioning from a cold Bootstrap options view, so like INV-D3VXYX and INV-RQ2ZB8 this is ungrouped.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

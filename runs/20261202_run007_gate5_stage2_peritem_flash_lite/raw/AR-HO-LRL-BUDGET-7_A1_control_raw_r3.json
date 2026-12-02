@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "reasoning": "No existing live invariant covers the guarantee that cache build locks, directory guard, reuse by memory-tree key, private namespace, zero-byte usage marker, and non-eviction of built/opened files remain unchanged under budget changes (verified against snapshot knowledge/invariants/ and knowledge/families/).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

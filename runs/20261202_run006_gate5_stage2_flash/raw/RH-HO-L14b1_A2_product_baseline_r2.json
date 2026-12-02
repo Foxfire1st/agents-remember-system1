@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b1-1",
+      "reasoning": "INV-QDCDJD already owns the XML-parsed SVG quality gate (viewBox, title/desc, unique IDs, 10.5px font floor, and stale-checked temporary allowlist) across src/rh_pipeline/validate/svg.py, src/rh_pipeline/cli/validate.py, and src/rh_pipeline/site/compiler.py. The draft strengthens INV-QDCDJD by shrinking the temporary exception from fifteen Stage 03-07 asset keys to six Stage 06-07 asset keys, while keeping its existing live family FAM-S1B3TM (no other live invariant references the allowlist size or stage range).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ]
+}

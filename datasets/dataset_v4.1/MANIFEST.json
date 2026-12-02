@@ -1,0 +1,212 @@
+{
+  "schema": "ar-spec-relation-v4-binary/v4.1",
+  "parent_schema": "ar-spec-relation-v4-binary/v4-final",
+  "all_records_sha256": "d161c9b8b5d56e2510fd7907289ca8dd8584e328deac508aef76d20db95757eb",
+  "val_live_fingerprint_sha256": "9c1e362423a9319c13d59aa4add9402583e6f0be3ea743b90360ad7bc690f787",
+  "val_live_labels_and_texts_unchanged_vs_v4": true,
+  "val_live_metadata_note": "Labels, pair_ids, inv_ids, texts, and architect_dissent flags are unchanged vs v4-final; records gained `in_spot_check_100` boolean metadata.",
+  "cutoff": {
+    "repo": "ar-agents-remember",
+    "commit_sha": "efc680322",
+    "commit_date": "2026-11-28 22:38:17 +0100",
+    "post_cutoff_excluded_transitions": 27,
+    "post_cutoff_excluded_live_pairs": 5,
+    "rh_proof_skeleton_records": 0,
+    "blind_holdout_policy": "All ar-agents-remember commits strictly after efc680322 (2026-11-29 onward) AND all ar-rh-proof-skeleton commits are 100% excluded from dataset_v4."
+  },
+  "rubric": {
+    "1": "SAME_GUARANTEE_TARGET — same subject, trigger, outcome (even with differing detail), mechanism replacement for the same promise, or full subsumption where one rule's whole obligation lies inside the other.",
+    "0": "DISTINCT_COEXISTS — different config key, tool/parameter, actor/role, lifecycle phase/branch, or two bundles sharing only one secondary clause while owning distinct primary obligations.",
+    "-1": "AMBIGUOUS_DROP — excluded from train/val (saved transparently in dropped_records.json)."
+  },
+  "provenance_honesty_note": "All automated 2-pass adjudications use dual-order Gemini (`pro` forward + `flash` swapped-order). Because both models belong to the Gemini family, they are explicitly labeled `dual-order Gemini` (NOT independent cross-family multi-pass). Cross-family verification comes from peer-architect audits (Claude Opus, DeepSeek, Riemann) and the developer human spot-check (`17 dissent + 100 stratified`).",
+  "id_disjoint_pools": {
+    "record_ids_train": 365,
+    "record_ids_val_hist": 101,
+    "record_ids_val_live": 202,
+    "overlap_train_val_hist": 0,
+    "overlap_train_val_live": 0,
+    "overlap_val_hist_val_live": 0,
+    "overlap_leaf_train_val_hist": 0,
+    "overlap_exact_text_val_hist_val_live": 0,
+    "cluster_conflicts": 0
+  },
+  "total_records": 973,
+  "counts_by_split": {
+    "train": {
+      "SAME_GUARANTEE_TARGET": 440,
+      "DISTINCT_COEXISTS": 268
+    },
+    "val_hist": {
+      "SAME_GUARANTEE_TARGET": 53,
+      "DISTINCT_COEXISTS": 48
+    },
+    "val_live": {
+      "SAME_GUARANTEE_TARGET": 42,
+      "DISTINCT_COEXISTS": 122
+    }
+  },
+  "counts_by_stratum": {
+    "contrastive_v3": {
+      "DISTINCT_COEXISTS": 38,
+      "SAME_GUARANTEE_TARGET": 77
+    },
+    "contrastive_v31": {
+      "DISTINCT_COEXISTS": 61,
+      "SAME_GUARANTEE_TARGET": 38
+    },
+    "contrastive_v4_hard": {
+      "SAME_GUARANTEE_TARGET": 12,
+      "DISTINCT_COEXISTS": 12
+    },
+    "hist_transition": {
+      "SAME_GUARANTEE_TARGET": 331
+    },
+    "mined_cross_id_supersedes_or_merge": {
+      "SAME_GUARANTEE_TARGET": 17
+    },
+    "retriever_adjudicated_neg": {
+      "DISTINCT_COEXISTS": 118
+    },
+    "retriever_adjudicated_pos": {
+      "SAME_GUARANTEE_TARGET": 13
+    },
+    "retriever_lower_adjudicated_neg": {
+      "DISTINCT_COEXISTS": 87
+    },
+    "retriever_lower_adjudicated_pos": {
+      "SAME_GUARANTEE_TARGET": 5
+    },
+    "val_live_adjudicated": {
+      "SAME_GUARANTEE_TARGET": 42,
+      "DISTINCT_COEXISTS": 122
+    }
+  },
+  "train_positive_stratum_breakdown": {
+    "total_train_pos": 440,
+    "same_id_revision": 280,
+    "same_id_revision_pct": 63.64,
+    "synthetic": 127,
+    "synthetic_pct": 28.86,
+    "real_diff_id": 33,
+    "real_diff_id_pct": 7.5,
+    "v4_real_diff_id_was": 16,
+    "note": "Real diff-ID train positives expanded from 16 (3.8%) in v4 via pre-cutoff supersedes/retire mining."
+  },
+  "revision_audit_summary": {
+    "active_hist_transitions": 331,
+    "audited_hist_transitions": 103,
+    "unaudited_hist_transitions": 228,
+    "unaudited_low_cos_lt_075": 0,
+    "v41_risk_revision_audit": {
+      "confirmed_1": 60,
+      "dropped_0": 2,
+      "dropped_disagree": 0
+    }
+  },
+  "v41_mined_cross_id_summary": {
+    "added_1": 17,
+    "rejected_0": 8,
+    "rejected_disagree": 5,
+    "rejected_cluster_conflict": 0,
+    "rejected_forbidden": 0
+  },
+  "negative_stratum_audit_rates": {
+    "overall": {
+      "neg_count": 438,
+      "audited_count": 438,
+      "audited_pct": 100.0
+    },
+    "by_stratum": {
+      "contrastive_v3": {
+        "neg_count": 38,
+        "audited_count": 38,
+        "audited_pct": 100.0
+      },
+      "contrastive_v31": {
+        "neg_count": 61,
+        "audited_count": 61,
+        "audited_pct": 100.0
+      },
+      "contrastive_v4_hard": {
+        "neg_count": 12,
+        "audited_count": 12,
+        "audited_pct": 100.0
+      },
+      "retriever_adjudicated_neg": {
+        "neg_count": 118,
+        "audited_count": 118,
+        "audited_pct": 100.0
+      },
+      "retriever_lower_adjudicated_neg": {
+        "neg_count": 87,
+        "audited_count": 87,
+        "audited_pct": 100.0
+      },
+      "val_live_adjudicated": {
+        "neg_count": 122,
+        "audited_count": 122,
+        "audited_pct": 100.0
+      }
+    },
+    "note": "Audited means dual-order Gemini (pro fwd + flash rev) adjudicated or peer-Architect reviewed; human spot-check (`17 + 100`) pending developer export."
+  },
+  "baselines": {
+    "train": {
+      "n": 708,
+      "pos": 440,
+      "neg": 268,
+      "all_zero_acc": 0.3785,
+      "all_one_acc": 0.6215,
+      "best_cosine_only_acc": 0.8206,
+      "best_cosine_only_thr": 0.8,
+      "best_cosine_only_f1": 0.8464,
+      "median_cos_pos": 0.8772,
+      "median_cos_neg": 0.7538,
+      "neg_pct_ge_080": 0.1381
+    },
+    "val_hist": {
+      "n": 101,
+      "pos": 53,
+      "neg": 48,
+      "all_zero_acc": 0.4752,
+      "all_one_acc": 0.5248,
+      "best_cosine_only_acc": 0.8416,
+      "best_cosine_only_thr": 0.805,
+      "best_cosine_only_f1": 0.8333,
+      "median_cos_pos": 0.9007,
+      "median_cos_neg": 0.7528,
+      "neg_pct_ge_080": 0.0833
+    },
+    "val_live": {
+      "n": 164,
+      "pos": 42,
+      "neg": 122,
+      "all_zero_acc": 0.7439,
+      "all_one_acc": 0.2561,
+      "best_cosine_only_acc": 0.7683,
+      "best_cosine_only_thr": 0.805,
+      "best_cosine_only_f1": 0.5,
+      "median_cos_pos": 0.7917,
+      "median_cos_neg": 0.7641,
+      "neg_pct_ge_080": 0.1393
+    }
+  },
+  "human_spot_check_plan": {
+    "dissent_pairs": 17,
+    "val_live_dissent_pairs": 10,
+    "stratified_random_pairs": 100,
+    "total_human_queue": 117,
+    "queue_file": "stratified_spot_check_100.json",
+    "html_viewer": "review_controls.html",
+    "export_file": "developer_controls_v41.json",
+    "status": "partial_exported_n31",
+    "exported_summary": {
+      "total_judged": 31,
+      "dissent_17_unblinded": {"judged": 17, "agreed_majority_0": 15, "dropped_minus1": 2, "agreed_deepseek_1": 0, "dropped_pair_ids": ["V4R2-LIV-0372", "V4R2-LIV-0428"]},
+      "stratified_blind_random": {"judged": 14, "agreed": 14, "agreement_rate": 1.0, "one_sided_95_lower_bound": 0.8074}
+    }
+  },
+  "dropped_records_count": 61,
+  "split_exclusions_ledger_rows": 94
+}

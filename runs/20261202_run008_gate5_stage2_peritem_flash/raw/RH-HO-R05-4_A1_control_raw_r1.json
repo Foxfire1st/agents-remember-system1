@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-4",
+  "reasoning": "No live invariant in the snapshot covers the VitePress configuration, MathJax 3 SVG math setup, light-monograph palette, or accessible script-off Vue components under site/; existing invariants govern only src/rh_pipeline structure (INV-N55EQ7, INV-SVRW7Z), Phase 0 audit (FAM-AWJSBW), Phase 1 extraction (FAM-ZD4QRG), and rh-validate (FAM-S1B3TM, e.g., INV-9NDAGK and INV-H9CTX9). None of the three live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) covers VitePress site presentation or UI components, and no existing invariant conflicts with or is rendered stale by this draft. Because RH-HO-R05-4 forms a cohesive static-site pipeline with sibling leaf drafts RH-HO-R05-1, RH-HO-R05-2, and RH-HO-R05-3, it should be minted as MINT_NEW with PROPOSE_NEW_FAMILY.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

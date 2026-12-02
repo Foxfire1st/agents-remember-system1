@@ -1,0 +1,84 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R06-Stage00-1",
+      "reasoning": "Exact guarantee already owned by live invariant INV-V207JN under live family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-V207JN"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZD4QRG",
+      "item_id": "RH-R06-Stage00-2",
+      "reasoning": "Draft clarifies stage map loading for the 8-stage condensed map, refining live invariant INV-Y5X0FK under live family FAM-ZD4QRG.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-Y5X0FK"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-3",
+      "reasoning": "Exact guarantee already owned by live invariant INV-MVJ01Q under live family FAM-AWJSBW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-MVJ01Q"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-4",
+      "reasoning": "Exact guarantee already owned by live invariant INV-ZSMC71 under live family FAM-AWJSBW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-ZSMC71"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-5",
+      "reasoning": "Exact guarantee already owned by live invariant INV-YAHFY5 under live family FAM-AWJSBW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-YAHFY5"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW",
+      "item_id": "RH-R06-Stage00-6",
+      "reasoning": "Exact guarantee already owned by live invariant INV-VAZE4Y under live family FAM-AWJSBW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VAZE4Y"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-R06-Stage00-7",
+      "reasoning": "Exact guarantee already owned by live invariant INV-VGNZKV under live family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-R06-Stage00-8",
+      "reasoning": "No existing live invariant covers read-only pre-leaf upstream freshness triage (rh-check-upstream), so it is minted as a new invariant and proposed in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

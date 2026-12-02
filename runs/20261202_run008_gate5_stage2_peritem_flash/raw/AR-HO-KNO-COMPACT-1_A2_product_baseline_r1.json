@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "reasoning": "No live invariant owns the shared effective_compact resolution of ReadToolRequest.compact where impact and dependent default to compact=true, explicit compact=false restores the full shape, and the impact continuation digest binds the resolved boolean; INV-FM7P08 covers bounded view output contracts and INV-DGH0R7 governs include_moving_commit defaulting to True rather than ReadToolRequest.compact defaults or continuation binding. None of INV-FM7P08, INV-DGH0R7, or INV-KTGZFV conflict with or are invalidated by this rule, and live family FAM-ZPQR9K covers bounded knowledge_read query views and selector contracts.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

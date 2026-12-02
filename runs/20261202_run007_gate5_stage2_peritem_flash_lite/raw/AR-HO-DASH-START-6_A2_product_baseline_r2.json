@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-RT2XDA",
+  "item_id": "AR-HO-DASH-START-6",
+  "reasoning": "No existing live invariant covers Bootstrap as a free agent in the dashboard role launcher with standard choices, parentless selection, and bound task absence; it is minted as MINT_NEW and joins live family FAM-RT2XDA which governs role launcher structure, options, and startup behavior.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

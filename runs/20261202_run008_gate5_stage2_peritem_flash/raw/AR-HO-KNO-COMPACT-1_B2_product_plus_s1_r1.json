@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "reasoning": "No live invariant owns ReadToolRequest.compact defaulting to true for impact and dependent via shared effective_compact with compact=false full-shape fallback and impact continuation digest binding: INV-FM7P08 covers the bounded view contracts/budgets, INV-KTGZFV covers MCP selector registration and ceilings, and INV-DGH0R7 covers include_moving_commit defaulting in marks.py rather than tool-request compact defaulting. Minting this rule under live family FAM-ZPQR9K (\"Bounded drafting and verification queries on knowledge_read\") fits its guarantee alongside INV-FM7P08 and INV-KTGZFV, whereas FAM-C20KNR is scoped to single-open tree reuse, per-call caching, pre-filtering, and moving-commit opt-out.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

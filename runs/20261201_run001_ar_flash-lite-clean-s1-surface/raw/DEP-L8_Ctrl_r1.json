@@ -1,0 +1,75 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-1",
+      "reasoning": "Updates existing Pyright tooling invariants (such as INV-EQMWCB and INV-45HR10 under FAM-WDBEQS) to Pyrefly integration across local hooks, quality planning, certification, and documentation.",
+      "secondary_target_inv_ids": [
+        "INV-EQMWCB",
+        "INV-45HR10"
+      ],
+      "target_inv_id": "INV-EQMWCB"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-2",
+      "reasoning": "Replaces INV-EQMWCB under FAM-WDBEQS with the new Pyrefly root configuration [tool.pyrefly] excluding nested environments while keeping tracked Python files.",
+      "secondary_target_inv_ids": [
+        "INV-EQMWCB"
+      ],
+      "target_inv_id": "INV-EQMWCB"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-3",
+      "reasoning": "Replaces INV-45HR10 under FAM-WDBEQS for Pyrefly CLI file-list executions respecting project-excludes.",
+      "secondary_target_inv_ids": [
+        "INV-45HR10"
+      ],
+      "target_inv_id": "INV-45HR10"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "DEP-L8-4",
+      "reasoning": "Establishes a new invariant for zero Pyrefly errors across the entire tracked Python tree with bounded suppressions, as no prior live invariant covers this exact verification result.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-5",
+      "reasoning": "Replaces Pyright configuration invariant under FAM-WDBEQS with the new repository-wide Pyrefly configuration in pyproject.toml.",
+      "secondary_target_inv_ids": [
+        "INV-EQMWCB"
+      ],
+      "target_inv_id": "INV-EQMWCB"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-98S8TF",
+      "item_id": "DEP-L8-6",
+      "reasoning": "Updates hook execution and cache details extending INV-AFVK1G, keeping it aligned under family FAM-98S8TF or appropriate test/hook grouping.",
+      "secondary_target_inv_ids": [
+        "INV-AFVK1G"
+      ],
+      "target_inv_id": "INV-AFVK1G"
+    }
+  ]
+}

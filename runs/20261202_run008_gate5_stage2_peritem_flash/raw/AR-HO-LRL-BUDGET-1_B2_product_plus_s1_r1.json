@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "reasoning": "No live invariant owns master-scoped byte-budget eviction for the derived knowledge-index cache (`INV-2B865P` prunes build temps, `INV-AYMK61` governs index reuse identity, `INV-5SX7YZ` covers build locks/directory guard, `INV-6WXVEA` covers OSError tolerance on concurrent deletion, and `INV-ANKVYJ` governs transcript log budgets), and none conflict with this rule. No live family covers knowledge-index cache budgeting (`FAM-K65H24` governs task-review settings budgets, `FAM-EASWS6` excludes eviction, and `FAM-1ZDJXHP4` covers disposable generated projections), while `AR-HO-LRL-BUDGET-1` forms a joint master-scoped cache-budget guarantee with its leaf siblings (`AR-HO-LRL-BUDGET-2` through `AR-HO-LRL-BUDGET-7`), warranting `PROPOSE_NEW_FAMILY`.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

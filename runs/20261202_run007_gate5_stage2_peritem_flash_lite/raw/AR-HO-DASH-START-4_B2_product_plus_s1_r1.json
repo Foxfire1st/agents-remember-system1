@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-4",
+  "reasoning": "Existing live invariant INV-HFREW1 already owns this exact core guarantee about the second-copy loading and task-server instructions. The draft updates INV-HFREW1 to specify that the second copy is derived either from the launch's exclusion record or from its ACP instruction, and remains part of the live family FAM-QDEPNF.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-HFREW1"
+}

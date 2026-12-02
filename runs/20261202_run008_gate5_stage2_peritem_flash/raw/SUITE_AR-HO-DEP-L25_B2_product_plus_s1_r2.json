@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "INV-QBWBNV already owns the serving-layer no-upward-import guarantee realized in serving/_app_lifespan.py and guarded by mcp/tests/test_provider_limit_layering.py. The draft strengthens INV-QBWBNV by requiring the serving lifespan to route both per-tick usage reads and turn-end reads through the injected host with no bridge module import, with both asserted by the layering test. It stays UNGROUPED because INV-QBWBNV belongs to no live family and FAM-FD58VB covers early limit resets and window-scoped suppressions rather than import layering boundaries.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ]
+}

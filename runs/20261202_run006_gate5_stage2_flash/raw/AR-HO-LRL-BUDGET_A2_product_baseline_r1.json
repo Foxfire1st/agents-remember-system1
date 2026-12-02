@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-1",
+      "reasoning": "No live invariant in the snapshot owns the byte-budget working-set eviction order across retired/completed vs. active masters, ceilings, guarantees, and shortfall reporting (INV-2B865P covers only build temporary files and explicitly excludes SQLite eviction, INV-5SX7YZ covers build/eviction locks, INV-6WXVEA covers concurrent deletion tolerance, and INV-AYMK61 covers index reuse identity). None of the live families in knowledge/families/ covers knowledge-index cache working-set budgeting, so this belongs in a new family with the other AR-HO-LRL-BUDGET items.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-2",
+      "reasoning": "No live invariant owns the read-only cache working-set budget report (total, budget, per-master repository-qualified usage/guarantee/ceiling/state, and last pass decisions) or the per-pass structured log line (INV-1VRJ6K, INV-GESG7R, and INV-EYDVZP govern the separate Intent review stage table and open log line, and INV-QQGSAN governs partial index enumeration flags). It joins the proposed new knowledge-index cache working-set budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-3",
+      "reasoning": "No live invariant owns re-deriving each cached index master's state from its own task document whenever a pass plans or a report is read (reclaiming completed masters first without a guarantee while keeping unreadable documents active); INV-SGG6XQ governs sprint task-document census traversal and INV-Y0S1BZ/INV-ZJTNZY govern retired master seat writes. It joins the proposed new knowledge-index cache working-set budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-4",
+      "reasoning": "No live invariant specifies the 16 GiB total, 2 GiB per-master guarantee, and 4 GiB per-master ceiling or their validation constraints for KnowledgeIndexCache (INV-ANKVYJ governs tool-log folder budgets of 256/64/8 MiB, INV-7RHM8E/INV-4HZG3V/INV-Y6GVZ7 govern wire_budget.py capsule token ceilings, and INV-F0WP8H governs suite case-count rails). It joins the proposed new knowledge-index cache working-set budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-5",
+      "reasoning": "No live invariant owns recording the served master (repository and sprint name) in a bounded sidecar per cached index on both reuse and build so shared trees count once in total and once per master (INV-AYMK61 covers index reuse identity and serving-digest metadata, and INV-8JNQJQ covers cold side-build subprocess isolation). It joins the proposed new knowledge-index cache working-set budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-6",
+      "reasoning": "No live invariant owns propagating the served master claim across all review-open routes (live, drafted, recorded reopen, delivered comparison, legacy recorded range, and contract-bound source realization) and into cold side-build child processes (INV-8JNQJQ governs cold pair child builds and SIDES error ordering, INV-8Q6DZTDB/INV-NW4H6C/INV-9NCBGQSY/INV-HAJ9SH govern delivered/legacy/reopen comparison selection, and INV-9ECAFVTQ/INV-RS0EVBHD govern unchanged realization links). It joins the proposed new knowledge-index cache working-set budget family with AR-HO-LRL-BUDGET-1..5.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

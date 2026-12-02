@@ -1,0 +1,37 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "Live invariant INV-0GPNBS already guarantees the exact same rule under identical applicability: preserving actual seat identity on a registered Bootstrap success response and publishing dashboardAddress only when the dashboard answers (reporting non-answering/failed state instead). INV-0GPNBS has no family in the snapshot and no live family (such as FAM-RT2XDA or FAM-8SX6BT) genuinely covers Bootstrap continuation address truth.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "Live invariant INV-85VB61 owns unbound MCP role_start and parentless start behavior, currently stating that unbound role_start delegates to the dashboard start function; AR-HO-DASH-START-2 replaces that behavior so unbound tool servers refuse role_start with caller-has-no-binding and a dashboard pointer while keeping role_message refused and starting all free seats (including Bootstrap) from the dashboard role launcher. INV-85VB61 already belongs to live family FAM-CR0HHJ, which still genuinely covers enforcing one host-owned parentless launch plane.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "Live invariant INV-HFREW1 owns deriving the second-copy warning from the launch receipt; AR-HO-DASH-START-3 refines it so a seat started with a task server carries the receipt-derived warning unless the exclusion record or an ACP instruction keeps the ambient copy out, and a seat with no task server carries no warning. INV-ZKEF8F and INV-EMEW6K conflict/become partially stale because they state that ACP harnesses (e.g., Hermes) cannot suppress the second copy and always warn; INV-HFREW1 stays in live family FAM-QDEPNF.",
+      "secondary_target_inv_ids": [
+        "INV-ZKEF8F",
+        "INV-EMEW6K"
+      ],
+      "target_inv_id": "INV-HFREW1"
+    }
+  ]
+}

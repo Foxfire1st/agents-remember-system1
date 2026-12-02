@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZD4QRG",
+      "item_id": "RH-HO-R05-1",
+      "reasoning": "RH-HO-R05-1 introduces CI static-site build checks and pages.yml deployment split across repos, which is a new dual-repo operational and verification guarantee not covered by existing invariants (closest is FAM-ZD4QRG/FAM-S1B3TM pipeline workflows).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-R05-2",
+      "reasoning": "RH-HO-R05-2 covers pure Markdown transformation functions compiling explainer directives, zoom sections, and page glossaries with fail-closed site directive error handling, joining FAM-S1B3TM as a new core explainer transform guarantee.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-R05-3",
+      "reasoning": "RH-HO-R05-3 details fail-closed atomic site compilation, rendering, and stale file pruning across site CLI and modules, extending FAM-S1B3TM's suite into static site generation.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-4",
+      "reasoning": "RH-HO-R05-4 defines the VitePress site configuration, MathJax 3 SVG rendering, editorial light theme, and script-off Vue components, representing a distinct frontend monograph layer proposed as a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

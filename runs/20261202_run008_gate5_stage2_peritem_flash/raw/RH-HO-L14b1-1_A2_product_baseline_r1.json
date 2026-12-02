@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-S1B3TM",
+  "item_id": "RH-HO-L14b1-1",
+  "reasoning": "INV-QDCDJD already owns the XML-parsed SVG quality gate and stale-checked temporary allowlist over docs/assets/**/*.svg; RH-HO-L14b1-1 updates and strengthens that same guarantee by shrinking the temporary allowlist from fifteen Stage 03-07 keys to six Stage 06-07 keys. INV-QDCDJD belongs to live family FAM-S1B3TM, which governs rh-validate SVG quality enforcement, and no other live invariant in the snapshot encodes the allowlist count or conflicts with this update.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-QDCDJD"
+}

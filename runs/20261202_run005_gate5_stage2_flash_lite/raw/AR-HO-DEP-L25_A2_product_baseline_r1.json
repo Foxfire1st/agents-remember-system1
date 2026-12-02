@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "Existing invariant INV-QBWBNV already covers the rule that the serving layer declares required ports without upward imports; AR-HO-DEP-L25-1 strengthens and clarifies this for serving lifespan usage reads and turn ends verified by test_provider_limit_layering.py.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ]
+}

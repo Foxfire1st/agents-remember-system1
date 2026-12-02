@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-README-1",
+      "reasoning": "INV-VGNZKV already owns the core guarantee for site/docs/.vitepress/config.mts, MathJax 3 SVG rendering, VITEPRESS_BASE, editorial light tokens, and the four script-off-readable Vue components; the draft strengthens INV-VGNZKV by adding the compact navbar siteTitle ('RH Proof Explainer') framed inside the 272px sidebar header while retaining the full HTML title ('Riemann Hypothesis Proof Explainer'). INV-VGNZKV remains an existing member of live family FAM-033QTE, and no other invariants in the snapshot conflict or become stale.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

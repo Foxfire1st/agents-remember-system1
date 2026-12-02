@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-README-1",
+      "reasoning": "INV-VGNZKV already owns the exact VitePress site configuration, MathJax 3 SVG, light palette, and script-off Vue components guarantee across the same 7 files under site/. The draft strengthens INV-VGNZKV by adding the compact navbar siteTitle 'RH Proof Explainer' framed inside the 272px sidebar header while retaining the full HTML title 'Riemann Hypothesis Proof Explainer'. Keeping INV-VGNZKV in its live family FAM-033QTE preserves alignment with the Phase 4 static-site compiler and VitePress theme family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

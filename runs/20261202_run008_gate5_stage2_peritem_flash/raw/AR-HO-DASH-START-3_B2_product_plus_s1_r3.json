@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-3",
+  "reasoning": "INV-HFREW1 governs the per-agent secondCopyLoaded answer field and the first-message server-choice sentence (and INV-ZKEF8F covers the host 0.11.1 Codex/ACP/Pi exception), whereas AR-HO-DASH-START-3 introduces a distinct coexisting rule for the receipt-derived second-copy warning on seats with a task server, its suppression via exclusion record or ACP instruction, and omitting the warning when no task server is present. Because no existing live invariant owns this warning rule or conflicts with it, it is minted as MINT_NEW and joins live family FAM-QDEPNF, whose guarantee covers truthful per-launch product-tool exclusion and protective second-copy disclosure alongside INV-HFREW1, INV-EMEW6K, and INV-ZKEF8F.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

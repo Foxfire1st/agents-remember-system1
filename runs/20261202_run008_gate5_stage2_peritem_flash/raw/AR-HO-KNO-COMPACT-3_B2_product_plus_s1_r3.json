@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "reasoning": "No live invariant in the snapshot owns record(compact=true) shaping large invariant, family, and dependent records inside the 5,000-token tool-layer bound: INV-FM7P08 covers impact, search, records, and compact dependent views, INV-KTGZFV and INV-CFECGB cover the 5,000-token knowledge_read exception ceiling, INV-AJBF9F covers record-view link assessment and dashboard parity, and INV-DGH0R7 covers include_moving_commit opt-out. Thus AR-HO-KNO-COMPACT-3 is a distinct coexisting rule minted as MINT_NEW with no conflicting invariants, and joins live family FAM-ZPQR9K, which owns bounded knowledge_read retrieval views within the 5,000-token ceiling alongside INV-FM7P08 and INV-KTGZFV.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

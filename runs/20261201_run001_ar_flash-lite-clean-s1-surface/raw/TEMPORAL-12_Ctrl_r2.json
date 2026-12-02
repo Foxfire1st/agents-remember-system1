@@ -1,0 +1,124 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-1",
+      "reasoning": "No existing live invariant governs declared dependency version ranges and weekly Renovate lockfile refresh schedules; verified across dependency configurations and workflows.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-23CS4N",
+      "item_id": "TEMPORAL-12-2",
+      "reasoning": "No existing live invariant mandates inert counting blob object URLs for jsdom in dashboard test bootstrap; minted as a new guarded test invariant under FAM-23CS4N.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-3",
+      "reasoning": "No existing live invariant covers the react-resizable-panels v4 Group/Panel/Separator contract and persistent user separator drag across dashboard panels.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-4",
+      "reasoning": "No existing live invariant documents the dependency doctrine policy and canvas kit byte totals across starters and techniques.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDY93G",
+      "item_id": "TEMPORAL-12-5",
+      "reasoning": "No existing invariant enforces typed HostPort access exclusively for agent host communication across roles and composition roots; joins FAM-QDY93G.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N17BB4",
+      "item_id": "TEMPORAL-12-6",
+      "reasoning": "Updates live invariant INV-JS6GJ7 as the bundled Paseo host contract, manifest, and lock pin @getpaseo/cli to 0.17.4; joins FAM-N17BB4.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-JS6GJ7"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-06ZJJ0",
+      "item_id": "TEMPORAL-12-7",
+      "reasoning": "No existing invariant defines tool progress as advisory and phase-scoped across failure/heartbeat boundaries; joins FAM-06ZJJ0.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-8",
+      "reasoning": "No existing live invariant specifies byte-identical dashboard lock retention for dependency families excluded from in-range refresh.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-23CS4N",
+      "item_id": "TEMPORAL-12-9",
+      "reasoning": "Clarifies and updates live invariant INV-C9JJFK regarding TypeScript 7 builds, explicit node types, and the single compiler-program test seam; joins FAM-23CS4N.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-C9JJFK"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-0W20JV",
+      "item_id": "TEMPORAL-12-10",
+      "reasoning": "Fully covered by existing live invariant INV-7QYXJP regarding shared sidebar toggle panel hiding and layout release; joins FAM-0W20JV.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-7QYXJP"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-23CS4N",
+      "item_id": "TEMPORAL-12-11",
+      "reasoning": "Fully covered by existing live invariant INV-K5MG2M governing the jsdom CSS.escape stand-in and CSSOM serialization under FAM-23CS4N.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-K5MG2M"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CSVQBJ",
+      "item_id": "TEMPORAL-12-12",
+      "reasoning": "Updates live invariant INV-QQ8TQ7 as the catalog tree-sitter pin is updated from 0.26.1 to 0.27.0 matching lock/wheel and read_anchors containment; joins FAM-CSVQBJ.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QQ8TQ7"
+    }
+  ]
+}

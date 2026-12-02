@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-FIRSTPRIN-1",
+      "reasoning": "INV-VGNZKV already owns the exact VitePress configuration, MathJax 3 SVG setup, editorial light palette, and four script-off Vue components guarantee across the same 7 files under site/. The candidate adds the ZoomTabs Level 1 contract (defaulting to 'first-principles' with legacy 'abitur' URL aliases) without contradicting any other invariant, and remains covered by live family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

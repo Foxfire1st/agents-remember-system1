@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-5",
+  "reasoning": "No existing live invariant covers a cold Bootstrap launcher options request provisioning the scaffold, runtime block, and host when absent or unreachable before returning the real catalog: INV-D3VXYX governs a cold Bootstrap role_start dispatch rather than the launcher options route, INV-RQ2ZB8 governs catalog reads and saved-part fallback for an already-configured runtime, and INV-GAZREV governs runtime_install. No live family genuinely covers this rule (FAM-QDY93G governs build-owned host install/CLI lifecycle, FAM-N17BB4 governs pre-create choice validation against offerings, and FAM-RT2XDA governs launcher strip UI presentation), so AR-HO-DASH-START-5 should be minted as new and proposed for a new family alongside its dashboard-Bootstrap siblings (such as AR-HO-DASH-START-6).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-5",
+  "reasoning": "No live invariant owns per-master attribution sidecars for shared knowledge-index cache budgeting: INV-AYMK61 governs index reuse identity and age/size eviction, INV-5SX7YZ and INV-8SMQAE govern build locks and in-process build joining, and INV-1VRJ6K and INV-8JNQJQ govern review-open stage tables and cold pair child builds without tracking served masters. None of those invariants conflict with or are rendered stale by recording masters in a bounded sidecar on reuse and build. Because no live family (including FAM-4ZNEN9 for live reviewer reuse and FAM-QWVGDSYX for landing provenance) covers shared cache master budgeting, while AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 jointly specify it, PROPOSE_NEW_FAMILY applies.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

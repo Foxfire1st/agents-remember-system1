@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-TBXG7G",
+  "item_id": "AR-HO-KNO-COMPACT-6",
+  "reasoning": "Candidate draft AR-HO-KNO-COMPACT-6 refines the existing memoryRoot pairing and leaf enclosure guards covered by live invariant INV-4NNXH1 within family FAM-TBXG7G.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-4NNXH1"
+}

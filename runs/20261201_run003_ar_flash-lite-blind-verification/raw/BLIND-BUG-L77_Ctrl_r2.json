@@ -1,0 +1,65 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N6S3XT",
+      "item_id": "BLIND-BUG-L77-1",
+      "reasoning": "The candidate draft elaborates the acceptance relay paragraph and authority text regarding turn-end lines and hand-off lines. This refines existing live invariant INV-1ZKP4R and belongs to family FAM-N6S3XT.",
+      "secondary_target_inv_ids": [
+        "INV-1ZKP4R"
+      ],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N6S3XT",
+      "item_id": "BLIND-BUG-L77-2",
+      "reasoning": "The draft specifies which parent-line conditions apply across the Paseo plugin's parent line policy. This clarifies INV-1ZKP4R within family FAM-N6S3XT.",
+      "secondary_target_inv_ids": [
+        "INV-1ZKP4R"
+      ],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N6S3XT",
+      "item_id": "BLIND-BUG-L77-3",
+      "reasoning": "The draft provides an exhaustive restatement of the silent role-agent turn-end notification and wake policy. This clarifies and updates live invariant INV-1ZKP4R.",
+      "secondary_target_inv_ids": [
+        "INV-1ZKP4R"
+      ],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N6S3XT",
+      "item_id": "BLIND-BUG-L77-4",
+      "reasoning": "The draft specifies that turn ends giving the parent no line still write a left-alone row with parentLine 'none'. This clarifies INV-1ZKP4R and INV-CAAWDR.",
+      "secondary_target_inv_ids": [
+        "INV-1ZKP4R",
+        "INV-CAAWDR"
+      ],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N6S3XT",
+      "item_id": "BLIND-BUG-L77-5",
+      "reasoning": "The draft expands upon declared helper and background wait checks and their cap. This clarifies live invariant INV-CAAWDR.",
+      "secondary_target_inv_ids": [
+        "INV-CAAWDR"
+      ],
+      "target_inv_id": "INV-CAAWDR"
+    }
+  ]
+}

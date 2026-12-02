@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-STAGE07-1",
+      "reasoning": "RH-HO-STAGE07-1 matches live INV-VGNZKV across title, applicability, touched files, and core VitePress/MathJax/Vue component guarantees, strengthening it with the 8192 MB Node V8 heap cap on docs:build. INV-VGNZKV belongs to live family FAM-033QTE (Phase 4 deterministic static-site compiler, VitePress theme and dual-repo CI), which continues to cover this guarantee, and no other live invariants conflict or become stale.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

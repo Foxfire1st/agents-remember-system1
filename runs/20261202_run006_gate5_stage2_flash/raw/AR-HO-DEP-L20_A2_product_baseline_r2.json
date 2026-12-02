@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "Live invariant INV-FRMTDQ already owns this exact guarantee and applicability for mcp/certification-profile-v1.json and DependencyOwnershipGraph, so the draft updates INV-FRMTDQ to revise the source-observed consumer count from 196 to 197 (reflecting L10's mcp/tests/test_tool_progress.py and commit 9366a2c17) without conflicting with or staling INV-W6KWXS or INV-YYFPVG. INV-FRMTDQ belongs to no family in the snapshot and no live family (including FAM-DBX1PN, which governs the TOML test-evidence catalogs) covers certification-profile consumer declarations, so it remains UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

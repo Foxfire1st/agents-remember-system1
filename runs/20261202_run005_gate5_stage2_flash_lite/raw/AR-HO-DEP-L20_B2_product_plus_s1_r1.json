@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "Updates existing live invariant INV-FRMTDQ to reflect the exact test count increase from 196 to 197 following the addition of mcp/tests/test_tool_progress.py and commit 9366a2c17. INV-FRMTDQ remains ungrouped in the snapshot.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

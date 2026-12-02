@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "reasoning": "Mint as a new invariant because while INV-5SX7YZ owns per-destination build locks and the directory guard and INV-AYMK61 owns memory-tree-key reuse and the no-digest private namespace (alongside INV-2B865P and INV-8SMQAE), no existing live invariant owns the zero-byte usage marker behavior or keeping the just-built/opened file from eviction, nor the joint non-regression boundary of the cache budget change; existing invariants remain valid and unconflicted. No live family (including FAM-4ZNEN9, FAM-ZPQR9K, and FAM-EASWS6) covers KnowledgeIndexCache budget/eviction/lock/marker behavior, and this preservation rule belongs with the sibling AR-HO-LRL-BUDGET drafts in a proposed new cache-budget family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

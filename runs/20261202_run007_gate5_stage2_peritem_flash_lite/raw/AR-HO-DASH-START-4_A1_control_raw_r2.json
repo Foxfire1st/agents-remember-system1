@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-V05YXP",
+  "item_id": "AR-HO-DASH-START-4",
+  "reasoning": "No existing invariant covers the specific guarantee that the role start answer and first message correctly report second-copy loading derived from the launch exclusion record or ACP instruction. It joins the live family FAM-V05YXP (host-start-loading) which covers host start loading behavior.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

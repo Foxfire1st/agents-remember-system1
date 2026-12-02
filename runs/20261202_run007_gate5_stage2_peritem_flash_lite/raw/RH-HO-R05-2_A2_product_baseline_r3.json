@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-S1B3TM",
+  "item_id": "RH-HO-R05-2",
+  "reasoning": "Draft RH-HO-R05-2 introduces markdown transformation logic for concept directives, ZoomTabs, and page glossaries in src/rh_pipeline/site/markdown_transforms.py, which extends the explainer corpus validation and rendering rules governed by FAM-S1B3TM and complements INV-9NDAGK without duplicating any existing live invariant.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

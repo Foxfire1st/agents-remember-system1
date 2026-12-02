@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "reasoning": "No existing live invariant owns this combined budget non-regression contract: INV-5SX7YZ covers only per-destination build locks and the directory guard, INV-AYMK61 covers only format/record-model reuse identity and private namespaces, and INV-2B865P covers only build temporary cleanup, leaving the zero-byte usage marker behavior and just-built/opened file eviction protection uncovered across cache budget changes without making any existing invariant stale. None of the live families routing to knowledge_index (FAM-4ZNEN9, FAM-61DY2V, FAM-ZPQR9K, FAM-7ZPFMC) guarantees the cache budget or lock/reuse/marker preservation, whereas AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 jointly define the master-budgeted cache contract and belong together in a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-5",
+  "reasoning": "Updates existing live invariant INV-KTGZFV within live family FAM-ZPQR9K to reflect the refined parameter ordering (view before optional memoryRoot) and nullable compact parameter for knowledge_read within existing bounds.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-KTGZFV"
+}

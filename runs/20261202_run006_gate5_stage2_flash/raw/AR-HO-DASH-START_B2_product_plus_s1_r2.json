@@ -1,0 +1,34 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "weaken",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "INV-0GPNBS already owns the registered Bootstrap success-response guarantee (preserving seat identity and publishing dashboardAddress only when the dashboard answers). The draft weakens INV-0GPNBS by dropping chatAddress/chat continuation in favor of naming only the dashboard address for setup continuation. INV-0GPNBS is ungrouped and is not covered by FAM-CAG581 or FAM-RT2XDA.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "INV-85VB61 governs unbound MCP role_start and role_message, previously routing unbound role_start to the dashboard's parentless start function. The draft replaces that behavior with a caller-has-no-binding refusal pointing to the dashboard while keeping role_message refused. INV-85VB61 remains in live family FAM-CR0HHJ, which enforces the single host-owned launch plane.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "INV-HFREW1 already owns the launch-receipt-derived second-copy warning on role starts. The draft clarifies its scope by adding ACP-instruction suppression alongside the exclusion record and specifying that a seat without a task server carries no warning. INV-HFREW1 remains in live family FAM-QDEPNF.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-HFREW1"
+    }
+  ]
+}

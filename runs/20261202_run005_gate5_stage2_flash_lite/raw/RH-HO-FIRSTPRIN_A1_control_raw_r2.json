@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-FIRSTPRIN-1",
+      "reasoning": "Candidate draft RH-HO-FIRSTPRIN-1 refines and clarifies the VitePress site configuration and component invariants already owned by live invariant INV-VGNZKV in family FAM-033QTE by detailing ZoomTabs Level 1 defaults and legacy URL aliases.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-5",
+  "reasoning": "No existing live invariant in the snapshot (such as INV-AYMK61 or INV-5SX7YZ) specifies master attribution and sidecar usage accounting in cached indexes. Therefore, AR-HO-LRL-BUDGET-5 is minted as a new invariant (MINT_NEW) and grouped as UNGROUPED.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

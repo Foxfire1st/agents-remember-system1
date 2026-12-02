@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "reasoning": "No live invariant in the snapshot owns the ReadToolRequest.compact default rule (effective_compact defaulting impact and dependent to compact=true, explicit compact=false returning full shape, and impact continuation digests binding the resolved boolean); INV-FM7P08 covers bounded query shapes/budgets and INV-DGH0R7 governs include_moving_commit rather than compact defaults. Because this rule directly enforces bounded compact query delivery for knowledge_read's impact and dependent views alongside INV-FM7P08 and INV-KTGZFV, it joins live family FAM-ZPQR9K.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

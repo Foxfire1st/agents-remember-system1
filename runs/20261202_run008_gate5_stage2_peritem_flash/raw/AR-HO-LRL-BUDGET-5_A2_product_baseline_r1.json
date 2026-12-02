@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-5",
+  "reasoning": "No live invariant in the snapshot governs recording per-master attribution (repository and sprint name) in a bounded sidecar on knowledge-index reuse and build; existing cache invariants such as INV-AYMK61 (reuse key and digest metadata), INV-5SX7YZ (build locks and directory guard), and INV-2B865P (temporary-file pruning) govern distinct guarantees and remain valid without conflict. No live family covers the knowledge-index cache budget (FAM-K65H24 governs task maxRounds review budgets and FAM-4ZNEN9 governs live reviewer source/conversion/patch reuse), whereas the sibling drafts AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 belong together in a new family for master-attributed cache budgeting and eviction.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

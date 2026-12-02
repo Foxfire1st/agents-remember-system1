@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-4",
+  "reasoning": "Candidate draft AR-HO-KNO-COMPACT-4 revises and expands live invariant INV-FM7P08 in family FAM-ZPQR9K to explicitly cover bounded record(compact=true) views and preserve explicit compact=false for dependent reads.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-FM7P08"
+}

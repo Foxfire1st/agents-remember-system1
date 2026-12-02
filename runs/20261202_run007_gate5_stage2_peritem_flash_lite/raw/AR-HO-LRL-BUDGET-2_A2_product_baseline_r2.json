@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-2",
+  "reasoning": "No existing live invariant owns the cache working-set report structure, master usage reporting with guarantees/ceilings/states, eviction pass logging, and read-only guarantee. Therefore, minting a new standalone invariant under UNGROUPED is correct.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

@@ -1,0 +1,1885 @@
+{
+  "suites": {
+    "TEMPORAL-12": {
+      "suite_key": "TEMPORAL-12",
+      "base_ref": "071b9d0b744b",
+      "target_ref": "13b501e30",
+      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run002_ar_flash-lite-near-identical-floor/snapshots/TEMPORAL-12",
+      "snapshot_live_fams": [
+        "FAM-04M3Z0",
+        "FAM-06ZJJ0",
+        "FAM-0BVSZB",
+        "FAM-0TR1G5",
+        "FAM-0W20JV",
+        "FAM-120T9N",
+        "FAM-14NZRC",
+        "FAM-1SEJYW",
+        "FAM-1ZDJXHP4",
+        "FAM-23CS4N",
+        "FAM-25BD8H",
+        "FAM-26BYAY",
+        "FAM-2BRZW7",
+        "FAM-2HBJREC2",
+        "FAM-33YQGFXE",
+        "FAM-3FTGSA",
+        "FAM-3GN42V",
+        "FAM-3NG1K9",
+        "FAM-40M4RD",
+        "FAM-4RPJEY",
+        "FAM-4V4GSQCS",
+        "FAM-4ZNEN9",
+        "FAM-57TZPE",
+        "FAM-61DY2V",
+        "FAM-68H10P",
+        "FAM-6M4B49",
+        "FAM-6VTYRH",
+        "FAM-71PC5P",
+        "FAM-7AEA19",
+        "FAM-7B6N3Y4Q",
+        "FAM-7EBNVZ",
+        "FAM-7NBVYB",
+        "FAM-7ZPFMC",
+        "FAM-83BTBD",
+        "FAM-8DPMB4",
+        "FAM-8GST1A",
+        "FAM-8P577R",
+        "FAM-8SX6BT",
+        "FAM-98S8TF",
+        "FAM-9KZ4P4",
+        "FAM-A3YKR5",
+        "FAM-AHHW29",
+        "FAM-AW30YS",
+        "FAM-AWDGE2",
+        "FAM-B7GVSN",
+        "FAM-BWQ4XYF9",
+        "FAM-C20KNR",
+        "FAM-CAG581",
+        "FAM-CR0HHJ",
+        "FAM-CSVQBJ",
+        "FAM-CZZ8N4",
+        "FAM-DB8S4B",
+        "FAM-DBX1PN",
+        "FAM-DGPZ0R",
+        "FAM-E5BHSB",
+        "FAM-E740SD",
+        "FAM-EASWS6",
+        "FAM-EHW6V4",
+        "FAM-FAK38P",
+        "FAM-FD58VB",
+        "FAM-FQ8TF2",
+        "FAM-GDXSJG",
+        "FAM-GE1MEV",
+        "FAM-GJYFFP",
+        "FAM-GPNRVQ",
+        "FAM-H734XJ",
+        "FAM-HBNM5A",
+        "FAM-HJDGAQ",
+        "FAM-JSCKZX",
+        "FAM-JY9AN3",
+        "FAM-K65H24",
+        "FAM-KQQE74ZT",
+        "FAM-KVC8JB",
+        "FAM-KYDGK6",
+        "FAM-M36XBW",
+        "FAM-MEH3SB",
+        "FAM-MS7NC5",
+        "FAM-N17BB4",
+        "FAM-N1K4XP",
+        "FAM-N36SWD",
+        "FAM-N6S3XT",
+        "FAM-NQQP2T",
+        "FAM-NTRHET",
+        "FAM-P7XS4J",
+        "FAM-PBAB60",
+        "FAM-PNH1QS",
+        "FAM-Q0MQAE",
+        "FAM-Q5J2ZC",
+        "FAM-QDEPNF",
+        "FAM-QDY93G",
+        "FAM-QGHGXQ",
+        "FAM-QH2SJV",
+        "FAM-QWVGDSYX",
+        "FAM-R37SRZ",
+        "FAM-R6R095RW",
+        "FAM-RT2XDA",
+        "FAM-S140B6",
+        "FAM-SDS92V",
+        "FAM-SZ4B70",
+        "FAM-TBXG7G",
+        "FAM-TE2628",
+        "FAM-TG3WK0",
+        "FAM-TYKA3T",
+        "FAM-TYQYTP",
+        "FAM-V05YXP",
+        "FAM-V8AH28",
+        "FAM-VDDPC6",
+        "FAM-VJ5Q3S",
+        "FAM-VNK792",
+        "FAM-VZ9C23",
+        "FAM-WA0ZNX",
+        "FAM-WDBEQS",
+        "FAM-WEF4M4H1",
+        "FAM-XZ5BR65G",
+        "FAM-Y44NA4",
+        "FAM-Z69A94",
+        "FAM-ZPQR9K",
+        "FAM-ZVFPWJ",
+        "FAM-ZWJ8XR"
+      ],
+      "snapshot_retired_fams": [
+        "FAM-27AEW1",
+        "FAM-8FH7A8RH",
+        "FAM-A43781",
+        "FAM-M9QBG39Z",
+        "FAM-SK1BFPE2",
+        "FAM-XX4TGY",
+        "FAM-XYPE7N",
+        "FAM-YGXZTQ"
+      ],
+      "system1_total_preflight_ms": 1706.5,
+      "system1_only_updates_top1": "4/4",
+      "system1_only_mints_clean": "8/8",
+      "items": [
+        {
+          "item_id": "TEMPORAL-12-1",
+          "title": "Declared dependency constraints are ranges and the locks refresh weekly",
+          "draft_statement": "A declared dependency constraint names a range \u2014 a major line `>=X.Y.Z,<X+1`, a `0.x` minor line `>=0.X.Y,<0.X+1`, or an npm caret \u2014 never a single patch version, and every exact version left in a declaration is one of the documented exceptions; the lockfiles hold exact resolved builds and are refreshed on a weekly schedule through the Renovate configuration or the documented fallback workflow, so a patch release arrives without a declaration change and a patch pin outside the exceptions fails a test.",
+          "applicability": "Every dependency declaration and resolved lockfile of the repository, the policy page that states the rule, and the two automation paths that refresh the locks.",
+          "touched_files": [
+            ".dagger/.python-version",
+            ".dagger/pyproject.toml",
+            ".github/renovate.json5",
+            ".github/workflows/dependency-refresh.yml",
+            "dashboard/package.json",
+            "docs/dependency-policy.md",
+            "mcp/pyproject.toml",
+            "mcp/src/agents_remember/package_data/paseo_plugin/package.json",
+            "mcp/tests/test_dependency_refresh_automation.py",
+            "mcp/uv.lock"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-41H1CS",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 45.9,
+              "family_router_v2": 93.3,
+              "spec_relation_v3": 37.3,
+              "total": 176.7
+            },
+            "candidates_scored": {
+              "families": 18,
+              "invariants": 6
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-04M3Z0",
+                "title": "Source-written Lean declarations keep their identity through symbol anchoring",
+                "prob": 0.0394,
+                "cosine": 0.6603,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-04M3Z0",
+                  "title": "Source-written Lean declarations keep their identity through symbol anchoring",
+                  "prob": 0.0394,
+                  "cosine": 0.6603,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-Z69A94",
+                  "title": "One Python runtime stated and enforced",
+                  "prob": 0.0394,
+                  "cosine": 0.5702,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-CSVQBJ",
+                  "title": "Uniform language catalog, lazy cache, and declarative LanguageSet seam",
+                  "prob": 0.0079,
+                  "cosine": 0.6716,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-DY0898",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7739,
+              "p_action": 0.2261,
+              "cosine": 0.6395,
+              "shared_files": 2,
+              "probs": {
+                "COEXISTS": 0.7739,
+                "EQUIVALENT": 0.0643,
+                "DRAFT_STRONGER": 0.0539,
+                "EXISTING_STRONGER": 0.063,
+                "CONTRADICTS": 0.045
+              },
+              "existing_statement": "The mcp dependency in mcp/pyproject.toml requires at least 2.3.0 and below 3, mcp/uv.lock resolves an admissible 2.x release, and the installed distribution exposes MCPServer.remove_tool so unbound and role-bound servers list their tools."
+            }
+          }
+        },
+        {
+          "item_id": "TEMPORAL-12-2",
+          "title": "Dashboard test bootstrap supplies inert object URLs for jsdom",
+          "draft_statement": "The dashboard test bootstrap in dashboard/src/test/setup.ts replaces URL.createObjectURL and URL.revokeObjectURL with inert functions that return a counting blob:jsdom URL, because jsdom omits object URLs and Vitest 4's jsdom compatibility shim reads a private Blob field that jsdom 31 renamed.",
+          "applicability": "Dashboard Vitest runs under the jsdom environment where a test creates an image pick or other Blob URL, including the tray's pasted-image thumbnail.",
+          "touched_files": [
+            "dashboard/src/test/setup.ts",
+            "dashboard/src/tray/TrayPanel.test.tsx"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-Q3KBXN",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-98S8TF ('Test observations use guards, controlled time and real producer opportunities', P=0.78).",
+            "latency_ms": {
+              "embed_hybrid": 43.2,
+              "family_router_v2": 80.7,
+              "spec_relation_v3": 23.4,
+              "total": 147.5
+            },
+            "candidates_scored": {
+              "families": 15,
+              "invariants": 2
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-98S8TF",
+                "title": "Test observations use guards, controlled time and real producer opportunities",
+                "prob": 0.7755,
+                "cosine": 0.6797,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-98S8TF",
+                  "title": "Test observations use guards, controlled time and real producer opportunities",
+                  "prob": 0.7755,
+                  "cosine": 0.6797,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-7EBNVZ",
+                  "title": "After an install an old running build knows it, says it and lands nothing",
+                  "prob": 0.2003,
+                  "cosine": 0.5793,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-CAG581",
+                  "title": "Truthful paced dashboard background work",
+                  "prob": 0.0616,
+                  "cosine": 0.6162,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-K5MG2M",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7826,
+              "p_action": 0.2174,
+              "cosine": 0.7279,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7826,
+                "EQUIVALENT": 0.0637,
+                "DRAFT_STRONGER": 0.058,
+                "EXISTING_STRONGER": 0.0589,
+                "CONTRADICTS": 0.0368
+              },
+              "existing_statement": "The jsdom CSS.escape stand-in in dashboard/src/test/setup.ts implements CSSOM identifier serialization including leading digits, hyphen followed by a digit, standalone hyphen, NULL, and ASCII control characters, covered by dashboard/src/test/cssEscape.test.ts."
+            }
+          }
+        },
+        {
+          "item_id": "TEMPORAL-12-3",
+          "title": "Dashboard panel groups use the react-resizable-panels v4 contract",
+          "draft_statement": "Every dashboard panel group renders through the v4 Group/Panel/Separator components with orientation and percentage sizes, and a user separator drag is persisted and restored.",
+          "applicability": "Every dashboard panel group rendered with react-resizable-panels: the File Viewer outer group, its DualPane, the change-set workspace, the Knowledge tree group and its document group, and the notes rail group.",
+          "touched_files": [
+            "dashboard/src/panels/changeset/ChangeSetViewer.tsx",
+            "dashboard/src/panels/file-viewer/DualPane.tsx",
+            "dashboard/src/panels/file-viewer/FileViewer.tsx",
+            "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx",
+            "dashboard/src/panels/notes-reader/NotesReaderViewer.tsx"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-7WZB6F",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-KYDGK6 ('The knowledge document reads in one place', P=0.94).",
+            "latency_ms": {
+              "embed_hybrid": 35.5,
+              "family_router_v2": 94.6,
+              "spec_relation_v3": 23.7,
+              "total": 154.0
+            },
+            "candidates_scored": {
+              "families": 18,
+              "invariants": 4
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-KYDGK6",
+                "title": "The knowledge document reads in one place",
+                "prob": 0.9357,
+                "cosine": 0.4997,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-KYDGK6",
+                  "title": "The knowledge document reads in one place",
+                  "prob": 0.9357,
+                  "cosine": 0.4997,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-98S8TF",
+                  "title": "Test observations use guards, controlled time and real producer opportunities",
+                  "prob": 0.1861,
+                  "cosine": 0.5709,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-QGHGXQ",
+                  "title": "Unified server-computed tree-sitter syntax highlighting for dashboard viewers",
+                  "prob": 0.1804,
+                  "cosine": 0.6404,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-PHBM6X",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7697,
+              "p_action": 0.2303,
+              "cosine": 0.5643,
+              "shared_files": 4,
+              "probs": {
+                "COEXISTS": 0.7697,
+                "EQUIVALENT": 0.0652,
+                "DRAFT_STRONGER": 0.052,
+                "EXISTING_STRONGER": 0.0547,
+                "CONTRADICTS": 0.0585
+              },
+              "existing_statement": "Dashboard sidebar visibility is remembered independently by page and side; the review chat alone starts closed for each review target and reload and keeps no stored open flag."
+            }
+          }
+        },
+        {
+          "item_id": "TEMPORAL-12-4",
+          "title": "The dependency doctrine states the derived lock and the shipped kit bytes",
+          "draft_statement": "docs/dependency-policy.md states the generated-lock mechanism, its single source and its enforcement, and docs/design/canvas-kit.md, the starters README and TECHNIQUES state the kit version, bytes and totals that the tree realizes.",
+          "applicability": "The dependency policy, the canvas-kit design page, the starters README and both TECHNIQUES copies.",
+          "touched_files": [
+            "docs/dependency-policy.md",
+            "docs/design/canvas-kit.md",
+            "mcp/src/agents_remember/package_data/canvas/starters/README.md",
+            "system/defaults/examples/memory-repo/TECHNIQUES.md"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-7XXFM7",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 33.2,
+              "family_router_v2": 90.2,
+              "spec_relation_v3": 21.2,
+              "total": 144.8
+            },
+            "candidates_scored": {
+              "families": 20,
+              "invariants": 1
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-MS7NC5",
+                "title": "Comparison-scoped explainer authoring",
+                "prob": 0.0462,
+                "cosine": 0.531,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-MS7NC5",
+                  "title": "Comparison-scoped explainer authoring",
+                  "prob": 0.0462,
+                  "cosine": 0.531,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-8P577R",
+                  "title": "One derived master order across authoring and readers",
+                  "prob": 0.0182,
+                  "cosine": 0.6132,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-TBXG7G",
+                  "title": "Automatic code-tree pairing and working-tree propagation",
+                  "prob": 0.007,
+                  "cosine": 0.629,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-V4YCC7",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7796,
+              "p_action": 0.2204,
+              "cosine": 0.6273,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7796,
+                "EQUIVALENT": 0.0619,
+                "DRAFT_STRONGER": 0.0555,
+                "EXISTING_STRONGER": 0.0586,
+                "CONTRADICTS": 0.0444
+              },
+              "existing_statement": "The product ships four self-contained interactive starters plus a README in package_data/canvas/starters/, copied into each explainer workspace as starters/ without altering the pinned kit."
+            }
+          }
+        },
+        {
+          "item_id": "TEMPORAL-12-5",
+          "title": "Reach the agent host only through the bound host port",
+          "draft_statement": "Role, serving and tool-server code reaches the agent host only through the typed HostPort, and each composition root binds the Paseo adapter as the process's host.",
+          "applicability": "Every role, serving, Canvas and tool-server path that reaches the agent host, and every composition root that binds one.",
+          "touched_files": [
+            "mcp/src/agents_remember/cli/__main__.py",
+            "mcp/src/agents_remember/cli/dashboard.py",
+            "mcp/src/agents_remember/cli/paseo_host.py",
+            "mcp/src/agents_remember/mcp/server.py",
+            "mcp/src/agents_remember/models/host/port.py",
+            "mcp/tests/test_paseo_host.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-7W8HBG",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-N17BB4 ('launch-choices-resolve-against-host-offerings', P=0.77).",
+            "latency_ms": {
+              "embed_hybrid": 23.8,
+              "family_router_v2": 77.8,
+              "spec_relation_v3": 23.6,
+              "total": 125.5
+            },
+            "candidates_scored": {
+              "families": 18,
+              "invariants": 7
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-N17BB4",
+                "title": "launch-choices-resolve-against-host-offerings",
+                "prob": 0.7729,
+                "cosine": 0.6576,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-N17BB4",
+                  "title": "launch-choices-resolve-against-host-offerings",
+                  "prob": 0.7729,
+                  "cosine": 0.6576,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-QDY93G",
+                  "title": "One build-owned host lifecycle",
+                  "prob": 0.3829,
+                  "cosine": 0.6387,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-QDEPNF",
+                  "title": "Truthful per-launch product-tool policy without changing user configuration",
+                  "prob": 0.2407,
+                  "cosine": 0.6728,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-QBWBNV",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7158,
+              "p_action": 0.2842,
+              "cosine": 0.6689,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7158,
+                "EQUIVALENT": 0.0611,
+                "DRAFT_STRONGER": 0.0653,
+                "EXISTING_STRONGER": 0.0664,
+                "CONTRADICTS": 0.0913
+              },
+              "existing_statement": "A layer never imports upward: the serving layer declares the port it needs for a read that belongs above it, the composition root binds the real implementation, and the read crosses no layer edge."
+            }
+          }
+        },
+        {
+          "item_id": "TEMPORAL-12-6",
+          "title": "The bundled Paseo host contract pins one release across its carriers",
+          "draft_statement": "The bundled Paseo host contract, host manifest and complete npm lock pin @getpaseo/cli to 0.17.4. The plugin development SDK pins the same release and the plugin manifest requires Paseo >=0.15.0.",
+          "applicability": "The packaged build selecting Paseo 0.17.4: release-owned host contract, reproducible host package tree and lock, plugin SDK dependency and host requirement.",
+          "touched_files": [
+            "mcp/src/agents_remember/kernel/primitives/paseo_host_contract.py",
+            "mcp/src/agents_remember/package_data/paseo_host/contract.json",
+            "mcp/src/agents_remember/package_data/paseo_host/package-lock.json",
+            "mcp/src/agents_remember/package_data/paseo_host/package.json",
+            "mcp/src/agents_remember/package_data/paseo_plugin/package.json",
+            "mcp/src/agents_remember/package_data/paseo_plugin/paseo-plugin.json",
+            "mcp/tests/test_host_release_contract.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-JS6GJ7",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "CONFLICT_OR_REPLACE",
+            "guidance": "Conflicts with INV-JS6GJ7 (conf=0.80). Update INV-JS6GJ7 with effect=replace or resolve.",
+            "latency_ms": {
+              "embed_hybrid": 25.3,
+              "family_router_v2": 87.5,
+              "spec_relation_v3": 21.1,
+              "total": 134.0
+            },
+            "candidates_scored": {
+              "families": 16,
+              "invariants": 4
+            },
+            "family_decision": {
+              "action": "REVIEW_FAMILY",
+              "recommended": {
+                "id": "FAM-QDY93G",
+                "title": "One build-owned host lifecycle",
+                "prob": 0.5335,
+                "cosine": 0.7065,
+                "shared_files": 2
+              },
+              "top3": [
+                {
+                  "id": "FAM-QDY93G",
+                  "title": "One build-owned host lifecycle",
+                  "prob": 0.5335,
+                  "cosine": 0.7065,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-N17BB4",
+                  "title": "launch-choices-resolve-against-host-offerings",
+                  "prob": 0.0806,
+                  "cosine": 0.6809,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-R37SRZ",
+                  "title": "The sandbox tool-call helper's host admission",
+                  "prob": 0.0731,
+                  "cosine": 0.6244,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-JS6GJ7",
+                "families": [],
+                "relation": "CONTRADICTS",
+                "tentative": false,
+                "confidence": 0.7976,
+                "p_action": 0.9579,
+                "cosine": 0.9976,
+                "shared_files": 7,
+                "probs": {
+                  "COEXISTS": 0.0421,
+                  "EQUIVALENT": 0.0549,
+                  "DRAFT_STRONGER": 0.0512,
+                  "EXISTING_STRONGER": 0.0541,
+                  "CONTRADICTS": 0.7976
+                },
+                "existing_statement": "The bundled Paseo host contract, host manifest and complete npm lock pin @getpaseo/cli to 0.16.2. The plugin development SDK pins the same release and the plugin manifest requires Paseo >=0.15.0."
+              },
+              {
+                "inv_id": "INV-2MWAYK",
+                "families": [],
+                "relation": "EXISTING_STRONGER",
+                "tentative": true,
+                "confidence": 0.6423,
+                "p_action": 0.8913,
+                "cosine": 0.769,
+                "shared_files": 0,
+                "probs": {
+                  "COEXISTS": 0.1087,
+                  "EQUIVALENT": 0.0409,
+                  "DRAFT_STRONGER": 0.067,
+                  "EXISTING_STRONGER": 0.6423,
+                  "CONTRADICTS": 0.141
+                },
+                "existing_statement": "The Paseo host release is one exact version named by the packaged build contract together with the whole npm lock, every reader takes that version from the contract, and the retired settings-selected version never changes it."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "TEMPORAL-12-7",
+          "title": "Tool progress is advisory and phase-scoped",
+          "draft_statement": "A tool call reports its named progress phases through the call's progress channel, and no failing sender, heartbeat, or cancellation changes the call's answer.",
+          "applicability": "Every tool call that announces a named progress phase.",
+          "touched_files": [
+            "mcp/src/agents_remember/application/tool_answer_log.py",
+            "mcp/src/agents_remember/application/tool_progress.py",
+            "mcp/src/agents_remember/application/worktree_tools.py",
+            "mcp/src/agents_remember/cli/role_launch_progress.py",
+            "mcp/src/agents_remember/mcp/server.py",
+            "mcp/src/agents_remember/mcp/tool_progress.py",
+            "mcp/src/agents_remember/mcp/tool_wrapper.py",
+            "mcp/src/agents_remember/worktrees/modules/sync.py",
+            "mcp/src/agents_remember/worktrees/sync_transaction.py",
+            "mcp/tests/test_tool_progress.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-Z1KBDN",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 30.6,
+              "family_router_v2": 82.1,
+              "spec_relation_v3": 21.5,
+              "total": 134.4
+            },
+            "candidates_scored": {
+              "families": 19,
+              "invariants": 5
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-8SX6BT",
+                "title": "One bounded answer with its record",
+                "prob": 0.1199,
+                "cosine": 0.5168,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-8SX6BT",
+                  "title": "One bounded answer with its record",
+                  "prob": 0.1199,
+                  "cosine": 0.5168,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-120T9N",
+                  "title": "A seat's threads share one seat server of their build",
+                  "prob": 0.0139,
+                  "cosine": 0.4714,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-06ZJJ0",
+                  "title": "Compact major progress with complete child reading",
+                  "prob": 0.0135,
+                  "cosine": 0.5889,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-HPHVCN",
+              "families": [
+                "FAM-AHHW29"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7134,
+              "p_action": 0.2866,
+              "cosine": 0.6064,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7134,
+                "EQUIVALENT": 0.0604,
+                "DRAFT_STRONGER": 0.0638,
+                "EXISTING_STRONGER": 0.069,
+                "CONTRADICTS": 0.0934
+              },
+              "existing_statement": "A tool invocation releases its request-owned computation state when it completes, including on refusal, error, or cancellation."
+            }
+          }
+        },
+        {
+          "item_id": "TEMPORAL-12-8",
+          "title": "Excluded dependency families keep byte-identical lock entries",
+          "draft_statement": "The lock entries for @pandacss/*, motion, vitest, @vitest/*, jsdom and the typescript-compiler-api alias are byte-identical to the base commit, even where an in-range build exists.",
+          "applicability": "The dashboard lock entries for the families RULE 3 excludes from an in-range refresh.",
+          "touched_files": [
+            "dashboard/package-lock.json"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-XHJ6ZG",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 31.5,
+              "family_router_v2": 62.9,
+              "spec_relation_v3": 30.6,
+              "total": 125.2
+            },
+            "candidates_scored": {
+              "families": 14,
+              "invariants": 1
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-98S8TF",
+                "title": "Test observations use guards, controlled time and real producer opportunities",
+                "prob": 0.0246,
+                "cosine": 0.6565,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-98S8TF",
+                  "title": "Test observations use guards, controlled time and real producer opportunities",
+                  "prob": 0.0246,
+                  "cosine": 0.6565,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-FQ8TF2",
+                  "title": "Dependent deferrals and pre-base staleness flags across writes, syncs and gates",
+                  "prob": 0.0131,
+                  "cosine": 0.6538,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-CSVQBJ",
+                  "title": "Uniform language catalog, lazy cache, and declarative LanguageSet seam",
+                  "prob": 0.0127,
+                  "cosine": 0.6493,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-WQF7HK",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7638,
+              "p_action": 0.2362,
+              "cosine": 0.7906,
+              "shared_files": 0,
+              "probs": {
+                "COEXISTS": 0.7638,
+                "EQUIVALENT": 0.0558,
+                "DRAFT_STRONGER": 0.0659,
+                "EXISTING_STRONGER": 0.0694,
+                "CONTRADICTS": 0.0452
+              },
+              "existing_statement": "The per-destination build locks, the eviction directory guard, reuse by memory-tree key and the no-digest private namespace are unchanged, the zero-byte usage marker keeps its behavior, and the file just built or opened is never evicted."
+            }
+          }
+        },
+        {
+          "item_id": "TEMPORAL-12-9",
+          "title": "Dashboard compiles on TypeScript 7 with one compiler-program seam",
+          "draft_statement": "Dashboard type checking and builds run on TypeScript 7, and the compiler-API tests reach its programmatic surface only through dashboard/src/test/compilerProgram.ts (typescript/unstable/*); the retired typescript-compiler-api alias is absent from the manifest, the lock and every scanned dashboard source.",
+          "applicability": "Every dashboard type-check, build and compiler-API test run in this repository.",
+          "touched_files": [
+            "dashboard/.oxlintrc.json",
+            "dashboard/package.json",
+            "dashboard/src/test/compilerApiAlias.test.ts",
+            "dashboard/src/test/compilerProgram.ts",
+            "dashboard/src/test/fixtureOverrides.test.ts",
+            "dashboard/src/test/loadIndependence.test.ts",
+            "dashboard/src/test/wireFixtureGuard.ts",
+            "dashboard/tsconfig.app.json",
+            "dashboard/tsconfig.driver.json",
+            "dashboard/tsconfig.node.json"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-C9JJFK",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "OVERLAP_VERIFY_DISPOSITION",
+            "guidance": "Strong overlap with INV-C9JJFK (P(action)=0.74; tentative split: EXISTING_STRONGER=0.52 / CONTRADICTS=0.11). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+            "latency_ms": {
+              "embed_hybrid": 30.2,
+              "family_router_v2": 75.0,
+              "spec_relation_v3": 22.5,
+              "total": 127.9
+            },
+            "candidates_scored": {
+              "families": 15,
+              "invariants": 3
+            },
+            "family_decision": {
+              "action": "REVIEW_FAMILY",
+              "recommended": {
+                "id": "FAM-98S8TF",
+                "title": "Test observations use guards, controlled time and real producer opportunities",
+                "prob": 0.4706,
+                "cosine": 0.6827,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-98S8TF",
+                  "title": "Test observations use guards, controlled time and real producer opportunities",
+                  "prob": 0.4706,
+                  "cosine": 0.6827,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-7EBNVZ",
+                  "title": "After an install an old running build knows it, says it and lands nothing",
+                  "prob": 0.1048,
+                  "cosine": 0.6084,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-QDY93G",
+                  "title": "One build-owned host lifecycle",
+                  "prob": 0.0681,
+                  "cosine": 0.6076,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-C9JJFK",
+                "families": [],
+                "relation": "EXISTING_STRONGER",
+                "tentative": true,
+                "confidence": 0.5233,
+                "p_action": 0.7425,
+                "cosine": 0.8235,
+                "shared_files": 7,
+                "probs": {
+                  "COEXISTS": 0.2575,
+                  "EQUIVALENT": 0.0488,
+                  "DRAFT_STRONGER": 0.0629,
+                  "EXISTING_STRONGER": 0.5233,
+                  "CONTRADICTS": 0.1076
+                },
+                "existing_statement": "Dashboard type checking and builds run on TypeScript 7.0.2 with explicit types:['node'] in tsconfig.app.json, tsconfig.node.json, and tsconfig.driver.json (preserving BUG-L29 incremental .tsbuildinfo caches), while only the three JS compiler-API test files import the TypeScript 6.0.3 compatibility alias typescript-compiler-api enforced by oxlint no-restricted-imports."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "TEMPORAL-12-10",
+          "title": "The shared sidebar toggle hides its mounted panel in place",
+          "draft_statement": "The shared sidebar toggle hides its mounted panel in place \u2014 the main content takes the released width, the panel is aria-hidden and inert, and the toggle stays reachable \u2014 and showing restores the split.",
+          "applicability": "Every dashboard sidebar whose panel is mounted inside a resizable-panels group and hidden by the shared SidebarToggle: the Knowledge tree and aside, the File Viewer explorer, the change-set rail and the notes rail.",
+          "touched_files": [
+            "dashboard/src/cockpit/sidebarToggle.pages.test.tsx",
+            "dashboard/src/grammar/SidebarToggle.tsx"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-8QBF57",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 25.5,
+              "family_router_v2": 73.1,
+              "spec_relation_v3": 19.1,
+              "total": 118.0
+            },
+            "candidates_scored": {
+              "families": 12,
+              "invariants": 2
+            },
+            "family_decision": {
+              "action": "REVIEW_FAMILY",
+              "recommended": {
+                "id": "FAM-AWDGE2",
+                "title": "Recorded-comparison page with open main review",
+                "prob": 0.4444,
+                "cosine": 0.5202,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-AWDGE2",
+                  "title": "Recorded-comparison page with open main review",
+                  "prob": 0.4444,
+                  "cosine": 0.5202,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-KYDGK6",
+                  "title": "The knowledge document reads in one place",
+                  "prob": 0.1034,
+                  "cosine": 0.4951,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-68H10P",
+                  "title": "The walked family tree",
+                  "prob": 0.071,
+                  "cosine": 0.5194,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-7QYXJP",
+              "families": [],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7058,
+              "p_action": 0.2942,
+              "cosine": 0.7465,
+              "shared_files": 2,
+              "probs": {
+                "COEXISTS": 0.7058,
+                "EQUIVALENT": 0.0554,
+                "DRAFT_STRONGER": 0.06,
+                "EXISTING_STRONGER": 0.073,
+                "CONTRADICTS": 0.1058
+              },
+              "existing_statement": "The admitted page sidebars use the shared toggle outside the panel they hide and release their sidebar track to the main content; the review chat occupies a track only when its open placement is in the grid."
+            }
+          }
+        },
+        {
+          "item_id": "TEMPORAL-12-11",
+          "title": "Jsdom CSS.escape stand-in follows CSSOM identifier serialization",
+          "draft_statement": "The dashboard test bootstrap carries a guarded CSS.escape stand-in in dashboard/src/test/setup.ts that implements CSSOM identifier serialization including leading digits, hyphen followed by a digit, standalone hyphen, NULL, and ASCII control characters; jsdom 31 supplies CSS.escape natively, so the guard leaves the native function in place and dashboard/src/test/cssEscape.test.ts observes jsdom's implementation of the same contract.",
+          "applicability": "The guarded globalThis.CSS.escape stand-in in dashboard/src/test/setup.ts for Vitest jsdom runs, and the pinned jsdom implementation that shadows it.",
+          "touched_files": [
+            "dashboard/src/test/cssEscape.test.ts",
+            "dashboard/src/test/setup.ts"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-K5MG2M",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "STRENGTHEN_EXISTING",
+            "guidance": "Draft strengthens INV-K5MG2M (conf=0.70). Update INV-K5MG2M with effect=strengthen.",
+            "latency_ms": {
+              "embed_hybrid": 38.9,
+              "family_router_v2": 70.6,
+              "spec_relation_v3": 23.9,
+              "total": 133.5
+            },
+            "candidates_scored": {
+              "families": 13,
+              "invariants": 2
+            },
+            "family_decision": {
+              "action": "REVIEW_FAMILY",
+              "recommended": {
+                "id": "FAM-98S8TF",
+                "title": "Test observations use guards, controlled time and real producer opportunities",
+                "prob": 0.5843,
+                "cosine": 0.695,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-98S8TF",
+                  "title": "Test observations use guards, controlled time and real producer opportunities",
+                  "prob": 0.5843,
+                  "cosine": 0.695,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-QGHGXQ",
+                  "title": "Unified server-computed tree-sitter syntax highlighting for dashboard viewers",
+                  "prob": 0.0634,
+                  "cosine": 0.6943,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-N1K4XP",
+                  "title": "Shared support protects live user settings outside pytest too",
+                  "prob": 0.0285,
+                  "cosine": 0.6432,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-K5MG2M",
+                "families": [],
+                "relation": "DRAFT_STRONGER",
+                "tentative": false,
+                "confidence": 0.6977,
+                "p_action": 0.9523,
+                "cosine": 0.9393,
+                "shared_files": 2,
+                "probs": {
+                  "COEXISTS": 0.0477,
+                  "EQUIVALENT": 0.0508,
+                  "DRAFT_STRONGER": 0.6977,
+                  "EXISTING_STRONGER": 0.1332,
+                  "CONTRADICTS": 0.0705
+                },
+                "existing_statement": "The jsdom CSS.escape stand-in in dashboard/src/test/setup.ts implements CSSOM identifier serialization including leading digits, hyphen followed by a digit, standalone hyphen, NULL, and ASCII control characters, covered by dashboard/src/test/cssEscape.test.ts."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "TEMPORAL-12-12",
+          "title": "Catalog tree-sitter pin matches lock/wheel and read_anchors shares containment",
+          "draft_statement": "PinnedDependencyTests verifies the bundled language catalog's tree-sitter pin (0.27.0) against pyproject.toml, uv.lock, and the installed wheel, enforces zero privileged tree-sitter-* grammar dependencies, checks query compilation across default catalog providers without dead OFFLINE_PROBE, and read_anchors._defining_extents shares extents.qualified_spans holder-containment semantics.",
+          "applicability": "Catalog tree-sitter dependency pin checks in PinnedDependencyTests and qualified symbol lookups in read_anchors._defining_extents and extents.qualified_spans.",
+          "touched_files": [
+            "mcp/src/agents_remember/memory/knowledge/read_anchors.py",
+            "mcp/src/agents_remember/memory_quality/style/citations/extents.py",
+            "mcp/tests/test_language_set_and_tags_engine.py",
+            "mcp/tests/test_memory_citation_grammars.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-QQ8TQ7",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "OVERLAP_VERIFY_DISPOSITION",
+            "guidance": "Strong overlap with INV-QQ8TQ7 (P(action)=0.40; tentative split: EXISTING_STRONGER=0.15 / DRAFT_STRONGER=0.11). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+            "latency_ms": {
+              "embed_hybrid": 36.7,
+              "family_router_v2": 80.5,
+              "spec_relation_v3": 67.7,
+              "total": 185.0
+            },
+            "candidates_scored": {
+              "families": 16,
+              "invariants": 14
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-CSVQBJ",
+                "title": "Uniform language catalog, lazy cache, and declarative LanguageSet seam",
+                "prob": 0.2919,
+                "cosine": 0.8041,
+                "shared_files": 4
+              },
+              "top3": [
+                {
+                  "id": "FAM-CSVQBJ",
+                  "title": "Uniform language catalog, lazy cache, and declarative LanguageSet seam",
+                  "prob": 0.2919,
+                  "cosine": 0.8041,
+                  "shared_files": 4
+                },
+                {
+                  "id": "FAM-3GN42V",
+                  "title": "Source listing and bounded citation verification remain distinct",
+                  "prob": 0.0366,
+                  "cosine": 0.6895,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-QGHGXQ",
+                  "title": "Unified server-computed tree-sitter syntax highlighting for dashboard viewers",
+                  "prob": 0.0316,
+                  "cosine": 0.7112,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-QQ8TQ7",
+                "families": [],
+                "relation": "EXISTING_STRONGER",
+                "tentative": true,
+                "confidence": 0.1509,
+                "p_action": 0.3965,
+                "cosine": 0.9999,
+                "shared_files": 4,
+                "probs": {
+                  "COEXISTS": 0.6035,
+                  "EQUIVALENT": 0.0558,
+                  "DRAFT_STRONGER": 0.1113,
+                  "EXISTING_STRONGER": 0.1509,
+                  "CONTRADICTS": 0.0785
+                },
+                "existing_statement": "PinnedDependencyTests verifies the bundled language catalog's tree-sitter pin (0.26.1) against pyproject.toml, uv.lock, and the installed wheel, enforces zero privileged tree-sitter-* grammar dependencies, checks query compilation across default catalog providers without dead OFFLINE_PROBE, and read_anchors._defining_extents shares extents.qualified_spans holder-containment semantics."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        }
+      ]
+    },
+    "DEP-L8": {
+      "suite_key": "DEP-L8",
+      "base_ref": "dd778a792~1",
+      "target_ref": "dd778a792",
+      "snapshot_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/runs/20261201_run002_ar_flash-lite-near-identical-floor/snapshots/DEP-L8",
+      "snapshot_live_fams": [
+        "FAM-04M3Z0",
+        "FAM-06ZJJ0",
+        "FAM-0BVSZB",
+        "FAM-0TR1G5",
+        "FAM-0W20JV",
+        "FAM-14NZRC",
+        "FAM-1SEJYW",
+        "FAM-1ZDJXHP4",
+        "FAM-23CS4N",
+        "FAM-25BD8H",
+        "FAM-26BYAY",
+        "FAM-2BRZW7",
+        "FAM-2HBJREC2",
+        "FAM-33YQGFXE",
+        "FAM-3FTGSA",
+        "FAM-3GN42V",
+        "FAM-3NG1K9",
+        "FAM-40M4RD",
+        "FAM-4RPJEY",
+        "FAM-4V4GSQCS",
+        "FAM-4ZNEN9",
+        "FAM-57TZPE",
+        "FAM-61DY2V",
+        "FAM-68H10P",
+        "FAM-6M4B49",
+        "FAM-6VTYRH",
+        "FAM-71PC5P",
+        "FAM-7AEA19",
+        "FAM-7B6N3Y4Q",
+        "FAM-7EBNVZ",
+        "FAM-7NBVYB",
+        "FAM-7ZPFMC",
+        "FAM-83BTBD",
+        "FAM-8DPMB4",
+        "FAM-8GST1A",
+        "FAM-8P577R",
+        "FAM-8SX6BT",
+        "FAM-98S8TF",
+        "FAM-9KZ4P4",
+        "FAM-A3YKR5",
+        "FAM-AHHW29",
+        "FAM-AW30YS",
+        "FAM-AWDGE2",
+        "FAM-B7GVSN",
+        "FAM-BWQ4XYF9",
+        "FAM-CAG581",
+        "FAM-CR0HHJ",
+        "FAM-CSVQBJ",
+        "FAM-CZZ8N4",
+        "FAM-DB8S4B",
+        "FAM-DBX1PN",
+        "FAM-DGPZ0R",
+        "FAM-E5BHSB",
+        "FAM-E740SD",
+        "FAM-EASWS6",
+        "FAM-EHW6V4",
+        "FAM-FAK38P",
+        "FAM-FD58VB",
+        "FAM-FQ8TF2",
+        "FAM-GDXSJG",
+        "FAM-GE1MEV",
+        "FAM-GJYFFP",
+        "FAM-GPNRVQ",
+        "FAM-H734XJ",
+        "FAM-HBNM5A",
+        "FAM-HJDGAQ",
+        "FAM-JSCKZX",
+        "FAM-JY9AN3",
+        "FAM-K65H24",
+        "FAM-KQQE74ZT",
+        "FAM-KVC8JB",
+        "FAM-KYDGK6",
+        "FAM-M36XBW",
+        "FAM-MEH3SB",
+        "FAM-MS7NC5",
+        "FAM-N17BB4",
+        "FAM-N1K4XP",
+        "FAM-N36SWD",
+        "FAM-N6S3XT",
+        "FAM-NQQP2T",
+        "FAM-NTRHET",
+        "FAM-P7XS4J",
+        "FAM-PBAB60",
+        "FAM-PNH1QS",
+        "FAM-Q0MQAE",
+        "FAM-Q5J2ZC",
+        "FAM-QDEPNF",
+        "FAM-QDY93G",
+        "FAM-QH2SJV",
+        "FAM-QWVGDSYX",
+        "FAM-R37SRZ",
+        "FAM-R6R095RW",
+        "FAM-RT2XDA",
+        "FAM-S140B6",
+        "FAM-SDS92V",
+        "FAM-SZ4B70",
+        "FAM-TBXG7G",
+        "FAM-TE2628",
+        "FAM-TG3WK0",
+        "FAM-TYKA3T",
+        "FAM-TYQYTP",
+        "FAM-V05YXP",
+        "FAM-V8AH28",
+        "FAM-VDDPC6",
+        "FAM-VJ5Q3S",
+        "FAM-VNK792",
+        "FAM-VZ9C23",
+        "FAM-WA0ZNX",
+        "FAM-WDBEQS",
+        "FAM-WEF4M4H1",
+        "FAM-XZ5BR65G",
+        "FAM-Y44NA4",
+        "FAM-Z69A94",
+        "FAM-ZPQR9K",
+        "FAM-ZVFPWJ",
+        "FAM-ZWJ8XR"
+      ],
+      "snapshot_retired_fams": [
+        "FAM-27AEW1",
+        "FAM-8FH7A8RH",
+        "FAM-A43781",
+        "FAM-M9QBG39Z",
+        "FAM-SK1BFPE2",
+        "FAM-XX4TGY",
+        "FAM-XYPE7N",
+        "FAM-YGXZTQ"
+      ],
+      "system1_total_preflight_ms": 793.8,
+      "system1_only_updates_top1": "2/3",
+      "system1_only_mints_clean": "3/3",
+      "items": [
+        {
+          "item_id": "DEP-L8-1",
+          "title": "Hooks, quality wrapper, and python-typecheck rail execute Pyrefly",
+          "draft_statement": "Hooks, code-quality scope/planning modules, certification profile rail python-typecheck, replay scenario r17-scenario-04, tests, and contributor documentation execute and document Pyrefly instead of Pyright.",
+          "applicability": "Local Git hooks, Python quality wrapper planning and scope validation, certification Gate-1 typecheck rail, and replay scenario r17-scenario-04.",
+          "touched_files": [
+            ".githooks/_gate.sh",
+            "mcp/certification-profile-v1.json",
+            "mcp/src/agents_remember/certification/replay/scenarios.py",
+            "mcp/test_support/agents_remember_test_support/code_quality/quality_plan.py",
+            "mcp/test_support/agents_remember_test_support/code_quality/scope.py",
+            "mcp/tests/test_code_quality_check_scope.py",
+            "mcp/tests/test_githooks_l29_repairs.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-8B9XTK",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-WDBEQS ('Bare and file-list Pyright runs keep [tool.pyright] exclude disjoint from tracked Python', P=0.95).",
+            "latency_ms": {
+              "embed_hybrid": 25.3,
+              "family_router_v2": 75.2,
+              "spec_relation_v3": 25.2,
+              "total": 125.9
+            },
+            "candidates_scored": {
+              "families": 15,
+              "invariants": 5
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-WDBEQS",
+                "title": "Bare and file-list Pyright runs keep [tool.pyright] exclude disjoint from tracked Python",
+                "prob": 0.9466,
+                "cosine": 0.7008,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-WDBEQS",
+                  "title": "Bare and file-list Pyright runs keep [tool.pyright] exclude disjoint from tracked Python",
+                  "prob": 0.9466,
+                  "cosine": 0.7008,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-Z69A94",
+                  "title": "One Python runtime stated and enforced",
+                  "prob": 0.1716,
+                  "cosine": 0.6033,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-3GN42V",
+                  "title": "Source listing and bounded citation verification remain distinct",
+                  "prob": 0.0399,
+                  "cosine": 0.5862,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-45HR10",
+              "families": [
+                "FAM-WDBEQS"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7729,
+              "p_action": 0.2271,
+              "cosine": 0.7212,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7729,
+                "EQUIVALENT": 0.0565,
+                "DRAFT_STRONGER": 0.0509,
+                "EXISTING_STRONGER": 0.0609,
+                "CONTRADICTS": 0.0587
+              },
+              "existing_statement": "A Pyright command-line file list replaces [tool.pyright] include while Pyright still filters listed files against [tool.pyright] exclude, so the hook (.githooks/_gate.sh) and quality wrapper (quality_plan.py) file-list runs report the exact same diagnostics before and after the change because zero tracked Python files match any [tool.pyright] exclude pattern (Pyright 1.1.414+'s own default **/.* exclude applies independently to dot-folders such as .dagger/)."
+            }
+          }
+        },
+        {
+          "item_id": "DEP-L8-2",
+          "title": "Root [tool.pyrefly] excludes nested environments and keeps tracked Python",
+          "draft_statement": "Root pyproject.toml [tool.pyrefly] sets project-includes = [\".\", \".dagger\"] and disable-project-excludes-heuristics = true while excluding virtual environments, dependency trees, build outputs, and caches at any depth without a blanket dot-folder pattern so [tool.pyrefly] project-excludes matches zero tracked Python files (including .dagger/) and validate_quality_config keeps passing.",
+          "applicability": "Root pyproject.toml [tool.pyrefly] configuration for bare Pyrefly and editor runs across the checkout.",
+          "touched_files": [
+            "mcp/tests/test_code_quality_check_scope.py",
+            "pyproject.toml"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-EQMWCB",
+            "pre_fams": [
+              "FAM-WDBEQS"
+            ],
+            "post_fams": [
+              "FAM-WDBEQS"
+            ],
+            "existing_target_fams": [
+              "FAM-WDBEQS"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "OVERLAP_VERIFY_DISPOSITION",
+            "guidance": "Strong overlap with INV-EQMWCB (P(action)=0.34; tentative split: EXISTING_STRONGER=0.14 / DRAFT_STRONGER=0.09). Compare side-by-side before choosing clarify/strengthen/weaken/replace.",
+            "latency_ms": {
+              "embed_hybrid": 38.4,
+              "family_router_v2": 49.3,
+              "spec_relation_v3": 39.4,
+              "total": 127.3
+            },
+            "candidates_scored": {
+              "families": 13,
+              "invariants": 5
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-WDBEQS",
+                "title": "Bare and file-list Pyright runs keep [tool.pyright] exclude disjoint from tracked Python",
+                "prob": 0.9924,
+                "cosine": 0.802,
+                "shared_files": 2
+              },
+              "top3": [
+                {
+                  "id": "FAM-WDBEQS",
+                  "title": "Bare and file-list Pyright runs keep [tool.pyright] exclude disjoint from tracked Python",
+                  "prob": 0.9924,
+                  "cosine": 0.802,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-Z69A94",
+                  "title": "One Python runtime stated and enforced",
+                  "prob": 0.0394,
+                  "cosine": 0.6329,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-3FTGSA",
+                  "title": "Test processes isolate mutable owners and machine resources",
+                  "prob": 0.012,
+                  "cosine": 0.5969,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-EQMWCB",
+                "families": [
+                  "FAM-WDBEQS"
+                ],
+                "relation": "EXISTING_STRONGER",
+                "tentative": true,
+                "confidence": 0.1444,
+                "p_action": 0.3356,
+                "cosine": 0.9137,
+                "shared_files": 2,
+                "probs": {
+                  "COEXISTS": 0.6644,
+                  "EQUIVALENT": 0.0611,
+                  "DRAFT_STRONGER": 0.0948,
+                  "EXISTING_STRONGER": 0.1444,
+                  "CONTRADICTS": 0.0353
+                },
+                "existing_statement": "Root pyproject.toml [tool.pyright] excludes virtual environments, dependency trees, build outputs, and caches at any depth without a blanket dot-folder pattern so [tool.pyright] exclude matches zero tracked Python files (including .dagger/) and validate_quality_config keeps passing."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        },
+        {
+          "item_id": "DEP-L8-3",
+          "title": "Pyrefly CLI file lists with --force-exclude match project-excludes",
+          "draft_statement": "A Pyrefly command-line file list checks listed paths outside project-includes while --force-exclude still filters listed files against [tool.pyrefly] project-excludes, so the hook (.githooks/_gate.sh) and quality wrapper (quality_plan.py) file-list runs drop zero tracked Python files (including .dagger/) because [tool.pyrefly] project-excludes stays disjoint from all tracked Python paths.",
+          "applicability": "Explicit file-list Pyrefly invocations in .githooks/_gate.sh and quality_plan.py against root pyproject.toml.",
+          "touched_files": [
+            "mcp/tests/test_code_quality_check_scope.py",
+            "pyproject.toml"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-45HR10",
+            "pre_fams": [
+              "FAM-WDBEQS"
+            ],
+            "post_fams": [
+              "FAM-WDBEQS"
+            ],
+            "existing_target_fams": [
+              "FAM-WDBEQS"
+            ]
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-WDBEQS ('Bare and file-list Pyright runs keep [tool.pyright] exclude disjoint from tracked Python', P=0.99).",
+            "latency_ms": {
+              "embed_hybrid": 38.9,
+              "family_router_v2": 52.4,
+              "spec_relation_v3": 50.4,
+              "total": 141.9
+            },
+            "candidates_scored": {
+              "families": 14,
+              "invariants": 4
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-WDBEQS",
+                "title": "Bare and file-list Pyright runs keep [tool.pyright] exclude disjoint from tracked Python",
+                "prob": 0.9921,
+                "cosine": 0.8161,
+                "shared_files": 2
+              },
+              "top3": [
+                {
+                  "id": "FAM-WDBEQS",
+                  "title": "Bare and file-list Pyright runs keep [tool.pyright] exclude disjoint from tracked Python",
+                  "prob": 0.9921,
+                  "cosine": 0.8161,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-3GN42V",
+                  "title": "Source listing and bounded citation verification remain distinct",
+                  "prob": 0.069,
+                  "cosine": 0.6046,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-N1K4XP",
+                  "title": "Shared support protects live user settings outside pytest too",
+                  "prob": 0.0215,
+                  "cosine": 0.5996,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-45HR10",
+              "families": [
+                "FAM-WDBEQS"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7376,
+              "p_action": 0.2624,
+              "cosine": 0.8362,
+              "shared_files": 2,
+              "probs": {
+                "COEXISTS": 0.7376,
+                "EQUIVALENT": 0.0556,
+                "DRAFT_STRONGER": 0.0693,
+                "EXISTING_STRONGER": 0.0858,
+                "CONTRADICTS": 0.0518
+              },
+              "existing_statement": "A Pyright command-line file list replaces [tool.pyright] include while Pyright still filters listed files against [tool.pyright] exclude, so the hook (.githooks/_gate.sh) and quality wrapper (quality_plan.py) file-list runs report the exact same diagnostics before and after the change because zero tracked Python files match any [tool.pyright] exclude pattern (Pyright 1.1.414+'s own default **/.* exclude applies independently to dot-folders such as .dagger/)."
+            }
+          }
+        },
+        {
+          "item_id": "DEP-L8-4",
+          "title": "Tracked Python checks at zero Pyrefly errors with bounded suppressions",
+          "draft_statement": "The whole tracked Python tree (2,654 files) checks at zero Pyrefly errors with zero bad-argument-type suppressions, unbound-name enabled across all files, per-path missing-argument sub-configs restricted to four model_construct partial-fixture test files, and two pinpoint inline unexpected-keyword ignores on intentional pytest.raises ValidationError calls.",
+          "applicability": "All tracked Python files across product, tests, test support, scripts, and .dagger checked by Pyrefly.",
+          "touched_files": [
+            "mcp/tests/test_direct_execution_grant_dashboard.py",
+            "mcp/tests/test_extra_harness_args.py",
+            "pyproject.toml"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-R3NNHK",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_CLEAN",
+            "guidance": "No collisions detected; safe to mint as a new ungrouped invariant (or start a new family).",
+            "latency_ms": {
+              "embed_hybrid": 35.4,
+              "family_router_v2": 50.2,
+              "spec_relation_v3": 35.9,
+              "total": 121.7
+            },
+            "candidates_scored": {
+              "families": 13,
+              "invariants": 5
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-WDBEQS",
+                "title": "Bare and file-list Pyright runs keep [tool.pyright] exclude disjoint from tracked Python",
+                "prob": 0.0607,
+                "cosine": 0.7236,
+                "shared_files": 1
+              },
+              "top3": [
+                {
+                  "id": "FAM-WDBEQS",
+                  "title": "Bare and file-list Pyright runs keep [tool.pyright] exclude disjoint from tracked Python",
+                  "prob": 0.0607,
+                  "cosine": 0.7236,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-3FTGSA",
+                  "title": "Test processes isolate mutable owners and machine resources",
+                  "prob": 0.0394,
+                  "cosine": 0.6751,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-N1K4XP",
+                  "title": "Shared support protects live user settings outside pytest too",
+                  "prob": 0.0394,
+                  "cosine": 0.6744,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-EQMWCB",
+              "families": [
+                "FAM-WDBEQS"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7722,
+              "p_action": 0.2278,
+              "cosine": 0.7206,
+              "shared_files": 1,
+              "probs": {
+                "COEXISTS": 0.7722,
+                "EQUIVALENT": 0.0601,
+                "DRAFT_STRONGER": 0.0595,
+                "EXISTING_STRONGER": 0.0598,
+                "CONTRADICTS": 0.0484
+              },
+              "existing_statement": "Root pyproject.toml [tool.pyright] excludes virtual environments, dependency trees, build outputs, and caches at any depth without a blanket dot-folder pattern so [tool.pyright] exclude matches zero tracked Python files (including .dagger/) and validate_quality_config keeps passing."
+            }
+          }
+        },
+        {
+          "item_id": "DEP-L8-5",
+          "title": "Root [tool.pyrefly] and dev extra replace Pyright across tracked Python",
+          "draft_statement": "Pyrefly configured in pyproject.toml under [tool.pyrefly] replaces [tool.pyright] across the whole tracked Python tree including .dagger/, with search-path, python-version 3.14, enabled-ignores [type, pyrefly, pyright], infer-with-first-use = false, check-unannotated-defs = false, infer-return-types = annotated, and unbound-name kept enabled.",
+          "applicability": "Repository-wide Python static type checking configured in root pyproject.toml and installed from mcp/pyproject.toml.",
+          "touched_files": [
+            "mcp/pyproject.toml",
+            "mcp/tests/test_code_quality_check_scope.py",
+            "pyproject.toml"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-Y212FN",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "NOVEL_JOIN_FAMILY",
+            "guidance": "No collisions detected. Mint new invariant in FAM-WDBEQS ('Bare and file-list Pyright runs keep [tool.pyright] exclude disjoint from tracked Python', P=0.99).",
+            "latency_ms": {
+              "embed_hybrid": 41.1,
+              "family_router_v2": 45.6,
+              "spec_relation_v3": 49.5,
+              "total": 136.3
+            },
+            "candidates_scored": {
+              "families": 12,
+              "invariants": 7
+            },
+            "family_decision": {
+              "action": "JOIN_FAMILY",
+              "recommended": {
+                "id": "FAM-WDBEQS",
+                "title": "Bare and file-list Pyright runs keep [tool.pyright] exclude disjoint from tracked Python",
+                "prob": 0.9873,
+                "cosine": 0.7902,
+                "shared_files": 2
+              },
+              "top3": [
+                {
+                  "id": "FAM-WDBEQS",
+                  "title": "Bare and file-list Pyright runs keep [tool.pyright] exclude disjoint from tracked Python",
+                  "prob": 0.9873,
+                  "cosine": 0.7902,
+                  "shared_files": 2
+                },
+                {
+                  "id": "FAM-Z69A94",
+                  "title": "One Python runtime stated and enforced",
+                  "prob": 0.1248,
+                  "cosine": 0.6059,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-3FTGSA",
+                  "title": "Test processes isolate mutable owners and machine resources",
+                  "prob": 0.011,
+                  "cosine": 0.605,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [],
+            "top_neighbor_if_clean": {
+              "inv_id": "INV-EQMWCB",
+              "families": [
+                "FAM-WDBEQS"
+              ],
+              "relation": "COEXISTS",
+              "tentative": false,
+              "confidence": 0.7603,
+              "p_action": 0.2397,
+              "cosine": 0.8328,
+              "shared_files": 2,
+              "probs": {
+                "COEXISTS": 0.7603,
+                "EQUIVALENT": 0.0733,
+                "DRAFT_STRONGER": 0.0603,
+                "EXISTING_STRONGER": 0.0545,
+                "CONTRADICTS": 0.0516
+              },
+              "existing_statement": "Root pyproject.toml [tool.pyright] excludes virtual environments, dependency trees, build outputs, and caches at any depth without a blanket dot-folder pattern so [tool.pyright] exclude matches zero tracked Python files (including .dagger/) and validate_quality_config keeps passing."
+            }
+          }
+        },
+        {
+          "item_id": "DEP-L8-6",
+          "title": "Hook tiers run their checks once, concurrently and from caches",
+          "draft_statement": "The repository hook dispatches all tracked Python files in one 256 KiB GNU xargs batch on Linux, emits hook-tier scope banners in one Python invocation with lazy python_files_under, runs Python and Dashboard rails concurrently with fixed Python-then-Dashboard output order, runs cache-free oxlint linting and caches incremental tsc -b outputs (*.tsbuildinfo) in gitignored files invisible to closeout, and invokes Pyrefly with --min-severity error --force-exclude --python-interpreter-path without altering any tier verdict.",
+          "applicability": "Every Git hook tier of this repository that runs the fast or targeted checks.",
+          "touched_files": [
+            ".githooks/_gate.sh",
+            "dashboard/.gitignore",
+            "dashboard/tsconfig.app.json",
+            "dashboard/tsconfig.driver.json",
+            "dashboard/tsconfig.node.json",
+            "mcp/test_support/agents_remember_test_support/code_quality/hook_scope_batch.py",
+            "mcp/test_support/agents_remember_test_support/code_quality/scope_reporting.py",
+            "mcp/tests/test_githooks_l29_repairs.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-AFVK1G",
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "system1_preflight": {
+            "verdict": "CONFLICT_OR_REPLACE",
+            "guidance": "Conflicts with INV-AFVK1G (conf=0.79). Update INV-AFVK1G with effect=replace or resolve.",
+            "latency_ms": {
+              "embed_hybrid": 36.6,
+              "family_router_v2": 67.3,
+              "spec_relation_v3": 36.6,
+              "total": 140.7
+            },
+            "candidates_scored": {
+              "families": 14,
+              "invariants": 5
+            },
+            "family_decision": {
+              "action": "UNGROUPED_OR_NEW",
+              "recommended": {
+                "id": "FAM-WDBEQS",
+                "title": "Bare and file-list Pyright runs keep [tool.pyright] exclude disjoint from tracked Python",
+                "prob": 0.0599,
+                "cosine": 0.6864,
+                "shared_files": 0
+              },
+              "top3": [
+                {
+                  "id": "FAM-WDBEQS",
+                  "title": "Bare and file-list Pyright runs keep [tool.pyright] exclude disjoint from tracked Python",
+                  "prob": 0.0599,
+                  "cosine": 0.6864,
+                  "shared_files": 0
+                },
+                {
+                  "id": "FAM-Z69A94",
+                  "title": "One Python runtime stated and enforced",
+                  "prob": 0.0127,
+                  "cosine": 0.6341,
+                  "shared_files": 1
+                },
+                {
+                  "id": "FAM-TBXG7G",
+                  "title": "Automatic code-tree pairing and working-tree propagation",
+                  "prob": 0.0089,
+                  "cosine": 0.6168,
+                  "shared_files": 0
+                }
+              ]
+            },
+            "collisions": [
+              {
+                "inv_id": "INV-AFVK1G",
+                "families": [],
+                "relation": "CONTRADICTS",
+                "tentative": false,
+                "confidence": 0.7873,
+                "p_action": 0.9609,
+                "cosine": 0.9731,
+                "shared_files": 8,
+                "probs": {
+                  "COEXISTS": 0.0391,
+                  "EQUIVALENT": 0.0541,
+                  "DRAFT_STRONGER": 0.065,
+                  "EXISTING_STRONGER": 0.0546,
+                  "CONTRADICTS": 0.7873
+                },
+                "existing_statement": "The repository hook dispatches all tracked Python files in one 256 KiB GNU xargs batch on Linux, emits hook-tier scope banners in one Python invocation with lazy python_files_under, runs Python and Dashboard rails concurrently with fixed Python-then-Dashboard output order, runs cache-free oxlint linting and caches incremental tsc -b outputs (*.tsbuildinfo) in gitignored files invisible to closeout, and silences pyright-python wrapper update notices without altering any tier verdict."
+              }
+            ],
+            "top_neighbor_if_clean": null
+          }
+        }
+      ]
+    }
+  }
+}

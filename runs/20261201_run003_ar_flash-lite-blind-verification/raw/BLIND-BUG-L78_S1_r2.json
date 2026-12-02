@@ -1,0 +1,54 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L78-1",
+      "reasoning": "No existing invariant governs commit check isolation stash ownership and recovery in commit_check_isolation_stash.py. Minted as a novel standalone invariant (MINT_NEW, UNGROUPED).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-1SEJYW",
+      "item_id": "BLIND-BUG-L78-2",
+      "reasoning": "Introduces precheck ownership validation for parked stashes before sync re-apply or cancel, fitting the parked work restoration and cancellation guarantee of FAM-1SEJYW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-1SEJYW",
+      "item_id": "BLIND-BUG-L78-3",
+      "reasoning": "Strengthens existing invariant INV-70577K within FAM-1SEJYW by specifying that complete recorded stash restoration requires proving the entry is this sync side's own park first.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-70577K"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-1SEJYW",
+      "item_id": "BLIND-BUG-L78-4",
+      "reasoning": "Introduces the rule that a sync park records only stash entries provably created by its own push, aligning with the parked work and restoration guarantees of FAM-1SEJYW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L78-5",
+      "reasoning": "Introduces a novel repository-locked concurrency protection and retry mechanism for git stash drops across shared worktree stacks in git_stash.py, minted as MINT_NEW and UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

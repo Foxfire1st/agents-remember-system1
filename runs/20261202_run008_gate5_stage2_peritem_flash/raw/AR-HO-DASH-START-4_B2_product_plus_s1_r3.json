@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-4",
+  "reasoning": "AR-HO-DASH-START-4 owns the exact same core guarantee and applicability as live INV-HFREW1, updating its derivation clause to include an ACP instruction that gives the session the request's servers alone alongside the launch's exclusion record while preserving the first-message warning rule. Keep INV-HFREW1 in its live family FAM-QDEPNF, whose joint per-launch tool-policy guarantee directly covers truthful per-agent second-copy reporting and conditional protective instructions; host0.11.1-scoped INV-ZKEF8F and INV-EMEW6K remain consistent and non-stale.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-HFREW1"
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "reasoning": "No existing live invariant owns ReadToolRequest.compact default resolution (effective_compact defaulting impact and dependent to compact=true, explicit compact=false returning the full shape, and the impact continuation digest binding the resolved boolean): INV-FM7P08 governs the bounded query view shapes/budgets, INV-KTGZFV governs the tool's minimal selector surface and 5,000-token ceiling, and INV-DGH0R7 governs DependentRead.include_moving_commit rather than ReadToolRequest.compact. None of those live invariants state a conflicting default for impact or dependent, so there are no stale or conflicting secondary targets. It should join live family FAM-ZPQR9K, whose guarantee covers bounded knowledge_read impact and compact dependent queries alongside INV-KTGZFV and INV-FM7P08.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

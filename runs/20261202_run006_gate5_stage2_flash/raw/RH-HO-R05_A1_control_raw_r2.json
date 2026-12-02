@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-1",
+      "reasoning": "No live invariant governs .github/workflows/quality.yml site-build-check, .gitignore generated site/docs exclusions, or the ar-rh-proof-skeleton Pages deployment split (INV-H9CTX9 covers scripts/check-quality.sh and rh-validate parity, while INV-N55EQ7 explicitly excludes CI and repo scripts). None of the live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) cover static-site compilation and publishing, so this belongs in a proposed new site-pipeline family alongside RH-HO-R05-2, RH-HO-R05-3, and RH-HO-R05-4.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-2",
+      "reasoning": "No live invariant covers Markdown-to-Vue directive expansion, ZoomTabs transformation, or page glossary rendering in src/rh_pipeline/site/markdown_transforms.py; INV-9NDAGK (in FAM-S1B3TM) governs read-only validation of directives and Level-1 jargon order in validate/jargon.py, which coexists without conflict. Because this forms part of the end-to-end static-site compiler and VitePress explainer pipeline with RH-HO-R05-1, RH-HO-R05-3, and RH-HO-R05-4 and does not fit FAM-AWJSBW, FAM-ZD4QRG, or FAM-S1B3TM, it should join a proposed new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-3",
+      "reasoning": "No live invariant owns compile_site or the rh-build-site CLI entry point in src/rh_pipeline/site/{compiler,renderers}.py and src/rh_pipeline/cli/build_site.py (INV-01DVB3, INV-7MVB06, and INV-H9CTX9 govern rh-extract, rh-audit, and rh-validate respectively, while INV-EWYG1N and INV-ZN8F2W govern upstream validation). Together with RH-HO-R05-1, RH-HO-R05-2, and RH-HO-R05-4, this forms a new static-site compilation and publishing family outside FAM-AWJSBW, FAM-ZD4QRG, and FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-4",
+      "reasoning": "No live invariant covers VitePress configuration, build-time MathJax 3 SVG rendering, VITEPRESS_BASE, CSS tokens, or the VerificationBanner, ConceptReveal, ConceptHover, and ZoomTabs Vue components under site/ (INV-ZSMC71 and INV-VAZE4Y govern the upstream audit JSON consumed by VerificationBanner without conflict). None of FAM-AWJSBW, FAM-ZD4QRG, or FAM-S1B3TM covers the VitePress presentation layer, so this belongs in a proposed new family with RH-HO-R05-1, RH-HO-R05-2, and RH-HO-R05-3.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

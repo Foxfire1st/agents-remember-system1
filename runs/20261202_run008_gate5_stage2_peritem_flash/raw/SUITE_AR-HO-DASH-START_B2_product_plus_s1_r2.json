@@ -1,0 +1,67 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "Live invariant INV-0GPNBS already guarantees the exact same rule for registered Bootstrap role_start success responses: preserving actual seat identity, publishing dashboardAddress only when the dashboard origin answers and the owner action is not failed, and reporting the owner/origin result otherwise (alongside chatAddress and retry reconciliation). No other live invariant conflicts or is rendered stale, and INV-0GPNBS is not covered by any live family\u2014FAM-CAG581 governs paced dashboard background healing rather than Bootstrap start response shaping\u2014so AR-HO-DASH-START-1 is skipped as a duplicate and left UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "Live invariant INV-85VB61 owns the exact unbound MCP `role_start` / `role_message` and parentless start selection contract; AR-HO-DASH-START-2 replaces its rule so an unbound tool server refuses `role_start` with `caller-has-no-binding` and a dashboard pointer while keeping `role_message` refused and routing all free seats (including Bootstrap) through the dashboard role launcher. No other live invariant in the snapshot is conflicted or rendered stale, and INV-85VB61's existing live family FAM-CR0HHJ still fits because enforcing dashboard-only parentless starts preserves the single host-owned launch plane.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "No live invariant owns the receipt-derived second-copy warning on a started role seat: INV-HFREW1 governs the per-agent secondCopyLoaded boolean and the opening-message server-selection sentence (alongside sibling AR-HO-DASH-START-4 for the launch-record finding), while INV-EMEW6K and INV-ZKEF8F govern provider suppression behavior and the pinned-host exception rather than the seat warning's task-server, exclusion-record, and ACP-instruction conditions. This is therefore a distinct coexisting rule minted via MINT_NEW with no conflicting live invariants. It joins live family FAM-QDEPNF, whose per-launch product-tool policy and truthful second-copy reporting guarantee (with INV-HFREW1, INV-EMEW6K, INV-ZKEF8F, and INV-ZKV9B3) directly covers it.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-4",
+      "reasoning": "AR-HO-DASH-START-4 revises the exact guarantee owned by live INV-HFREW1, replacing single-source exclusion-record derivation of secondCopyLoaded and first-message server-choice wording with derivation from either the launch's exclusion record or its ACP instruction giving the session the request's servers alone. It keeps INV-HFREW1's existing live family FAM-QDEPNF, whose per-launch product-tool policy guarantee directly covers this rule. The new ACP single-server derivation renders stale the blanket ACP/Hermes second-copy claims in live INV-ZKEF8F and INV-EMEW6K.",
+      "secondary_target_inv_ids": [
+        "INV-ZKEF8F",
+        "INV-EMEW6K"
+      ],
+      "target_inv_id": "INV-HFREW1"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-5",
+      "reasoning": "No live invariant owns cold Bootstrap first-run host provisioning during a launcher options request: INV-D3VXYX governs scaffold preparation on a Bootstrap role start (and refuses configured non-answering hosts at start), while INV-RQ2ZB8, INV-VNT8DT, and INV-QZKWWY govern configured-host catalog reads, metadata coalescing, and disconnect cancellation rather than cold provisioning. Existing live families FAM-QDY93G (build-owned CLI/install/dashboard-start host lifecycle), FAM-RT2XDA (launcher strip UI and Result/report controls), and FAM-N17BB4 (choice resolution against host offerings) do not cover cold Bootstrap launcher-view provisioning, so this standalone rule is minted ungrouped like INV-D3VXYX and INV-VNT8DT.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-6",
+      "reasoning": "No live invariant owns offering Bootstrap as a free agent in the dashboard role launcher or dispatching it through first-run dispatch and the parentless selection table: INV-85VB61 governs unbound MCP role_start and Architect documentless start, INV-HPD40B governs Consolidator, and existing Bootstrap invariants (INV-D3VXYX, INV-RNPZRD, INV-0GPNBS, INV-MGQ6ES, INV-CZV6J3) govern scaffold prep, model-only overrides, response identity, validation, and setup boundaries. None of the live launcher/host families (FAM-AW30YS on compact styling/hovers, FAM-N17BB4 on catalog/mode resolution, FAM-RT2XDA on control-strip layout/reports, or FAM-CR0HHJ on retired-plane removal) genuinely covers this guarantee. Because AR-HO-DASH-START-6 works jointly with sibling drafts in this leaf (such as AR-HO-DASH-START-5, AR-HO-DASH-START-2, and AR-HO-DASH-START-1/-3/-4) to establish dashboard-owned Bootstrap launching, it should be minted as MINT_NEW and propose a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-2",
+  "reasoning": "No existing live invariant covers site compilation or Markdown-to-Vue directive expansion in src/rh_pipeline/site/markdown_transforms.py; INV-9NDAGK governs only Concept Card and stage-doc validation in src/rh_pipeline/validate/jargon.py, so RH-HO-R05-2 must be minted as a new non-conflicting invariant. None of the live families (FAM-AWJSBW for rh-audit, FAM-ZD4QRG for rh-extract, FAM-S1B3TM for rh-validate) cover the site-build pipeline, whereas RH-HO-R05-2 and its sibling drafts (RH-HO-R05-1, RH-HO-R05-3, RH-HO-R05-4) together realize the end-to-end rh-build-site VitePress compilation, Vue rendering, and CI/Pages pipeline and belong in a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

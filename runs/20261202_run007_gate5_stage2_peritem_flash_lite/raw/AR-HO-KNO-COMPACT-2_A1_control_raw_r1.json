@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-2",
+  "reasoning": "Draft AR-HO-KNO-COMPACT-2 matches existing live invariant INV-4BJMGY verbatim without meaningful change. It properly belongs to family FAM-ZPQR9K (Bounded drafting and verification queries on knowledge_read).",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-4BJMGY"
+}

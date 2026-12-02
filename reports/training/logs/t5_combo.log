@@ -1,0 +1,8 @@
+=== T5_combo (T2_no_unaudited + T3_cap50/2x_diff + T4a_drop9_mik_l82) | SHA=d161c9b8b5d5 | device=cuda ===
+  [T5_combo | seed=42] (156.53s, ep=3, T=3.4783) val_live_164 F1=0.6506 [0.5, 0.7857] | BalAcc=0.7641 | PR-AUC=0.7496 | Acc=82.3% | ECE=0.0797 | (human162=0.6506, nodis154=0.6750, vh_PR=0.9284)
+  [T5_combo | seed=137] (152.79s, ep=2, T=2.5232) val_live_164 F1=0.7033 [0.56, 0.8211] | BalAcc=0.8113 | PR-AUC=0.7807 | Acc=83.5% | ECE=0.1161 | (human162=0.7033, nodis154=0.7273, vh_PR=0.9384)
+  [T5_combo | seed=2026] (153.35s, ep=2, T=3.2508) val_live_164 F1=0.6486 [0.5, 0.768] | BalAcc=0.7933 | PR-AUC=0.7755 | Acc=76.2% | ECE=0.2202 | (human162=0.6606, nodis154=0.6990, vh_PR=0.9215)
+DONE T5_combo! Saved val_hist-median seed=42 -> /home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v4.1-t5combo-vhmed (SHA=d7c16d8de57a2734...)
+  Mean F1=0.6675 ± 0.0253 | Mean PR-AUC=0.7686 ± 0.0136 | Mean Acc=80.7%
+  vh-median (s=42) val_live_164: F1=0.6506 [0.5, 0.7857] | PR-AUC=0.7496
+  Ens3 val_live_164: F1=0.6947 [0.5641, 0.8] | PR-AUC=0.7749 | human162=0.6947 | nodis154=0.7253

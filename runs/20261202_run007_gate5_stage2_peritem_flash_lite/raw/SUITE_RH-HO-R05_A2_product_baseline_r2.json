@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-1",
+      "reasoning": "No existing live invariant covers CI site-build checks, gitignored site/docs outputs, or split GitHub Pages deployments across repositories. This draft introduces a novel dual-repo CI and deployment configuration rule, requiring a new invariant and family proposal.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-R05-2",
+      "reasoning": "RH-HO-R05-2 introduces a new invariant covering pure Markdown transformation functions in src/rh_pipeline/site/markdown_transforms.py for concept directives, zoom sections, and page glossaries. No existing invariant in the snapshot covers markdown site transforms or markdown_transforms.py. It belongs naturally to FAM-S1B3TM (Deterministic explainer, Concept Card and artifact schema validator suite) as part of the explainer site compilation pipeline.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-HO-R05-3",
+      "reasoning": "No existing live invariant or family covers static-site compilation, rendering, and stale pruning across src/rh_pipeline/site/ and src/rh_pipeline/cli/build_site.py. Therefore, RH-HO-R05-3 is minted as a new ungrouped invariant (MINT_NEW, UNGROUPED) governing atomic in-memory validation and compilation of VitePress static pages.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-HO-R05-4",
+      "reasoning": "No existing live invariant covers the VitePress site configuration, MathJax 3 SVG math, configurable base path, editorial light palette, or script-off-readable custom Vue components (VerificationBanner, ConceptReveal, ConceptHover, ZoomTabs). Therefore, RH-HO-R05-4 is minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

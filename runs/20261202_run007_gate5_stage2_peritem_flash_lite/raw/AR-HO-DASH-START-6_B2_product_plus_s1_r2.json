@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-N17BB4",
+  "item_id": "AR-HO-DASH-START-6",
+  "reasoning": "No existing live invariant governs Bootstrap starting as a free agent from the dashboard role launcher with standard harness, model, effort, and mode choices and parentless selection, requiring MINT_NEW. It naturally aligns with FAM-N17BB4 for launch choice resolution and role start dispatch.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

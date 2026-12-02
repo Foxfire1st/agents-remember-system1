@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b2-1",
+      "reasoning": "INV-QDCDJD already owns the XML-parsed SVG quality gate in src/rh_pipeline/validate/svg.py (enforced by rh-validate and compile_site), including the temporary 6-file Stage 06-07 allowlist that was explicitly slated to expire in Leaf 14b2. Candidate RH-HO-L14b2-1 removes those allowlist exemptions to enforce the 10.5px font-size floor across 100% of docs/assets SVGs, directly strengthening INV-QDCDJD while remaining inside live validator family FAM-S1B3TM with no other live invariants rendered stale.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ]
+}

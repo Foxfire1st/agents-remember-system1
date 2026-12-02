@@ -1,0 +1,24 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-BUG-L74-1",
+      "reasoning": "No existing live invariant governs the multi-path exit and process termination guarantees of the native stdio memory test runner (verified against snapshot FAM-ZVFPWJ and INV-FZY2XS). Minting new invariant for client stop, process group kill, and parent-death signal cleanup paths.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-BUG-L74-2",
+      "reasoning": "No existing live invariant establishes session (1800s), call (300s), and initialize (60s) timeout bounds with stage-named expiry messages for the native stdio memory test. Minting new invariant alongside AR-HO-BUG-L74-1 under a proposed new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

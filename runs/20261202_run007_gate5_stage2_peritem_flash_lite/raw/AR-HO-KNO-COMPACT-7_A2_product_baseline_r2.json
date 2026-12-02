@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-7",
+  "reasoning": "Candidate AR-HO-KNO-COMPACT-7 expands existing live invariant INV-YSQJ5K by specifying optional memoryRoot, default compact=true on impact and dependent, bounded record(compact=true), single impact sweeps, and batched recordIds up to 25. As INV-YSQJ5K is currently ungrouped, the updated invariant remains UNGROUPED.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-YSQJ5K"
+}

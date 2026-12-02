@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-4",
+  "reasoning": "No live invariant in the snapshot defines KnowledgeIndexCache's 16 GiB total, 2 GiB active-master guarantee, 4 GiB ceiling budget or its negative/ordering validation rules (existing knowledge-index cache invariants INV-AYMK61, INV-5SX7YZ, INV-2B865P, INV-8SMQAE, and INV-8JNQJQ govern reuse identity, locking, temp-file pruning, build joining, and review child builds without specifying or conflicting with this budget). No live family covers knowledge-index cache budgeting (FAM-ZPQR9K covers knowledge_read queries, FAM-4ZNEN9 covers live reviewer reuse, and FAM-K65H24 covers review settings budgets), and AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 jointly implement the per-master cache budget, attribution, eviction, and reporting contract, warranting PROPOSE_NEW_FAMILY.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

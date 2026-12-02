@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-6",
+  "reasoning": "No existing live invariant owns master-claim attribution across review-open routes or forwarding that claim to cold side builds: INV-8JNQJQ governs per-side child building and SIDES-order assembly, INV-AYMK61 governs index reuse identity keys, and INV-1VRJ6K and INV-EYDVZP govern stage-table telemetry without working-set master attribution. No live family covers derived memory-index cache budgeting (FAM-GPNRVQ, FAM-AWDGE2, and FAM-XZ5BR65G govern comparison-bound evidence, main review rendering, and reproducible review history, while existing 261128-LRL invariants have no family). Because AR-HO-LRL-BUDGET-6 supplies the master claim consumed by sibling drafts AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 for master-attributed cache budgeting and eviction, it should be minted as MINT_NEW under PROPOSE_NEW_FAMILY with no secondary targets.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

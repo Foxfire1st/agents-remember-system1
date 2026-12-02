@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-1",
+  "reasoning": "Existing live invariant INV-0GPNBS already fully guarantees that the registered Bootstrap success response preserves actual seat identity and dashboard address publication rules (reporting non-answering dashboards instead of publishing them). The draft is a duplicate without meaningful semantic expansion.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-0GPNBS"
+}

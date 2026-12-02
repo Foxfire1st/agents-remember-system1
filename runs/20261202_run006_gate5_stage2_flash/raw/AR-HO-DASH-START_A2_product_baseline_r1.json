@@ -1,0 +1,36 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "weaken",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "INV-0GPNBS already owns the registered Bootstrap success response's seat identity and continuation address truth, and is currently ungrouped across live families in knowledge/families/. The draft updates INV-0GPNBS by dropping the chatAddress/chat continuation obligation and keeping seat identity and dashboardAddress truth (reporting an unanswered dashboard instead of publishing it).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "INV-85VB61 (in live FAM-CR0HHJ) previously required unbound MCP role_start to execute via the dashboard's parentless start function while refusing role_message; this draft directly replaces that rule by refusing unbound role_start with caller-has-no-binding and a dashboard pointer while routing all free seats including Bootstrap through the dashboard role launcher. Because Bootstrap no longer starts from an unbound MCP role_start call, INV-RNPZRD (binding a Bootstrap model-only override from an MCP caller-harness signal) is rendered stale.",
+      "secondary_target_inv_ids": [
+        "INV-RNPZRD"
+      ],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "INV-HFREW1 (in live FAM-QDEPNF) already owns the receipt-derived second-copy status/warning on host-started role seats. This draft clarifies INV-HFREW1 by explicitly scoping the warning to seats started with a task server (no warning when no task server is supplied) and recognizing either the launch's exclusion record or an ACP instruction as keeping the ambient copy out.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-HFREW1"
+    }
+  ]
+}

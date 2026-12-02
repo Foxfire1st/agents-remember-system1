@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-DASH-START-6",
+  "reasoning": "Candidate draft AR-HO-DASH-START-6 establishes that the dashboard role launcher offers Bootstrap as a free agent with standard choices, binding no task document or parent, which is not owned by existing live invariants such as INV-VTGJJK or INV-85VB61. Because multiple new sibling items are authored under leaf AR-HO-DASH-START, a new family is proposed.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

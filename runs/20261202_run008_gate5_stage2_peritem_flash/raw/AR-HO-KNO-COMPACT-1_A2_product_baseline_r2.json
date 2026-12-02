@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "reasoning": "No live invariant in the snapshot owns ReadToolRequest.compact defaulting via effective_compact, explicit compact=false full-shape opt-out, or impact continuation digest binding: INV-FM7P08 covers the bounded view contracts and INV-DGH0R7 governs include_moving_commit defaulting, so this distinct parameter-defaulting rule must be minted via MINT_NEW without conflicting with existing invariants. It belongs in live family FAM-ZPQR9K, whose guarantee covers bounded knowledge_read impact and compact dependent query views alongside members INV-FM7P08 and INV-KTGZFV.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

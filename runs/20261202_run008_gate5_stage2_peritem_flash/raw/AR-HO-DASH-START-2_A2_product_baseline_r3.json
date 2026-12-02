@@ -1,0 +1,12 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "replace",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-CR0HHJ",
+  "item_id": "AR-HO-DASH-START-2",
+  "reasoning": "INV-85VB61 already governs the exact applicability of unbound MCP role_start/role_message and the dashboard's parentless start selection, so AR-HO-DASH-START-2 replaces its rule allowing unbound role_start with a caller-has-no-binding refusal pointing to the dashboard while keeping role_message refused. It remains in live family FAM-CR0HHJ, whose guarantee still covers enforcing one host-owned launch plane for parentless/free-seat starts. INV-RNPZRD is listed in secondary_target_inv_ids because removing unbound MCP role_start for Bootstrap (and moving every free seat to the dashboard role launcher) renders its caller-harness-derived Bootstrap model-only override stale.",
+  "secondary_target_inv_ids": [
+    "INV-RNPZRD"
+  ],
+  "target_inv_id": "INV-85VB61"
+}

@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-83BTBD",
+      "item_id": "BLIND-BUG-L77-1",
+      "reasoning": "The candidate updates the acceptance relay paragraph and authority text regarding turn ends and owner lines, extending INV-5TKYXM and joining live family FAM-83BTBD (The leaf's seats run their loop directly).",
+      "secondary_target_inv_ids": [
+        "INV-5TKYXM"
+      ],
+      "target_inv_id": "INV-5TKYXM"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-83BTBD",
+      "item_id": "BLIND-BUG-L77-2",
+      "reasoning": "The candidate details parent turn-end notifications in the Paseo plugin, strengthening INV-1ZKP4R and joining live family FAM-83BTBD.",
+      "secondary_target_inv_ids": [
+        "INV-1ZKP4R"
+      ],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-83BTBD",
+      "item_id": "BLIND-BUG-L77-3",
+      "reasoning": "The candidate updates silent role-agent turn-end notification and wake policy, updating existing invariant INV-1ZKP4R and joining live family FAM-83BTBD.",
+      "secondary_target_inv_ids": [
+        "INV-1ZKP4R"
+      ],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-83BTBD",
+      "item_id": "BLIND-BUG-L77-4",
+      "reasoning": "The candidate specifies that turn ends giving no parent line still write their row to turn-ends.jsonl, strengthening INV-1ZKP4R and joining live family FAM-83BTBD.",
+      "secondary_target_inv_ids": [
+        "INV-1ZKP4R"
+      ],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-83BTBD",
+      "item_id": "BLIND-BUG-L77-5",
+      "reasoning": "The candidate updates declared helper and background wait checks and their cap, updating existing invariant INV-CAAWDR and joining live family FAM-83BTBD.",
+      "secondary_target_inv_ids": [
+        "INV-CAAWDR"
+      ],
+      "target_inv_id": "INV-CAAWDR"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Python & local ROCm environment
+.venv-rocm/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Heavy model weights & ONNX exports (published separately via HuggingFace)
+models/
+models_export/
+
+# Local regenerable embedding caches, archives & exported git-archive snapshots
+cache/
+**/snapshots/
+*.npz
+*.tar
+datasets/dataset_v4/work/cut_live_embs.npz
+
+# Local bot mailbox drop folder (archived reviews live under reviews/datasets/ and reviews/runs/)
+reviews/grok_bot_mail_box/
+
+# Editor / OS clutter
+.DS_Store
+*.swp

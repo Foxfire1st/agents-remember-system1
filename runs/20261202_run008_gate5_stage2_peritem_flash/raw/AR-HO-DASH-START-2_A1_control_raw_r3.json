@@ -1,0 +1,12 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "replace",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-CR0HHJ",
+  "item_id": "AR-HO-DASH-START-2",
+  "reasoning": "AR-HO-DASH-START-2 directly replaces INV-85VB61 on the exact same scope (unbound tool server role_start/role_message and the dashboard's parentless start selection), switching unbound role_start from host-owned execution to refusal with caller-has-no-binding and a dashboard pointer while keeping free seats (including Bootstrap) on the dashboard role launcher and keeping unbound role_message refused. It also renders INV-RNPZRD stale/conflicted because Bootstrap now starts exclusively from the dashboard role launcher rather than via an unbound MCP caller-harness model-only override in role_launch_request_rules.py. Keep INV-85VB61's existing live family FAM-CR0HHJ, as refusing unbound MCP role_start and confining parentless/free-seat starts to the dashboard launcher maintains FAM-CR0HHJ's single host-owned launch plane boundary.",
+  "secondary_target_inv_ids": [
+    "INV-RNPZRD"
+  ],
+  "target_inv_id": "INV-85VB61"
+}

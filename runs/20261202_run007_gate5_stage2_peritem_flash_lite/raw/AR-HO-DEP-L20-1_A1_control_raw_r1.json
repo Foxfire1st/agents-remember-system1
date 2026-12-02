@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DEP-L20-1",
+  "reasoning": "Candidate draft AR-HO-DEP-L20-1 revises existing live invariant INV-FRMTDQ by updating the certified test consumer count to 197 following the addition of mcp/tests/test_tool_progress.py. As INV-FRMTDQ is not a member of any live family, the updated invariant remains UNGROUPED.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-FRMTDQ"
+}

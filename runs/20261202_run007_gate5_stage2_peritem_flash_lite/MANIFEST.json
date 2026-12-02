@@ -1,0 +1,61 @@
+{
+  "schema": "ar-stage2-blind-eval-manifest/v1",
+  "run_id": "20261202_run007_gate5_stage2_peritem_flash_lite",
+  "split": "BLIND",
+  "created_at": "2026-12-02T03:01:10.800458+00:00",
+  "dataset_sha256": "d161c9b8b5d56e2510fd7907289ca8dd8584e328deac508aef76d20db95757eb",
+  "prereg_sha256": "a7737b81895c36d0257bdd1d8301e429c28a2aaa25799931579c083cb61c5f86",
+  "spec_model_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-spec-relation-v4.1-t5combo-vhbest",
+  "spec_model_checkpoint_sha256": "5d84ac73468b023a3d5952018d59ccd22699b4658d7b02ef6086d480cfacf50c",
+  "fam_model_dir": "/home/firefox/projects/ar-coordination/experiments/decision-model/models/ar-family-router-v2-efc680322",
+  "fam_model_checkpoint_sha256": "c0fa4af5a4ff54ee3d6bf80e09a20ce1a81ba109c0cc5a43f1b6667f74459af0",
+  "pack_sha256": "44874c4d128d1f333b87934a78319d17469124417ffc61b3aae1fde4b69fb08f",
+  "scorer_version": "strict_scorer/v2.0",
+  "preflight_device": "cuda",
+  "holdouts": {
+    "AR-BLIND-POST-EFC680322": {
+      "manifest_sha256": "f1e63a3a51b4f167cf399a42abb107874f68325c2681545bc747b8cd61f46801",
+      "total_suites": 6,
+      "total_items": 24,
+      "target_origin_counts": {
+        "post_cutoff_target": 1,
+        "new_mint_no_target": 15,
+        "pre_cutoff_target_unseen": 6,
+        "pre_cutoff_target_in_val": 1,
+        "pre_cutoff_target_in_train": 1
+      },
+      "ok": true
+    },
+    "RH-BLIND-POST-R18": {
+      "manifest_sha256": "b7017ddcb30e51939cc841186f52fa9057523e3aeab2083aa50e4d70ea365403",
+      "total_suites": 4,
+      "total_items": 4,
+      "target_origin_counts": {
+        "rh_zero_shot_unseen_target": 3,
+        "new_mint_no_target": 1
+      },
+      "ok": true
+    },
+    "RH-ZERO-SHOT-PRE-R18-UNSEEN": {
+      "manifest_sha256": "4e77c5aa274f4decc070c5c84c7a0ada3da2c7166b9940c3891393638db6b8a9",
+      "total_suites": 4,
+      "total_items": 7,
+      "target_origin_counts": {
+        "new_mint_no_target": 4,
+        "rh_zero_shot_unseen_target": 3
+      },
+      "ok": true
+    }
+  },
+  "retrieval_diagnostics": {
+    "updates_total": 15,
+    "a2_impact_or_fts_target_recall": 15,
+    "s1_top6_target_recall": 14,
+    "s1_top1_target_hit": 14,
+    "s1_top1_target_p_ge_050": 14,
+    "mints_total": 20,
+    "s1_mint_top1_p_ge_070_fp": 1,
+    "s1_mint_top1_p_ge_050_fp": 2
+  },
+  "classification": "HARNESS_REPAIR_RERUN_PER_ITEM_ZERO_TRUNCATION"
+}

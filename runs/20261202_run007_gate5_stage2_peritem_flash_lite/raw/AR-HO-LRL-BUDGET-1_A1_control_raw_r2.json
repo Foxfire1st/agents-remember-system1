@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "reasoning": "No existing live invariant covers the granular byte budget eviction policy across retired masters, ceiling-exceeding active masters, least-recently-used active files, guarantee preservation, and shortfall reporting. Therefore, AR-HO-LRL-BUDGET-1 is minted as a new invariant in a proposed new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

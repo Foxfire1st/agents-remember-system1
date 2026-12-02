@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-5",
+  "reasoning": "No live invariant in the snapshot governs recording served masters (repository and sprint name) in a bounded per-index sidecar for shared-cache usage accounting; existing cache invariants like INV-AYMK61 (reuse key and digest metadata), INV-5SX7YZ (build and eviction locks), INV-2B865P (temp-file pruning), and INV-8JNQJQ (cold pair child builds) address orthogonal cache mechanics without conflict. No live family covers master-attributed knowledge-index cache budgeting (FAM-4ZNEN9 covers live reviewer input/patch reuse and FAM-ZPQR9K covers knowledge_read queries), whereas AR-HO-LRL-BUDGET-5 forms a cohesive unit with its leaf siblings AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 to track and enforce per-master cache guarantees and eviction.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

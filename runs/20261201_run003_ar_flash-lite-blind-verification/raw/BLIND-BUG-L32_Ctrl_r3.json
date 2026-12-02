@@ -1,0 +1,68 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-0TR1G5-file-knowledge-through-briefs-and-start-notices.json",
+      "item_id": "BLIND-BUG-L32-1",
+      "reasoning": "The items match existing invariant INV-XZYGEB and file documentation invariants, updating the documentation bounds under FAM-0TR1G5.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-XZYGEB"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-FD58VB-an-early-limit-reset-reaches-the-seats.json",
+      "item_id": "BLIND-BUG-L32-2",
+      "reasoning": "Extends INV-4DQMNE and INV-E27J2R regarding bounded post-reset held delivery passes within FAM-FD58VB.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4DQMNE"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-FD58VB-an-early-limit-reset-reaches-the-seats.json",
+      "item_id": "BLIND-BUG-L32-3",
+      "reasoning": "Refines the silent role-agent turn end policy established in INV-1ZKP4R within family FAM-FD58VB.",
+      "secondary_target_inv_ids": [
+        "INV-1ZKP4R"
+      ],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-FD58VB-an-early-limit-reset-reaches-the-seats.json",
+      "item_id": "BLIND-BUG-L32-4",
+      "reasoning": "Introduces a new durable control-plane index and independent scheduler guarantee under FAM-FD58VB.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-FD58VB-an-early-limit-reset-reaches-the-seats.json",
+      "item_id": "BLIND-BUG-L32-5",
+      "reasoning": "Minting new invariant for startup adoption of provider-limited held waits under FAM-FD58VB.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-FD58VB-an-early-limit-reset-reaches-the-seats.json",
+      "item_id": "BLIND-BUG-L32-6",
+      "reasoning": "Updates provider-limited waiting and delivery guarantees corresponding to INV-E27J2R within FAM-FD58VB.",
+      "secondary_target_inv_ids": [
+        "INV-E27J2R"
+      ],
+      "target_inv_id": "INV-E27J2R"
+    }
+  ]
+}

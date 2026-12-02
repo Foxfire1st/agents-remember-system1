@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b2-1",
+      "reasoning": "The draft statement for RH-HO-L14b2-1 refines and reinforces live invariant INV-QDCDJD (XML-parsed SVG quality gate and stale-checked temporary allowlist), which belongs to live family FAM-S1B3TM. Since INV-QDCDJD already governs XML-parsed SVG validation under docs/assets with allowlist rules, UPDATE_EXISTING with FAM-S1B3TM correctly maintains the invariant continuity.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ]
+}

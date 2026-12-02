@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "Live invariant INV-FRMTDQ already owns this exact core guarantee and applicability, but its statement hardcodes \"(196 after the repair)\" whereas AR-HO-DEP-L20-1 updates the repaired count to 197 (reflecting L10 adding mcp/tests/test_tool_progress.py and commit 9366a2c17 declaring it) and updates the selector pin and canonical digest. Sibling guard invariant INV-W6KWXS carries no consumer count and remains non-conflicting. Neither INV-FRMTDQ nor any live family in knowledge/families/ groups the certification-profile consumer declaration and selector pin (261125-DEP-L26 recorded no_family), so this remains UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "run_id": "DEP-L8_armB_system1_r1",
+  "model": "opencode-go:deepseek-v4.1-flash",
+  "reasoning": "high",
+  "suite_key": "DEP-L8",
+  "with_system1": true,
+  "repeat": 1,
+  "returncode": 0,
+  "elapsed_sec": 202.29,
+  "duration_ms": 199410,
+  "system1_preflight_ms": 819.8,
+  "tool_calls": 25,
+  "tokens": {
+    "input": 117750,
+    "output": 18700,
+    "total": 1058050,
+    "cache_read": 921600,
+    "cache_write": 0
+  },
+  "scored": {
+    "suite_key": "DEP-L8",
+    "items_total": 6,
+    "items_returned": 6,
+    "strict_action_target": 6,
+    "updates_strict": 3,
+    "updates_total": 3,
+    "updates_action_only": 3,
+    "mints_strict": 3,
+    "mints_total": 3,
+    "existing_family_hit": 2,
+    "existing_family_total": 2,
+    "ungrouped_kept": 4,
+    "ungrouped_total": 4,
+    "retired_fam_violations": 0,
+    "hallucinated_id_violations": 0,
+    "rows": [
+      {
+        "item_id": "DEP-L8-1",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-8B9XTK",
+        "hist_existing_fams": [],
+        "hist_post_fams": [],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [
+          "INV-45HR10"
+        ],
+        "pred_family_action": "PROPOSE_NEW_FAMILY",
+        "pred_family_id": null,
+        "strict_at_ok": true,
+        "existing_fam_ok": null,
+        "reasoning": "No live invariant owns which type checker each surface executes: INV-EQMWCB and INV-45HR10 (both in FAM-WDBEQS) only guarantee [tool.pyright] include/exclude scope parity, not tool identity across hooks, the quality wrapper, the certification rail, replay, tests and docs. The draft's 'instead of Pyright' substitution renders INV-45HR10's Pyright file-list runs in .githooks/_gate.sh and quality_plan.py stale. It is a distinct config-owner rule and belongs with the other new Pyrefly items."
+      },
+      {
+        "item_id": "DEP-L8-2",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-EQMWCB",
+        "hist_existing_fams": [
+          "FAM-WDBEQS"
+        ],
+        "hist_post_fams": [
+          "FAM-WDBEQS"
+        ],
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-EQMWCB",
+        "pred_secondary": [],
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-WDBEQS",
+        "strict_at_ok": true,
+        "existing_fam_ok": true,
+        "reasoning": "DEP-L8-2 restates INV-EQMWCB's verified guarantee almost verbatim \u2014 depth-independent exclusion of environments, dependency trees, build outputs and caches with zero tracked Python matched (including .dagger/) and validate_quality_config still passing \u2014 under the [tool.pyrefly] project-includes/project-excludes keys, so it replaces that invariant rather than minting a separate one. INV-EQMWCB is a member of live FAM-WDBEQS, whose bare-versus-file-list scope-parity guarantee still genuinely covers this rule."
+      },
+      {
+        "item_id": "DEP-L8-3",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-45HR10",
+        "hist_existing_fams": [
+          "FAM-WDBEQS"
+        ],
+        "hist_post_fams": [
+          "FAM-WDBEQS"
+        ],
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-45HR10",
+        "pred_secondary": [],
+        "pred_family_action": "JOIN_EXISTING",
+        "pred_family_id": "FAM-WDBEQS",
+        "strict_at_ok": true,
+        "existing_fam_ok": true,
+        "reasoning": "This is the same guarantee INV-45HR10 records \u2014 a command-line file list bypasses include while the checker still filters listed files against exclude, so hook and wrapper file-list runs drop zero tracked Python \u2014 with Pyrefly's --force-exclude/project-excludes replacing Pyright's behaviour. INV-45HR10 is the FAM-WDBEQS member for explicit file-list runs, so the update keeps that live family."
+      },
+      {
+        "item_id": "DEP-L8-4",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-R3NNHK",
+        "hist_existing_fams": [],
+        "hist_post_fams": [],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [],
+        "pred_family_action": "PROPOSE_NEW_FAMILY",
+        "pred_family_id": null,
+        "strict_at_ok": true,
+        "existing_fam_ok": null,
+        "reasoning": "No live invariant asserts a whole-tree clean type-check state or a suppression budget: INV-EQMWCB only owns exclude disjointness and INV-45HR10 only file-list scope parity (neither mentions unbound-name, bad-argument-type or per-path sub-configs). The zero-error bar, the four restricted missing-argument sub-configs and the two pinpoint inline ignores are a new rule that groups with the other minted Pyrefly items."
+      },
+      {
+        "item_id": "DEP-L8-5",
+        "hist_action": "MINT_NEW",
+        "hist_inv_id": "INV-Y212FN",
+        "hist_existing_fams": [],
+        "hist_post_fams": [],
+        "pred_action": "MINT_NEW",
+        "pred_target": null,
+        "pred_secondary": [
+          "INV-EQMWCB"
+        ],
+        "pred_family_action": "PROPOSE_NEW_FAMILY",
+        "pred_family_id": null,
+        "strict_at_ok": true,
+        "existing_fam_ok": null,
+        "reasoning": "The [tool.pyrefly] analyzer block (search-path, python-version 3.14, enabled-ignores [type, pyrefly, pyright], infer-with-first-use, check-unannotated-defs, infer-return-types, unbound-name) plus the dev-extra install is a distinct config-key/parameter rule that none of INV-EQMWCB, INV-45HR10 or INV-AFVK1G states. Its explicit 'replaces [tool.pyright]' claim leaves INV-EQMWCB's root [tool.pyright] bare-run block stale (DEP-L8-2 carries that block's successor rule)."
+      },
+      {
+        "item_id": "DEP-L8-6",
+        "hist_action": "UPDATE_EXISTING",
+        "hist_inv_id": "INV-AFVK1G",
+        "hist_existing_fams": [],
+        "hist_post_fams": [],
+        "pred_action": "UPDATE_EXISTING",
+        "pred_target": "INV-AFVK1G",
+        "pred_secondary": [],
+        "pred_family_action": "UNGROUPED",
+        "pred_family_id": null,
+        "strict_at_ok": true,
+        "existing_fam_ok": null,
+        "reasoning": "The draft is INV-AFVK1G clause-for-clause \u2014 one 256 KiB GNU xargs batch, one-invocation scope banners with lazy python_files_under, concurrent Python/Dashboard rails in fixed order, cache-free oxlint, gitignored *.tsbuildinfo caches, unchanged tier verdicts \u2014 with only the trailing 'silences pyright-python wrapper update notices' clause replaced by the Pyrefly --min-severity error --force-exclude --python-interpreter-path invocation. INV-AFVK1G is listed in no live family (verified across knowledge/families/), so it stays ungrouped, and its .tsbuildinfo clause stays consistent with INV-C9JJFK, so no secondary is staled."
+      }
+    ]
+  }
+}

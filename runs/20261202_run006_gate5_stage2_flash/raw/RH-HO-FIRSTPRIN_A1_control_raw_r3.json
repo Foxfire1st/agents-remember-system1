@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-FIRSTPRIN-1",
+      "reasoning": "Live invariant INV-VGNZKV already owns the VitePress shell, build-time MathJax 3 SVG, palette, and script-off Vue component guarantees (VerificationBanner, ConceptReveal, ConceptHover, ZoomTabs), and this draft strengthens it by specifying that ZoomTabs defaults Level 1 to 'first-principles' with legacy 'abitur' URL aliases. No other live invariant conflicts or becomes stale (INV-HK005W only maps Level 1/2/3 headings to <ZoomTabs> slots and INV-V207JN covers site compilation). Keep INV-VGNZKV in its existing live family FAM-033QTE, whose Phase 4 static-site guarantee covers the VitePress theme and components.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

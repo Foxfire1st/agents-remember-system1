@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-1",
+      "reasoning": "Verified in the snapshot that no live invariant owns ReadToolRequest.compact defaulting impact and dependent to compact=true or binding the resolved boolean in the impact continuation digest (INV-FM7P08 covers view shapes and INV-DGH0R7 covers include_moving_commit). Joins live family FAM-ZPQR9K, which governs bounded drafting and verification queries on knowledge_read.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-2",
+      "reasoning": "Live invariant INV-4BJMGY already owns Tier-1 capsule cueing of knowledge_read views across all eight non-Bootstrap roles within all 37 compiled capsule and wire token ceilings without touching Bootstrap, core/every-role.md, or operations/coordination.md. The draft strengthens INV-4BJMGY with Reviewer's single code-lane impact sweep (compact default) plus dependent(staleOnly=true) and Curator's batched recordIds up to 25; INV-4BJMGY remains UNGROUPED as no live family owns Tier-1 skill capsule cueing.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4BJMGY"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-3",
+      "reasoning": "No live invariant owns tool-layer compaction of knowledge_read view='record' inside the 5,000-token bound while preserving identities, paths, locators, and currentness states (INV-KTGZFV owns the 5,000-token exception ceiling, INV-HYYYX5 owns legacy tree_read 4,000-token paging, and INV-94DCJ5 owns dashboard record layout). Joins live family FAM-ZPQR9K alongside INV-KTGZFV and INV-FM7P08.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-4",
+      "reasoning": "Live invariant INV-FM7P08 already owns the combined knowledge_read contract for bounded impact, search, verbatim batch records with inline staleAnchors, and compact dependent views. The draft strengthens INV-FM7P08 to reflect compact-by-default impact and dependent (preserving compact=false) and adds bounded record(compact=true), keeping its existing live family FAM-ZPQR9K.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FM7P08"
+    }
+  ]
+}

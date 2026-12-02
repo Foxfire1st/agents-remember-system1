@@ -1,0 +1,36 @@
+{
+  "schema": "ar-v41-onnx-int8-export-benchmark/v1",
+  "family_router_export": {
+    "name": "ar-family-router-v2-efc680322",
+    "src_fp32_mb": 1077.0,
+    "fp16_mb": 546.7,
+    "onnx_fp32_mb": 1077.2,
+    "onnx_int8_mb": 282.3,
+    "has_token_type_ids": false
+  },
+  "spec_relation_export": {
+    "name": "ar-spec-relation-v4.1-t5combo-vhbest",
+    "src_fp32_mb": 1667.6,
+    "fp16_mb": 837.8,
+    "onnx_fp32_mb": 1669.3,
+    "onnx_int8_mb": 619.9,
+    "has_token_type_ids": true
+  },
+  "spec_relation_cpu_int8_val_live_benchmark": {
+    "n_val_live": 164,
+    "single_order_pt_f1": 0.7209,
+    "single_order_int8_f1": 0.2545,
+    "pred_agreement_rate": 0.7622,
+    "mean_abs_prob_diff": 0.2081,
+    "max_abs_prob_diff": 0.7469,
+    "cpu_int8_p50_ms_per_pair": 192.07,
+    "cpu_int8_mean_ms_per_pair": 215.95,
+    "cpu_int8_p95_ms_per_pair": 417.99
+  },
+  "spec_relation_cpu_fp32_benchmark_30pairs": {
+    "cpu_fp32_p50_ms_per_pair": 202.84,
+    "cpu_fp32_mean_ms_per_pair": 233.84,
+    "cpu_fp32_p95_ms_per_pair": 505.86,
+    "note": "Exact 0.000005 logit parity vs PyTorch fp32 (dynamic INT8 degraded DeBERTa-v3 val_live F1 from 0.7209 -> 0.2545 and MUST NOT be shipped)."
+  }
+}

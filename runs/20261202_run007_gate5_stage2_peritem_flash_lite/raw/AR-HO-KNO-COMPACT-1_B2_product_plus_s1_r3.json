@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "reasoning": "Candidate AR-HO-KNO-COMPACT-1 strengthens live invariant INV-FM7P08 within family FAM-ZPQR9K by establishing that impact and dependent views default to compact=true, explicit compact=false returns the full shape, and the impact continuation digest binds the resolved boolean.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-FM7P08"
+}

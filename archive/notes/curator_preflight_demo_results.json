@@ -1,0 +1,598 @@
+[
+  {
+    "scenario": "1. Brand-new BUG-L79 invariant (not in store yet \u2014 should be NOVEL / join knowledge_read family!)",
+    "draft": "knowledge_read accepts an omitted memoryRoot whenever repo_id or contractPath is supplied, resolving the configured or contract-paired memory root server-side while keeping explicit memoryRoot as an override, and defaults compact=true on impact and dependent views.",
+    "result": {
+      "verdict": "NOVEL_JOIN_FAMILY",
+      "guidance": "No rule collisions detected (all top-8 neighbors COEXISTS). Mint new invariant and attach to FAM-C20KNR ('Single-open, pre-filtered, per-call-cached dependent and impact reads', P=1.00).",
+      "latency_ms": {
+        "embed_search": 38.2,
+        "family_router": 71.6,
+        "spec_relation": 65.2,
+        "total": 175.0
+      },
+      "family_decision": {
+        "action": "JOIN_FAMILY",
+        "recommended": {
+          "id": "FAM-C20KNR",
+          "title": "Single-open, pre-filtered, per-call-cached dependent and impact reads",
+          "prob": 0.9959,
+          "cosine": 0.6971
+        },
+        "top3": [
+          {
+            "id": "FAM-C20KNR",
+            "title": "Single-open, pre-filtered, per-call-cached dependent and impact reads",
+            "prob": 0.9959,
+            "cosine": 0.6971
+          },
+          {
+            "id": "FAM-ZPQR9K",
+            "title": "Bounded drafting and verification queries on knowledge_read",
+            "prob": 0.954,
+            "cosine": 0.7281
+          },
+          {
+            "id": "FAM-TBXG7G",
+            "title": "Automatic code-tree pairing and working-tree propagation",
+            "prob": 0.9526,
+            "cosine": 0.7734
+          }
+        ]
+      },
+      "collisions": [],
+      "top_neighbor_if_clean": {
+        "inv_id": "INV-4NNXH1",
+        "families": [
+          "FAM-TBXG7G"
+        ],
+        "relation": "COEXISTS",
+        "confidence": 0.9607,
+        "p_action": 0.0393,
+        "cosine": 0.831,
+        "probs": {
+          "COEXISTS": 0.9607,
+          "CLARIFY_DUP": 0.0066,
+          "DRAFT_STRONGER": 0.0037,
+          "EXISTING_STRONGER": 0.0079,
+          "CONFLICTS_REPLACES": 0.0211
+        },
+        "existing_statement": "knowledge_read automatically pairs memoryRoot to its code repository on every fresh and continuation page using explicit-argument, leaf-enclosure, configured-repository, and fallback precedence while keeping _resume_refusal bound to the raw request codeTreeId."
+      }
+    }
+  },
+  {
+    "scenario": "2. Brand-new Row-815 Explainer video Range invariant (not in store yet \u2014 should be NOVEL_JOIN_FAMILY canvas/media!)",
+    "draft": "The canvas page_asset route advertises Accept-Ranges: bytes and serves HTTP 206 Partial Content or 416 Range Not Satisfiable using serving.media.parse_range while preserving every security header from canvas.policy.asset_headers.",
+    "result": {
+      "verdict": "NOVEL_CLEAN",
+      "guidance": "No rule collisions detected; safe to mint as a new ungrouped invariant (or open a new family).",
+      "latency_ms": {
+        "embed_search": 43.0,
+        "family_router": 76.7,
+        "spec_relation": 64.6,
+        "total": 184.5
+      },
+      "family_decision": {
+        "action": "UNGROUPED_OR_NEW",
+        "recommended": {
+          "id": "FAM-EASWS6",
+          "title": "Bounded generation-qualified content reuse",
+          "prob": 0.0002,
+          "cosine": 0.5597
+        },
+        "top3": [
+          {
+            "id": "FAM-EASWS6",
+            "title": "Bounded generation-qualified content reuse",
+            "prob": 0.0002,
+            "cosine": 0.5597
+          },
+          {
+            "id": "FAM-N17BB4",
+            "title": "launch-choices-resolve-against-host-offerings",
+            "prob": 0.0001,
+            "cosine": 0.5912
+          },
+          {
+            "id": "FAM-VJ5Q3S",
+            "title": "Bounded token-faithful intent wording",
+            "prob": 0.0001,
+            "cosine": 0.5686
+          }
+        ]
+      },
+      "collisions": [],
+      "top_neighbor_if_clean": {
+        "inv_id": "INV-R38XGA",
+        "families": [],
+        "relation": "COEXISTS",
+        "confidence": 0.9847,
+        "p_action": 0.0153,
+        "cosine": 0.6725,
+        "probs": {
+          "COEXISTS": 0.9847,
+          "CLARIFY_DUP": 0.0022,
+          "DRAFT_STRONGER": 0.004,
+          "EXISTING_STRONGER": 0.0066,
+          "CONFLICTS_REPLACES": 0.0025
+        },
+        "existing_statement": "The pinned kit is the presenter's offline toolbox, not a boundary: a page names a kit file by its contract path inside its own revision, the bytes are compared with the shipped manifest when `kit_assets` carries them into an attempt, and nothing refuses a kit path afterwards \u2014 a presenter may write its own bytes at `kit/` paths and they publish. Serving a published revision adds no check either, because the frame route serves the revision's own admitted assets. The page sandbox is the boundary."
+      }
+    }
+  },
+  {
+    "scenario": "3. Accidental rephrased duplicate of existing private staging index rule (should catch INV-DZB7MC / INV-ZCRMS7!)",
+    "draft": "If validation raises an exception while validating a staged tree in a dry run, the private staging index is discarded so the real Git index stays untouched and the named error propagates.",
+    "result": {
+      "verdict": "DUPLICATE_DO_NOT_MINT",
+      "guidance": "Likely duplicate of INV-DZB7MC (P(action)=1.00, dup=0.71). Revise/clarify INV-DZB7MC instead of minting a new invariant.",
+      "latency_ms": {
+        "embed_search": 32.8,
+        "family_router": 87.3,
+        "spec_relation": 65.4,
+        "total": 185.6
+      },
+      "family_decision": {
+        "action": "UNGROUPED_OR_NEW",
+        "recommended": {
+          "id": "FAM-61DY2V",
+          "title": "Gated leaf publication",
+          "prob": 0.0311,
+          "cosine": 0.6653
+        },
+        "top3": [
+          {
+            "id": "FAM-61DY2V",
+            "title": "Gated leaf publication",
+            "prob": 0.0311,
+            "cosine": 0.6653
+          },
+          {
+            "id": "FAM-TG3WK0",
+            "title": "The reader and sweep protocol waits end at a limit",
+            "prob": 0.0042,
+            "cosine": 0.6334
+          },
+          {
+            "id": "FAM-3GN42V",
+            "title": "Source listing and bounded citation verification remain distinct",
+            "prob": 0.0041,
+            "cosine": 0.6285
+          }
+        ]
+      },
+      "collisions": [
+        {
+          "inv_id": "INV-DZB7MC",
+          "families": [],
+          "relation": "CLARIFY_DUP",
+          "confidence": 0.7103,
+          "p_action": 0.9977,
+          "cosine": 0.9303,
+          "probs": {
+            "COEXISTS": 0.0023,
+            "CLARIFY_DUP": 0.7103,
+            "DRAFT_STRONGER": 0.0751,
+            "EXISTING_STRONGER": 0.0625,
+            "CONFLICTS_REPLACES": 0.1498
+          },
+          "existing_statement": "An exception during staged-tree validation in a dry run discards the private staging index and leaves the worktree\u2019s real index unchanged; the named error propagates after restoring only provably owned prepared ignore-file state."
+        },
+        {
+          "inv_id": "INV-ZCRMS7",
+          "families": [],
+          "relation": "CLARIFY_DUP",
+          "confidence": 0.2757,
+          "p_action": 0.7801,
+          "cosine": 0.8665,
+          "probs": {
+            "COEXISTS": 0.2199,
+            "CLARIFY_DUP": 0.2757,
+            "DRAFT_STRONGER": 0.044,
+            "EXISTING_STRONGER": 0.2045,
+            "CONFLICTS_REPLACES": 0.256
+          },
+          "existing_statement": "During prepare/stage/validate against a private staging index, a validation exception exits with the real index untouched: staged private content is discarded, owned ignore-file bytes and mode are restored, and the named error propagates."
+        }
+      ],
+      "top_neighbor_if_clean": null
+    }
+  },
+  {
+    "scenario": "4. Silent threshold conflict on pyproject.toml budget (should catch CONFLICT with INV-3NAQA6!)",
+    "draft": "The root pyproject.toml declares integration_case_budget = 4000.",
+    "result": {
+      "verdict": "CONFLICT_OR_REPLACE",
+      "guidance": "Conflicts with / replaces INV-3NAQA6 (P(action)=1.00, conf=0.98). Either update INV-3NAQA6 with effect=replace or resolve the conflict.",
+      "latency_ms": {
+        "embed_search": 34.4,
+        "family_router": 55.8,
+        "spec_relation": 93.9,
+        "total": 184.3
+      },
+      "family_decision": {
+        "action": "JOIN_FAMILY",
+        "recommended": {
+          "id": "FAM-QH2SJV",
+          "title": "The current selected-case rails and their screens agree",
+          "prob": 0.7918,
+          "cosine": 0.6134
+        },
+        "top3": [
+          {
+            "id": "FAM-QH2SJV",
+            "title": "The current selected-case rails and their screens agree",
+            "prob": 0.7918,
+            "cosine": 0.6134
+          },
+          {
+            "id": "FAM-NQQP2T",
+            "title": "Every landing admits its actual pair",
+            "prob": 0.0014,
+            "cosine": 0.5756
+          },
+          {
+            "id": "FAM-Z69A94",
+            "title": "One Python runtime stated and enforced",
+            "prob": 0.0004,
+            "cosine": 0.572
+          }
+        ]
+      },
+      "collisions": [
+        {
+          "inv_id": "INV-3NAQA6",
+          "families": [
+            "FAM-QH2SJV"
+          ],
+          "relation": "CONFLICTS_REPLACES",
+          "confidence": 0.9777,
+          "p_action": 0.9985,
+          "cosine": 0.9623,
+          "probs": {
+            "COEXISTS": 0.0015,
+            "CLARIFY_DUP": 0.0161,
+            "DRAFT_STRONGER": 0.0018,
+            "EXISTING_STRONGER": 0.003,
+            "CONFLICTS_REPLACES": 0.9777
+          },
+          "existing_statement": "The root pyproject.toml declares integration_case_budget = 2000."
+        },
+        {
+          "inv_id": "INV-PDCN3H",
+          "families": [],
+          "relation": "CONFLICTS_REPLACES",
+          "confidence": 0.7761,
+          "p_action": 0.8777,
+          "cosine": 0.7235,
+          "probs": {
+            "COEXISTS": 0.1223,
+            "CLARIFY_DUP": 0.0624,
+            "DRAFT_STRONGER": 0.0094,
+            "EXISTING_STRONGER": 0.0298,
+            "CONFLICTS_REPLACES": 0.7761
+          },
+          "existing_statement": "The operative file-size limit is the detector's constant, not the declaration, and a historical record is never scrubbed to satisfy a check. `pyproject.toml` arms the step (`file_size_armed = true`) without stating the limit; nothing compares a declared limit with the detector's `FILE_SIZE_HARD_LIMIT`, so a reader must not treat the declaration as the source of the limit."
+        }
+      ],
+      "top_neighbor_if_clean": null
+    }
+  },
+  {
+    "scenario": "5. Parallel NEW config budget in pyproject.toml (TRAP \u2014 should be NOVEL / COEXISTS with 10500/2000!)",
+    "draft": "The root pyproject.toml declares e2e_case_budget = 350.",
+    "result": {
+      "verdict": "CONFLICT_OR_REPLACE",
+      "guidance": "Conflicts with / replaces INV-PDCN3H (P(action)=0.80, conf=0.68). Either update INV-PDCN3H with effect=replace or resolve the conflict.",
+      "latency_ms": {
+        "embed_search": 81.1,
+        "family_router": 87.6,
+        "spec_relation": 54.9,
+        "total": 223.6
+      },
+      "family_decision": {
+        "action": "UNGROUPED_OR_NEW",
+        "recommended": {
+          "id": "FAM-QH2SJV",
+          "title": "The current selected-case rails and their screens agree",
+          "prob": 0.0174,
+          "cosine": 0.5886
+        },
+        "top3": [
+          {
+            "id": "FAM-QH2SJV",
+            "title": "The current selected-case rails and their screens agree",
+            "prob": 0.0174,
+            "cosine": 0.5886
+          },
+          {
+            "id": "FAM-K65H24",
+            "title": "Settings-owned review budget and truthful accounting",
+            "prob": 0.0025,
+            "cosine": 0.5683
+          },
+          {
+            "id": "FAM-Z69A94",
+            "title": "One Python runtime stated and enforced",
+            "prob": 0.0007,
+            "cosine": 0.5657
+          }
+        ]
+      },
+      "collisions": [
+        {
+          "inv_id": "INV-PDCN3H",
+          "families": [],
+          "relation": "CONFLICTS_REPLACES",
+          "confidence": 0.6843,
+          "p_action": 0.7998,
+          "cosine": 0.7263,
+          "probs": {
+            "COEXISTS": 0.2002,
+            "CLARIFY_DUP": 0.0699,
+            "DRAFT_STRONGER": 0.0104,
+            "EXISTING_STRONGER": 0.0352,
+            "CONFLICTS_REPLACES": 0.6843
+          },
+          "existing_statement": "The operative file-size limit is the detector's constant, not the declaration, and a historical record is never scrubbed to satisfy a check. `pyproject.toml` arms the step (`file_size_armed = true`) without stating the limit; nothing compares a declared limit with the detector's `FILE_SIZE_HARD_LIMIT`, so a reader must not treat the declaration as the source of the limit."
+        }
+      ],
+      "top_neighbor_if_clean": null
+    }
+  },
+  {
+    "scenario": "6. Strengthening an existing rule (adding a new refusal condition to retirement \u2014 should catch DRAFT_STRONGER!)",
+    "draft": "Retirement readiness refuses open work of the master's leaves, unfinished or unreadable operations of the master's own enclosure, and any unarchived explainer workspace under that master, while older-layout reports remain facts with status and phase.",
+    "result": {
+      "verdict": "STRENGTHEN_EXISTING",
+      "guidance": "Your draft strengthens INV-8MKBTB (P(action)=1.00, draft>existing=0.70). Revise INV-8MKBTB with effect=strengthen instead of creating a sibling.",
+      "latency_ms": {
+        "embed_search": 37.7,
+        "family_router": 73.0,
+        "spec_relation": 51.0,
+        "total": 161.8
+      },
+      "family_decision": {
+        "action": "UNGROUPED_OR_NEW",
+        "recommended": {
+          "id": "FAM-HBNM5A",
+          "title": "A master retirement is one recoverable operation",
+          "prob": 0.1432,
+          "cosine": 0.6346
+        },
+        "top3": [
+          {
+            "id": "FAM-HBNM5A",
+            "title": "A master retirement is one recoverable operation",
+            "prob": 0.1432,
+            "cosine": 0.6346
+          },
+          {
+            "id": "FAM-WA0ZNX",
+            "title": "Whole-folder terminal cleanup, move-out, seat closure, and generation fencing",
+            "prob": 0.0256,
+            "cosine": 0.5476
+          },
+          {
+            "id": "FAM-SDS92V",
+            "title": "No production canonical knowledge database",
+            "prob": 0.0197,
+            "cosine": 0.5691
+          }
+        ]
+      },
+      "collisions": [
+        {
+          "inv_id": "INV-8MKBTB",
+          "families": [],
+          "relation": "DRAFT_STRONGER",
+          "confidence": 0.6957,
+          "p_action": 0.9984,
+          "cosine": 0.9623,
+          "probs": {
+            "COEXISTS": 0.0016,
+            "CLARIFY_DUP": 0.2418,
+            "DRAFT_STRONGER": 0.6957,
+            "EXISTING_STRONGER": 0.0344,
+            "CONFLICTS_REPLACES": 0.0264
+          },
+          "existing_statement": "Retirement readiness refuses open work of the master leaves and unfinished or unreadable operations of the master own enclosure, while older-layout reports remain facts with status and phase."
+        },
+        {
+          "inv_id": "INV-GYCF1R",
+          "families": [],
+          "relation": "CLARIFY_DUP",
+          "confidence": 0.4858,
+          "p_action": 0.9983,
+          "cosine": 0.9305,
+          "probs": {
+            "COEXISTS": 0.0017,
+            "CLARIFY_DUP": 0.4858,
+            "DRAFT_STRONGER": 0.3791,
+            "EXISTING_STRONGER": 0.0555,
+            "CONFLICTS_REPLACES": 0.078
+          },
+          "existing_statement": "Retirement readiness refuses open work of the master's leaves, and an unfinished or unreadable operation of the master's own enclosure, and an operation report that an older layout kept elsewhere is a fact with its status and phase."
+        },
+        {
+          "inv_id": "INV-YQY9PX",
+          "families": [],
+          "relation": "CONFLICTS_REPLACES",
+          "confidence": 0.9339,
+          "p_action": 0.9975,
+          "cosine": 0.8326,
+          "probs": {
+            "COEXISTS": 0.0025,
+            "CLARIFY_DUP": 0.0528,
+            "DRAFT_STRONGER": 0.004,
+            "EXISTING_STRONGER": 0.0069,
+            "CONFLICTS_REPLACES": 0.9339
+          },
+          "existing_statement": "The readiness of a retirement refuses only for open work of the master, which is a leaf worktree directory that exists, a leaf branch with commits its landing line does not reach, and an operation record that is unfinished or cannot be read, and it reports everything else as a fact in the answer and in the retirement record."
+        }
+      ],
+      "top_neighbor_if_clean": null
+    }
+  },
+  {
+    "scenario": "7. Weakening / subset already subsumed by existing rule (should catch EXISTING_STRONGER / DUPLICATE!)",
+    "draft": "The packaged contract selects the Paseo host release version.",
+    "result": {
+      "verdict": "CONFLICT_OR_REPLACE",
+      "guidance": "Conflicts with / replaces INV-7VGMWY (P(action)=0.95, conf=0.88). Either update INV-7VGMWY with effect=replace or resolve the conflict.",
+      "latency_ms": {
+        "embed_search": 23.4,
+        "family_router": 74.4,
+        "spec_relation": 44.3,
+        "total": 142.2
+      },
+      "family_decision": {
+        "action": "REVIEW_FAMILY",
+        "recommended": {
+          "id": "FAM-QDY93G",
+          "title": "One build-owned host lifecycle",
+          "prob": 0.6307,
+          "cosine": 0.6934
+        },
+        "top3": [
+          {
+            "id": "FAM-QDY93G",
+            "title": "One build-owned host lifecycle",
+            "prob": 0.6307,
+            "cosine": 0.6934
+          },
+          {
+            "id": "FAM-N17BB4",
+            "title": "launch-choices-resolve-against-host-offerings",
+            "prob": 0.0219,
+            "cosine": 0.714
+          },
+          {
+            "id": "FAM-R37SRZ",
+            "title": "The sandbox tool-call helper's host admission",
+            "prob": 0.0041,
+            "cosine": 0.5699
+          }
+        ]
+      },
+      "collisions": [
+        {
+          "inv_id": "INV-7VGMWY",
+          "families": [
+            "FAM-Z69A94"
+          ],
+          "relation": "CONFLICTS_REPLACES",
+          "confidence": 0.8798,
+          "p_action": 0.953,
+          "cosine": 0.633,
+          "probs": {
+            "COEXISTS": 0.047,
+            "CLARIFY_DUP": 0.0487,
+            "DRAFT_STRONGER": 0.0063,
+            "EXISTING_STRONGER": 0.0181,
+            "CONFLICTS_REPLACES": 0.8798
+          },
+          "existing_statement": "The built package admits every Python 3.14 release (>=3.14,<3.15) while development, CI, and Dagger select uv-managed Python 3.14 from the canonical runtime contract without pinning an exact patch; the package metadata and runtime contract stay separate."
+        },
+        {
+          "inv_id": "INV-RW4566",
+          "families": [
+            "FAM-QDY93G"
+          ],
+          "relation": "EXISTING_STRONGER",
+          "confidence": 0.8895,
+          "p_action": 0.9368,
+          "cosine": 0.7229,
+          "probs": {
+            "COEXISTS": 0.0632,
+            "CLARIFY_DUP": 0.0115,
+            "DRAFT_STRONGER": 0.0288,
+            "EXISTING_STRONGER": 0.8895,
+            "CONFLICTS_REPLACES": 0.0071
+          },
+          "existing_statement": "The packaged contract selects the host release and whole npm lock, and retired settings selectors never change that release."
+        },
+        {
+          "inv_id": "INV-2MWAYK",
+          "families": [],
+          "relation": "EXISTING_STRONGER",
+          "confidence": 0.7605,
+          "p_action": 0.873,
+          "cosine": 0.7983,
+          "probs": {
+            "COEXISTS": 0.127,
+            "CLARIFY_DUP": 0.0412,
+            "DRAFT_STRONGER": 0.0455,
+            "EXISTING_STRONGER": 0.7605,
+            "CONFLICTS_REPLACES": 0.0257
+          },
+          "existing_statement": "The Paseo host release is one exact version named by the packaged build contract together with the whole npm lock, every reader takes that version from the contract, and the retired settings-selected version never changes it."
+        }
+      ],
+      "top_neighbor_if_clean": null
+    }
+  },
+  {
+    "scenario": "8. Real ungrouped invariant tested for family routing (INV-NVWE26 \u2014 low cosine 0.68 to FAM-V8AH28!)",
+    "draft": "Rule-8 row: caller context, done/refused(code)/state outcome, target role, unknown values as-is.",
+    "result": {
+      "verdict": "NOVEL_CLEAN",
+      "guidance": "No rule collisions detected; safe to mint as a new ungrouped invariant (or open a new family).",
+      "latency_ms": {
+        "embed_search": 36.7,
+        "family_router": 79.5,
+        "spec_relation": 48.0,
+        "total": 164.3
+      },
+      "family_decision": {
+        "action": "UNGROUPED_OR_NEW",
+        "recommended": {
+          "id": "FAM-8SX6BT",
+          "title": "One bounded answer with its record",
+          "prob": 0.1956,
+          "cosine": 0.653
+        },
+        "top3": [
+          {
+            "id": "FAM-8SX6BT",
+            "title": "One bounded answer with its record",
+            "prob": 0.1956,
+            "cosine": 0.653
+          },
+          {
+            "id": "FAM-KQQE74ZT",
+            "title": "Authored realization explanation",
+            "prob": 0.0136,
+            "cosine": 0.6305
+          },
+          {
+            "id": "FAM-0BVSZB",
+            "title": "A role seat sees, calls and is granted one ordered tool list",
+            "prob": 0.0038,
+            "cosine": 0.6595
+          }
+        ]
+      },
+      "collisions": [],
+      "top_neighbor_if_clean": {
+        "inv_id": "INV-G8AX2H",
+        "families": [
+          "FAM-7NBVYB"
+        ],
+        "relation": "COEXISTS",
+        "confidence": 0.9853,
+        "p_action": 0.0147,
+        "cosine": 0.7031,
+        "probs": {
+          "COEXISTS": 0.9853,
+          "CLARIFY_DUP": 0.0024,
+          "DRAFT_STRONGER": 0.0039,
+          "EXISTING_STRONGER": 0.006,
+          "CONFLICTS_REPLACES": 0.0024
+        },
+        "existing_statement": "A new or advanced knowledge revision carries the writer's stamp with role, harness, model, effort, seat, task, owner and time. The product resolves it from the caller's launch binding and receipt. An unresolved value reads unknown with its reason."
+      }
+    }
+  }
+]

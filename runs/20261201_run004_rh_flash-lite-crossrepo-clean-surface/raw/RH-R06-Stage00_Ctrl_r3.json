@@ -1,0 +1,84 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE-phase4-static-site-compiler-and-vitepress-pipeline.json",
+      "item_id": "RH-R06-Stage00-1",
+      "reasoning": "Updates INV-V207JN in FAM-033QTE by specifying complete in-memory validation of audit artifacts, DAG, Concept Cards, explainer jargon, stage docs, and SVG assets, emitting layout-aware VerificationBanner repo-layout props, and pruning stale generated files atomically.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-V207JN"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZD4QRG-phase1-deterministic-lean-extractor-and-stage00-pipeline.json",
+      "item_id": "RH-R06-Stage00-2",
+      "reasoning": "Updates INV-Y5X0FK in FAM-ZD4QRG to validate the versioned 8-stage condensed stage map (00_statement..07_congruences, mapping 3 live Stage 00 files with empty Stage 01-07 lists) and build dependency DAG via resolved Lean import statements.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-Y5X0FK"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW-phase0-deterministic-upstream-audit-pipeline.json",
+      "item_id": "RH-R06-Stage00-3",
+      "reasoning": "Updates INV-MVJ01Q in FAM-AWJSBW to specify read-only upstream and replay provenance collection across Git HEAD/branch, toolchains, comparators, recursive digests, tracking documentation/verification note digests, and failing closed with AuditInputError.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-MVJ01Q"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW-phase0-deterministic-upstream-audit-pipeline.json",
+      "item_id": "RH-R06-Stage00-4",
+      "reasoning": "Updates INV-ZSMC71 in FAM-AWJSBW to detail VerificationStatus assembly with build_status='unverified-locally' and paired optional verification note digests, plus atomic staging and replacement of audit artifacts.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-ZSMC71"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW-phase0-deterministic-upstream-audit-pipeline.json",
+      "item_id": "RH-R06-Stage00-5",
+      "reasoning": "Updates INV-YAHFY5 in FAM-AWJSBW to specify lexical static scanning of Lean 4 sources skipping comments/literals, detecting forbidden attributes/tokens, raising AuditScanError on unclosed blocks, and supporting condensed/legacy scopes.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-YAHFY5"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW-phase0-deterministic-upstream-audit-pipeline.json",
+      "item_id": "RH-R06-Stage00-6",
+      "reasoning": "Updates INV-VAZE4Y in FAM-AWJSBW for immutable Phase 0 audit domain models with strict key-validated serialization, optional condensed comparator fields, nullable verification note digests, and timestamp-free canonical JSON formatting.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VAZE4Y"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE-phase4-static-site-compiler-and-vitepress-pipeline.json",
+      "item_id": "RH-R06-Stage00-7",
+      "reasoning": "Updates INV-VGNZKV in FAM-033QTE to cover VitePress MathJax 3 SVG math, configurable VITEPRESS_BASE, editorial light palette, and accessible script-off-readable VerificationBanner, ConceptReveal, ConceptHover, and ZoomTabs components.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-AWJSBW-phase0-deterministic-upstream-audit-pipeline.json",
+      "item_id": "RH-R06-Stage00-8",
+      "reasoning": "Mints a new invariant for the read-only pre-leaf upstream freshness triage CLI (rh-check-upstream) classifying upstream commits and exiting with precise status codes, joining FAM-AWJSBW.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

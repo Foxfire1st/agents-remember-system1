@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "clarify",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-5",
+  "reasoning": "Live INV-KTGZFV already owns the exact core guarantee that knowledge_read remains one read-only MCP tool with minimal selector parameters within CAP-L4 role byte budgets, the 500-character description ceiling, and a 5,000-token tool-answer exception, so AR-HO-KNO-COMPACT-5 updates INV-KTGZFV (clarify) to specify placing view before optional memoryRoot (resolved from contractPath or repo_id) and nullable compact: bool | None = None with zero added parameters. No other live invariant (including INV-06MGX9, INV-HYYYX5, INV-CFECGB, and INV-4NNXH1) conflicts or is rendered stale. INV-KTGZFV already belongs to live family FAM-ZPQR9K, whose guarantee continues to cover this updated rule.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-KTGZFV"
+}

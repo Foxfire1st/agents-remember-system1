@@ -1,0 +1,15 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-S1B3TM",
+  "item_id": "RH-HO-L13b-1",
+  "reasoning": "The guarantees in candidate draft RH-HO-L13b-1 (explainer corpus validation, schema/jargon checks, Concept Card validation, and VitePress sidebar alignment) are already fully owned by live invariants INV-9NDAGK, INV-ZN8F2W, INV-H9CTX9, and INV-T2XTNN within live family FAM-S1B3TM. Thus, the draft is a duplicate and is correctly skipped.",
+  "secondary_target_inv_ids": [
+    "INV-9NDAGK",
+    "INV-ZN8F2W",
+    "INV-H9CTX9",
+    "INV-T2XTNN"
+  ],
+  "target_inv_id": "INV-9NDAGK"
+}

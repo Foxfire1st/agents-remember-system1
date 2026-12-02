@@ -1,0 +1,75 @@
+{
+  "run_id": "20261201_run003_ar_flash-lite-blind-verification",
+  "created_at": "2026-12-01T21:53:43.851764+00:00",
+  "repo_key": "ar",
+  "repo_path": "/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember",
+  "repo_head_at_creation": "59cb759403f36819d91d0f6f4ad385129ba4fa41",
+  "split": "BLIND",
+  "hypothesis": "Frozen run002 System-1 (clean surface + cos>=0.90 floor) beats symmetric flash_lite Control on 26 completely untouched blind AR items across 4 suites (n=3) without over-grouping or regressions",
+  "protocol": "protocols/protocol_ar.md",
+  "system1_artifacts": {
+    "preflight_script_sha16": "dd30444f6b6512cb",
+    "family_router_cal_sha16": "bde6715f9fa0c662",
+    "spec_relation_cal_sha16": "f64e03c07a4b9fd4"
+  },
+  "status": "completed",
+  "suites": {
+    "BLIND-POST-10": {
+      "base_ref": "071b9d0b744b",
+      "target_ref": "13b501e30",
+      "items": 10,
+      "in_v31_train_pool_count": 0,
+      "s1_only_updates_top1": "0/0",
+      "s1_only_mints_clean": "9/10"
+    },
+    "BLIND-BUG-L77": {
+      "base_ref": "893ae2f48~1",
+      "target_ref": "893ae2f48",
+      "items": 5,
+      "in_v31_train_pool_count": 4,
+      "s1_only_updates_top1": "2/2",
+      "s1_only_mints_clean": "3/3"
+    },
+    "BLIND-BUG-L32": {
+      "base_ref": "4efebd85a~1",
+      "target_ref": "4efebd85a",
+      "items": 6,
+      "in_v31_train_pool_count": 2,
+      "s1_only_updates_top1": "2/2",
+      "s1_only_mints_clean": "4/4"
+    },
+    "BLIND-BUG-L78": {
+      "base_ref": "934debc1a~1",
+      "target_ref": "934debc1a",
+      "items": 5,
+      "in_v31_train_pool_count": 5,
+      "s1_only_updates_top1": "1/1",
+      "s1_only_mints_clean": "4/4"
+    }
+  },
+  "pack_sha16": "989c8385b5b1fc16",
+  "prompt_hashes": {
+    "BLIND-POST-10": {
+      "control_sha16": "f8d9b9aee459d713",
+      "system1_sha16": "d13316f44bf24ac0"
+    },
+    "BLIND-BUG-L77": {
+      "control_sha16": "67d4a887b6e1a5b8",
+      "system1_sha16": "1d61fb92fb434014"
+    },
+    "BLIND-BUG-L32": {
+      "control_sha16": "707226fba71e9b1c",
+      "system1_sha16": "e4dba18734defb6e"
+    },
+    "BLIND-BUG-L78": {
+      "control_sha16": "0721a4e81031526c",
+      "system1_sha16": "ae36181a3d15b62f"
+    }
+  },
+  "model": "flash_lite",
+  "repeats": 3,
+  "surface_config": {
+    "suppress_nearest_neighbor_when_clean": true,
+    "fam_show_threshold": 0.85
+  }
+}

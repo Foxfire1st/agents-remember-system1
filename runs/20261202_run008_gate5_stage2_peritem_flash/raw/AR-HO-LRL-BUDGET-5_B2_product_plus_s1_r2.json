@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-5",
+  "reasoning": "No existing live invariant owns recording per-master attribution in a bounded sidecar on shared knowledge-index reuse and build: INV-AYMK61 governs reuse identity and source-digest metadata, INV-5SX7YZ governs build and eviction locks, INV-2B865P governs temp-file pruning, and INV-6WXVEA governs concurrent-deletion tolerance during eviction. No live family covers the shared knowledge-index cache budget either (FAM-MEH3SB covers sprintless master role starts, FAM-K65H24 covers task review round settings budgets, and FAM-4ZNEN9 covers live reviewer input/worktree reuse), while AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 together define one cohesive cache-budget and master-attribution contract, so a new family should be proposed.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

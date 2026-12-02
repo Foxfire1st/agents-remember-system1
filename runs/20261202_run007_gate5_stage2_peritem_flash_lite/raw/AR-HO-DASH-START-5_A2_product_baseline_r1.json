@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDY93G",
+  "item_id": "AR-HO-DASH-START-5",
+  "reasoning": "No existing invariant owns the rule where Bootstrap's first launcher view provisions the scaffold, runtime block, and host on an absent or unreachable host and returns the real catalog, so AR-HO-DASH-START-5 is minted as MINT_NEW. It joins the live family FAM-QDY93G alongside host lifecycle and provisioning rules such as INV-GAZREV.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

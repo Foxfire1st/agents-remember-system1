@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-QDEPNF",
+  "item_id": "AR-HO-DASH-START-3",
+  "reasoning": "No live invariant owns the receipt-derived second-copy warning on a started role seat: INV-HFREW1 governs the per-agent secondCopyLoaded boolean and the opening-message server-selection sentence (alongside sibling AR-HO-DASH-START-4 for the launch-record finding), while INV-EMEW6K and INV-ZKEF8F govern provider suppression behavior and the pinned-host exception rather than the seat warning's task-server, exclusion-record, and ACP-instruction conditions. This is therefore a distinct coexisting rule minted via MINT_NEW with no conflicting live invariants. It joins live family FAM-QDEPNF, whose per-launch product-tool policy and truthful second-copy reporting guarantee (with INV-HFREW1, INV-EMEW6K, INV-ZKEF8F, and INV-ZKV9B3) directly covers it.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

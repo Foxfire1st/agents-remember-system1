@@ -1,0 +1,1082 @@
+{
+  "lower_100": [
+    {
+      "key": "INV-QQ3071__INV-S50VDC",
+      "r2_pair_id": "V4R2-LOW-0636",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct primary obligations in workspace preparation: A caps successor traversal steps and create/refresh calls before refusing, whereas B enforces pre-traversal placement validation, final-live-workspace titling, and non-mutation/non-reuse of archived workspaces and actors.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs placement ordering and protecting archived workspaces/actors from reuse or title mutation, whereas B bounds successor traversal to eight steps and nine create/refresh calls before refusing with task identity and archived count.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-5H5VR2__INV-ZVD184",
+      "r2_pair_id": "V4R2-LOW-0637",
+      "split": "train",
+      "pro_fwd_label": -1,
+      "pro_fwd_reason": "Borderline partial overlap on a role's first message: B includes A's main trailing handover artifact locator suffix clause, yet A also specifies naming both the handover text and complete JSON files by absolute path and digest plus writing both files before sending, while B adds four substantial distinct Turn-1 layout, projection-budget, appendix-cap, and WIRE_TOKEN_CEILINGS obligations.",
+      "flash_rev_label": 1,
+      "flash_rev_reason": "B's entire obligation (appending the trailing-suffix handover artifact locator line naming both pre-written handover text and JSON files by path and digest on a role's first message) is subsumed by A's first-message bundle (publishing the complete canonical handover immutably and appending the handover artifact locator line as a trailing suffix), with each adding compatible detail.",
+      "consensus_label": -1
+    },
+    {
+      "key": "INV-M36NT5__INV-XXG2W0",
+      "r2_pair_id": "V4R2-LOW-0638",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Different trigger, tool, and lifecycle phase: A governs automatic post-finalization brief refreshes during integrations and checkpoint landings with advisory briefsProblem reporting, whereas B governs the manual agents-remember memory-briefs CLI subcommand and its legacy-directory refusal.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A covers the manual `agents-remember memory-briefs` CLI command and its refusal of legacy directories, whereas B covers automatic brief refresh during external-memory integrations and checkpoint landings on branch worktrees with advisory `briefsProblem` reporting.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-4DQMNE__INV-X0KED3",
+      "r2_pair_id": "V4R2-LOW-0639",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Different lifecycle phases and responsibilities: A governs held-message delivery, per-boot unstamped turn-end deduplication, bounded tick units, provider-limit holds/deferred-seat bypass, and archive/absence confirmation, whereas B governs event-driven activity publication/boot qualification, single-parse tick sharing between ending observations and idle usage selection, and the separate send-time turn check.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A defines how host-transition role-agent activity and event-driven task activity are published, shared in the tick, and checked at send time, whereas B defines held-message delivery gating, per-boot unstamped turn-end dedup, bounded tick traversal, provider-limit hold bypass for deferred seats, and archive/absence resolution.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-40JW44__INV-VTGJJK",
+      "r2_pair_id": "V4R2-LOW-0640",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct mechanisms: A governs per-role filtering of the separate shared core/every-role digest delivered beside the capsule while retaining the full-source seal and excluding the audit map, whereas B governs native launcher capsule composition (one role source then one operation source, task facts in handover, no shared core block injected into the capsule, and explicit error reporting on invalid selection).",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A applies to the native role launcher (composing role and operation sources with no shared core block), whereas B applies to role-capsule compilation filtering the shared every-role digest per canonical role while explicitly leaving launcher compilations unchanged.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-4FR86X__INV-RWH9W9",
+      "r2_pair_id": "V4R2-LOW-0641",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct primary obligations: A pins the working Playwright/Chromium version pair on Ubuntu 26.04 x86_64, whereas B specifies lazy fetch timing, Node source, and product-owned install folder during explanation publishing.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A specifies lazy on-demand installation timing and product-owned directory location for Playwright/Chromium, whereas B specifies the pinned Playwright 1.65.0 + chromium version pair required on Ubuntu 26.04 x86_64.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-JAFF6J__INV-K03WFZ",
+      "r2_pair_id": "V4R2-LOW-0642",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Different tool/phase and obligation: A enforces runtime verdictRef path existence and form validation on task_doc record_review calls for memory rounds, whereas B enforces a single shared COLLECTED_REPORT_DIRECTORY mapping definition across report collection, taskReportRoot producers, and archived-task state conversion.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A establishes a single shared definition mapping `role-reports/<rel>` to `notes/reports/<rel>` across report collection, taskReportRoot producers, and archived-task conversion, whereas B validates `verdictRef` existence and accepted path forms in `task_doc record_review` for memory review rounds.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-0HTVY3__INV-AT7WXW",
+      "r2_pair_id": "V4R2-LOW-0643",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct lifecycle branches/obligations: A specifies how the expected native merge content is computed and compared byte-for-byte for both-changed paths, whereas B defines restoration failure semantics (including uncomputable or conflicted native results) and bounded inline/full-log merge-rule diagnosis.",
+      "flash_rev_label": 1,
+      "flash_rev_reason": "Both govern verifying parked-work restoration against the prescribed native git merge result from carried-head attributes: B specifies the exact byte-for-byte comparison against git's merge of the stash onto carried head (carried side first) for paths changed on both sides, which implements and lies inside A's rule failing restoration when the worktree differs from the computable prescribed native reapply result.",
+      "consensus_label": -1
+    },
+    {
+      "key": "INV-GWMA1V__INV-Z8EJCV",
+      "r2_pair_id": "V4R2-LOW-0644",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct components/sub-phases: A governs per-leaf explainer environment isolation outside worktrees/memory/task folders, environment metadata/publication writer path admission, and frame-store publication gated on model-free prospective load and exact-byte readiness, whereas B specifically governs request-scoped explainer publish staging path guards (without pre-resolving, workspace.resolve() root) and explainer_server mapping PathRefused to path-held.",
+      "flash_rev_label": -1,
+      "flash_rev_reason": "A's sole focus (guarding explainer publish staging paths without pre-resolving and refusing escapes as `path-held` in `explainer_server`) partially overlaps with B's middle clause (environment metadata and publication writers holding symlinked or escaping target paths), while B also carries substantial distinct duties on per-leaf environment location outside worktrees/memory/task folders and frame-store model-free load/readiness checks.",
+      "consensus_label": -1
+    },
+    {
+      "key": "INV-CAAWDR__INV-G841F9",
+      "r2_pair_id": "V4R2-LOW-0645",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Different wait mechanisms and declarations: A governs WAITING FOR BACKGROUND process wait declarations and lifecycle, whereas B governs WAITING FOR SUBAGENTS helper wait declarations, timer consumption, and absence of installed harness components, sharing only secondary co-scheduling awareness.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs `WAITING FOR SUBAGENTS` helper-wait declarations and progress checks, whereas B governs `WAITING FOR BACKGROUND:` process-wait declarations and delay clamping; each explicitly acknowledges the other as a coexisting check target.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-WK67MP__INV-XX08QF",
+      "r2_pair_id": "V4R2-LOW-0646",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Different parameters/subsystems in runtime_install preview: A guarantees parity between previewed and applied ordered host changes and deferrals, whereas B guarantees dry-run settlement-count reporting without mutating server registry records or shared held-message stores.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs `runtime_install` preview preserving server registry records and shared stores while reporting settlement counts, whereas B governs `runtime_install` preview of ordered host changes and deferrals for identical host inputs matching the real call.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-7KDG7C__INV-87JRHY",
+      "r2_pair_id": "V4R2-LOW-0647",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Different lifecycle phases (launch preparation vs saved-launch retry) sharing only a secondary clause on restore validation of frozen detail artifacts: A owns freezing step-detail snapshots beside the handover, reference binding, and report exclusions, whereas B owns saved-launch boundary resolution across all recorded launch files, diagnostic priority, suffix/prefix receipts, read-only recovery, and atomic refusal.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs send-time retry verification and receipt-based restoration of all recorded launch files and frozen detail artifacts, whereas B governs launch-time freezing of step-detail snapshot layouts (`.details/` vs flat `.detail-<sha256>.md`), reference binding, and excluding `.details/**` and Turn-1 offload sidecars from canonical execution reports.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-GAZREV__INV-J8FGWF",
+      "r2_pair_id": "V4R2-LOW-0648",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Different config key/parameter and feature: A governs configured Paseo host provisioning after existing runtime_install steps, whereas B governs opt-in settlement of closed shared stores and obsolete lock removal after older writers stop.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A covers settling closed shared stores, naming preserved owners, and cleaning obsolete store locks during opt-in installation, whereas B covers composing one host provision after existing `runtime_install` steps with failure preservation and a read-only dry run.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-7MH0BR__INV-HVGENX",
+      "r2_pair_id": "V4R2-LOW-0649",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct Git command safeguards: A forbids pathspec glob expansion on literal knowledge-index filenames, whereas B pins explicit a/ and b/ prefixes and disables color and external diff drivers on reviewer-parsed git diff invocations.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A prevents user git config (prefixes, external diff drivers, color) from altering `git diff` output parsed by the reviewer, whereas B prevents Git pathspec glob expansion on `[x]`, `?`, and `*` in knowledge-index filenames.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-8W6XYQ__INV-KQA6XH",
+      "r2_pair_id": "V4R2-LOW-0650",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Different task_doc operations and parameters: A validates same-master waitsFor prerequisites on ordinary writes, whereas B requires an explicit non-mismatched leaf slug on begin_review and record_review while preserving record_route_review atomic-master targeting.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs slug presence and mismatch validation in `begin_review` and `record_review` (and atomic-master targeting in `record_route_review`), whereas B governs `waitsFor` prerequisite reference validation in ordinary `task_doc` writes.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-SB6HQS__INV-TTYYP8",
+      "r2_pair_id": "V4R2-LOW-0651",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct primary obligations within held-message sweeps: A governs failed-drain logging, waiting-count recounting from the store, and clean warning/return on malformed receipt JSON, whereas B governs tick drain ordering, bounded 32-path/32-receipt budgets, skipped subtrees, no recursive globs, and bounded queue rotation.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A specifies the sweep tick's drain ordering, rotating slice fairness, 32-path/32-read bounds, and subtree exclusions, whereas B specifies sweep-tick error handling (one-line drain failure logging, recounting waiting counts from store, and warn-once handling of malformed JSON without aborting the tick).",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-B644A4__INV-KPK1WT",
+      "r2_pair_id": "V4R2-LOW-0652",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct primary obligations in crossing syncs: A requires crossing syncs and ordinary converted-line syncs to share one merge function, whereas B governs retention of selected record bytes, review standing, product stamps for combined revisions, and conflict preservation.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A defines the record-byte, standing, product-stamp, and conflict semantics of a crossing merge, whereas B requires crossing syncs and converted-line syncs to share the same structural merge function.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-5MP23G__INV-RQ2ZB8",
+      "r2_pair_id": "V4R2-LOW-0653",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Different subsystems: A governs bound-launcher request adoption, singleton second-start prohibition, and per-request Investigator UUID retention, whereas B governs Paseo runtime catalog metadata resolution, per-operation sharing, saved-part fallback, and pre-creation choice validation.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs Paseo runtime metadata fetching, fallback to last successful answers, and pre-creation validation of agent/model/effort/feature choices, whereas B governs bound launcher adoption of open requests, singleton second-start prohibition, and per-request UUID retention for sprint/master Investigators.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-DH5NRM__INV-EFDE52",
+      "r2_pair_id": "V4R2-LOW-0654",
+      "split": "train",
+      "pro_fwd_label": -1,
+      "pro_fwd_reason": "Borderline partial overlap on the same Result button trigger: both share execution refresh/rereading anchored on opening the existing/shared Notes Reader, while A uniquely guarantees opening the written report or naming its absence and B uniquely guarantees capability refresh and mounted frame steering prior to opening the shared reader.",
+      "flash_rev_label": -1,
+      "flash_rev_reason": "Both share the core Result flow of refreshing/rereading the selected execution and opening the shared Notes Reader, while A uniquely requires preserving capability refresh and mounted frame steering before opening and B uniquely requires opening the written report or naming its absence, so neither cleanly subsumes nor separates from the other.",
+      "consensus_label": -1
+    },
+    {
+      "key": "INV-64M4A6__INV-QE6278",
+      "r2_pair_id": "V4R2-LOW-0655",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct concerns in the Knowledge reader: A governs single-line header layout and full document visibility for index problems, whereas B governs shared frontend async records acquisition across lookup and Records, stale-answer clearing, and UI usability during delay or failure.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs single-acquisition async state, stale-selection ignoring, and UI usability during delay/failure, whereas B governs UI placement (keeping repo, memory selection, and record lookup in one header line and index problems visible in the document).",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-5GEDEX__INV-X8FRT8",
+      "r2_pair_id": "V4R2-LOW-0656",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A specifies the writers view (grouping by role/harness/model, column counts, report output, and matching the record view's content decision for current revision credit), whereas B specifies the index's standing derivation rules across trees (reviewed/consolidated/proposed/retired, competing content proof, earlier filenames, conversion survival). They own distinct primary targets/views and coexist.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A defines record-index review-standing rules (reviewed/consolidated/proposed/retired), while B defines the writers view grouping by role/harness/model, column counts, and report output, sharing only the secondary clause on review credit derivation.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-5MP23G__INV-6SGHBB",
+      "r2_pair_id": "V4R2-LOW-0657",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs bound launcher request adoption, product status preservation, second-start rules, and Investigator UUID retention; B governs launcher UI strip layout, pending model selectability, and keeping reply/report detail outside the strip. Distinct coexisting guarantees.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs launcher UI control-strip layout, pending model selectability, and excluding execution detail/report paths from the strip; B governs open-request adoption, status/identity preservation, and singleton vs per-request Investigator concurrency.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-453ZPCZ5__INV-8V44VE",
+      "r2_pair_id": "V4R2-LOW-0658",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs immutable curator generation integrity reading and evidence retention/legacy citations; B governs curator_coherence and memory_quality_check support for a task of a master that no sprint commands. Completely distinct guarantees.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A covers curator_coherence and memory_quality_check on a standalone master that no sprint commands; B covers reading immutable curator generations through one integrity owner without reclaimed live files and citation retention/legacy handling.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-7GVWYD__INV-ME6CA1",
+      "r2_pair_id": "V4R2-LOW-0659",
+      "split": "train",
+      "pro_fwd_label": -1,
+      "pro_fwd_reason": "Partial borderline overlap: both assert Operations row ordering by need band (a secondary clause in A's first sentence vs B's opening main clause alongside host-time sorting), while A otherwise owns row/hover/rate-limit formatting and B owns terminal folds, selection auto-reveal, disclosure release, and cycle guards.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs Operations row ordering (need bands, host event time, stable tree order), terminal folding, and selection reveal/release; B governs row status word/mark, hover fields, and rate-limited rendering, sharing only a secondary mention of need bands.",
+      "consensus_label": -1
+    },
+    {
+      "key": "INV-9ECAFVTQ__INV-XTXZESS6",
+      "r2_pair_id": "V4R2-LOW-0660",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A defines positive admission of an unlisted path (attributed_unchanged with unchanged status) when a recorded realization claim or tree-comparison proof entry anchors there; B covers query scope-immunity (exact claim-at-path query) and the unreadable-knowledge undetermined refusal branch with cause and remedy. Distinct branches/guarantees.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs the refusal branch when no half links the path and bound knowledge is unreadable (naming cause and remedy rather than asserting no link); B governs the admission branch (attributed_unchanged/unchanged) when an exact realization claim or derived-index proof entry exists in before/after knowledge.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-3XH6Q0__INV-HYEKF9",
+      "r2_pair_id": "V4R2-LOW-0661",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs handover compilation (omitting sprint references when the selection has no sprint); B governs start admission (refusing a start on a sprint-commanded master unless that exact sprint is named). Different lifecycle phases and distinct guarantees.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A requires starting a sprint-commanded master only with that exact sprint named; B restricts a compiled handover to name a sprint reference only when the selection has a sprint. Different subjects, triggers, and lifecycle operations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-4BYFWJ__INV-X9GE8J",
+      "r2_pair_id": "V4R2-LOW-0662",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs wire handover projection deduplication, lossless .handover.json preservation, and replay compatibility; B governs filesystem artifact storage (.handover.txt/.json), 1 MiB limits, mode 0444 hard-linking, NOFOLLOW, and preflight checks. Distinct coexisting obligations.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs filesystem persistence of .handover.txt and .handover.json (size cap, 0444 permissions, hard-link creation, byte reuse/refusal, preflight); B governs inline wire handover projection deduplication and prose tightening while preserving lossless .handover.json and replay compatibility.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-4R4PF0__INV-5ATS9T",
+      "r2_pair_id": "V4R2-LOW-0663",
+      "split": "train",
+      "pro_fwd_label": 1,
+      "pro_fwd_reason": "Full subsumption: A's entire primary obligation (a leaf of a master that no sprint commands records the master's own folder as its workspace parent) is explicitly included inside B's shared role start leaf-enclosure preparation rule ('the master's own folder when no sprint commands the master').",
+      "flash_rev_label": 1,
+      "flash_rev_reason": "Full subsumption: B's sole primary obligation (a leaf of a master that no sprint commands records the master's own folder as its workspace parent) lies completely inside A (shared role start prepares its leaf enclosure using the master's own folder when no sprint commands the master, implemented via role_launch_workspace._recorded_parent).",
+      "consensus_label": 1
+    },
+    {
+      "key": "INV-CMQTZF__INV-D637WA",
+      "r2_pair_id": "V4R2-LOW-0664",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Different branches of sync restoration/cancel: A governs failed native merge or config acquisition (refusing fallback construction, retaining fault, saving unattributable bytes, never treating failed proof as ownership); B governs valid-proof parked-path classification during cancel (exact reapply match vs anything else including another diff algorithm's merge).",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs normal sync-cancel path attribution using the proof's own reapply construction vs later work; B governs the uncomputable-proof failure branch when native merge or config acquisition cannot establish a both-changed path (retaining fault, saving unattributable bytes, never treating failed proof as ownership).",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-M0J963__INV-WV1YQE",
+      "r2_pair_id": "V4R2-LOW-0665",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs the shared leaf pair-judging function called by require_gated_recovery during recovered closeout; B governs worktree_closeout_preview parity with apply preflight, legacy refusal ordering, non-publication, and call logging/events. Different callers and lifecycle phases.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs converted-leaf closeout preview behavior (preflight parity, finding display, legacy external memory refusal, no publish, daily log/event); B governs the shared leaf pair validation function called by require_gated_recovery. Different callers/tools and distinct obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-5KTZYC__INV-S50VDC",
+      "r2_pair_id": "V4R2-LOW-0666",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs workspace idempotency key derivation (canonical key for live task and deterministic successor chaining for archived predecessors); B governs placement checking order before traversal/title mutation, titling only the final live workspace, and never reusing/mutating archived workspaces or actors. Distinct guarantees.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs placement check ordering, title mutation only on the final live workspace, and non-reuse/non-mutation of archived workspaces/actors; B governs workspace key derivation (retaining canonical key on live tasks and deterministic successor keys from archived predecessors).",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-1ZKP4R__INV-ECNV2S",
+      "r2_pair_id": "V4R2-LOW-0667",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs silent role-agent turn ends, send-back counting, provider-limit queueing/reset scheduling, and wait declarations; B governs role-agent retirement admission, bound-caller scope, interrupt permission for busy holders, and step-up authority. Unrelated operations that share only mentioning running subagents as a guard.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs role-agent retirement (unique receipt lookup, caller scope, active-turn/subagent interrupt permission); B governs silent role-agent turn-end handling (parent wake, send-back counts, provider limit queues, helper waits). Completely distinct operations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-HYYYX5__INV-QN78E9",
+      "r2_pair_id": "V4R2-LOW-0668",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A specifies normal paging token ceilings in tree_read._delivered_bound (4,000) and TOOL_ANSWER_EXCEPTIONS for knowledge_read (5,000); B specifies the 400-token overflow short-form fallback, re-guarding after log/logError edits, and retaining location and cut hint. Distinct mechanisms/branches.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs a 400-token short-form bound over leaves (re-guarding after log/logError edits and preserving recorded-result path/cut hint); B governs legacy tree-view paging bounds in tree_read._delivered_bound (4,000 tokens for source_context/invariant/family pages and 5,000 tokens for knowledge_read).",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-7DMXZ3__INV-RQ2ZB8",
+      "r2_pair_id": "V4R2-LOW-0669",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs permission mode (modeId) precedence and omission on new role-agent starts; B governs catalog/feature metadata fetching, per-operation sharing without process-lifetime caching, saved-part fallback, and pre-enclosure agent/model/effort validation. Distinct parameters and guarantees.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs Paseo launcher/role-start metadata resolution and saved-part fallback for agent/model/effort/features choices; B governs permission modeId precedence (dashboard, host profile, settings, advertised default, or omit) for a new role-agent start. Different config keys/fields.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-82NDFH__INV-MH7M10",
+      "r2_pair_id": "V4R2-LOW-0670",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs memory_quality_check reportOnlyFindings and memory review instructions (signed whole-document verdict with staleOnly receipts); B governs knowledge_read's dependent view (deferred entries, derived state, staleOnly=true marking) and dashboard record reader display. Different tools and actors.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs knowledge_read's dependent view and dashboard record reader display of open deferrals and staleOnly=true marking; B governs memory_quality_check reportOnlyFindings flags for pre-base stale confirmations and deferrals plus memory review staleOnly receipt requirements. Different tools and obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-4RERAJCC__INV-WHBGH5",
+      "r2_pair_id": "V4R2-LOW-0671",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs task-document body read I/O avoiding canonical corpus enumeration; B governs dashboard task head UI rendering of waits-for and needed-by tasks and navigation requirements. Completely distinct layers and obligations.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs task-head presentation of waits-for and needed-by tasks (id, title, state/jump gated on native entry); B governs task-document body read I/O avoidance of canonical task-corpus enumeration and separate reading of task-addressed direct grants.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-FM3V0M__INV-WK67MP",
+      "r2_pair_id": "V4R2-LOW-0672",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A guarantees that a live setting reporting restartRequired stays written while runtime_install leaves the existing host running; B guarantees that runtime_install dry-run preview reports the complete ordered host changes and deferrals matching the real call without executing them. Distinct obligations.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs runtime_install preview vs real-call parity for ordered host changes and deferrals; B governs keeping a live setting marked restartRequired written while runtime_install leaves the existing host running.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-FJPXYV__INV-VCAREW",
+      "r2_pair_id": "V4R2-LOW-0673",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs pre-start validation refusing missing, outside, or symlink-resolved product Node/cache roots before public install or dashboard spawn; B governs distinguishing the public install route from direct provision, refusing foreign package identity before writes, and controlled child exclusion/XDG environment propagation. Distinct phases and guards.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs public install vs direct provision distinction, foreign package identity refusal, and install-child lock / XDG root propagation; B governs normal startup refusal on missing/outside/symlink-resolved product Node/cache roots before install or dashboard spawn.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-TKJENS__INV-W6HBYY",
+      "r2_pair_id": "V4R2-LOW-0674",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs the Tier-1/Tier-2 manual architecture (9 role and 10 operation happy-path manuals, Reference tables, single leaf Reviewer seam, rare-path procedures in Tier-2); B governs l-01 reference directory layout (subject-folder layout) and link/anchor resolution in source and package copies. Only trailing packaging details (Tier-2/consolidation-pass.md manifest registration and package sync/copy) overlap as secondary qualifiers.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs l-01 reference files' subject-folder layout and delivered link/anchor resolution; B governs deduplicated Tier-1 role/operation manuals vs Tier-2 rare-path files and runtime skill sync, sharing only a secondary mention of reference/consolidation-pass.md in composition-manifest.json.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-ADT7XM__INV-CRWXXC",
+      "r2_pair_id": "V4R2-LOW-0675",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs Rule 7 alignment bailout (skipping reference alignment and recording the reason on duplicate pairing or marker/reference mismatch); B governs Rule 5 merge mechanics (merging sidecars by aligned number and Markdown by line with unchanged authored/mechanical rules and keeping true conflicts as one item). Distinct branches of the crossing merge.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A defines Rule 5 (existing aligned merge by aligned number for sidecars and by line for Markdown); B defines Rule 7 (no-guess unaligned merge fallback on duplicate-number pairing or marker/reference mismatch on a renumbered side with reason recorded). Distinct merge rules/branches.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-F1TY2E__INV-Y5TT22",
+      "r2_pair_id": "V4R2-LOW-0676",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Different lifecycle level and target: A covers admitted leaf and modern series finalize/cleanup/abandon invoking host archival for recorded in-group role agents, whereas B covers master or sprint task close retiring explainer environments (explicitly excluding leaf finalize/abandon/cleanup).",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Distinct targets, actors, and lifecycle operations: A governs retiring task-owned explainer environments on master/sprint close (explicitly excluding leaf finalize/abandon/cleanup), whereas B governs host archival of recorded in-group role agents during admitted leaf/modern-series finalize, cleanup, and abandon.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-0723AN__INV-B1AEEG",
+      "r2_pair_id": "V4R2-LOW-0677",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct primary obligations: A mandates evidence-existence validation for every catalog entity row (even non-recomputed rows) before the code commit, whereas B specifies git-blob-set-v1 digest recomputation at closeout for rows whose evidence list the leaf edited.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Distinct lifecycle phases and obligations: A defines digest recomputation (git-blob-set-v1) at closeout for rows whose evidence list the leaf edited, whereas B requires pre-commit existence checking of cited files for every catalog row regardless of whether refresh would recompute it.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-0APWSR__INV-2FA2B5",
+      "r2_pair_id": "V4R2-LOW-0678",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct primary obligations sharing only the memory-quality gate / closeout attestation routing context: A defines building onboarding_trace items from identicalChanges groups and delegating closeout checks to onboarding_trace_gate_for_context instead of removed validate_onboarding_traces_for_context, whereas B enforces refusing malformed non-mapping identicalChanges rather than shortening into ungrouped items while keeping genuine empty maps valid.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Both touch identicalChanges, the memory-quality gate, and closeout attestation, but own distinct primary obligations: A enforces input-shape validation and refusal for malformed identicalChanges, whereas B governs building onboarding_trace items from identicalChanges groups and delegating closeout judgment to onboarding_trace_gate_for_context instead of validate_onboarding_traces_for_context.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-N6WPHK__INV-NW74GN",
+      "r2_pair_id": "V4R2-LOW-0679",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct primary obligations: A defines the dependent record's deferrals storage schema (DFR- IDs, fields, omission when empty), whereas B defines state and ledger side-effects when writing, re-deferring, or lifting a deferral (stands_on/confirmed untouched, revision increment, DPD-only RecordRow, rule-5 matching).",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Distinct primary obligations: A specifies mutation/lifecycle semantics when writing, re-deferring, or lifting a deferral (preserving stands_on/confirmed, incrementing revision, RecordRow), whereas B specifies the storage schema and empty-omission encoding of deferrals keyed by DFR- IDs.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-E8655Z54__INV-H6A6JS63",
+      "r2_pair_id": "V4R2-LOW-0680",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Different validated fields and refusal codes: A validates the governing_route field (absent literal, non-string, or null/omitted handling), whereas B validates presence of a nonblank rationale on converted file-writer handoff targets.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Different fields and error contracts: A validates rationale presence on converted file-writer targets (realization_rationale_absent), whereas B validates governing_route text/literal rules (realization_governing_route_absent_literal / realization_value_not_text) and ungoverned omission.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-MFVW1K__INV-ZQKNTV",
+      "r2_pair_id": "V4R2-LOW-0681",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Unrelated subjects and triggers: A governs leaf-bound role bridge revival identity comparison between receipt and product-resolved task/contract pairs, whereas B governs agreed reference page identification, agreement resolver digest acceptance, and leaf-start reference copies.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Unrelated subjects, triggers, and outcomes: A governs explainer agreed reference page resolution and leaf-start reference copy behavior, whereas B governs task/contract identity verification before reviving a leaf-bound role.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-QYB9GY__INV-R8BBQC",
+      "r2_pair_id": "V4R2-LOW-0682",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct primary obligations: A specifies per-cause occurrence identity rules (permission, held, stall, notice) and reclamation/re-publication of ended and new occurrences, whereas B specifies the Operations attention queue's published kinds, server-built newest-first tie-break ordering, action/notice classification, and subject navigation, mentioning per-occurrence acknowledgement only as a secondary row property.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Distinct primary obligations sharing only secondary occurrence-ack context: A specifies attention queue composition, newest-first ordering, action/notice tagging, and subject navigation, whereas B defines per-cause occurrence identity keys for acknowledgements and occurrence reclamation/republication.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-MHQBEE__INV-ZK0X8M",
+      "r2_pair_id": "V4R2-LOW-0683",
+      "split": "train",
+      "pro_fwd_label": 1,
+      "pro_fwd_reason": "B's whole primary obligation (for a closure without a stored commit, the reader uses the unique closing memory commit's Code-Commit trailer or explains why attribution is pending/unavailable) is the concrete mechanism implementing A's reader promise (the subsequent reader derives its code commit from closeout's published judged memory tree when a deferred closure is not backfilled), satisfying rules 1, 2, and 4 even though A also bundles closeout's non-backfill publication clause.",
+      "flash_rev_label": 1,
+      "flash_rev_reason": "Subsumption / same reader promise: A's entire obligation (how the reader resolves code commit attribution for a closure without a stored commit via the closing memory commit's Code-Commit trailer or pending/unavailable explanation) lies inside B's reader clause alongside B's closeout non-backfill clause for deferred closures.",
+      "consensus_label": 1
+    },
+    {
+      "key": "INV-D637WA__INV-JZRBBJ",
+      "r2_pair_id": "V4R2-LOW-0684",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct primary obligations in sync cancellation: A defines the classification predicate judging parked paths (exact reapply match vs later work regardless of git diff algorithm), whereas B defines durable saving of later or unproved owner state in product-owned files before discard/rollback, not blessing it as transaction output, and retaining journal/restoration authority on stop for retry.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Distinct obligations within sync cancellation: A governs durable saving of later/unproved owner state before discard/rollback and retaining journal/authority on stop for retry, whereas B defines the proof-based classification predicate deciding whether each parked path is transaction output or later work.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-2FA2B5__INV-JT28KJ",
+      "r2_pair_id": "V4R2-LOW-0685",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Unrelated subjects and triggers: A enforces identicalChanges mapping shape in the memory-quality gate and closeout attestation, whereas B enforces central legacy-format conversion refusal across ordinary operations and keeps named probe failures separate from legacy classification.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Completely distinct obligations and triggers: A governs refusing legacy memory inputs across operations while not misclassifying probe failures, whereas B governs schema validation and refusal of malformed identicalChanges in the memory-quality gate and closeout attestation.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-G841F9__INV-K48GZ2",
+      "r2_pair_id": "V4R2-LOW-0686",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Different system components and primary obligations: A defines host progress-check timer arming/consumption mechanics for WAITING FOR SUBAGENTS and no installed plug-in harness component, whereas B defines the always-on wait instruction in core/every-role.md (AU10.3) covering helper and background wait syntax, wake continuation, no progress role_message, and recovery wait-counting.",
+      "flash_rev_label": -1,
+      "flash_rev_reason": "Borderline partial overlap with substantial distinct duties on both sides: both govern helper-wait WAITING FOR SUBAGENTS declarations with conflicting/overlapping progress reporting ('sends no progress role_message' vs 'reports progress'), while A also carries background-wait format, AU10.3 authority, and recovery wait-counting, and B carries 3-minute progress-check timer arming/consumption and no installed harness component.",
+      "consensus_label": -1
+    },
+    {
+      "key": "INV-K6Q2R4__INV-MFVW1K",
+      "r2_pair_id": "V4R2-LOW-0687",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Different tools and lifecycle phases sharing only the secondary enclosed/direct leaf contract resolution clause: A governs per-call canonical task scoping for context_packet and read_ar_files, whereas B governs receipt vs current identity validation before leaf-bound role bridge revival.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Different lifecycle phases and tools sharing only the secondary leaf-scope resolution helper: A checks receipt vs product-resolved task/contract identity before bridge revival of a leaf-bound role, whereas B defines per-call task scope resolution for context_packet and read_ar_files.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-0AWC7Q__INV-WSD92WBN",
+      "r2_pair_id": "V4R2-LOW-0688",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Same subject but distinct outcomes: A specifies diagnostic surfacing of disposable coordination binding and remedy in CLI stderr, server_info, and dashboard state fields, whereas B specifies storage isolation inside a disposable enclosure root and refusal of undeclared primary-checkout execution before reading authority settings.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Distinct primary obligations for undeclared linked-checkout processes: A governs coordination state I/O confinement to a disposable root and refusal of primary-checkout execution, whereas B governs diagnostic reporting of the disposable binding and remedy on CLI stderr, server_info, and dashboard state.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-8JY29Q__INV-EWGTN0",
+      "r2_pair_id": "V4R2-LOW-0689",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct primary obligations sharing only secondary recovery-receipt/lock protection constraints: A enforces physical path confinement and symlink-escape holding across builder, Update, Retire, and archive cleanup, whereas B governs presenter attempt retention and the Retire execution workflow (leaf lock wait, durable receipt, seat archival, process termination, retry completion).",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Distinct primary obligations sharing secondary lock/recovery-material context: A governs presenter attempt retention and the explainer retirement sequence, whereas B governs physical path confinement (no symlink escape) across builder/Update/Retire/cleanup and preserving the leaf lock file.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-1QE8YM__INV-2TZ2E3",
+      "r2_pair_id": "V4R2-LOW-0690",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct surfaces and obligations: A requires comparison views of recorded family guarantees to retain each available side's tree-derived revision state even when wording is shown once, whereas B governs family governing-row currentness comparison against the current family while preserving member coverage and latest-row semantics.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Distinct primary obligations: A governs family governing-row currentness computation and member-coverage/latest-row semantics, whereas B governs carrying per-side tree-derived revision state and displaying each side's state in comparison views.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-W58B84__INV-ZNJ14G",
+      "r2_pair_id": "V4R2-LOW-0691",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct primary obligations sharing only the secondary appositive list of leaf seat roles: A defines which handovers receive leafSeats and its sibling role-message argument fields without sibling agent IDs, whereas B defines direct peer-to-peer handoff of freezes/findings/verdicts/memory changes versus Manager authority boundaries.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Distinct primary obligations sharing only the leaf seat-role taxonomy: A governs the authority and communication boundary between leaf seats and the Manager, whereas B governs which handovers include leafSeats and the format of sibling role_message arguments.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-K6Q2R4__INV-QZP9PM",
+      "r2_pair_id": "V4R2-LOW-0692",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Different tools and actors: A governs per-call canonical task scoping for context_packet and read_ar_files, whereas B governs controllers reading canonical rendered files via harness file tools without assignment_read fixtures and taskless roles having no own task file.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Different actors, tools, and obligations: A governs how controllers read canonical rendered files via harness file tools and removes assignment_read fixtures, whereas B governs per-call canonical task scope admission for context_packet and read_ar_files.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-103S55GN__INV-NGZMXY",
+      "r2_pair_id": "V4R2-LOW-0693",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct primary obligations: A distinguishes stored code realizations (repo-relative path + recorded tree blob) from non-repo sources (explicit origin reference + bounded manifest entry instead of Git anchor), whereas B enforces lexical path confinement without following current filesystem symlinks when resolving historic Git code and memory paths.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Distinct primary obligations: A enforces lexical path confinement without following current filesystem symlinks so historic Git paths select recorded blobs, whereas B defines code-realization storage format (repo-relative path + recorded blob) versus non-repo origin references and bounded manifest entries.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-GWMA1V__INV-R38XGA",
+      "r2_pair_id": "V4R2-LOW-0694",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct primary obligations: A governs per-leaf explainer environment isolation, symlink/escape path admission for product writers, and publication gating through model-free load and readiness checks, whereas B establishes that pinned kit/ paths are an offline toolbox rather than a boundary and are neither frozen after import nor re-checked when serving admitted assets.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Distinct primary obligations: A specifies that kit/ paths are not a security boundary and presenters may override/publish kit assets under the page sandbox, whereas B specifies per-leaf explainer environment isolation, target-path symlink/escape admission, and model-free load + readiness checks before frame-store publication.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-M3N2Y5__INV-WC2EYG",
+      "r2_pair_id": "V4R2-LOW-0695",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Unrelated obligations: A governs task reopening mechanics and master closeout ancestry chain verification across reopened leaves, whereas B requires leaf closeout to run the master landing's entry-currentness check on task-changed paths.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "Distinct obligations and lifecycle branches: A requires leaf closeout to run the master-landing entry-currentness check and refuse stale changed entries, whereas B governs repeated task reopening from master/sprint state, reopen tombstone idempotency, cleanup collection, and master closeout lineage verification.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-4EE7HQ__INV-6WBDM3",
+      "r2_pair_id": "V4R2-LOW-0696",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct components and obligations: A governs committed CodeSnapshot.at_commit resolution (resolving a ref to a commit ID and reading its tree from that same commit), while B governs crossing_write_report routing (passing the open sync's settled full commit ID for both the snapshot and code_base).",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A specifies which commit ID a crossing knowledge write uses for snapshot and code base; B specifies how a committed code snapshot stores its resolved commit ID and reads its tree from that commit. Different subjects and distinct obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-2TZ2E3__INV-RT13RESK",
+      "r2_pair_id": "V4R2-LOW-0697",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct lifecycle phases and operations: A governs family governing-row drift/currentness checking on candidate writes, while B governs read-side bound review comparison composing discovered families independently across bound snapshots via the retained-revision head rule.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs independent family composition across two bound snapshots and missing-member preservation; B governs family governing-row currentness comparison and latest-row semantics. Distinct mechanisms and obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-4RERAJCC__INV-9PWR57",
+      "r2_pair_id": "V4R2-LOW-0698",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct subsystems and promises: A guarantees backend task-document body reads avoid corpus enumeration via addressed reads, while B guarantees the frontend dashboard task-entry reader omits dependent UI blocks cleanly without error when optional summary fields are absent.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs task-entry rendering when optional summary display fields are absent and old-build envelope compatibility; B governs task-document body read I/O avoidance and grant record reads. Completely distinct subjects.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-AJYRQ5__INV-TKTBHD",
+      "r2_pair_id": "V4R2-LOW-0699",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct sides of a wire boundary (producer schema vs consumer hydration): A declares the optional last_event_ts field on backend StreamReadyMarker, while B specifies how the frontend dashboard store derives eventsLastTs from the ready marker with a window-newest fallback.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A defines the reader fallback behavior for computing eventsLastTs (ready marker with window-newest fallback), whereas B defines a schema field declaration (StreamReadyMarker declares optional last_event_ts). Distinct obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-97T18K__INV-Q1GFQS",
+      "r2_pair_id": "V4R2-LOW-0700",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct layers (runtime behavior vs documentation): A governs parentless role_start selection resolution admitting a standalone master without a sprint, while B governs the launcher and coherence caller documentation describing standalone masters.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs what the launcher UI and caller documentation admit (a standalone master without a sprint), whereas B governs the role_start call contract itself. Different surfaces/components.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-69M737__INV-793X8F",
+      "r2_pair_id": "V4R2-LOW-0701",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct tools and lifecycle phases: A governs the one-time legacy state-conversion migration tool (removing proposed/accepted, attributing old revisions/reviews, CLI reporting), while B governs live owner_review_fact verdictRef path mapping during closeout and direct landing.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs owner_review_fact verdictRef path normalization during closeout and direct landing; B governs the one-time state conversion CLI removing typed proposed/accepted rows and reporting errors. Completely distinct operations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-FM3V0M__INV-GAZREV",
+      "r2_pair_id": "V4R2-LOW-0702",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct obligations within runtime_install: A guarantees live settings reporting restartRequired remain written without stopping/restarting the running host, while B governs overall runtime_install step composition order, failure preservation, and dry-run behavior.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs runtime_install's host provision step ordering, failure preservation, and dry run; B governs keeping the existing host running when a live setting reports restartRequired. Distinct triggers and primary obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-KTMBMN__INV-MHQBEE",
+      "r2_pair_id": "V4R2-LOW-0703",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct closeout publication guarantees: A enforces branch and observed pre-capture parent-head CAS binding during closeout publication, while B forbids backfilling deferred weakness closures in the published tree so subsequent readers derive the code commit from that publication.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs what tree closeout publishes (judged memory tree without backfilling a deferred closure) and downstream code-commit derivation; B governs where and against which observed parent closeout publishes (contract work branch). Distinct obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-5JEN5D__INV-XT13GK",
+      "r2_pair_id": "V4R2-LOW-0704",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct operations and responsibilities: A requires leaf worktree_integrate (preview and apply) to re-run the closeout gate before moving refs and refuse with knowledge-gate-refused, while B defines which deferral conditions inside the gate itself block vs warn and keeps deferral checks off worktree_sync.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A defines when the closeout gate blocks or warns on deferrals; B defines worktree_integrate re-judging the closeout cells' pair before moving refs and failing with knowledge-gate-refused. Different lifecycle operations and rules.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-97T18K__INV-AJ0X9B",
+      "r2_pair_id": "V4R2-LOW-0705",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct components and surfaces: A governs backend role_start selection resolution for standalone masters, while B governs the frontend dashboard RoleLauncher dropdowns ('No sprint' and standalone master list) and DocumentChat bindings.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs the dashboard launcher UI fields and standalone master/task binding; B governs the role_start invocation naming a standalone master and no sprint. Different surfaces/actors.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-97T18K__INV-HVXZ6N",
+      "r2_pair_id": "V4R2-LOW-0706",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct lifecycle phases and actors: A governs pre-launch role_start selection resolution (admitting a standalone master and forbidding a sprint for it), while B governs the launched role's serialized environment binding without a sprint reference and the MCP tool server accepting it.",
+      "flash_rev_label": 1,
+      "flash_rev_reason": "Both invariants express the same promise on the same subject: launching/starting a role on a master that no sprint commands omits any sprint reference and is accepted by the server.",
+      "consensus_label": -1
+    },
+    {
+      "key": "INV-5TT40M__INV-A6GAKX",
+      "r2_pair_id": "V4R2-LOW-0707",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct rules and roles: A defines the agent-bound role_start authorization and containment matrix across all roles (and Investigator scope refusal), while B defines the Architect's coordination-delegation topology doctrine (one Manager or one Orchestrator unless a developer exception applies).",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A defines Architect delegation topology (one Manager vs one Orchestrator, plus two developer exceptions); B defines the caller-binding RBAC matrix for role_start and Investigator scope validation. Distinct rules.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-49E649__INV-XT13GK",
+      "r2_pair_id": "V4R2-LOW-0708",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct closeout mechanisms: A guarantees tree-commit atomicity between gate evaluation and the memory Git commit (refusing concurrent working-tree/index changes and staging the judged tree), while B defines the closeout gate's deferral blocking vs warning rules.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A defines closeout gate deferral blocking vs warning criteria; B defines TOCTOU atomicity ensuring closeout commits only the exact tree object judged by its gate. Completely distinct obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-GJTCT9__INV-M46Y3E",
+      "r2_pair_id": "V4R2-LOW-0709",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Completely unrelated subsystems: A governs backend OS socket-owner verification before stopping/replacing a hung dashboard server, while B governs frontend client-side shared fetch AbortSignal cancellation and pending-entry eviction on last leave.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs shared dashboard read coalescing and per-owner wait cancellation; B governs dashboard socket process owner stoppability and replacement on HTTP build timeout/503. Different subjects and mechanisms.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-21Z5X6__INV-NMBR0E",
+      "r2_pair_id": "V4R2-LOW-0710",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct eval grading targets: A governs deriving history-row duties from captured tree meaning and rubric authority rather than admission-only metadata edits, while B governs grading trajectory continuation, encountered-fault, route, and repair steps from admitted evidence rather than actor prose or inferred builds.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A prohibits grading continuation/encountered-fault/route/repair from actor success wording or inferred historical builds; B requires history grading to derive duties from meaning, stated case outcomes, and rubric authority rather than admission-only field changes. Distinct grading rules.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-CZV6J3__INV-D3VXYX",
+      "r2_pair_id": "V4R2-LOW-0711",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct lifecycle phases: A governs the Bootstrap agent's setup conversation and handover boundary (memory/baseline setup without onboarding authorship or citation repair), while B governs pre-dispatch cold Bootstrap launch creating the retained runtime scaffold without an installed skills directory.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs cold Bootstrap runtime scaffold preparation without requiring an installed skills directory; B governs Bootstrap memory/baseline setup without onboarding authorship or citation repair and handoff to Architect. Distinct obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-E6KFRX__INV-YA1T3N",
+      "r2_pair_id": "V4R2-LOW-0712",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct components and duties: A governs knowledge_writer decision updates (remapping stored reconsider_on links by option text and restoring eligible unfired same-leaf refreshes to base), while B governs worklist evaluation and closeout gate judgment (ignoring superseded decisions, detecting route absence/rerouting, and keeping changed stale refresh links open via refresh_not_current).",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs ignoring superseded decisions, detecting route absence/rerouting, and keeping changed stale refresh links open until current or restored; B governs stored reconsideration links following preserved alternative option text and unfired same-leaf refreshes restoring their current base link. Distinct primary obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-3WWG5K__INV-G841F9",
+      "r2_pair_id": "V4R2-LOW-0713",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct layers and actors: A governs how AR's surfaces (host-activity, task projection, dashboard, stall watch) display and account for open declared waits without touching Paseo's agent list, while B governs the Paseo plugin's turn-end WAITING FOR SUBAGENTS protocol and progress-check timer scheduling/consumption.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs the seat/plugin WAITING FOR SUBAGENTS declaration and 3-minute progress-check arming protocol; B governs AR's surfaces, projections, dashboard views, and stall watch treating a declared wait with an armed check as waiting/busy. Distinct producer vs consumer/UI obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-B644A4__INV-VG5BFX",
+      "r2_pair_id": "V4R2-LOW-0714",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct sync responsibilities: A guarantees crossing syncs and ordinary converted-line syncs share the same structural merge function via cross(), while B governs staged Git hygiene attribution (reporting whitespace and conflict-marker findings only when both verified merge parents report the same finding).",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs when sync reports staged whitespace and conflict-marker findings across merge parents; B requires crossing and ordinary converted-line syncs to share the same structural merge function. Completely distinct obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-E2WDP2__INV-K6Q2R4",
+      "r2_pair_id": "V4R2-LOW-0715",
+      "split": "train",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "Distinct aspects of context_packet: A defines the compact version3 output projection and authority boundaries of mounted context_packet (omitting rich text/policy authority), while B defines per-call input task_context scope admission and root resolution for context_packet and read_ar_files.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs per-call canonical task-scoping and read boundaries for context_packet and read_ar_files; B governs the payload contents and authority limits of mounted context_packet. Distinct obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-09H4VC__INV-DW999J",
+      "r2_pair_id": "V4R2-LOW-0716",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs the working-tree scratch capture lifecycle, commit/working-tree state reporting, and per-page re-capture mutation refusal on continuations; B governs forwarding resolved CodeTree fields (repositoryRoot, code_tree_id, and any dirty object_directory) on fresh and resumed paged tree reads so anchors evaluate rather than report unverifiable. Distinct obligations at different read-pipeline stages.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs forwarding the resolved CodeTree (including repositoryRoot, code_tree_id, and object_directory) through fresh and resumed paged tree reads so anchors are evaluated; B governs capturing uncommitted working trees into a held scratch store, reporting commit vs working tree, and re-capturing per walk page to refuse changed trees. Distinct mechanisms in the same pipeline that coexist.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-AFA5WS__INV-B3FPFJ",
+      "r2_pair_id": "V4R2-LOW-0717",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs tool-server settings path placement beside role settings, conditional copy-if-absent migration during installation, and dry-run non-writing; B governs CLI --config help-text accuracy on memory-citations, removed-stores, knowledge-bootstrap, and the umbrella parser. Distinct tools and obligations.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs --config CLI help text for subcommands and the umbrella parser; B governs tool-server settings placement beside role settings, installation copy-if-absent migration, and dry-run non-mutation. Completely distinct primary obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-2RFVNH__INV-JCDV4P",
+      "r2_pair_id": "V4R2-LOW-0718",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs terminal dry-run preview reporting of the task folder and directory/move-out blockers prior to deletion; B governs the actual non-dry-run deletion sequence during cleanup and abandon (removing the registered task folder after move-out, paired worktree/branch ops, and outside scratch removal). Distinct lifecycle modes (dry-run reporting vs execution ordering).",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs the execution order of actual cleanup and abandon (removing the task folder after move-out, paired worktree/branch ops, and scratch removal); B governs terminal dry-run reporting of the task folder and blockers before deletion. Different lifecycle modes/phases.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-413DC8XE__INV-QR24S1VH",
+      "r2_pair_id": "V4R2-LOW-0719",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs skipping entry stat failures in readable-but-unsearchable notes folders so they return exists=true with zero rows; B governs symlink-confinement directory traversal via O_DIRECTORY|O_NOFOLLOW relative to an already-confined parent descriptor so swapped links/files fail with ELOOP/ENOTDIR. Distinct triggers and guarantees on notes listing.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A enforces directory confinement via O_DIRECTORY|O_NOFOLLOW against symlink/file replacement; B governs skipping stat failures in unlistable/unsearchable folders to return exists=true with zero rows. Distinct failure modes and primary obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-R3NNHK__INV-VGWQF7",
+      "r2_pair_id": "V4R2-LOW-0720",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs Pyrefly static type-check cleanliness and suppression configuration across the tracked Python tree; B governs selecting Coverage.py's ctrace core for pytest runs on CPython 3.14. Completely distinct tools, configs, and obligations.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs Coverage.py ctrace core selection for pytest runs on CPython 3.14; B governs Pyrefly type-checking cleanliness and allowed suppressions across the tracked Python tree. Different tools and obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-413DC8XE__INV-SMYSQKTJ",
+      "r2_pair_id": "V4R2-LOW-0721",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs stat-failure skipping in readable-but-unsearchable notes folders yielding exists=true with zero rows; B prohibits caching notes listings by directory mtimes so in-place note growth does not serve stale sizes. Distinct triggers and obligations on notes listing.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A forbids caching notes listings by directory mtime due to in-place file growth; B governs skipping stat failures in unlistable/unsearchable folders to return exists=true with zero rows. Distinct primary obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-7PY4J2__INV-W71C4N",
+      "r2_pair_id": "V4R2-LOW-0722",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs carrying a host's nonempty AR_PLAYWRIGHT module path in the explicit carried-environment register without guessing when absent; B governs AgentBinding.environment() always setting the seven binding variables (empty when absent) and clearing AR_SPAWN_ROLE and AR_HOSTED_SESSION_ID. Different environment variable sets across distinct launch mechanisms.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs the seven binding environment variables and two emptied seat-identity variables; B governs forwarding or omitting AR_PLAYWRIGHT through the carried-environment register. Different configuration/environment variables.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-AFA5WS__INV-R4QNJW",
+      "r2_pair_id": "V4R2-LOW-0723",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs tool-server settings placement, copy-if-absent migration during install, and dry-run non-writing; B governs server_info reporting writable mode on the user's role settings file/folder with close and pre-edit chmod commands while reading only modes. Different tools, settings artifacts, and obligations.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs server_info reporting writable modes on the user settings file/folder; B governs tool-server settings location, install migration, and dry-run behavior. Different tools and primary obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-AFA5WS__INV-BT9HFV",
+      "r2_pair_id": "V4R2-LOW-0724",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs tool-server settings placement, conditional copy-if-absent migration from the old convention file, and dry-run non-writing; B governs the PermissionError refusal branch during user-settings creation (explicit reporting without changing config permissions while continuing install reporting). Different execution branches and primary obligations.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs explicit reporting and continuation when creating user settings hits a permission refusal; B governs tool-server settings location, install migration, and dry-run behavior. Distinct triggers and obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-GRVXS8R9__INV-NNQR91",
+      "r2_pair_id": "V4R2-LOW-0725",
+      "split": "val_hist",
+      "pro_fwd_label": 1,
+      "pro_fwd_reason": "Both govern the same single-source-of-truth skill propagation guarantee: canonical skills are authored in repository skills/ and propagated/synced to the package-owned generated runtime skills tree rather than maintained as independent copies, with A adding sync-script divergence detection on in-place edits and B adding runtime consumers (resource serving, capsule compilation) and absence of installed harness mirrors.",
+      "flash_rev_label": 1,
+      "flash_rev_reason": "Both enforce the same single-source-of-truth guarantee: repository skills/ is canonical and the package-owned runtime skills copy is propagated/generated from it rather than maintained independently, with each side adding complementary enforcement/usage details.",
+      "consensus_label": 1
+    },
+    {
+      "key": "INV-6VNAR5__INV-S75HA1",
+      "r2_pair_id": "V4R2-LOW-0726",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A enforces physical filesystem path confinement (symlink safety) for frame writes, reads, and reclamation; B enforces logical identity comparison for packet and frame equality/staleness across repo/task/leaf/operand/conversion identity rather than bare tree hashes. Completely distinct primary obligations.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A preserves full repository/task/leaf/operand/conversion identity in frame equality/staleness checks; B enforces physical path confinement inside admitted task/frame scope against symlinks. Distinct primary obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-6H0QQG__INV-PVTE0M",
+      "r2_pair_id": "V4R2-LOW-0727",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs worktree_record_landing when work already stands on its source line (not refusing for stale entries, naming them in full output, recording debt on the master, and fitting declared debt fields in short answers); B governs the master-end dependent staleness gate (refusing dependents made stale since newest synced base or by an unconfirmed own leaf unless repaired on the parent line, and refusing uncomputable/tip-only-unverifiable reads). Distinct lifecycle operations and rules.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A specifies the staleness refusal vs naming rules at a master's end; B specifies that recording a landing already standing on its source line does not refuse for stale entries, keeps them as debt on the master's record, and truncates short answers. Different lifecycle operations and distinct obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-AV04NY__INV-HD8CC1",
+      "r2_pair_id": "V4R2-LOW-0728",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs recording a memory review round (tree, verdict, recorder stamp, active Curator/Consolidator handover receipt stamp) and closeout writing the review fact into history or emitting/recovering the no-pass sentence; B governs post-closeout consolidation standing states, appending 'Nothing was consolidated.' on unpassed consolidation closeouts, and writers-view consolidationKept/Corrected/Merged/Retired/Unresolved counts. Distinct primary obligations with only secondary overlap around passed/unpassed closeout state.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs how consolidation reads and per-writer counts behave after closeout; B governs recording memory review rounds (stamps, receipts) and writing review facts/no-pass sentence to history at closeout. They share only the secondary no-pass sentence clause while owning distinct primary obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-BBPPS5__INV-PKBCZ0",
+      "r2_pair_id": "V4R2-LOW-0729",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs cache validity, dependency tracking, and recomputation/inputs_changing refusal for leaf-wide views when inputs move; B governs in-flight request coalescing, MAX_ACTIVE_CHILDREN/MAX_WAITING_COMPUTATIONS worker bounds, and reviewer_busy refusals. Distinct guarantees (dependency invalidation vs concurrency control).",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs concurrency, singleflight sharing, wait bounds, and reviewer_busy refusals for leaf-wide computations; B governs cache dependency tracking, recomputation on moved inputs, and inputs_changing refusals. Distinct primary obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-716Q6QMV__INV-RANN4DC0",
+      "r2_pair_id": "V4R2-LOW-0730",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs the family-member realization source projection (carrying locator, resolver ranges, locator_state, claim_id, role, and rationale unchanged without parsing diagnostic prose); B governs the recorded-anchor resolver's per-locator extent rules on the exact recorded blob (distinct defining extents for symbols, in-bounds recorded ranges, no range for file locators). Distinct components/layers sharing only the secondary premise that ranges resolve strictly on the exact recorded blob.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A defines how the recorded-anchor resolver computes line ranges for symbol, range, and file locators; B defines the per-side/per-claim structure carried by family member realization sources. Different components/obligations sharing only the exact-recorded-blob constraint.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-45HR10__INV-AFVK1G",
+      "r2_pair_id": "V4R2-LOW-0731",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs keeping [tool.pyrefly] project-excludes disjoint from all tracked Python paths (including .dagger/) so --force-exclude file lists drop zero tracked files; B governs the .githooks/_gate.sh execution pipeline (256 KiB GNU xargs batching, single scope-banner invocation, concurrent Python/Dashboard rails with ordered output, oxlint/tsc caching, and Pyrefly flags without altering tier verdicts). Distinct primary obligations sharing only passing reference to --force-exclude.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs the repository hook's file batching, banners, concurrent rails, oxlint/tsc caching, and Pyrefly CLI flags; B governs keeping [tool.pyrefly] project-excludes disjoint from tracked Python paths so file-list runs drop zero files. Distinct primary obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-3NBM6H__INV-QGHZ02",
+      "r2_pair_id": "V4R2-LOW-0732",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs resolving action-asking records to card sections by anchor precedence (content-exact > blob-exact > path, tie-breaking, titleFallback); B governs text ID naming, defining unresolved_anchor_total, and ensuring currentness covers every invariant named including relationship targets. Completely distinct obligations.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A defines record naming by text ID, unresolved_anchor_total counting, and currentness block coverage; B defines how action-asking records resolve and tie-break to card sections (with titleFallback). Distinct primary obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-AFVK1G__INV-R3NNHK",
+      "r2_pair_id": "V4R2-LOW-0733",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs the .githooks/_gate.sh execution pipeline (xargs batching, scope banners, concurrent rails, oxlint/tsc caching, and CLI flags); B governs Pyrefly zero-error typechecking and suppression policy across the 2,654 tracked Python files. Distinct obligations.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs zero Pyrefly errors and allowed suppression scopes across the 2,654 tracked Python files; B governs the repository hook's batching, banners, concurrent rails, oxlint/tsc caching, and Pyrefly CLI invocation. Distinct primary obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-0PAKA9__INV-AFA5WS",
+      "r2_pair_id": "V4R2-LOW-0734",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs every harness reading the paseoRuntime host authority block from the MCP settings file named by configPath (without user-settings or per-harness fallback), cold setup creation of an absent host block, and developer role settings keeping their user-config location and old-location refusal; B governs tool-server settings placement beside role settings, install copying the old convention file only into an absent destination, and dry-run writing neither settings nor harness folders. Distinct settings targets and lifecycle operations.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A governs user-config tool-server settings placement beside role settings, install copy-if-absent migration, and dry-run behavior; B governs reading installation host authority from the paseoRuntime block in the MCP settings file named by configPath without fallback while retaining role settings in user config. Different config artifacts/keys and distinct primary obligations.",
+      "consensus_label": 0
+    },
+    {
+      "key": "INV-HWAWFT__INV-N213W04A",
+      "r2_pair_id": "V4R2-LOW-0735",
+      "split": "val_hist",
+      "pro_fwd_label": 0,
+      "pro_fwd_reason": "A governs converted-memory mandatory invariant gate and knowledge validator enforcement across closeout, preview/preflight, recovery, integration, and recorded landing (including refusal cleanup and code-before-memory commit sequencing); B governs landing a leaf's code commit and refreshed external-memory content commit as one recorded pair and deriving memory ledger rows from committed attribution rather than a working tree. Distinct primary obligations.",
+      "flash_rev_label": 0,
+      "flash_rev_reason": "A requires landing a leaf's code commit and refreshed memory commit as one recorded pair with ledger rows derived from committed attribution; B governs validator and mandatory invariant-gate preconditions, refusals, preflight, and rejudgment across closeout, integration, and recorded leaf landing. Distinct primary obligations.",
+      "consensus_label": 0
+    }
+  ],
+  "tiebreak": {
+    "INV-5TT40M__INV-68QN0P": {
+      "label": -1,
+      "reason": "Both share Investigator start authorization (Architect, Orchestrator, Manager in Projects/sprint/master scopes) and pre-launch leaf refusal as a main clause of B and full sentence of A, while A also owns the entire multi-role start matrix and B also owns DocumentChat panel primary Manager/Orchestrator preservation."
+    },
+    "INV-CFECGB__INV-P0643N": {
+      "label": -1,
+      "reason": "Both cover compact single-line UTF-8 JSON with no duplicate structuredContent for early-return transport refusals (A's main/title clause, directly handled by build_early_refusal_result in B), while A also carries the unrelated knowledge_read 5,000-token exception bound and B also owns build_call_tool_result, DictOutput omission, and BaseModel outputSchema/structuredContent."
+    },
+    "INV-NW74GN__INV-VWRJR7": {
+      "label": -1,
+      "reason": "Both share the main deferral-only write state rule (defer, re-defer, or lift updates deferrals, increments revision, and leaves stands_on and confirmed untouched), while A also owns DPD-only RecordRow dispositions/no-effect and rule-5 gate matching and B also owns dependent confirmation writes (stands_on tip resolution and unresolvable-anchor/open-deferral refusals)."
+    },
+    "INV-VPXD65__INV-ZD9BK1": {
+      "label": -1,
+      "reason": "Both share A's core closing-mark prepared-start rule (unentered creation refused without replay; entered creation archive-only until archived without erasing retirement record, which is B's middle clause), while A also carries terminal archive settlement of uncreated deferred held seats with zero host calls/owed debt across finalize, cleanup, abandon, and preview (and heldOpenPending), and B carries requestId idempotent replay and stepped-up retry."
+    },
+    "INV-1RWT3JRR__INV-RANN4DC0": {
+      "label": 1,
+      "reason": "Full subsumption and same subject/trigger/outcome: A's primary obligation (a recorded line_range publishes a resolved range only when the exact recorded blob holds those lines, otherwise carrying no resolved range) lies inside B's recorded-anchor resolver range contract ('the recorded range when the blob holds it' only on exact_recorded_blob), with A adding out-of-bounds detail (retaining exact_recorded_blob resolution and stating blob line count)."
+    },
+    "INV-0HTVY3__INV-8NGD56": {
+      "label": 1,
+      "reason": "Behaviour and implementing mechanism for the same promise: A specifies the reapply proof uses git's own merge of the stash onto the carried head with carried-head attributes and carried-first byte comparison, and B specifies the git merge-tree mechanism in the reapply worktree (--attr-source carried head, worktree-local config, and -Xdiff-algorithm) that makes the proof's merge match the reapply's own merge."
+    },
+    "INV-6GVK07__INV-RDQYV3": {
+      "label": 0,
+      "reason": "Distinct tools and lifecycle phases sharing only the canonical catalog layout definition: A governs the mutating CLI command evidence_lifecycle --write (rewriting order/formatting, deriving non-empty source consumers, pruning missing paths, reporting), whereas B governs read-time refusal and diagnostic findings in the lifecycle and lane loaders."
+    },
+    "INV-559QV5__INV-TFPK5R": {
+      "label": 0,
+      "reason": "Distinct primary obligations sharing the hash-pinned language_catalog.lock.json substrate: A governs catalog schema exclusivity, unambiguous suffixes/filenames/shebangs, tests.scm digests, wrapper/destructuring rules, and zero hardcoded language lists in core citation modules, whereas B governs the 15-pilot + 56-language-pack population, guaranteeTier classification, zero tree-sitter-* deps in pyproject.toml/uv.lock, and languages warm --all."
+    },
+    "INV-J7BZWN__INV-STH8F0": {
+      "label": 0,
+      "reason": "Distinct lifecycle concerns: A governs pre-journal retry hint arguments (carrying caller sync_source in request_args vs omitting once a journal exists), whereas B governs core worktree_sync execution for sync_source='repository-default' (default-source ref pinning, base pair preservation, sync-log entry, journal-only resume/cancel)."
+    },
+    "INV-1QQYDS__INV-XN0FG8": {
+      "label": 0,
+      "reason": "Distinct rules: A governs when cover.path is admitted on an InvariantRow (moved, extended, changed, deleted; refused on no_impact), whereas B governs the governing-row disposition rule across attempt files when a candidate's invariant revision or family guarantee differs from the parent line."
+    },
+    "INV-19ZN9E__INV-72X9AJ": {
+      "label": 0,
+      "reason": "Distinct surfaces and obligations: A governs runtime daemon observation and restart behavior in dashboard ensure on Python source-digest mismatch, whereas B governs the CLI --daemon --help documentation listing Python source-digest mismatch alongside version, host, and port."
+    },
+    "INV-PB6BZ0__INV-TDHAD1": {
+      "label": 0,
+      "reason": "Distinct primary obligations sharing legacy teardown_providers compatibility: A governs retry immutability of a published terminal archive's saved operation and cleanupArguments, whereas B governs pre-removal archive schema/cleanupRequestId SHA-256 verification, omitting teardown_providers from newly written archives, and stripping it from resume nextArgs."
+    },
+    "INV-8P06Y0__INV-KSCJ1Q": {
+      "label": -1,
+      "reason": "Partial overlap with direct collision on B's main post-load silence clause ('an unanswered post-load ping ... settles unavailable without reloading' vs A's 'only silence after that load's ping permits another fallback load') and pong readiness recovery, while both carry substantial distinct duties (A: unavailable quiet-window burst coalescing and selection holding during load wait; B: timeout ping probes, open-request URL fallback, 45s cold-load cap, slow-answer waiting state, and truthful problem copy)."
+    },
+    "INV-EG3M4J__INV-NZ27V7": {
+      "label": 0,
+      "reason": "Distinct layers and obligations: A governs the pure JSON Schema transformation contract of compact_tool_schema (lossless deep copy, which keywords stripped vs preserved), whereas B governs create_server / AgentsRememberMCP.list_tools wiring order (after read-only classification, before role narrowing) and preservation of SDK definitions, validation, tool order, and annotations across surfaces."
+    },
+    "INV-P0YZDCS9__INV-SGG6XQ": {
+      "label": 0,
+      "reason": "Distinct modules, scopes, and consumers: A governs _iter_task_json for serving projections (all *.json files under tasks/<repo>/<task>/ matching the previous recursive glob), whereas B governs the sprint census in sprint_rows/retirement (only <task root>/<folder>/task.json, excluding the master's own doc and enforcing per-caller policies on unreadable direct documents)."
+    },
+    "INV-F6CAGC__INV-ZD9BK1": {
+      "label": 0,
+      "reason": "Distinct operations and lifecycle branches: A governs Revive/resume refusal state persistence when a resumed session remains closed (failed status, canRevive=false, resumeRefused record, second Revive refusal, clearing on open), whereas B governs Start request-ID receipt idempotent replay without recompilation, closing-mark refusal/archive-pending handling, and stepped-up replayRequest retry."
+    },
+    "INV-559QV5__INV-KKHYCQ": {
+      "label": 0,
+      "reason": "Distinct features and parameters: A governs symbol-citation anchoring languages declared solely in language_catalog.lock.json (tags.scm/tests.scm digests, suffixes/shebangs, wrapper rules, no hardcoded citation lists), whereas B governs presentation-only syntax highlight queries (highlightsQueries, highlightLanguages, displaySuffixes separate from anchoring languages, and EXTRACTOR_VERSION invariance)."
+    },
+    "INV-EJ38J1__INV-KSCJ1Q": {
+      "label": -1,
+      "reason": "Both explicitly share B's main post-load timeout leg (unanswered post-load ping or 45 s cold-load cap settles unavailable without reloading, plus pong and explicit Retry recovery), while A owns holding selection changes during a load readiness wait for ready/pong delivery and B owns ping probing, open-request timeout URL fallback, slow-answer waiting state, and truthful problem copy."
+    },
+    "INV-HX6ZN5__INV-XN0FG8": {
+      "label": 0,
+      "reason": "Distinct validation rules: A governs reconciling declared expectedKnowledgeEffects against actual changed FamilyRow effects and approved packet requirementRef spellings, whereas B governs the governing-row disposition rule requiring a changed or retire row across attempt files when a candidate record differs from the parent line."
+    }
+  }
+}

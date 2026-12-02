@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-2",
+  "reasoning": "No live invariant in the snapshot owns VitePress site markdown transformations (`src/rh_pipeline/site/markdown_transforms.py`), `<ConceptReveal>`/`<ConceptHover>` expansion, `ZoomTabs`, or `SiteDirectiveError`; the closest existing invariant `INV-9NDAGK` governs `rh-validate` jargon/directive validation in `src/rh_pipeline/validate/jargon.py` rather than site compilation. None of the live families (`FAM-AWJSBW` for `rh-audit`, `FAM-ZD4QRG` for `rh-extract`, `FAM-S1B3TM` for `rh-validate`) cover the `rh-build-site` static site compiler, whereas `RH-HO-R05-2` belongs with sibling drafts `RH-HO-R05-1`, `RH-HO-R05-3`, and `RH-HO-R05-4` in a new site compilation and deployment family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

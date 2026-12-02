@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-S1B3TM",
+  "item_id": "RH-HO-L14b1-1",
+  "reasoning": "Candidate draft RH-HO-L14b1-1 updates existing live invariant INV-QDCDJD within family FAM-S1B3TM by narrowing the temporary SVG quality allowlist down to the six exact Stage 06-07 asset keys.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-QDCDJD"
+}

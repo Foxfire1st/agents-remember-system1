@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE-phase4-static-site-compiler-and-vitepress-pipeline.json",
+      "item_id": "RH-HO-README-1",
+      "reasoning": "Existing live invariant INV-VGNZKV in family FAM-033QTE-phase4-static-site-compiler-and-vitepress-pipeline.json already guarantees the exact same rule for the VitePress site configuration and components.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

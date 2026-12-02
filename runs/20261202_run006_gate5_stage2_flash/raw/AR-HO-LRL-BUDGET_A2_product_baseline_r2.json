@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-1",
+      "reasoning": "No live invariant owns master-tiered byte-budget eviction or active-master guarantees: INV-2B865P covers build temp-file pruning, INV-5SX7YZ covers build/eviction locks, INV-6WXVEA covers OSError tolerance on concurrent deletion, and INV-AYMK61 covers persistent index reuse identity. Mint as a new invariant and group with AR-HO-LRL-BUDGET-1..6 in a new knowledge-index cache working-set budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-2",
+      "reasoning": "No live invariant governs read-only cache working-set budget/decision reporting or per-pass eviction structured logging; INV-1VRJ6K, INV-EYDVZP, and INV-GESG7R govern the separate Intent review-open stage-timing table, and INV-QQGSAN governs partial index enumeration flags. Mint as a new invariant belonging to the proposed knowledge-index cache working-set budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-3",
+      "reasoning": "No live invariant governs re-deriving each cached master's active or completed state from its own task document before eviction planning or report reads (distinct from INV-AYMK61 identity reuse and INV-5SX7YZ lock coordination). Mint as a new invariant in the proposed knowledge-index cache working-set budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-4",
+      "reasoning": "No live invariant defines the 16 GiB cache total, 2 GiB active-master guarantee, and 4 GiB active-master ceiling or their validation bounds (INV-ANKVYJ governs separate transcript/enclosure bounds, and INV-AYMK61/INV-5SX7YZ do not define budget limits). Mint as a new invariant in the proposed knowledge-index cache working-set budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-5",
+      "reasoning": "No live invariant governs bounded per-index sidecars recording served masters on both build and reuse so shared trees count once in total and once per served master (distinct from INV-AYMK61 serving-digest metadata and INV-8JNQJQ cold pair builds). Mint as a new invariant in the proposed knowledge-index cache working-set budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-6",
+      "reasoning": "Distinct from INV-8JNQJQ (parallel cold-side child execution and SIDES ordering), FAM-XZ5BR65G (reproducible review history), and FAM-2HBJREC2 (unchanged realization admission), no live invariant requires all review-open routes and cold side-build children to carry the served master claim. Mint as a new invariant in the proposed knowledge-index cache working-set budget family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

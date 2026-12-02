@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-7",
+  "reasoning": "Live invariant INV-YSQJ5K already owns this exact Tier-2 documentation guarantee across commands.md, use.md, plan-review.md, family-obligations.md, and the brief/impact templates, and the draft updates and strengthens it with optional memoryRoot, default compact=true (and explicit compact=false exceptions), bounded record(compact=true), single impact sweeps, and batched recordIds up to 25. No other live invariant conflicts or is rendered stale (INV-A3XH71 governs public docs/, INV-4BJMGY governs Tier-1 capsules, and INV-FM7P08 governs knowledge_read runtime behavior). INV-YSQJ5K is currently ungrouped and does not fit live runtime families FAM-C20KNR (single-open/per-call-cached reads), FAM-ZPQR9K (MCP tool/index contract), or FAM-0TR1G5 (runtime file briefs and start notices), so it remains UNGROUPED.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-YSQJ5K"
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-TBXG7G",
+  "item_id": "AR-HO-KNO-COMPACT-6",
+  "reasoning": "No existing invariant specifically governs knowledge_read resolving memoryRoot from contractPath or a configured repo_id with leaf-enclosure refusal, so AR-HO-KNO-COMPACT-6 is minted as MINT_NEW and joins FAM-TBXG7G which guarantees automatic code-tree and memoryRoot pairing precedence.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

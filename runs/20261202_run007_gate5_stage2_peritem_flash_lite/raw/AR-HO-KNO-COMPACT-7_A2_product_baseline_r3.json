@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-7",
+  "reasoning": "Candidate draft AR-HO-KNO-COMPACT-7 updates existing live invariant INV-YSQJ5K by detailing optional memoryRoot, compact defaults, batched recordIds (up to 25), and single impact sweeps across Tier-2 references and templates. Since INV-YSQJ5K is ungrouped in the snapshot, AR-HO-KNO-COMPACT-7 remains UNGROUPED.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-YSQJ5K"
+}

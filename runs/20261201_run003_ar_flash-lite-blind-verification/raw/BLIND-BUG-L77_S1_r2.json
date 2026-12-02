@@ -1,0 +1,54 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-83BTBD",
+      "item_id": "BLIND-BUG-L77-1",
+      "reasoning": "No existing live invariant owns the acceptance and authority relay sentence distribution rules for turn ends. It joins FAM-83BTBD as part of the direct leaf coordination specifications.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L77-2",
+      "reasoning": "No live invariant governs the exact exhaustive list of conditions under which the Paseo plugin sends a parent a line about a child's turn end. Minted as a standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L77-3",
+      "reasoning": "Existing live invariant INV-1ZKP4R already guarantees the exact same silent role-agent turn-end notification and wake policy rules. Skipped as duplicate.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L77-4",
+      "reasoning": "No existing live invariant specifies that every turn end giving the parent no line writes its left-alone row to turn-ends.jsonl with parentLine 'none'. Minted as a new invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L77-5",
+      "reasoning": "Existing live invariant INV-CAAWDR covers declared helper and background wait checks and their cap, and this draft refines and strengthens its wording regarding declaring turns and hand-offs. Updated with effect strengthen.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-CAAWDR"
+    }
+  ]
+}

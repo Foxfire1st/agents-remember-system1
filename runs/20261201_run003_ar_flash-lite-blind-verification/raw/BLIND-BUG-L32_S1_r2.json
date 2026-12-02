@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-TE2628",
+      "item_id": "BLIND-BUG-L32-1",
+      "reasoning": "Verified against snapshot; documents held-queue bounds and D987 reset-delivery ceiling, joining FAM-TE2628 (Closed-seat held-store fence and opt-in shared-store reconciliation).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-2",
+      "reasoning": "Verified against snapshot; establishes the bounded post-reset held-message delivery pass for provider-limited recipients as a standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-3",
+      "reasoning": "Updates INV-1ZKP4R to incorporate the independent reset scheduler and durable reset index delivery mechanism for provider-limited role agent turn ends.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-4",
+      "reasoning": "Verified against snapshot; establishes the durable reset index and independent wake scheduler as a standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-5",
+      "reasoning": "Verified against snapshot; establishes startup adoption of saved provider-limited held waits into the reset index as a standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L32-6",
+      "reasoning": "Strengthens INV-E27J2R by detailing post-reset delivery timing through the durable reset index and independent 16-worker reset scheduler.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-E27J2R"
+    }
+  ]
+}

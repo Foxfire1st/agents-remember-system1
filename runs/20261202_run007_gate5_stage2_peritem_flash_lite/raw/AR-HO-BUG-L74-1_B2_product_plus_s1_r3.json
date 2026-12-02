@@ -1,0 +1,12 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZVFPWJ",
+  "item_id": "AR-HO-BUG-L74-1",
+  "reasoning": "The candidate draft extends and strengthens live invariant INV-FZY2XS by detailing specific server exit paths (client transport stop, process group kill, and parent-death signal) for the native test process. It properly joins the existing finite memory/work family FAM-ZVFPWJ since it governs bounded-memory session lifecycle and test process termination rules.",
+  "secondary_target_inv_ids": [
+    "INV-FZY2XS"
+  ],
+  "target_inv_id": "INV-FZY2XS"
+}

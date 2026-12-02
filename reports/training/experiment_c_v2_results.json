@@ -1,0 +1,1111 @@
+{
+  "head": "071b9d0b744be0802ab3afee65764baab6159547",
+  "train_sec": 1023.05,
+  "train_counts": {
+    "COEXISTS": 512,
+    "CLARIFY_DUP": 216,
+    "A_STRONGER": 182,
+    "B_STRONGER": 182,
+    "CONFLICTS_REPLACES": 350
+  },
+  "val_counts": {
+    "COEXISTS": 96,
+    "CLARIFY_DUP": 62,
+    "A_STRONGER": 31,
+    "B_STRONGER": 31,
+    "CONFLICTS_REPLACES": 88
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.3515,
+      "val_acc": 0.5032,
+      "val_macro_f1": 0.4059,
+      "val_cond_dir_acc": 0.5806,
+      "val_action_pr_auc": 0.9752,
+      "val_action_f1": 0.9381,
+      "val_mc_ece": 0.0942
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.0221,
+      "val_acc": 0.5,
+      "val_macro_f1": 0.4168,
+      "val_cond_dir_acc": 0.6774,
+      "val_action_pr_auc": 0.9741,
+      "val_action_f1": 0.9333,
+      "val_mc_ece": 0.1383
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7632,
+      "val_acc": 0.5,
+      "val_macro_f1": 0.4238,
+      "val_cond_dir_acc": 0.6129,
+      "val_action_pr_auc": 0.9753,
+      "val_action_f1": 0.933,
+      "val_mc_ece": 0.19
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.5821,
+      "val_acc": 0.5649,
+      "val_macro_f1": 0.4792,
+      "val_cond_dir_acc": 0.6613,
+      "val_action_pr_auc": 0.9787,
+      "val_action_f1": 0.9324,
+      "val_mc_ece": 0.217
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.4681,
+      "val_acc": 0.5552,
+      "val_macro_f1": 0.4741,
+      "val_cond_dir_acc": 0.7097,
+      "val_action_pr_auc": 0.9767,
+      "val_action_f1": 0.9305,
+      "val_mc_ece": 0.2205
+    }
+  ],
+  "v2_val": {
+    "n": 308,
+    "acc": 0.564935064935065,
+    "macro_f1": 0.47919219213996583,
+    "mc_ece": 0.21699227479758199,
+    "dir_acc": 0.27419354838709675,
+    "cond_dir_acc": 0.6612903225806451,
+    "bin_action_roc_auc": 0.9551886792452831,
+    "bin_action_pr_auc": 0.9786933054361412,
+    "bin_action_f1": 0.9323671497584541,
+    "bin_action_ece": 0.06890419136442535,
+    "ms_per_pair": 98.5669963538621,
+    "confusion_matrix": [
+      [
+        88,
+        4,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        24,
+        5,
+        10,
+        21
+      ],
+      [
+        4,
+        8,
+        9,
+        1,
+        9
+      ],
+      [
+        5,
+        7,
+        1,
+        8,
+        10
+      ],
+      [
+        11,
+        27,
+        1,
+        4,
+        45
+      ]
+    ],
+    "per_class": {
+      "COEXISTS": {
+        "precision": 0.8,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.8543689320388349,
+        "support": 96.0
+      },
+      "CLARIFY_DUP": {
+        "precision": 0.34285714285714286,
+        "recall": 0.3870967741935484,
+        "f1-score": 0.36363636363636365,
+        "support": 62.0
+      },
+      "A_STRONGER": {
+        "precision": 0.5294117647058824,
+        "recall": 0.2903225806451613,
+        "f1-score": 0.375,
+        "support": 31.0
+      },
+      "B_STRONGER": {
+        "precision": 0.32,
+        "recall": 0.25806451612903225,
+        "f1-score": 0.2857142857142857,
+        "support": 31.0
+      },
+      "CONFLICTS_REPLACES": {
+        "precision": 0.5232558139534884,
+        "recall": 0.5113636363636364,
+        "f1-score": 0.5172413793103449,
+        "support": 88.0
+      }
+    }
+  },
+  "live_summary": {
+    "CLARIFY_DUP": 7,
+    "COEXISTS": 400,
+    "CONFLICTS_REPLACES": 36,
+    "B_STRONGER": 6,
+    "A_STRONGER": 1
+  },
+  "live_flagged_top50": [
+    {
+      "inv_a": "INV-25E23P",
+      "inv_b": "INV-A6TJRJ",
+      "cosine": 0.8879,
+      "shared_files": 1,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.9643,
+      "p_action": 0.9985,
+      "probs": {
+        "COEXISTS": 0.0015,
+        "CLARIFY_DUP": 0.0267,
+        "A_STRONGER": 0.0022,
+        "B_STRONGER": 0.0053,
+        "CONFLICTS_REPLACES": 0.9643
+      },
+      "statement_a": "When the resolved memory layer holds `system/task-publication.md`, the Manager follows it: claiming a leaf assigns its issue and sets In progress before the start; after the landing and both pushes, close the issue. Without that file, publish nothing.",
+      "statement_b": "When a repository's resolved memory carries `system/task-publication.md`, the Architect follows it and registering a leaf creates that leaf's open linked issue; where that file is absent, nothing is published at registration."
+    },
+    {
+      "inv_a": "INV-8MKBTB",
+      "inv_b": "INV-GYCF1R",
+      "cosine": 0.9815,
+      "shared_files": 1,
+      "mnli_decision": "DUPLICATE",
+      "v2_decision": "CLARIFY_DUP",
+      "v2_conf": 0.5308,
+      "p_action": 0.9984,
+      "probs": {
+        "COEXISTS": 0.0016,
+        "CLARIFY_DUP": 0.5308,
+        "A_STRONGER": 0.3486,
+        "B_STRONGER": 0.078,
+        "CONFLICTS_REPLACES": 0.041
+      },
+      "statement_a": "Retirement readiness refuses open work of the master leaves and unfinished or unreadable operations of the master own enclosure, while older-layout reports remain facts with status and phase.",
+      "statement_b": "Retirement readiness refuses open work of the master's leaves, and an unfinished or unreadable operation of the master's own enclosure, and an operation report that an older layout kept elsewhere is a fact with its status and phase."
+    },
+    {
+      "inv_a": "INV-Q157G2",
+      "inv_b": "INV-T1ZJXG",
+      "cosine": 0.9597,
+      "shared_files": 1,
+      "mnli_decision": "SUBSUMES (A=>B)",
+      "v2_decision": "CLARIFY_DUP",
+      "v2_conf": 0.4573,
+      "p_action": 0.9972,
+      "probs": {
+        "COEXISTS": 0.0028,
+        "CLARIFY_DUP": 0.4573,
+        "A_STRONGER": 0.3476,
+        "B_STRONGER": 0.0997,
+        "CONFLICTS_REPLACES": 0.0926
+      },
+      "statement_a": "Finalization reports an unreadable proven canonical sibling as a fact without changing its membership, row, node or bytes, while an unbound title entry receives a named unresolved-identity refusal and is never guessed or called a missing folder.",
+      "statement_b": "Finalization reports an existing unreadable sibling as a fact without dropping its stored membership only when its canonical identity is admitted; an unbound title or id refuses with named unresolved identity rather than a guessed path."
+    },
+    {
+      "inv_a": "INV-GYCF1R",
+      "inv_b": "INV-YQY9PX",
+      "cosine": 0.8399,
+      "shared_files": 1,
+      "mnli_decision": "DISTINCT_SIBLING",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.4695,
+      "p_action": 0.9972,
+      "probs": {
+        "COEXISTS": 0.0028,
+        "CLARIFY_DUP": 0.4529,
+        "A_STRONGER": 0.0302,
+        "B_STRONGER": 0.0446,
+        "CONFLICTS_REPLACES": 0.4695
+      },
+      "statement_a": "Retirement readiness refuses open work of the master's leaves, and an unfinished or unreadable operation of the master's own enclosure, and an operation report that an older layout kept elsewhere is a fact with its status and phase.",
+      "statement_b": "The readiness of a retirement refuses only for open work of the master, which is a leaf worktree directory that exists, a leaf branch with commits its landing line does not reach, and an operation record that is unfinished or cannot be read, and it reports everything else as a fact in the answer and in the retirement record."
+    },
+    {
+      "inv_a": "INV-1B87DB",
+      "inv_b": "INV-E20AY2",
+      "cosine": 0.9034,
+      "shared_files": 0,
+      "mnli_decision": "SUBSUMES (B=>A)",
+      "v2_decision": "CLARIFY_DUP",
+      "v2_conf": 0.3173,
+      "p_action": 0.9969,
+      "probs": {
+        "COEXISTS": 0.0031,
+        "CLARIFY_DUP": 0.3173,
+        "A_STRONGER": 0.3142,
+        "B_STRONGER": 0.3073,
+        "CONFLICTS_REPLACES": 0.058
+      },
+      "statement_a": "Finalizing a master decides again that an abandoned row whose enclosure records a completed integration refuses by name, for a master of either nature.",
+      "statement_b": "Finalization decides the abandoned-but-landed contradiction again for both atomic and organizational masters and refuses such a row by name."
+    },
+    {
+      "inv_a": "INV-2MWAYK",
+      "inv_b": "INV-RW4566",
+      "cosine": 0.8136,
+      "shared_files": 1,
+      "mnli_decision": "SUBSUMES (A=>B)",
+      "v2_decision": "A_STRONGER",
+      "v2_conf": 0.7876,
+      "p_action": 0.9962,
+      "probs": {
+        "COEXISTS": 0.0038,
+        "CLARIFY_DUP": 0.1329,
+        "A_STRONGER": 0.7876,
+        "B_STRONGER": 0.037,
+        "CONFLICTS_REPLACES": 0.0386
+      },
+      "statement_a": "The Paseo host release is one exact version named by the packaged build contract together with the whole npm lock, every reader takes that version from the contract, and the retired settings-selected version never changes it.",
+      "statement_b": "The packaged contract selects the host release and whole npm lock, and retired settings selectors never change that release."
+    },
+    {
+      "inv_a": "INV-3N9432",
+      "inv_b": "INV-JKACW8",
+      "cosine": 0.8056,
+      "shared_files": 2,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.9671,
+      "p_action": 0.996,
+      "probs": {
+        "COEXISTS": 0.004,
+        "CLARIFY_DUP": 0.0204,
+        "A_STRONGER": 0.0028,
+        "B_STRONGER": 0.0056,
+        "CONFLICTS_REPLACES": 0.9671
+      },
+      "statement_a": "A completed direct landing is owned on what its record carries, offered controls mirror admission, and public recovery continues the interrupted same generation and settles its receipt.",
+      "statement_b": "Direct landings retain their journal and their generation-bound action contract."
+    },
+    {
+      "inv_a": "INV-8MKBTB",
+      "inv_b": "INV-YQY9PX",
+      "cosine": 0.8239,
+      "shared_files": 1,
+      "mnli_decision": "DISTINCT_SIBLING",
+      "v2_decision": "CLARIFY_DUP",
+      "v2_conf": 0.539,
+      "p_action": 0.9954,
+      "probs": {
+        "COEXISTS": 0.0046,
+        "CLARIFY_DUP": 0.539,
+        "A_STRONGER": 0.1459,
+        "B_STRONGER": 0.1009,
+        "CONFLICTS_REPLACES": 0.2096
+      },
+      "statement_a": "Retirement readiness refuses open work of the master leaves and unfinished or unreadable operations of the master own enclosure, while older-layout reports remain facts with status and phase.",
+      "statement_b": "The readiness of a retirement refuses only for open work of the master, which is a leaf worktree directory that exists, a leaf branch with commits its landing line does not reach, and an operation record that is unfinished or cannot be read, and it reports everything else as a fact in the answer and in the retirement record."
+    },
+    {
+      "inv_a": "INV-DZB7MC",
+      "inv_b": "INV-ZCRMS7",
+      "cosine": 0.965,
+      "shared_files": 6,
+      "mnli_decision": "SUBSUMES (A=>B)",
+      "v2_decision": "CLARIFY_DUP",
+      "v2_conf": 0.4667,
+      "p_action": 0.9944,
+      "probs": {
+        "COEXISTS": 0.0056,
+        "CLARIFY_DUP": 0.4667,
+        "A_STRONGER": 0.1116,
+        "B_STRONGER": 0.0612,
+        "CONFLICTS_REPLACES": 0.3548
+      },
+      "statement_a": "An exception during staged-tree validation in a dry run discards the private staging index and leaves the worktree\u2019s real index unchanged; the named error propagates after restoring only provably owned prepared ignore-file state.",
+      "statement_b": "During prepare/stage/validate against a private staging index, a validation exception exits with the real index untouched: staged private content is discarded, owned ignore-file bytes and mode are restored, and the named error propagates."
+    },
+    {
+      "inv_a": "INV-AY7A8V",
+      "inv_b": "INV-S34RA5",
+      "cosine": 0.7925,
+      "shared_files": 1,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.9663,
+      "p_action": 0.994,
+      "probs": {
+        "COEXISTS": 0.006,
+        "CLARIFY_DUP": 0.0181,
+        "A_STRONGER": 0.0031,
+        "B_STRONGER": 0.0064,
+        "CONFLICTS_REPLACES": 0.9663
+      },
+      "statement_a": "The review's j and k commands traverse changed blocks by comparison-bound block identity, with one stop per drawn shared region.",
+      "statement_b": "Outline selection preserves the walked tree. j/k traverse the reading column's drawn changed blocks in display order, while tree arrows move focus and Enter/Space select rows."
+    },
+    {
+      "inv_a": "INV-Y0S1BZ",
+      "inv_b": "INV-ZJTNZY",
+      "cosine": 0.8996,
+      "shared_files": 1,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CLARIFY_DUP",
+      "v2_conf": 0.4267,
+      "p_action": 0.9931,
+      "probs": {
+        "COEXISTS": 0.0069,
+        "CLARIFY_DUP": 0.4267,
+        "A_STRONGER": 0.1982,
+        "B_STRONGER": 0.2507,
+        "CONFLICTS_REPLACES": 0.1175
+      },
+      "statement_a": "A retired master seat document whose file cell was retained remains readable, and task_doc writes that would sync its retired row deliberately refuse with the words the master is retired.",
+      "statement_b": "A task document whose master sync would touch a retired row is refused as a whole and the refusal says that the master is retired, so the seat document of a retired master can be read and can no longer be written through the task tool."
+    },
+    {
+      "inv_a": "INV-F0WP8H",
+      "inv_b": "INV-Z3DDAX",
+      "cosine": 0.8402,
+      "shared_files": 0,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.9608,
+      "p_action": 0.9931,
+      "probs": {
+        "COEXISTS": 0.0069,
+        "CLARIFY_DUP": 0.0202,
+        "A_STRONGER": 0.0029,
+        "B_STRONGER": 0.0091,
+        "CONFLICTS_REPLACES": 0.9608
+      },
+      "statement_a": "The suite-budget screen proves the boundaries of the declared 10500/2000 pair, not a stale ceiling.",
+      "statement_b": "The citation-agreement screen holds the live tree to the declared 10500/2000 pair."
+    },
+    {
+      "inv_a": "INV-MVYAQ0",
+      "inv_b": "INV-Y0S1BZ",
+      "cosine": 0.9324,
+      "shared_files": 0,
+      "mnli_decision": "SUBSUMES (B=>A)",
+      "v2_decision": "B_STRONGER",
+      "v2_conf": 0.6426,
+      "p_action": 0.992,
+      "probs": {
+        "COEXISTS": 0.008,
+        "CLARIFY_DUP": 0.1418,
+        "A_STRONGER": 0.1727,
+        "B_STRONGER": 0.6426,
+        "CONFLICTS_REPLACES": 0.0349
+      },
+      "statement_a": "After a retirement that kept a legacy seat row's file cell, every task_doc write to that seat document is refused by the protection of the retired row, while the seat document can still be read.",
+      "statement_b": "A retired master seat document whose file cell was retained remains readable, and task_doc writes that would sync its retired row deliberately refuse with the words the master is retired."
+    },
+    {
+      "inv_a": "INV-1VRJ6K",
+      "inv_b": "INV-EYDVZP",
+      "cosine": 0.8669,
+      "shared_files": 4,
+      "mnli_decision": "DISTINCT_SIBLING",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.9398,
+      "p_action": 0.9911,
+      "probs": {
+        "COEXISTS": 0.0089,
+        "CLARIFY_DUP": 0.0354,
+        "A_STRONGER": 0.0046,
+        "B_STRONGER": 0.0112,
+        "CONFLICTS_REPLACES": 0.9398
+      },
+      "statement_a": "Every open of the Intent review page records one bounded in-memory stage table keyed by its open id \u2014 one row per stage with its offset and duration, both memory sides' cache state and child build spans with their overlap, the comparison's tree ids, and the total \u2014 publishes it from a separate read-only route and one structured log line when the open's last active read finishes, and leaves every review reply, comparison record and cache decision byte-identical.",
+      "statement_b": "Every review open records a stage table keyed by its existing per-open id, carrying the task and leaf, the code and memory tree ids, each side's cache state, and monotonic durations from request acceptance through response sent, with each side build's start offset and seconds."
+    },
+    {
+      "inv_a": "INV-7VGMWY",
+      "inv_b": "INV-XG226D",
+      "cosine": 0.8217,
+      "shared_files": 0,
+      "mnli_decision": "DISTINCT_SIBLING",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.9419,
+      "p_action": 0.9859,
+      "probs": {
+        "COEXISTS": 0.0141,
+        "CLARIFY_DUP": 0.0279,
+        "A_STRONGER": 0.0038,
+        "B_STRONGER": 0.0122,
+        "CONFLICTS_REPLACES": 0.9419
+      },
+      "statement_a": "The built package admits every Python 3.14 release (>=3.14,<3.15) while development, CI, and Dagger select uv-managed Python 3.14 from the canonical runtime contract without pinning an exact patch; the package metadata and runtime contract stay separate.",
+      "statement_b": "Every product environment (checkout, PNT, Dagger, CI workflows, manual release, and documented installs) uses uv-managed CPython 3.14; CI uses setup-uv with minor wildcard 0.13.x and Dagger copies /uv from ghcr.io/astral-sh/uv:0.13 and records resolved digest and uv version."
+    },
+    {
+      "inv_a": "INV-EJW15DXA",
+      "inv_b": "INV-Z66EMHMH",
+      "cosine": 0.8086,
+      "shared_files": 1,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.94,
+      "p_action": 0.9854,
+      "probs": {
+        "COEXISTS": 0.0146,
+        "CLARIFY_DUP": 0.0308,
+        "A_STRONGER": 0.0038,
+        "B_STRONGER": 0.0109,
+        "CONFLICTS_REPLACES": 0.94
+      },
+      "statement_a": "Dated L55 bound for the superseded endpoint: GET /api/notes/list returned the same bytes as before the bounding change (files before folders by case-folded name with readdir-order ties; in-root symlinks under their own lexical path; escaping/broken symlinks and non-regular files skipped; depth-4 pruning with truncated true; missing folder as empty list). The endpoint is removed by the accepted packet; current per-folder properties (in-root aliases under their own path, escaping/broken skips, missing-folder emptiness) hold in list_folder and are governed by the rule 2 entry \u2014 except ordering (directories-first, exact-name ties) and the envelope, which differ.",
+      "statement_b": "Dated L55 bound for the superseded walk: the listing realpath-checked only symlink entries against the resolved root (one followed stat per entry; root resolved once). Current folder endpoint: confinement lives in the held-descriptor open (_open_confined_dir, O_NOFOLLOW); the per-entry decision stats without following and resolves only symlinks against the root. Each row costs one nofollow stat, plus a second followed stat for symlink entries after resolution; path resolution is paid for the root and for symlinks only; the DirEntry sort-before-check window description is retired with the walk."
+    },
+    {
+      "inv_a": "INV-D4C9B3",
+      "inv_b": "INV-HR2JKQ",
+      "cosine": 0.796,
+      "shared_files": 1,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.9118,
+      "p_action": 0.9807,
+      "probs": {
+        "COEXISTS": 0.0193,
+        "CLARIFY_DUP": 0.0455,
+        "A_STRONGER": 0.0055,
+        "B_STRONGER": 0.0179,
+        "CONFLICTS_REPLACES": 0.9118
+      },
+      "statement_a": "The registered family judgment rule uses the shared history-file population and exact same-path historical equality, retaining frozen rows and refusing new missing or mismatched facts at leaf publication.",
+      "statement_b": "A leaf publication validates every item of its own newly published history, while history item checks and re-anchor checks use the same checked_history_files scope."
+    },
+    {
+      "inv_a": "INV-R1R0Q8",
+      "inv_b": "INV-WZ8R0Q",
+      "cosine": 0.8179,
+      "shared_files": 2,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.9305,
+      "p_action": 0.9757,
+      "probs": {
+        "COEXISTS": 0.0243,
+        "CLARIFY_DUP": 0.0264,
+        "A_STRONGER": 0.005,
+        "B_STRONGER": 0.0138,
+        "CONFLICTS_REPLACES": 0.9305
+      },
+      "statement_a": "The Lean citation scanner binds each source-written name in a simple or bracketed alias command at the command's keyword line and through the end of its target.",
+      "statement_b": "The Lean reader preserves source-written names and complete declaration extents, and binds full names where scope is known."
+    },
+    {
+      "inv_a": "INV-B37MWR",
+      "inv_b": "INV-N5KQ73",
+      "cosine": 0.8128,
+      "shared_files": 1,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.8533,
+      "p_action": 0.9711,
+      "probs": {
+        "COEXISTS": 0.0289,
+        "CLARIFY_DUP": 0.086,
+        "A_STRONGER": 0.0092,
+        "B_STRONGER": 0.0227,
+        "CONFLICTS_REPLACES": 0.8533
+      },
+      "statement_a": "Plain-string JavaScript and TypeScript test-case titles resolve as proof symbols with unique bare-title support; invalid UTF-8 symbols are unverifiable; and a case that no name reaches is proved by the exact lines it occupies, while a case that does not run is proved by no range at all.",
+      "statement_b": "A test case that runs but that no name reaches is proved by the exact lines it occupies, and a case that does not run proves nothing and no range reaches it."
+    },
+    {
+      "inv_a": "INV-GTM0WS",
+      "inv_b": "INV-XYD593",
+      "cosine": 0.8526,
+      "shared_files": 0,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.925,
+      "p_action": 0.9706,
+      "probs": {
+        "COEXISTS": 0.0294,
+        "CLARIFY_DUP": 0.0278,
+        "A_STRONGER": 0.0045,
+        "B_STRONGER": 0.0133,
+        "CONFLICTS_REPLACES": 0.925
+      },
+      "statement_a": "knowledge_integrity_check projects routes as summary counts and worklist as path, digest, itemCount, state, owner, and itemsByKind without inlining per-family route rows or worklist items.",
+      "statement_b": "The routes report is answered by one routes_report function so the curator's knowledge-routes command and knowledge_integrity_check compute the same routes, route state, and mechanical suggestions, while knowledge_integrity_check summarizes routes into bounded counts inline and preserves the full per-family rows in the validated payload and daily tool log."
+    },
+    {
+      "inv_a": "INV-5ZMMN3",
+      "inv_b": "INV-6AM3V9",
+      "cosine": 0.8809,
+      "shared_files": 1,
+      "mnli_decision": "DUPLICATE",
+      "v2_decision": "CLARIFY_DUP",
+      "v2_conf": 0.408,
+      "p_action": 0.9642,
+      "probs": {
+        "COEXISTS": 0.0358,
+        "CLARIFY_DUP": 0.408,
+        "A_STRONGER": 0.2185,
+        "B_STRONGER": 0.1685,
+        "CONFLICTS_REPLACES": 0.1693
+      },
+      "statement_a": "A file beside the target whose name carries a process number that the operating system cannot take is not known to be a leftover: it stays, and the atomic write succeeds.",
+      "statement_b": "An impossible operating-system process number does not establish that a temporary-file writer is gone and cannot turn an already-published atomic write into a failure."
+    },
+    {
+      "inv_a": "INV-2MWAYK",
+      "inv_b": "INV-JS6GJ7",
+      "cosine": 0.8452,
+      "shared_files": 0,
+      "mnli_decision": "DISTINCT_SIBLING",
+      "v2_decision": "B_STRONGER",
+      "v2_conf": 0.4145,
+      "p_action": 0.9559,
+      "probs": {
+        "COEXISTS": 0.0441,
+        "CLARIFY_DUP": 0.2861,
+        "A_STRONGER": 0.1104,
+        "B_STRONGER": 0.4145,
+        "CONFLICTS_REPLACES": 0.1449
+      },
+      "statement_a": "The Paseo host release is one exact version named by the packaged build contract together with the whole npm lock, every reader takes that version from the contract, and the retired settings-selected version never changes it.",
+      "statement_b": "The bundled Paseo host contract, host manifest and complete npm lock pin @getpaseo/cli to 0.16.2. The plugin development SDK pins the same release and the plugin manifest requires Paseo >=0.15.0."
+    },
+    {
+      "inv_a": "INV-68QN0P",
+      "inv_b": "INV-ZYWR60",
+      "cosine": 0.8124,
+      "shared_files": 1,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.8263,
+      "p_action": 0.9408,
+      "probs": {
+        "COEXISTS": 0.0592,
+        "CLARIFY_DUP": 0.073,
+        "A_STRONGER": 0.0125,
+        "B_STRONGER": 0.0291,
+        "CONFLICTS_REPLACES": 0.8263
+      },
+      "statement_a": "Architect, Orchestrator and Manager start an Investigator only in their admitted Projects/sprint/master scopes; a leaf selection refuses before launch and the selected panel keeps its primary Manager or Orchestrator.",
+      "statement_b": "An investigator starts on a master that no sprint commands and never on a leaf."
+    },
+    {
+      "inv_a": "INV-4N6Y14",
+      "inv_b": "INV-YHCVE3",
+      "cosine": 0.7914,
+      "shared_files": 1,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.8491,
+      "p_action": 0.9314,
+      "probs": {
+        "COEXISTS": 0.0686,
+        "CLARIFY_DUP": 0.0459,
+        "A_STRONGER": 0.0111,
+        "B_STRONGER": 0.0254,
+        "CONFLICTS_REPLACES": 0.8491
+      },
+      "statement_a": "A registered paired read serves an existing in-scope card omitted by a stale route index and identifies the stale index and refresh action.",
+      "statement_b": "A task-scoped registered paired read observes the leaf's uncommitted code and memory card while an unscoped read observes the unchanged official pair."
+    },
+    {
+      "inv_a": "INV-01JP62",
+      "inv_b": "INV-W4XGR4",
+      "cosine": 0.8089,
+      "shared_files": 1,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.8593,
+      "p_action": 0.9306,
+      "probs": {
+        "COEXISTS": 0.0694,
+        "CLARIFY_DUP": 0.0451,
+        "A_STRONGER": 0.0063,
+        "B_STRONGER": 0.0198,
+        "CONFLICTS_REPLACES": 0.8593
+      },
+      "statement_a": "The sweep and the controls judge through one shared `classify`; every sweep and control aspect runs on the final bytes on its own subTest, and one tool's deadline is recorded as that tool's unvalidatable finding while the sweep goes on.",
+      "statement_b": "The existing sweep awaits initialization, response and cleanup with sixty-second phase budgets and surfaces its named deadline outside the product-raiser classifier."
+    },
+    {
+      "inv_a": "INV-115RDW8H",
+      "inv_b": "INV-2E8MG43K",
+      "cosine": 0.9096,
+      "shared_files": 1,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "B_STRONGER",
+      "v2_conf": 0.3719,
+      "p_action": 0.9304,
+      "probs": {
+        "COEXISTS": 0.0696,
+        "CLARIFY_DUP": 0.2531,
+        "A_STRONGER": 0.2166,
+        "B_STRONGER": 0.3719,
+        "CONFLICTS_REPLACES": 0.0888
+      },
+      "statement_a": "Selecting a leaf reads its summary and committed change set without a subject catalogue. Opening the reviewer reads its comparison-keyed catalogue once and one main review for the explicit target subject, or task context when none is named; a catalogue answer selects nothing.",
+      "statement_b": "The task entry reads no subject catalogue; the reviewer reads the recorded-subject catalogue once when it is opened, keyed on its comparison, and exposes that complete catalogue for subject selection inside the review."
+    },
+    {
+      "inv_a": "INV-FQWZBE",
+      "inv_b": "INV-Q157G2",
+      "cosine": 0.9513,
+      "shared_files": 1,
+      "mnli_decision": "AMBIGUOUS_REVIEW",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.8171,
+      "p_action": 0.9262,
+      "probs": {
+        "COEXISTS": 0.0738,
+        "CLARIFY_DUP": 0.0707,
+        "A_STRONGER": 0.01,
+        "B_STRONGER": 0.0285,
+        "CONFLICTS_REPLACES": 0.8171
+      },
+      "statement_a": "Finalization reads admitted canonical sibling paths, omits proven unreadable members only from linkage validation and reports them as facts; unresolved identity, missing canonical members and duplicate typed rows remain named refusals.",
+      "statement_b": "Finalization reports an unreadable proven canonical sibling as a fact without changing its membership, row, node or bytes, while an unbound title entry receives a named unresolved-identity refusal and is never guessed or called a missing folder."
+    },
+    {
+      "inv_a": "INV-P0YZDCS9",
+      "inv_b": "INV-SGG6XQ",
+      "cosine": 0.8149,
+      "shared_files": 0,
+      "mnli_decision": "DISTINCT_SIBLING",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.3395,
+      "p_action": 0.9222,
+      "probs": {
+        "COEXISTS": 0.0778,
+        "CLARIFY_DUP": 0.3279,
+        "A_STRONGER": 0.0639,
+        "B_STRONGER": 0.1908,
+        "CONFLICTS_REPLACES": 0.3395
+      },
+      "statement_a": "The task-document enumeration lists only tasks/<repository>/<task>/ entries named *.json, does not descend symlinked directories, excludes any path through 0_archive or enclosures, and sorts only those entries, yielding exactly the list the previous recursive glob produced.",
+      "statement_b": "The sprint census reads exactly the direct task documents of the repository's task root \u2014 `<task root>/<folder>/task.json` \u2014 excludes `0_archive`, `enclosures` and the master's own document, and skips a symlinked task folder; a `task.json` deeper inside a task folder is never read, counted or listed, and each caller keeps its own policy for the direct documents it cannot read."
+    },
+    {
+      "inv_a": "INV-MMN8Z2",
+      "inv_b": "INV-YQV5CY",
+      "cosine": 0.7876,
+      "shared_files": 2,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.8264,
+      "p_action": 0.9131,
+      "probs": {
+        "COEXISTS": 0.0869,
+        "CLARIFY_DUP": 0.0558,
+        "A_STRONGER": 0.0078,
+        "B_STRONGER": 0.0232,
+        "CONFLICTS_REPLACES": 0.8264
+      },
+      "statement_a": "A seat server takes the socket folder's lock for its ending, whether it ends after its idle time or on SIGTERM, and waits at most 5 s for it; when the lock is not free in that time it ends without it.",
+      "statement_b": "A seat server ends itself by its normal exit path once it has had no session, no call still running in a worker thread and no running detached quality run for its idle time of 30 s, counted from the end of the last session or from the first look that found the work ended, so a whole idle time lies after the work's end, and its socket's path and its entry in the list of running servers are then gone. SIGTERM asks it to end before its idle time: it then gives up its socket's path and closes its connections, and still lets every call that runs in a worker thread finish before the process ends."
+    },
+    {
+      "inv_a": "INV-7QYXJP",
+      "inv_b": "INV-PHBM6X",
+      "cosine": 0.8145,
+      "shared_files": 10,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.719,
+      "p_action": 0.8877,
+      "probs": {
+        "COEXISTS": 0.1123,
+        "CLARIFY_DUP": 0.1163,
+        "A_STRONGER": 0.0112,
+        "B_STRONGER": 0.0412,
+        "CONFLICTS_REPLACES": 0.719
+      },
+      "statement_a": "The admitted page sidebars use the shared toggle outside the panel they hide and release their sidebar track to the main content; the review chat occupies a track only when its open placement is in the grid.",
+      "statement_b": "Dashboard sidebar visibility is remembered independently by page and side; the review chat alone starts closed for each review target and reload and keeps no stored open flag."
+    },
+    {
+      "inv_a": "INV-1YSMF5",
+      "inv_b": "INV-RKQ450",
+      "cosine": 0.7914,
+      "shared_files": 0,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.7682,
+      "p_action": 0.8677,
+      "probs": {
+        "COEXISTS": 0.1323,
+        "CLARIFY_DUP": 0.0697,
+        "A_STRONGER": 0.0084,
+        "B_STRONGER": 0.0214,
+        "CONFLICTS_REPLACES": 0.7682
+      },
+      "statement_a": "Curator chooses invariant history dispositions from actual meaning and entry changes, reads the subject\u2019s earlier rows, and keeps family and onboarding row schemas separate.",
+      "statement_b": "Curators use one STE-inspired profile that preserves actors, scope, conditions and exclusions without letting writing heuristics judge semantic equivalence."
+    },
+    {
+      "inv_a": "INV-F0WP8H",
+      "inv_b": "INV-RBJQVS",
+      "cosine": 0.847,
+      "shared_files": 0,
+      "mnli_decision": "AMBIGUOUS_REVIEW",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.3041,
+      "p_action": 0.8591,
+      "probs": {
+        "COEXISTS": 0.1409,
+        "CLARIFY_DUP": 0.2996,
+        "A_STRONGER": 0.0813,
+        "B_STRONGER": 0.1741,
+        "CONFLICTS_REPLACES": 0.3041
+      },
+      "statement_a": "The suite-budget screen proves the boundaries of the declared 10500/2000 pair, not a stale ceiling.",
+      "statement_b": "The ruled-rail screen requires the current pair of 10500 unit and 2000 integration selected cases (unit rail ruled by the Architect on 2026-12-01, M1480; integration rail 2000 from D579)."
+    },
+    {
+      "inv_a": "INV-18QNN3",
+      "inv_b": "INV-GGF749",
+      "cosine": 0.889,
+      "shared_files": 0,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.6979,
+      "p_action": 0.849,
+      "probs": {
+        "COEXISTS": 0.151,
+        "CLARIFY_DUP": 0.0834,
+        "A_STRONGER": 0.0162,
+        "B_STRONGER": 0.0515,
+        "CONFLICTS_REPLACES": 0.6979
+      },
+      "statement_a": "A bounded source read counts only lines that exist: a requested range that runs past the object's end ends at its last line and is present, a remaining count is stated as known only where the read measured it, and no continuation leads at or past the object's end, so a start line no byte can hold is a measured absence rather than an empty line.",
+      "statement_b": "A bounded source read must not turn an existing empty file or an unread range beyond a decoded prefix into measured absence, and its continuation must reach the remaining requested source."
+    },
+    {
+      "inv_a": "INV-Y7WR54",
+      "inv_b": "INV-ZJ2JX8",
+      "cosine": 0.7932,
+      "shared_files": 1,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "B_STRONGER",
+      "v2_conf": 0.3227,
+      "p_action": 0.8477,
+      "probs": {
+        "COEXISTS": 0.1523,
+        "CLARIFY_DUP": 0.2659,
+        "A_STRONGER": 0.1496,
+        "B_STRONGER": 0.3227,
+        "CONFLICTS_REPLACES": 0.1095
+      },
+      "statement_a": "Document loads are counted by generation exactly once at load. They occur for initial mount, explicit Retry/host return, silent ready/open recovery only after unanswered ping, and URL steering when the plugin explicitly lacks open-agent. While a load waits for readiness selections are held; supported ready-channel/late-answer changes do not load.",
+      "statement_b": "The frame's document loads again only when a ping stayed unanswered for the deadline (after a load's missing ready report, or after a request's missing answer), on Retry, and when a host that was gone is back; a plug-in that says it cannot show an agent on request has every agent loaded by its URL; after such a load the next change is a switch again."
+    },
+    {
+      "inv_a": "INV-QJANTP",
+      "inv_b": "INV-QV56TX",
+      "cosine": 0.8515,
+      "shared_files": 3,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.6968,
+      "p_action": 0.8088,
+      "probs": {
+        "COEXISTS": 0.1912,
+        "CLARIFY_DUP": 0.0698,
+        "A_STRONGER": 0.0091,
+        "B_STRONGER": 0.0331,
+        "CONFLICTS_REPLACES": 0.6968
+      },
+      "statement_a": "A forwarder of an earlier build that loses its server moves to a server of the installed build and says so, with the other build named in the lost call's error, `notifications/tools/list_changed` to the harness, a line in `seat-serving.jsonl` and the new build in `server_info`, and when that server speaks another forwarder protocol every later call says to reload the seat.",
+      "statement_b": "When a thread's seat server is lost, its forwarder joins or starts a server of the installed build and opens the tool session again by itself, so the thread's next call is answered without a reload of the seat."
+    },
+    {
+      "inv_a": "INV-AZM0WS",
+      "inv_b": "INV-HB6783",
+      "cosine": 0.857,
+      "shared_files": 1,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.6811,
+      "p_action": 0.8067,
+      "probs": {
+        "COEXISTS": 0.1933,
+        "CLARIFY_DUP": 0.0729,
+        "A_STRONGER": 0.0112,
+        "B_STRONGER": 0.0414,
+        "CONFLICTS_REPLACES": 0.6811
+      },
+      "statement_a": "Every dependent_list, dependent_state, dependent_detail and weakness_list read observes recorded anchors through the read's own OpenedCodeTree, opened at most once per call, while a None or unreadable selection tree still answers unverifiable with the same reason.",
+      "statement_b": "A weakness's anchor is observed at the read's own code tree and marked stale or unverifiable without refusing anything, and a document's staleness is derived at each read from its links and never stored."
+    },
+    {
+      "inv_a": "INV-C4PDDP",
+      "inv_b": "INV-CD2A7H",
+      "cosine": 0.843,
+      "shared_files": 1,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.65,
+      "p_action": 0.793,
+      "probs": {
+        "COEXISTS": 0.207,
+        "CLARIFY_DUP": 0.0955,
+        "A_STRONGER": 0.0136,
+        "B_STRONGER": 0.0339,
+        "CONFLICTS_REPLACES": 0.65
+      },
+      "statement_a": "Retirement fails closed when a direct task document has a malformed orchestrates or subTasks list.",
+      "statement_b": "The retire operation refuses every request, fresh, dry run, resumed or repeated, while the document it is addressed to or any direct task document of the repository's task root outside 0_archive and enclosures cannot be opened, decoded or parsed, and the refusal names that file."
+    },
+    {
+      "inv_a": "INV-8BYGSPZF",
+      "inv_b": "INV-WNHAWD",
+      "cosine": 0.7947,
+      "shared_files": 0,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.6671,
+      "p_action": 0.7843,
+      "probs": {
+        "COEXISTS": 0.2157,
+        "CLARIFY_DUP": 0.0741,
+        "A_STRONGER": 0.0099,
+        "B_STRONGER": 0.0332,
+        "CONFLICTS_REPLACES": 0.6671
+      },
+      "statement_a": "GET /api/review/intent/summary returns body-bearing typed states counted, partial or unavailable with its refusal as HTTP 200; conditional revalidation may return an empty 304 with ETag for retained bytes, and a process composed without the port answers named 503.",
+      "statement_b": "Per-task bodies, counters and intent summaries survive navigation and unchanged revalidation returns no body."
+    },
+    {
+      "inv_a": "INV-DEDX8T",
+      "inv_b": "INV-WR2WAJ",
+      "cosine": 0.8259,
+      "shared_files": 0,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.6749,
+      "p_action": 0.7696,
+      "probs": {
+        "COEXISTS": 0.2304,
+        "CLARIFY_DUP": 0.0587,
+        "A_STRONGER": 0.0099,
+        "B_STRONGER": 0.0261,
+        "CONFLICTS_REPLACES": 0.6749
+      },
+      "statement_a": "The sidebar filter matches each shown subject's id, title and effect and each location's path, symbol and role within the active view.",
+      "statement_b": "The sidebar shows the Change set heading and controls, then subjects with changed locations and group rows, followed by pinned Worklist and Code without invariant navigation."
+    },
+    {
+      "inv_a": "INV-DWNKBC",
+      "inv_b": "INV-Z17EHY",
+      "cosine": 0.8331,
+      "shared_files": 4,
+      "mnli_decision": "DISTINCT_SIBLING",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.6305,
+      "p_action": 0.7498,
+      "probs": {
+        "COEXISTS": 0.2502,
+        "CLARIFY_DUP": 0.0728,
+        "A_STRONGER": 0.0123,
+        "B_STRONGER": 0.0342,
+        "CONFLICTS_REPLACES": 0.6305
+      },
+      "statement_a": "A fresh ordinary Codex role launch grants and records exactly that role's ordered allowlist, while a roleless explainer grant keeps the full public roster and Claude keeps server_info.",
+      "statement_b": "A new Codex seat receives per-tool approval for every tool its starting build offers on its own task server."
+    },
+    {
+      "inv_a": "INV-6S505X",
+      "inv_b": "INV-CD2A7H",
+      "cosine": 0.8423,
+      "shared_files": 1,
+      "mnli_decision": "SUBSUMES (B=>A)",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.6073,
+      "p_action": 0.7307,
+      "probs": {
+        "COEXISTS": 0.2693,
+        "CLARIFY_DUP": 0.0602,
+        "A_STRONGER": 0.0177,
+        "B_STRONGER": 0.0456,
+        "CONFLICTS_REPLACES": 0.6073
+      },
+      "statement_a": "The fail-closed rule of the retire route covers every direct task document of the repository's task root outside 0_archive and enclosures.",
+      "statement_b": "The retire operation refuses every request, fresh, dry run, resumed or repeated, while the document it is addressed to or any direct task document of the repository's task root outside 0_archive and enclosures cannot be opened, decoded or parsed, and the refusal names that file."
+    },
+    {
+      "inv_a": "INV-7S6YWG",
+      "inv_b": "INV-QCMCJX",
+      "cosine": 0.8796,
+      "shared_files": 2,
+      "mnli_decision": "DISTINCT_SIBLING",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.5464,
+      "p_action": 0.7147,
+      "probs": {
+        "COEXISTS": 0.2853,
+        "CLARIFY_DUP": 0.1119,
+        "A_STRONGER": 0.0167,
+        "B_STRONGER": 0.0397,
+        "CONFLICTS_REPLACES": 0.5464
+      },
+      "statement_a": "Tool annotation registration merges site-declared hints with the central fail-closed read_only_hint so central classification always wins and unclassified tools still raise UnknownReadOnlyMark.",
+      "statement_b": "Every registered public tool receives its readOnlyHint from the central read-only classification; an unclassified registration refuses. The hint describes declared capability, not a semantic verdict or proof of host-wide purity: knowledge_diff report/capture and context_packet freshness capability are marked false, while the two naming readers read_ar_files and knowledge_read are marked true."
+    },
+    {
+      "inv_a": "INV-6NJ5ZH",
+      "inv_b": "INV-E27J2R",
+      "cosine": 0.8457,
+      "shared_files": 0,
+      "mnli_decision": "DISTINCT_SIBLING",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.3422,
+      "p_action": 0.7004,
+      "probs": {
+        "COEXISTS": 0.2996,
+        "CLARIFY_DUP": 0.1918,
+        "A_STRONGER": 0.0282,
+        "B_STRONGER": 0.1382,
+        "CONFLICTS_REPLACES": 0.3422
+      },
+      "statement_a": "Every provider-limited recipient whose reset has passed is delivered in order through one bounded due pass rather than the ordinary rotating sweep: within about 30 seconds while up to about 300 recipients wait, and for a larger backlog at the host's measured rate of about 11 recipients a second (the physical witness measured 512 at 46.5 s).",
+      "statement_b": "A message to a limited seat waits for reset. When a reset time is known, the durable reset index and independent 16-worker reset scheduler deliver held messages in order once the recipient is ready at reset: within about 30 seconds for up to about 300 due recipients, and at about 11 recipients per second for larger backlogs."
+    },
+    {
+      "inv_a": "INV-A73MER",
+      "inv_b": "INV-KK7SWT",
+      "cosine": 0.8643,
+      "shared_files": 4,
+      "mnli_decision": "DISTINCT_SIBLING",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.6143,
+      "p_action": 0.6973,
+      "probs": {
+        "COEXISTS": 0.3027,
+        "CLARIFY_DUP": 0.0442,
+        "A_STRONGER": 0.0102,
+        "B_STRONGER": 0.0285,
+        "CONFLICTS_REPLACES": 0.6143
+      },
+      "statement_a": "`server_info` answers with the line's compact running-servers summary (count, staleCount, the count per role and the newest five entries with pid, role, loadedDigest, startedAt and state) and keeps `serving` and the caller's binding in every way of serving, while the call's detail record lists every live running server whole, a seat server under `mcp-seat` and a thread that fell back under `mcp-fallback`.",
+      "statement_b": "`server_info` answers each session with the transport `stdio`, the serving way and the serving process. The list of running servers holds one `mcp-seat` entry for each seat server that runs: one for each seat and build, and two of the same seat and build when a thread starts after the seat's runtime folder has gone, until the first of them idles out; and one `mcp-fallback` entry for each thread that fell back."
+    },
+    {
+      "inv_a": "INV-0H8WBQ",
+      "inv_b": "INV-H1BCMX",
+      "cosine": 0.8175,
+      "shared_files": 2,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.5919,
+      "p_action": 0.696,
+      "probs": {
+        "COEXISTS": 0.304,
+        "CLARIFY_DUP": 0.0658,
+        "A_STRONGER": 0.0095,
+        "B_STRONGER": 0.0288,
+        "CONFLICTS_REPLACES": 0.5919
+      },
+      "statement_a": "The new report-test module is registered as a consumer in both governed test-evidence catalogs, and the catalogs' ownership is the R51 owner's computed source-derived ownership: no catalog digest is pinned as a current global value, and the superseded static repin with its 19 contracts and 83 artifacts census is historical evidence only.",
+      "statement_b": "The evidence catalogs retain the exact current artifact consumers and lane registrations without duplicate identity, and remove every registration of a deleted test module."
+    },
+    {
+      "inv_a": "INV-H93WMT",
+      "inv_b": "INV-SK1G68",
+      "cosine": 0.826,
+      "shared_files": 2,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.5733,
+      "p_action": 0.6895,
+      "probs": {
+        "COEXISTS": 0.3105,
+        "CLARIFY_DUP": 0.0717,
+        "A_STRONGER": 0.0113,
+        "B_STRONGER": 0.0332,
+        "CONFLICTS_REPLACES": 0.5733
+      },
+      "statement_a": "Finalize readiness for a pull-request-landed standalone master does not require closeout_status == 'completed' or code_commit, refuses missing integrated_code_commit or missing/unreachable external integrated_memory_content_commit with landed-commit-missing, refuses integrated_code_commit not an ancestor of code_source_branch with not-landed-on-target-branch, refuses an abandoned master document or contract cleanup with master-abandoned, and keeps memory-carryover-incomplete.",
+      "statement_b": "A standalone master whose pull-request landing is recorded is a series contract with no commanding sprint (sprint_ref is None), integration_strategy == 'pr', integration_status == 'completed', and closeout_status != 'completed'."
+    },
+    {
+      "inv_a": "INV-FYZQK0",
+      "inv_b": "INV-JZD1F5",
+      "cosine": 0.7883,
+      "shared_files": 2,
+      "mnli_decision": "DISTINCT_SIBLING",
+      "v2_decision": "B_STRONGER",
+      "v2_conf": 0.5508,
+      "p_action": 0.676,
+      "probs": {
+        "COEXISTS": 0.324,
+        "CLARIFY_DUP": 0.0275,
+        "A_STRONGER": 0.0693,
+        "B_STRONGER": 0.5508,
+        "CONFLICTS_REPLACES": 0.0284
+      },
+      "statement_a": "A switched HEAD plus failed expected-old take-back may leave the published memory commit reachable while ordinary closeout restores its preparatory files.",
+      "statement_b": "The closeout docstring states that a partial publication with failed expected-old takeback may retain a reachable commit while preparations restore, whereas proof failure after successful publication return leaves preparations in place."
+    },
+    {
+      "inv_a": "INV-4MGFDR",
+      "inv_b": "INV-W3PBKB",
+      "cosine": 0.8114,
+      "shared_files": 1,
+      "mnli_decision": "CONTRADICTION",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.5677,
+      "p_action": 0.6544,
+      "probs": {
+        "COEXISTS": 0.3456,
+        "CLARIFY_DUP": 0.0433,
+        "A_STRONGER": 0.0106,
+        "B_STRONGER": 0.0328,
+        "CONFLICTS_REPLACES": 0.5677
+      },
+      "statement_a": "Archiving a sprint names every blocked commanded master in one refusal instead of stopping at the first.",
+      "statement_b": "Archiving a sprint retires each commanded master's enclosure through abandon safety checks, names the directories removed, and a resumed dry run reports the retirement actions still in that same execution plan."
+    },
+    {
+      "inv_a": "INV-4T6KSE",
+      "inv_b": "INV-BCXFH9",
+      "cosine": 0.8707,
+      "shared_files": 1,
+      "mnli_decision": "DISTINCT_SIBLING",
+      "v2_decision": "B_STRONGER",
+      "v2_conf": 0.43,
+      "p_action": 0.6032,
+      "probs": {
+        "COEXISTS": 0.3968,
+        "CLARIFY_DUP": 0.0665,
+        "A_STRONGER": 0.0842,
+        "B_STRONGER": 0.43,
+        "CONFLICTS_REPLACES": 0.0225
+      },
+      "statement_a": "AR reads the host's usage report in one place and for the limit only: a report holds work solely on an unsuppressed exhausted account-wide window, and enabled extra usage, positive credits, or window-scoped suppression releases covered windows.",
+      "statement_b": "A limit comes from the host's usage report only: one reader, one locked file pair (provider-limits.json v1 and its sibling provider-limit-suppressions.json sidecar), one projected answer at a time, and no assumption that produces a limit."
+    },
+    {
+      "inv_a": "INV-BWB3R3",
+      "inv_b": "INV-CD2A7H",
+      "cosine": 0.8401,
+      "shared_files": 0,
+      "mnli_decision": "DISTINCT_SIBLING",
+      "v2_decision": "CONFLICTS_REPLACES",
+      "v2_conf": 0.4781,
+      "p_action": 0.5988,
+      "probs": {
+        "COEXISTS": 0.4012,
+        "CLARIFY_DUP": 0.0663,
+        "A_STRONGER": 0.0119,
+        "B_STRONGER": 0.0425,
+        "CONFLICTS_REPLACES": 0.4781
+      },
+      "statement_a": "A master whose folder is nested inside another task's folder is refused by the retire operation before anything changes, in a dry run as well, with the master, the enclosing folder and the reason named.",
+      "statement_b": "The retire operation refuses every request, fresh, dry run, resumed or repeated, while the document it is addressed to or any direct task document of the repository's task root outside 0_archive and enclosures cannot be opened, decoded or parsed, and the refusal names that file."
+    }
+  ]
+}

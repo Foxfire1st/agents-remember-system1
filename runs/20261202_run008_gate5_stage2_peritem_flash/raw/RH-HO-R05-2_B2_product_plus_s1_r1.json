@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-2",
+  "reasoning": "No live invariant in the snapshot owns static site Markdown transformation (src/rh_pipeline/site/markdown_transforms.py); INV-9NDAGK governs validation of {{concept:...}} and {{term:...}} directives and Level-1 jargon order in src/rh_pipeline/validate/jargon.py rather than HTML/Vue compilation, so RH-HO-R05-2 must be minted as MINT_NEW with no conflicting or stale invariants. None of the three live families (FAM-AWJSBW for rh-audit, FAM-ZD4QRG for rh-extract, or FAM-S1B3TM for rh-validate) covers VitePress site compilation, and RH-HO-R05-2 belongs with its RH-HO-R05 leaf siblings (RH-HO-R05-1, RH-HO-R05-3, RH-HO-R05-4) under PROPOSE_NEW_FAMILY.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

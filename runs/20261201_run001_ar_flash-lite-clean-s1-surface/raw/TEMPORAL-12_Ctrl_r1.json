@@ -1,0 +1,124 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-1",
+      "reasoning": "No existing live invariant covers weekly dependency lock refreshing and range declarations across dependency policy and workflows. Minted as a new rule governing repository dependency declarations.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-2",
+      "reasoning": "No existing live invariant governs dashboard jsdom test bootstrap object URL stubs. Minted as a new rule for Vitest jsdom compatibility.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-3",
+      "reasoning": "No existing live invariant covers the react-resizable-panels v4 contract across dashboard panel groups. Minted as a new layout rule.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-4",
+      "reasoning": "No existing live invariant covers canvas kit documentation and dependency policy byte realizations. Minted as a new documentation and kit rule.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-5",
+      "reasoning": "Updates live invariant INV-RPMFGP by broadening host port constraints across role, serving, and tool-server composition roots. Maintains ungrouped status matching INV-RPMFGP.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-RPMFGP"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-6",
+      "reasoning": "Replaces live invariant INV-JS6GJ7 by updating the pinned Paseo CLI version from 0.16.2 to 0.17.4 across contracts, lockfiles, and manifests. Preserves ungrouped family status.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-JS6GJ7"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-7",
+      "reasoning": "No existing live invariant covers advisory tool progress phases and their independence from call answers. Minted as a new execution rule.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-8",
+      "reasoning": "No existing live invariant covers byte-identical lock entry preservation for excluded dependency families in dashboard locks. Minted as a new lock maintenance rule.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-9",
+      "reasoning": "Clarifies and updates live invariant INV-C9JJFK regarding TypeScript 7 compiler configuration and compiler-API test isolation. Preserves ungrouped status.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-C9JJFK"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-10",
+      "reasoning": "Clarifies live invariant INV-7QYXJP by detailing in-place panel hiding, aria-hidden/inert state, and width release for the shared sidebar toggle. Preserves ungrouped status.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-7QYXJP"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-11",
+      "reasoning": "Exact duplicate of live invariant INV-K5MG2M which already fully governs the guarded jsdom CSS.escape stand-in and CSSOM serialization. Skipped as duplicate.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-K5MG2M"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-12",
+      "reasoning": "Replaces live invariant INV-QQ8TQ7 by updating the bundled tree-sitter pin from 0.26.1 to 0.27.0 while retaining read_anchors and extents holder containment semantics. Preserves ungrouped status.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QQ8TQ7"
+    }
+  ]
+}

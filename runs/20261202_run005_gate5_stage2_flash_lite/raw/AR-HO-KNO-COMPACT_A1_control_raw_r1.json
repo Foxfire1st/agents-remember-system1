@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-1",
+      "reasoning": "Existing invariant INV-FM7P08 covers knowledge_read queries including impact and dependent views; this draft clarifies and strengthens it by binding effective_compact defaulting to true for impact and dependent and tying continuation digests to the resolved boolean.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-2",
+      "reasoning": "Existing live invariant INV-4BJMGY already guarantees that all eight non-Bootstrap roles name knowledge_read and their appropriate views within capsule and wire token ceilings.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4BJMGY"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-3",
+      "reasoning": "No existing live invariant specifically guarantees that record(compact=true) bounds large records inside 5,000 tokens while preserving core identities and paths, so this rule is minted new under family FAM-ZPQR9K.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-4",
+      "reasoning": "Existing live invariant INV-FM7P08 already guarantees that knowledge_read serves bounded impact, search, verbatim batch records, and compact dependent views meeting their token budgets and field contracts.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-5",
+      "reasoning": "Existing invariant INV-KTGZFV governs knowledge_read minimal selectors, 500-character description ceiling, and 5000-token exception; this draft clarifies the inclusion of optional memoryRoot alongside existing selectors.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-KTGZFV"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-6",
+      "reasoning": "Existing live invariant INV-4NNXH1 already guarantees memoryRoot resolution via explicit argument, leaf enclosure, configured repository, and fallback precedence with leaf-enclosure guard.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4NNXH1"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-7",
+      "reasoning": "Existing live invariant INV-YSQJ5K already guarantees that Tier-2 knowledge references and templates document all knowledge_read views, defaults, and role-scoped anti-overreach boundaries.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-YSQJ5K"
+    }
+  ]
+}

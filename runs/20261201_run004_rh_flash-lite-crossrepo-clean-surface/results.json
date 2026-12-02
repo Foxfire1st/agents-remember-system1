@@ -1,0 +1,2438 @@
+[
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R20a",
+    "with_system1": false,
+    "repeat": 1,
+    "elapsed_sec": 110.91,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "RH-R20a",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 5,
+      "updates_strict": 2,
+      "updates_total": 2,
+      "mints_strict": 3,
+      "mints_total": 4,
+      "existing_family_hit": 5,
+      "existing_family_total": 6,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 0,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R20a-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MFT343",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Introduces design system rules for archival-monograph DESIGN.md tokens, quiet borders, and mobile diagram scrolling within FAM-033QTE as no existing invariant owns this guarantee."
+        },
+        {
+          "item_id": "RH-R20a-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MVT85F",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-V207JN",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": false,
+          "reasoning": "Refines INV-V207JN in FAM-033QTE by specifying conditional flagship proof-architecture asset embedding and base-URL asset rewriting for landing and Concept Index pages."
+        },
+        {
+          "item_id": "RH-R20a-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-V207JN",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-V207JN",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Replaces and comprehensively updates INV-V207JN within FAM-033QTE to cover fail-closed atomic compilation, XML-parsed SVG integration, layout-aware banners, and stale pruning."
+        },
+        {
+          "item_id": "RH-R20a-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AWJRQ7",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "Introduces shared visual_alt and SVG title alt-text resolution for Concept Card figures and hovers under FAM-S1B3TM as no prior invariant covers this."
+        },
+        {
+          "item_id": "RH-R20a-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QDCDJD",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "Introduces XML-parsed SVG quality gate and stale-checked temporary allowlist validation under FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R20a-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Replaces and expands INV-VGNZKV within FAM-033QTE to document MathJax 3 SVG math, sidebar navigation groups, editorial light palette typography, and script-off Vue components."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R20a",
+    "with_system1": true,
+    "repeat": 1,
+    "elapsed_sec": 56.26,
+    "system1_preflight_ms": 407.2,
+    "scored": {
+      "suite_key": "RH-R20a",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 6,
+      "updates_strict": 2,
+      "updates_total": 2,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 4,
+      "existing_family_total": 6,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 0,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R20a-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MFT343",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant governs DESIGN.md academic tokens or site/docs/.vitepress/theme/tokens.css callout and diagram scroll styling, making this a novel standalone design specification."
+        },
+        {
+          "item_id": "RH-R20a-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MVT85F",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant governs conditional base-safe landing flagship rendering and Concept Index deduplication in src/rh_pipeline/site/compiler.py, belonging to static-site pipeline family FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R20a-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-V207JN",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-V207JN",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Extends live invariant INV-V207JN under static-site family FAM-033QTE to incorporate XML-parsed SVG validation, conditional flagship diagrams, decluttered Concept Index summaries, and base-rewritten index assets."
+        },
+        {
+          "item_id": "RH-R20a-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AWJRQ7",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "Introduces shared visual_alt and SVG title alt-text resolution across Concept Cards and hover popovers in models/concepts.py and site/renderers.py, joining validator suite family FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R20a-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QDCDJD",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "Establishes XML-parsed SVG quality gate and stale-checked temporary allowlists under src/rh_pipeline/validate/svg.py, joining validator suite family FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R20a-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Updates and strengthens live invariant INV-VGNZKV under static-site family FAM-033QTE to capture editorial light VitePress shell, MathJax 3 configuration, and Vue component behaviors."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R18",
+    "with_system1": false,
+    "repeat": 1,
+    "elapsed_sec": 62.72,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "RH-R18",
+      "items_total": 7,
+      "items_returned": 7,
+      "strict_action_target": 7,
+      "updates_strict": 3,
+      "updates_total": 3,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 6,
+      "existing_family_total": 6,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R18-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-0SYK8A",
+          "hist_existing_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "hist_post_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-0SYK8A",
+          "pred_family_id": "FAM-ZD4QRG",
+          "strict_at_ok": true,
+          "reasoning": "RH-R18-1 refines deterministic provenance-annotated Lean stub emission and line range return, which updates existing invariant INV-0SYK8A within family FAM-ZD4QRG."
+        },
+        {
+          "item_id": "RH-R18-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-CDQEJK",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "RH-R18-2 introduces a fail-closed plain-text LaTeX gate for card attributes and term overrides, which is a new invariant belonging to family FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R18-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-T2XTNN",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "RH-R18-3 introduces shared concept_variants normalization and fail-closed collision gating, which is a new invariant belonging to family FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R18-4",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-GXDXCT",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-GXDXCT",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "RH-R18-4 details dual-repo CI site-build-check, gitignored outputs, and Pages deployment split, updating existing invariant INV-GXDXCT within family FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R18-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-4QG397",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "RH-R18-5 introduces deterministic stage minimap SVG width budget, tooltips, and unique SVG IDs, belonging to family FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R18-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-6RS2X5",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "RH-R18-6 introduces neutral same-length Markdown masking primitives below validate and site, belonging to family FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R18-7",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "RH-R18-7 refines the editorial light VitePress shell, MathJax 3 SVG, and script-off Vue components, updating existing invariant INV-VGNZKV within family FAM-033QTE."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R18",
+    "with_system1": true,
+    "repeat": 1,
+    "elapsed_sec": 58.3,
+    "system1_preflight_ms": 421.5,
+    "scored": {
+      "suite_key": "RH-R18",
+      "items_total": 7,
+      "items_returned": 7,
+      "strict_action_target": 7,
+      "updates_strict": 3,
+      "updates_total": 3,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 5,
+      "existing_family_total": 6,
+      "ungrouped_kept": 1,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R18-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-0SYK8A",
+          "hist_existing_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "hist_post_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-0SYK8A",
+          "pred_family_id": "FAM-ZD4QRG",
+          "strict_at_ok": true,
+          "reasoning": "Verified against INV-0SYK8A in FAM-ZD4QRG; this candidate draft clarifies and refines the deterministic Lean stub emitter statement."
+        },
+        {
+          "item_id": "RH-R18-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-CDQEJK",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers the exact fail-closed plain-text LaTeX gate for card attributes and term overrides; minted as a new invariant joining FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R18-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-T2XTNN",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers shared concept_variants normalization and fail-closed collision gates; minted as a new invariant joining FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R18-4",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-GXDXCT",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-GXDXCT",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Verified against INV-GXDXCT in FAM-033QTE; this candidate clarifies dual-repo CI site-build-check and Pages split."
+        },
+        {
+          "item_id": "RH-R18-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-4QG397",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers deterministic stage minimap SVG width budgets, tooltips, and unique SVG IDs; minted as an ungrouped new invariant."
+        },
+        {
+          "item_id": "RH-R18-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-6RS2X5",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers neutral same-length Markdown masking primitives below validate and site; minted as an ungrouped new invariant."
+        },
+        {
+          "item_id": "RH-R18-7",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Verified against INV-VGNZKV in FAM-033QTE; this candidate clarifies editorial light VitePress shell configuration and component options."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R06-Stage00",
+    "with_system1": false,
+    "repeat": 1,
+    "elapsed_sec": 50.69,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "RH-R06-Stage00",
+      "items_total": 8,
+      "items_returned": 8,
+      "strict_action_target": 1,
+      "updates_strict": 0,
+      "updates_total": 7,
+      "mints_strict": 1,
+      "mints_total": 1,
+      "existing_family_hit": 7,
+      "existing_family_total": 7,
+      "ungrouped_kept": 1,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R06-Stage00-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-V207JN",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-V207JN",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": false,
+          "reasoning": "Exact same rule as INV-V207JN in FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R06-Stage00-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-Y5X0FK",
+          "hist_existing_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "hist_post_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-Y5X0FK",
+          "pred_family_id": "FAM-ZD4QRG",
+          "strict_at_ok": false,
+          "reasoning": "Exact same rule as INV-Y5X0FK in FAM-ZD4QRG."
+        },
+        {
+          "item_id": "RH-R06-Stage00-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-MVJ01Q",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-MVJ01Q",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": false,
+          "reasoning": "Exact same rule as INV-MVJ01Q in FAM-AWJSBW."
+        },
+        {
+          "item_id": "RH-R06-Stage00-4",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-ZSMC71",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-ZSMC71",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": false,
+          "reasoning": "Exact same rule as INV-ZSMC71 in FAM-AWJSBW."
+        },
+        {
+          "item_id": "RH-R06-Stage00-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-YAHFY5",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-YAHFY5",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": false,
+          "reasoning": "Exact same rule as INV-YAHFY5 in FAM-AWJSBW."
+        },
+        {
+          "item_id": "RH-R06-Stage00-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VAZE4Y",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-VAZE4Y",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": false,
+          "reasoning": "Exact same rule as INV-VAZE4Y in FAM-AWJSBW."
+        },
+        {
+          "item_id": "RH-R06-Stage00-7",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": false,
+          "reasoning": "Exact same rule as INV-VGNZKV in FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R06-Stage00-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AXWQKZ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers the rh-check-upstream CLI and pre-leaf triage module introduced in Stage 00; minting new ungrouped invariant."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R06-Stage00",
+    "with_system1": true,
+    "repeat": 1,
+    "elapsed_sec": 61.89,
+    "system1_preflight_ms": 522.0,
+    "scored": {
+      "suite_key": "RH-R06-Stage00",
+      "items_total": 8,
+      "items_returned": 8,
+      "strict_action_target": 8,
+      "updates_strict": 7,
+      "updates_total": 7,
+      "mints_strict": 1,
+      "mints_total": 1,
+      "existing_family_hit": 6,
+      "existing_family_total": 7,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R06-Stage00-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-V207JN",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-V207JN",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Refines INV-V207JN in FAM-AWJSBW (or FAM-033QTE) for fail-closed atomic compilation of audit, dag, concept cards, jargon, stage docs, and SVG assets in memory while preserving .vitepress/ and pruning stale generated files."
+        },
+        {
+          "item_id": "RH-R06-Stage00-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-Y5X0FK",
+          "hist_existing_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "hist_post_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-Y5X0FK",
+          "pred_family_id": "FAM-ZD4QRG",
+          "strict_at_ok": true,
+          "reasoning": "Updates INV-Y5X0FK in FAM-ZD4QRG to specify versioned 8-stage condensed stage map loading and import-only Stage 00 DAG construction."
+        },
+        {
+          "item_id": "RH-R06-Stage00-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-MVJ01Q",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-MVJ01Q",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Refines INV-MVJ01Q in FAM-AWJSBW for read-only upstream and replay provenance collection with fail-closed validation."
+        },
+        {
+          "item_id": "RH-R06-Stage00-4",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-ZSMC71",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-ZSMC71",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Updates INV-ZSMC71 in FAM-AWJSBW for self-contained VerificationStatus and atomic audit artifact replacement."
+        },
+        {
+          "item_id": "RH-R06-Stage00-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-YAHFY5",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-YAHFY5",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Strengthens INV-YAHFY5 in FAM-AWJSBW regarding comment- and literal-aware Lean 4 lexical static scanning and challenge/solution separation."
+        },
+        {
+          "item_id": "RH-R06-Stage00-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VAZE4Y",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VAZE4Y",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Updates INV-VAZE4Y in FAM-AWJSBW for immutable Phase 0 audit domain models and timestamp-free canonical JSON."
+        },
+        {
+          "item_id": "RH-R06-Stage00-7",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Updates INV-VGNZKV in FAM-033QTE for editorial light VitePress shell, MathJax 3 SVG, and script-off Vue components."
+        },
+        {
+          "item_id": "RH-R06-Stage00-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AXWQKZ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Mints a new invariant for the read-only pre-leaf upstream freshness triage CLI (rh-check-upstream) within FAM-AWJSBW since no existing live invariant covers the triage exit codes and classification logic."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R20a",
+    "with_system1": false,
+    "repeat": 2,
+    "elapsed_sec": 86.61,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "RH-R20a",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 6,
+      "updates_strict": 2,
+      "updates_total": 2,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 5,
+      "existing_family_total": 6,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 0,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R20a-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MFT343",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers DESIGN.md typography tokens and mobile diagram scrolling. Minted as a new invariant within live family FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R20a-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MVT85F",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant specifically governs conditional landing flagship embedding and Concept Index fallback grouping. Minted under live family FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R20a-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-V207JN",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-V207JN",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Updates existing live invariant INV-V207JN under FAM-033QTE by incorporating XML-parsed SVG validation, conditional flagship diagrams, and decluttered Concept Index rendering into the compile_site pipeline."
+        },
+        {
+          "item_id": "RH-R20a-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AWJRQ7",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "Establishes shared visual_alt and SVG title alt-text resolution across concept cards and hovers, complementing INV-ZN8F2W within live family FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R20a-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QDCDJD",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "Establishes the XML-parsed SVG quality gate and stale-checked temporary allowlist across validation and build suites, associated with live family FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R20a-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Strengthens existing live invariant INV-VGNZKV under FAM-033QTE with router prefetch disabling, path-keyed multi-sidebar organization, layout measures, and script-off component hardening."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R20a",
+    "with_system1": true,
+    "repeat": 2,
+    "elapsed_sec": 120.42,
+    "system1_preflight_ms": 407.2,
+    "scored": {
+      "suite_key": "RH-R20a",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 6,
+      "updates_strict": 2,
+      "updates_total": 2,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 5,
+      "existing_family_total": 6,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 0,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R20a-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MFT343",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Establishes archival-monograph design tokens in DESIGN.md, full/tinted callout borders, and mobile diagram scrolling within FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R20a-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MVT85F",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Introduces conditional flagship asset embedding and base-safe rendering rules in Concept Index and landing pages within FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R20a-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-V207JN",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-V207JN",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Strengthens INV-V207JN by detailing in-memory validation of XML-parsed SVG assets, conditional flagship diagrams, and decluttered Concept Index summaries during atomic site compilation."
+        },
+        {
+          "item_id": "RH-R20a-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AWJRQ7",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "Introduces shared alt-text resolution order (visual_alt, SVG title, and generic diagram fallback) for Concept Card figures and hovers under FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R20a-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QDCDJD",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "Implements XML parsing and validation for SVGs under docs/assets with allowlist checks under FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R20a-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Strengthens INV-VGNZKV with explicit router prefetch settings, path-keyed multi-sidebar group layouts, and responsive measure/scroll rules in FAM-033QTE."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R18",
+    "with_system1": false,
+    "repeat": 2,
+    "elapsed_sec": 131.04,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "RH-R18",
+      "items_total": 7,
+      "items_returned": 7,
+      "strict_action_target": 7,
+      "updates_strict": 3,
+      "updates_total": 3,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 0,
+      "existing_family_total": 6,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 7,
+      "rows": [
+        {
+          "item_id": "RH-R18-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-0SYK8A",
+          "hist_existing_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "hist_post_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-0SYK8A",
+          "pred_family_id": "FAM-ZD4QRG-phase1-deterministic-lean-extractor-and-stage00-pipeline.json",
+          "strict_at_ok": true,
+          "reasoning": "Extends INV-0SYK8A by detailing stub emitter's extraction and provenance-preserving skeleton rendering rules."
+        },
+        {
+          "item_id": "RH-R18-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-CDQEJK",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM-deterministic-explainer-and-concept-graph-validator-suite.json",
+          "strict_at_ok": true,
+          "reasoning": "Introduces fail-closed LaTeX token validation for Concept Card attributes and term overrides, complementing INV-D1FB14 and INV-ZN8F2W under FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R18-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-T2XTNN",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM-deterministic-explainer-and-concept-graph-validator-suite.json",
+          "strict_at_ok": true,
+          "reasoning": "Establishes shared concept variant normalization and collision gating across models and validators, reinforcing FAM-S1B3TM alongside INV-ZN8F2W and INV-9NDAGK."
+        },
+        {
+          "item_id": "RH-R18-4",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-GXDXCT",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-GXDXCT",
+          "pred_family_id": "FAM-033QTE-phase4-static-site-compiler-and-vitepress-pipeline.json",
+          "strict_at_ok": true,
+          "reasoning": "Strengthens INV-GXDXCT by specifying dual-repo CI site-build-check, gitignored outputs, and Pages deployment split under FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R18-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-4QG397",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-ZD4QRG-phase1-deterministic-lean-extractor-and-stage00-pipeline.json",
+          "strict_at_ok": true,
+          "reasoning": "Introduces deterministic SVG minimap character budget, ellipsis truncation, and unique clipPath/marker IDs under FAM-ZD4QRG."
+        },
+        {
+          "item_id": "RH-R18-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-6RS2X5",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM-deterministic-explainer-and-concept-graph-validator-suite.json",
+          "strict_at_ok": true,
+          "reasoning": "Introduces neutral same-length Markdown masking primitives below validate and site, supporting INV-9NDAGK and INV-HK005W under FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R18-7",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE-phase4-static-site-compiler-and-vitepress-pipeline.json",
+          "strict_at_ok": true,
+          "reasoning": "Strengthens INV-VGNZKV with editorial light VitePress shell, MathJax 3 SVG, V8 heap cap, and script-off Vue components under FAM-033QTE."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R18",
+    "with_system1": true,
+    "repeat": 2,
+    "elapsed_sec": 124.89,
+    "system1_preflight_ms": 421.5,
+    "scored": {
+      "suite_key": "RH-R18",
+      "items_total": 7,
+      "items_returned": 7,
+      "strict_action_target": 5,
+      "updates_strict": 1,
+      "updates_total": 3,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 6,
+      "existing_family_total": 6,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R18-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-0SYK8A",
+          "hist_existing_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "hist_post_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-0SYK8A",
+          "pred_family_id": "FAM-ZD4QRG",
+          "strict_at_ok": false,
+          "reasoning": "Guaranteed identically by live invariant INV-0SYK8A within family FAM-ZD4QRG."
+        },
+        {
+          "item_id": "RH-R18-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-CDQEJK",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant enforces fail-closed validation of paired LaTeX tokens in plain-text Concept Card attributes and term overrides; minted under family FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R18-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-T2XTNN",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers shared concept_variants normalization and fail-closed collision gating across cards; minted under family FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R18-4",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-GXDXCT",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-GXDXCT",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": false,
+          "reasoning": "Guaranteed identically by live invariant INV-GXDXCT within family FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R18-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-4QG397",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers stage dependency mini-map SVG budget constraints, middle-ellipsis truncation, tooltips, and unique IDs; minted under family FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R18-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-6RS2X5",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "Neutral low-level Markdown masking primitives in rh_pipeline.markdown_mask are not covered by any existing invariant; minted under family FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R18-7",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Strengthens live invariant INV-VGNZKV by explicitly incorporating ZoomTabs outline-click, hash, and Back-Forward navigation support within family FAM-033QTE."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R06-Stage00",
+    "with_system1": false,
+    "repeat": 2,
+    "elapsed_sec": 51.28,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "RH-R06-Stage00",
+      "items_total": 8,
+      "items_returned": 8,
+      "strict_action_target": 2,
+      "updates_strict": 1,
+      "updates_total": 7,
+      "mints_strict": 1,
+      "mints_total": 1,
+      "existing_family_hit": 7,
+      "existing_family_total": 7,
+      "ungrouped_kept": 1,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R06-Stage00-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-V207JN",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-V207JN",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": false,
+          "reasoning": "Exact guarantee already owned by live invariant INV-V207JN under live family FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R06-Stage00-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-Y5X0FK",
+          "hist_existing_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "hist_post_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-Y5X0FK",
+          "pred_family_id": "FAM-ZD4QRG",
+          "strict_at_ok": true,
+          "reasoning": "Draft clarifies stage map loading for the 8-stage condensed map, refining live invariant INV-Y5X0FK under live family FAM-ZD4QRG."
+        },
+        {
+          "item_id": "RH-R06-Stage00-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-MVJ01Q",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-MVJ01Q",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": false,
+          "reasoning": "Exact guarantee already owned by live invariant INV-MVJ01Q under live family FAM-AWJSBW."
+        },
+        {
+          "item_id": "RH-R06-Stage00-4",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-ZSMC71",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-ZSMC71",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": false,
+          "reasoning": "Exact guarantee already owned by live invariant INV-ZSMC71 under live family FAM-AWJSBW."
+        },
+        {
+          "item_id": "RH-R06-Stage00-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-YAHFY5",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-YAHFY5",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": false,
+          "reasoning": "Exact guarantee already owned by live invariant INV-YAHFY5 under live family FAM-AWJSBW."
+        },
+        {
+          "item_id": "RH-R06-Stage00-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VAZE4Y",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-VAZE4Y",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": false,
+          "reasoning": "Exact guarantee already owned by live invariant INV-VAZE4Y under live family FAM-AWJSBW."
+        },
+        {
+          "item_id": "RH-R06-Stage00-7",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "SKIP_DUPLICATE",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": false,
+          "reasoning": "Exact guarantee already owned by live invariant INV-VGNZKV under live family FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R06-Stage00-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AXWQKZ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "No existing live invariant covers read-only pre-leaf upstream freshness triage (rh-check-upstream), so it is minted as a new invariant and proposed in a new family."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R06-Stage00",
+    "with_system1": true,
+    "repeat": 2,
+    "elapsed_sec": 102.68,
+    "system1_preflight_ms": 522.0,
+    "scored": {
+      "suite_key": "RH-R06-Stage00",
+      "items_total": 8,
+      "items_returned": 8,
+      "strict_action_target": 8,
+      "updates_strict": 7,
+      "updates_total": 7,
+      "mints_strict": 1,
+      "mints_total": 1,
+      "existing_family_hit": 7,
+      "existing_family_total": 7,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R06-Stage00-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-V207JN",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-V207JN",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Draft strengthens existing invariant INV-V207JN in family FAM-033QTE by specifying layout-aware VerificationBanner repo-layout props during site compilation."
+        },
+        {
+          "item_id": "RH-R06-Stage00-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-Y5X0FK",
+          "hist_existing_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "hist_post_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-Y5X0FK",
+          "pred_family_id": "FAM-ZD4QRG",
+          "strict_at_ok": true,
+          "reasoning": "Draft replaces existing invariant INV-Y5X0FK in family FAM-ZD4QRG to transition from 21-stage layout to the versioned 8-stage condensed map and 3 live Stage 00 files."
+        },
+        {
+          "item_id": "RH-R06-Stage00-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-MVJ01Q",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-MVJ01Q",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Draft replaces existing invariant INV-MVJ01Q in family FAM-AWJSBW to broaden upstream provenance collection rules for root comparator.json, optional comparator config, and documentation note requirements."
+        },
+        {
+          "item_id": "RH-R06-Stage00-4",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-ZSMC71",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-ZSMC71",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Draft strengthens existing invariant INV-ZSMC71 in family FAM-AWJSBW by specifying paired-optional verification-note digest rules in VerificationStatus assembly."
+        },
+        {
+          "item_id": "RH-R06-Stage00-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-YAHFY5",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-YAHFY5",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Draft strengthens existing invariant INV-YAHFY5 in family FAM-AWJSBW to support both condensed and legacy static scan scope layouts."
+        },
+        {
+          "item_id": "RH-R06-Stage00-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VAZE4Y",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VAZE4Y",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Draft strengthens existing invariant INV-VAZE4Y in family FAM-AWJSBW to account for optional condensed ComparatorSummary fields and nullable verification-note digests."
+        },
+        {
+          "item_id": "RH-R06-Stage00-7",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Draft strengthens existing invariant INV-VGNZKV in family FAM-033QTE by adding condensed and legacy repoLayout link support to VerificationBanner."
+        },
+        {
+          "item_id": "RH-R06-Stage00-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AXWQKZ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Mint new invariant for the read-only pre-leaf upstream freshness triage CLI (rh-check-upstream) in family FAM-AWJSBW, as no existing invariant governs upstream commit classification and exit-code triage."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R20a",
+    "with_system1": false,
+    "repeat": 3,
+    "elapsed_sec": 126.38,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "RH-R20a",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 6,
+      "updates_strict": 2,
+      "updates_total": 2,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 5,
+      "existing_family_total": 6,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 0,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R20a-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MFT343",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Introduces DESIGN.md typographic tokens, border/surface callout styling, and mobile scrollable diagram framing not covered by existing invariants, joining FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R20a-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MVT85F",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Introduces landing page flagship asset embedding, base-URL rewriting for landing and Concept Index, and Concept Index deduplication/fallback, joining FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R20a-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-V207JN",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-V207JN",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Expands INV-V207JN to include XML-parsed SVG asset validation, conditional flagship diagram rendering, decluttered Concept Index summaries, and base-rewritten index assets."
+        },
+        {
+          "item_id": "RH-R20a-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AWJRQ7",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "Introduces shared alt-text resolution for Concept Card figures and hover popovers via visual_alt, SVG title, and fallback, joining FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R20a-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QDCDJD",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "Introduces strict XML-parsed SVG quality validation and stale allowlist checking in src/rh_pipeline/validate/svg.py, joining FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R20a-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Strengthens INV-VGNZKV with router prefetch disabling, multi-sidebar configuration, editorial measure, and mobile diagram scrolling."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R20a",
+    "with_system1": true,
+    "repeat": 3,
+    "elapsed_sec": 52.85,
+    "system1_preflight_ms": 407.2,
+    "scored": {
+      "suite_key": "RH-R20a",
+      "items_total": 6,
+      "items_returned": 6,
+      "strict_action_target": 6,
+      "updates_strict": 2,
+      "updates_total": 2,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 5,
+      "existing_family_total": 6,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 0,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R20a-1",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MFT343",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant covers DESIGN.md calm academic tokens, quiet borders, and mobile diagram scrolling; minted as a new invariant belonging to FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R20a-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-MVT85F",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "No existing invariant guarantees conditional flagship asset embedding, Concept Index base-URL rewriting, and unreferenced card fallback; minted under FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R20a-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-V207JN",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-V207JN",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Updates live invariant INV-V207JN in FAM-033QTE to include XML-parsed SVG validation, conditional flagship diagram, and decluttered Concept Index summary in memory compilation."
+        },
+        {
+          "item_id": "RH-R20a-4",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AWJRQ7",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "No live invariant specifies shared visual_alt and SVG title alt-text fallback resolution for Concept Card figures and hovers; minted under FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R20a-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-QDCDJD",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "XML-parsed SVG quality gate and stale-checked temporary allowlist is distinct from INV-4QG397 minimaps and is minted under validator suite FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R20a-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Refines and clarifies live invariant INV-VGNZKV within FAM-033QTE regarding VitePress MathJax 3 configuration, sidebar layout, and Vue component behaviors."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R18",
+    "with_system1": false,
+    "repeat": 3,
+    "elapsed_sec": 63.29,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "RH-R18",
+      "items_total": 7,
+      "items_returned": 7,
+      "strict_action_target": 7,
+      "updates_strict": 3,
+      "updates_total": 3,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 6,
+      "existing_family_total": 6,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R18-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-0SYK8A",
+          "hist_existing_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "hist_post_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-0SYK8A",
+          "pred_family_id": "FAM-ZD4QRG",
+          "strict_at_ok": true,
+          "reasoning": "Matches live invariant INV-0SYK8A and belongs to family FAM-ZD4QRG covering deterministic Lean skeleton extraction and stub emission."
+        },
+        {
+          "item_id": "RH-R18-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-CDQEJK",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "New invariant governing fail-closed plain-text LaTeX gate for concept attributes and term overrides, joining validator family FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R18-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-T2XTNN",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "New invariant governing shared concept_variants normalization and collision gate, joining validator family FAM-S1B3TM."
+        },
+        {
+          "item_id": "RH-R18-4",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-GXDXCT",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-GXDXCT",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Matches live invariant INV-GXDXCT and belongs to family FAM-033QTE covering static-site pipeline and dual-repo CI/Pages configuration."
+        },
+        {
+          "item_id": "RH-R18-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-4QG397",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "New invariant governing deterministic stage minimap SVG width budget, tooltips, and unique SVG IDs, joining static site family FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R18-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-6RS2X5",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "New invariant governing neutral same-length Markdown masking primitives below validate and site, joining family FAM-033QTE."
+        },
+        {
+          "item_id": "RH-R18-7",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Matches live invariant INV-VGNZKV and belongs to family FAM-033QTE covering VitePress theme, MathJax 3 SVG math, and Vue components."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R18",
+    "with_system1": true,
+    "repeat": 3,
+    "elapsed_sec": 83.99,
+    "system1_preflight_ms": 421.5,
+    "scored": {
+      "suite_key": "RH-R18",
+      "items_total": 7,
+      "items_returned": 7,
+      "strict_action_target": 7,
+      "updates_strict": 3,
+      "updates_total": 3,
+      "mints_strict": 4,
+      "mints_total": 4,
+      "existing_family_hit": 5,
+      "existing_family_total": 6,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R18-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-0SYK8A",
+          "hist_existing_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "hist_post_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-0SYK8A",
+          "pred_family_id": "FAM-ZD4QRG",
+          "strict_at_ok": true,
+          "reasoning": "Extends live invariant INV-0SYK8A under FAM-ZD4QRG by specifying exact rendering rules for structure/inductive/class/opaque/axiom and optional preserve_defs def/abbrev bodies with EXTRACTED_DEF comments, omitting := for verbatim where and equation-compiler | arm bodies, and replacing others with EXTRACTED_STUB sorry lines while returning exact DagDeclarationRef line ranges."
+        },
+        {
+          "item_id": "RH-R18-2",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-CDQEJK",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "Minted under live family FAM-S1B3TM because plain-text Concept Card attribute and explicit term override LaTeX token validation (failing closed on paired $...$, $$, \\(...\\), \\[...\\], or \\command tokens while permitting lone currency $ and escaped \\$) is a novel rule extending concept validation alongside INV-ZN8F2W and INV-9NDAGK."
+        },
+        {
+          "item_id": "RH-R18-3",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-T2XTNN",
+          "hist_existing_fams": [
+            "FAM-S1B3TM"
+          ],
+          "hist_post_fams": [
+            "FAM-S1B3TM"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "Minted under live family FAM-S1B3TM as a novel helper guarantee for shared concept_variants normalization and fail-closed cross-card collision checks across models/concepts.py, validate/concepts.py, validate/jargon.py, and cli/validate.py."
+        },
+        {
+          "item_id": "RH-R18-4",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-GXDXCT",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-GXDXCT",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Updates live invariant INV-GXDXCT under FAM-033QTE by detailing rh-proof-skeleton CI verification in quality.yml via site-build-check, generated-output exclusions in .gitignore, and the deployment split to ar-rh-proof-skeleton/.github/workflows/pages.yml."
+        },
+        {
+          "item_id": "RH-R18-5",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-4QG397",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": null,
+          "strict_at_ok": true,
+          "reasoning": "Minted as an ungrouped new invariant governing inline SVG stage dependency mini-map character budgets, middle-ellipsis path truncation, full upstream_path <title> tooltips, and unique per-stage/per-node clipPath and marker IDs in src/rh_pipeline/site/renderers.py."
+        },
+        {
+          "item_id": "RH-R18-6",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-6RS2X5",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-S1B3TM",
+          "strict_at_ok": true,
+          "reasoning": "Minted under family FAM-S1B3TM as a neutral markdown masking primitive module (rh_pipeline.markdown_mask) consumed by validate/jargon.py and site/markdown_transforms.py, preserving exact same-length offsets across LF and CRLF inputs."
+        },
+        {
+          "item_id": "RH-R18-7",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Updates live invariant INV-VGNZKV under FAM-033QTE by refining VitePress build-time MathJax 3 SVG math, 8192 MB Node V8 heap cap, configurable VITEPRESS_BASE, compact navbar title framing inside the 272px sidebar header, editorial light palette, and script-off-readable VerificationBanner, ConceptReveal, ConceptHover, and ZoomTabs components."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R06-Stage00",
+    "with_system1": false,
+    "repeat": 3,
+    "elapsed_sec": 46.42,
+    "system1_preflight_ms": 0.0,
+    "scored": {
+      "suite_key": "RH-R06-Stage00",
+      "items_total": 8,
+      "items_returned": 8,
+      "strict_action_target": 8,
+      "updates_strict": 7,
+      "updates_total": 7,
+      "mints_strict": 1,
+      "mints_total": 1,
+      "existing_family_hit": 0,
+      "existing_family_total": 7,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 8,
+      "rows": [
+        {
+          "item_id": "RH-R06-Stage00-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-V207JN",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-V207JN",
+          "pred_family_id": "FAM-033QTE-phase4-static-site-compiler-and-vitepress-pipeline.json",
+          "strict_at_ok": true,
+          "reasoning": "Updates INV-V207JN in FAM-033QTE by specifying complete in-memory validation of audit artifacts, DAG, Concept Cards, explainer jargon, stage docs, and SVG assets, emitting layout-aware VerificationBanner repo-layout props, and pruning stale generated files atomically."
+        },
+        {
+          "item_id": "RH-R06-Stage00-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-Y5X0FK",
+          "hist_existing_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "hist_post_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-Y5X0FK",
+          "pred_family_id": "FAM-ZD4QRG-phase1-deterministic-lean-extractor-and-stage00-pipeline.json",
+          "strict_at_ok": true,
+          "reasoning": "Updates INV-Y5X0FK in FAM-ZD4QRG to validate the versioned 8-stage condensed stage map (00_statement..07_congruences, mapping 3 live Stage 00 files with empty Stage 01-07 lists) and build dependency DAG via resolved Lean import statements."
+        },
+        {
+          "item_id": "RH-R06-Stage00-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-MVJ01Q",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-MVJ01Q",
+          "pred_family_id": "FAM-AWJSBW-phase0-deterministic-upstream-audit-pipeline.json",
+          "strict_at_ok": true,
+          "reasoning": "Updates INV-MVJ01Q in FAM-AWJSBW to specify read-only upstream and replay provenance collection across Git HEAD/branch, toolchains, comparators, recursive digests, tracking documentation/verification note digests, and failing closed with AuditInputError."
+        },
+        {
+          "item_id": "RH-R06-Stage00-4",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-ZSMC71",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-ZSMC71",
+          "pred_family_id": "FAM-AWJSBW-phase0-deterministic-upstream-audit-pipeline.json",
+          "strict_at_ok": true,
+          "reasoning": "Updates INV-ZSMC71 in FAM-AWJSBW to detail VerificationStatus assembly with build_status='unverified-locally' and paired optional verification note digests, plus atomic staging and replacement of audit artifacts."
+        },
+        {
+          "item_id": "RH-R06-Stage00-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-YAHFY5",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-YAHFY5",
+          "pred_family_id": "FAM-AWJSBW-phase0-deterministic-upstream-audit-pipeline.json",
+          "strict_at_ok": true,
+          "reasoning": "Updates INV-YAHFY5 in FAM-AWJSBW to specify lexical static scanning of Lean 4 sources skipping comments/literals, detecting forbidden attributes/tokens, raising AuditScanError on unclosed blocks, and supporting condensed/legacy scopes."
+        },
+        {
+          "item_id": "RH-R06-Stage00-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VAZE4Y",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VAZE4Y",
+          "pred_family_id": "FAM-AWJSBW-phase0-deterministic-upstream-audit-pipeline.json",
+          "strict_at_ok": true,
+          "reasoning": "Updates INV-VAZE4Y in FAM-AWJSBW for immutable Phase 0 audit domain models with strict key-validated serialization, optional condensed comparator fields, nullable verification note digests, and timestamp-free canonical JSON formatting."
+        },
+        {
+          "item_id": "RH-R06-Stage00-7",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE-phase4-static-site-compiler-and-vitepress-pipeline.json",
+          "strict_at_ok": true,
+          "reasoning": "Updates INV-VGNZKV in FAM-033QTE to cover VitePress MathJax 3 SVG math, configurable VITEPRESS_BASE, editorial light palette, and accessible script-off-readable VerificationBanner, ConceptReveal, ConceptHover, and ZoomTabs components."
+        },
+        {
+          "item_id": "RH-R06-Stage00-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AXWQKZ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-AWJSBW-phase0-deterministic-upstream-audit-pipeline.json",
+          "strict_at_ok": true,
+          "reasoning": "Mints a new invariant for the read-only pre-leaf upstream freshness triage CLI (rh-check-upstream) classifying upstream commits and exiting with precise status codes, joining FAM-AWJSBW."
+        }
+      ]
+    }
+  },
+  {
+    "model": "flash_lite",
+    "suite_key": "RH-R06-Stage00",
+    "with_system1": true,
+    "repeat": 3,
+    "elapsed_sec": 69.22,
+    "system1_preflight_ms": 522.0,
+    "scored": {
+      "suite_key": "RH-R06-Stage00",
+      "items_total": 8,
+      "items_returned": 8,
+      "strict_action_target": 8,
+      "updates_strict": 7,
+      "updates_total": 7,
+      "mints_strict": 1,
+      "mints_total": 1,
+      "existing_family_hit": 7,
+      "existing_family_total": 7,
+      "ungrouped_kept": 0,
+      "ungrouped_total": 1,
+      "retired_fam_violations": 0,
+      "hallucinated_id_violations": 0,
+      "rows": [
+        {
+          "item_id": "RH-R06-Stage00-1",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-V207JN",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-V207JN",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Refines existing invariant INV-V207JN in family FAM-033QTE by incorporating layout-aware VerificationBanner repo-layout props during static site compilation."
+        },
+        {
+          "item_id": "RH-R06-Stage00-2",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-Y5X0FK",
+          "hist_existing_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "hist_post_fams": [
+            "FAM-ZD4QRG"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-Y5X0FK",
+          "pred_family_id": "FAM-ZD4QRG",
+          "strict_at_ok": true,
+          "reasoning": "Replaces the 21-stage map invariant INV-Y5X0FK in family FAM-ZD4QRG with the versioned 8-stage condensed stage map and import-only Stage 00 DAG."
+        },
+        {
+          "item_id": "RH-R06-Stage00-3",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-MVJ01Q",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-MVJ01Q",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Refines provenance collection invariant INV-MVJ01Q in family FAM-AWJSBW with root comparator config, recursive digests, and tracked documentation note requirements."
+        },
+        {
+          "item_id": "RH-R06-Stage00-4",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-ZSMC71",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-ZSMC71",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Clarifies VerificationStatus and atomic artifact persistence invariant INV-ZSMC71 in family FAM-AWJSBW with paired-optional verification-note digest constraints."
+        },
+        {
+          "item_id": "RH-R06-Stage00-5",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-YAHFY5",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-YAHFY5",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Strengthens Lean 4 static scanner invariant INV-YAHFY5 in family FAM-AWJSBW by detailing condensed versus legacy layout scan scopes."
+        },
+        {
+          "item_id": "RH-R06-Stage00-6",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VAZE4Y",
+          "hist_existing_fams": [
+            "FAM-AWJSBW"
+          ],
+          "hist_post_fams": [
+            "FAM-AWJSBW"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VAZE4Y",
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Clarifies Phase 0 audit model invariant INV-VAZE4Y in family FAM-AWJSBW with optional condensed ComparatorSummary and nullable verification-note digests."
+        },
+        {
+          "item_id": "RH-R06-Stage00-7",
+          "hist_action": "UPDATE_EXISTING",
+          "hist_inv_id": "INV-VGNZKV",
+          "hist_existing_fams": [
+            "FAM-033QTE"
+          ],
+          "hist_post_fams": [
+            "FAM-033QTE"
+          ],
+          "pred_action": "UPDATE_EXISTING",
+          "pred_target": "INV-VGNZKV",
+          "pred_family_id": "FAM-033QTE",
+          "strict_at_ok": true,
+          "reasoning": "Refines VitePress site invariant INV-VGNZKV in family FAM-033QTE with condensed and legacy repoLayout link support in VerificationBanner."
+        },
+        {
+          "item_id": "RH-R06-Stage00-8",
+          "hist_action": "MINT_NEW",
+          "hist_inv_id": "INV-AXWQKZ",
+          "hist_existing_fams": [],
+          "hist_post_fams": [],
+          "pred_action": "MINT_NEW",
+          "pred_target": null,
+          "pred_family_id": "FAM-AWJSBW",
+          "strict_at_ok": true,
+          "reasoning": "Introduces a new invariant for the read-only pre-leaf upstream freshness triage module and rh-check-upstream CLI under family FAM-AWJSBW."
+        }
+      ]
+    }
+  }
+]

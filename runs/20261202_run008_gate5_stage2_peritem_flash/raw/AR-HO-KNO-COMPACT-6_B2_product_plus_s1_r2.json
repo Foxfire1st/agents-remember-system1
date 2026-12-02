@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-KNO-COMPACT-6",
+  "reasoning": "No existing live invariant owns knowledge_read's omitted-memoryRoot resolution via contractPath or repo_id and its leaf-enclosure guard refusing bare repo_id: INV-4NNXH1 pairs an already-selected memoryRoot to its code repository, INV-KTGZFV governs minimal selectors and schema/token bounds, and INV-753SKJFF governs canonical published-intent root selection rather than knowledge_read defaults. None of FAM-TBXG7G (code-tree pairing and working-tree propagation), FAM-ZPQR9K (bounded FTS5/query views), or FAM-7B6N3Y4Q (write/publication root foundation) genuinely covers this standalone input-resolution and leaf-isolation rule, and the remaining new drafts in this leaf cover compact-by-default/capsule behavior rather than memoryRoot resolution, so it is minted UNGROUPED.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

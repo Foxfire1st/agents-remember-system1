@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-6",
+  "reasoning": "No live invariant owns review-open master-claim attribution or propagating a parent's master claim into cold side builds across live, drafted, recorded reopen, delivered comparison (INV-8Q6DZTDB), legacy range (INV-9NCBGQSY), and source-realization (INV-9ECAFVTQ) routes: INV-8JNQJQ covers only cold-pair child process execution/ordering, INV-AYMK61 covers index-keyed reuse and build-digest metadata, and INV-EYDVZP covers per-open stage timing tables. None of the existing live families (such as FAM-XZ5BR65G for reproducible review history, FAM-4ZNEN9 for live reviewer reuse, or FAM-2HBJREC2 for unchanged realization context) cover master-scoped knowledge-index cache budgeting. Because AR-HO-LRL-BUDGET-6 supplies the review-open and cold-build attribution needed jointly with AR-HO-LRL-BUDGET-1 through -5 and -7, it should be minted as a new invariant proposing a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

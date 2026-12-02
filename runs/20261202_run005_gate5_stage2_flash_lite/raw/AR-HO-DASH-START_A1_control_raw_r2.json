@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "INV-0GPNBS already governs the registered Bootstrap success response and its dashboard continuation. This draft clarifies how dashboard address reporting handles non-answering dashboards.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "INV-85VB61 (in live family FAM-CR0HHJ) establishes that unbound tool server role starts use the dashboard start function and keep role_message refused. This draft clarifies the specific caller-has-no-binding refusal and dashboard pointer.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "No existing live invariant specifically governs task-server warning presence versus absence on role seats under live family FAM-QDEPNF. This introduces the receipt-derived second-copy warning rule for task-server seats.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-4",
+      "reasoning": "INV-HFREW1 (in live family FAM-QDEPNF) governs whether a second copy is loaded and first-message phrasing. This draft updates and clarifies its derivation from exclusion records and ACP instructions.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-HFREW1"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-5",
+      "reasoning": "INV-D3VXYX governs cold Bootstrap launch scaffold preparation. This draft clarifies first-run provisioning behavior when the host is absent or unreachable.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-D3VXYX"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-6",
+      "reasoning": "No existing live invariant defines the dashboard role launcher's free-agent Bootstrap offering with parentless selection and option catalog. This introduces the standalone Bootstrap launcher model rule.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

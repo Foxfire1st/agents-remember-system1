@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-1",
+      "reasoning": "No live invariant owns ReadToolRequest.compact resolution via effective_compact, default compact=true for impact and dependent with explicit compact=false opt-out, or impact continuation digest binding (INV-DGH0R7 only governs include_moving_commit history walks, and INV-FM7P08 governs the overall view contracts). It joins live family FAM-ZPQR9K, which owns bounded drafting and verification queries on knowledge_read.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-2",
+      "reasoning": "INV-4BJMGY already owns the exact guarantee that all eight non-Bootstrap roles name knowledge_read and role-appropriate views in Tier-1 capsules within the 37 compiled capsule and wire token ceilings without touching Bootstrap, core/every-role.md, or operations/coordination.md. The draft clarifies the parenthetical cues for Reviewer (single code-lane impact sweep with compact default plus memory-lane dependent(staleOnly=true)) and Curator (batched recordIds up to 25); INV-4BJMGY is ungrouped in the snapshot and no live family covers Tier-1 role capsule wording.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4BJMGY"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-3",
+      "reasoning": "No live invariant owns tool-layer record(compact=true) compaction of large invariant, family, and dependent records inside the 5,000-token bound (INV-AJBF9F covers link currentness and mounted/dashboard parity, INV-KTGZFV covers MCP registration and the 5,000-token ceiling, and INV-FM7P08 previously covered only impact, search, records, and compact dependent). It joins live family FAM-ZPQR9K, which owns bounded knowledge_read query views inside the 5,000-token bound.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-4",
+      "reasoning": "INV-FM7P08 already owns the exact overarching contract for bounded knowledge_read query views (impact, search, verbatim batch records, and compact dependent) and belongs to live family FAM-ZPQR9K. The draft strengthens INV-FM7P08 to reflect compact-by-default impact and dependent (preserving explicit compact=false) and adds bounded record(compact=true) while keeping its FAM-ZPQR9K membership.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FM7P08"
+    }
+  ]
+}

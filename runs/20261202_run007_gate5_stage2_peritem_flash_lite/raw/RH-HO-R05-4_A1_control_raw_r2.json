@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "RH-HO-R05-4",
+  "reasoning": "No existing live invariant covers the VitePress static site configuration, MathJax 3 SVG math, base path, editorial palette, and script-off Vue components (ConceptHover, ConceptReveal, VerificationBanner, ZoomTabs) introduced in RH-HO-R05-4. Verified across the live invariant set in RH-HO-R05 where no duplicate exists, and since it does not belong to any existing live family (FAM-AWJSBW, FAM-S1B3TM, FAM-ZD4QRG), it is correctly minted as an ungrouped new invariant.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

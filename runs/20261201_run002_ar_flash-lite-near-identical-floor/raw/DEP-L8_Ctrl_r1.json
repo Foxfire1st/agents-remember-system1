@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "DEP-L8-1",
+      "reasoning": "No existing invariant governs Pyrefly execution across hooks, quality wrapper, and certification rails, as previous invariants covered Pyright (e.g., INV-45HR10). Minted as a new standalone invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-2",
+      "reasoning": "Updates existing invariant INV-EQMWCB (part of live family FAM-WDBEQS) by replacing [tool.pyright] configuration with [tool.pyrefly] scope exclusion rules across nested environments and tracked Python.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-EQMWCB"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-WDBEQS",
+      "item_id": "DEP-L8-3",
+      "reasoning": "Updates existing invariant INV-45HR10 (part of live family FAM-WDBEQS) to reflect Pyrefly CLI file-list behavior with --force-exclude replacing Pyright file list filtering.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-45HR10"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "DEP-L8-4",
+      "reasoning": "No prior invariant covers whole-tree Pyrefly zero-error checking and specific bounded suppressions across tracked Python files. Minted as a new ungrouped invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "DEP-L8-5",
+      "reasoning": "Establishes repository-wide replacement of Pyright by Pyrefly in root pyproject.toml and dev extras, standing alongside updated scope invariants.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "DEP-L8-6",
+      "reasoning": "Updates existing live invariant INV-AFVK1G to incorporate Pyrefly invocation details (--min-severity error --force-exclude --python-interpreter-path) into hook tier execution while preserving tier verdicts.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-AFVK1G"
+    }
+  ]
+}

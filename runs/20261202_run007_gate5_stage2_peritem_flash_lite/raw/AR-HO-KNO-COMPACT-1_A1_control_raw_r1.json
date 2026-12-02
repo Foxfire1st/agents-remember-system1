@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "reasoning": "Candidate draft AR-HO-KNO-COMPACT-1 establishes that impact and dependent default to compact=true via shared effective_compact in knowledge_read view dispatchers, extending bounded retrieval governed by FAM-ZPQR9K (members INV-TT65V5, INV-KTGZFV, INV-FM7P08). No existing invariant covers this exact default rule, so it is minted as a new invariant joining FAM-ZPQR9K.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

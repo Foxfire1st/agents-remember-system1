@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-033QTE",
+  "item_id": "RH-HO-STAGE07-1",
+  "reasoning": "Live invariant INV-VGNZKV already owns the exact VitePress shell, MathJax 3 SVG, VITEPRESS_BASE, siteTitle, editorial light palette, and script-off Vue component guarantees; RH-HO-STAGE07-1 strengthens INV-VGNZKV by adding the 8192 MB Node V8 heap cap requirement on docs:build in site/package.json while preserving its membership in live family FAM-033QTE and leaving other invariants (e.g., INV-GXDXCT, INV-V207JN, INV-HK005W) unaffected.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-VGNZKV"
+}

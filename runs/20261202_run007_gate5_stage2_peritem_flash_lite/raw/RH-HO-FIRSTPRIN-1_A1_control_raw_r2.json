@@ -1,0 +1,10 @@
+{
+  "action": "SKIP_DUPLICATE",
+  "effect": "none",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-033QTE",
+  "item_id": "RH-HO-FIRSTPRIN-1",
+  "reasoning": "Existing live invariant INV-VGNZKV already governs the exact same VitePress shell configuration, MathJax 3 SVG math, navbar siteTitle, and Vue components described in the draft. It correctly belongs to live family FAM-033QTE.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-VGNZKV"
+}

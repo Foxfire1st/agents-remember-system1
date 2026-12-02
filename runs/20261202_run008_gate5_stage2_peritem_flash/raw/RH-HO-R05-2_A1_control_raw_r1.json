@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-2",
+  "reasoning": "No live invariant covers static-site Markdown compilation in src/rh_pipeline/site/markdown_transforms.py; the closest rule, INV-9NDAGK (under FAM-S1B3TM), validates directives and Level-1 jargon order in src/rh_pipeline/validate/jargon.py rather than expanding {{concept:...}}/{{term:...}} into <ConceptReveal>/<ConceptHover>, ZoomTabs, and page glossaries, so RH-HO-R05-2 is a distinct coexisting rule with no conflicts. None of the live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) cover VitePress site building, and RH-HO-R05-2 belongs with sibling drafts RH-HO-R05-1, RH-HO-R05-3, and RH-HO-R05-4 in a new site-compilation family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

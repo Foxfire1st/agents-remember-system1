@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-BUG-L74-1",
+  "reasoning": "No live invariant owns server-child termination and process-group/parent-death-signal cleanup for the native stdio bounded-memory test: INV-FZY2XS only covers workload completeness and memory bounds for that regression, while INV-HHZP57 (in FAM-TYKA3T) applies only to the dashboard's reviewer worklist child. Existing test-isolation and wait families FAM-3FTGSA (INV-5YPFVJ, INV-KE2ZHT, INV-KJN5GP) and FAM-TG3WK0 (INV-2S0FEY, INV-W4XGR4, INV-0ZEX0D) do not cover native stdio test-server lifecycle, so this draft should be minted as MINT_NEW and paired with sibling draft AR-HO-BUG-L74-2 via PROPOSE_NEW_FAMILY to jointly guarantee bounded, leak-free execution of the native stdio memory regression.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

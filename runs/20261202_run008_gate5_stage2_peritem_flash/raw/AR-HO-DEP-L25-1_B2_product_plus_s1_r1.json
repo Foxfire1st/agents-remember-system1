@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "AR-HO-DEP-L25-1",
+  "reasoning": "INV-QBWBNV already owns the serving-layer upward-import prohibition and composition-root port injection across mcp/src/agents_remember/serving/_app_lifespan.py and mcp/tests/test_provider_limit_layering.py, and AR-HO-DEP-L25-1 strengthens that guarantee by requiring both per-tick usage reads and turn-end reads to go through the injected host with no bridge module import (removing INV-QBWBNV's prior 'or an import that already exists' allowance). No other live invariant (such as INV-4T6KSE, INV-BCXFH9, INV-85Z94Y, INV-4DQMNE, or INV-2PVK9H) is conflicted or rendered stale. INV-QBWBNV is ungrouped in the snapshot, and no live family\u2014including FAM-FD58VB, whose guarantee specifically governs early limit resets and window-scoped suppressions\u2014genuinely covers this layer-boundary port-injection rule.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-QBWBNV"
+}

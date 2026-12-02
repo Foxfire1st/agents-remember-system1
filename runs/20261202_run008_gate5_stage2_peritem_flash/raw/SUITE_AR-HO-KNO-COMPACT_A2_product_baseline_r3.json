@@ -1,0 +1,74 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-1",
+      "reasoning": "No live invariant owns the shared effective_compact defaulting rule (impact and dependent defaulting to compact=true, explicit compact=false returning full shape, and the impact continuation digest binding the resolved boolean): INV-FM7P08 governs the overall bounded view contracts and INV-DGH0R7 governs include_moving_commit defaults/opt-out without conflicting or becoming stale. This introduces a distinct coexisting rule and attaches to live family FAM-ZPQR9K, whose bounded knowledge_read query guarantee (with members INV-FM7P08, INV-KTGZFV, and INV-TT65V5) covers compact default behavior across knowledge_read views.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-2",
+      "reasoning": "Live invariant INV-4BJMGY already owns the exact core guarantee that all eight non-Bootstrap Tier-1 role capsules name knowledge_read and their role-appropriate views within all 37 compiled capsule ceilings and wire token ceilings without touching Bootstrap, core/every-role.md, or operations/coordination.md; AR-HO-KNO-COMPACT-2 updates its view parenthetical to reflect the compact default, Reviewer's single code-lane impact sweep plus dependent(staleOnly=true), and Curator's batched recordIds up to 25 in records. INV-4BJMGY is ungrouped and no live family (including FAM-ZPQR9K for MCP/SQLite knowledge_read query implementation or FAM-GDXSJG for runtime copy propagation) covers Tier-1 role capsule retrieval cues, so it remains UNGROUPED with no stale or conflicting secondary invariants.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4BJMGY"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-3",
+      "reasoning": "No live invariant in the snapshot governs compact projection of knowledge_read view='record' via record_compact.py: INV-FM7P08 covers impact, search, verbatim batch records, and dependent(compact=true); INV-AJBF9F covers record-view link assessment parity; and INV-HYYYX5 covers tree_read 4,000-token legacy paging versus the 5,000-token tool-answer exception. Neither live family FAM-ZPQR9K (whose guarantee is scoped to ix_fts search, impact, batch records, and compact dependent rows without mcp/tools routes) nor FAM-C20KNR (single-open/cached impact, dependent, and weakness reads) covers record(compact=true), so this introduces a distinct new invariant. It belongs with sibling new item AR-HO-KNO-COMPACT-1 (shared effective_compact and test_knowledge_read_defaults.py in mcp/tools/knowledge.py) in a proposed new compact-defaults/compact-record family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-4",
+      "reasoning": "INV-FM7P08 already owns the exact core guarantee for knowledge_read's bounded impact, search, verbatim batch records (with inline staleAnchors when stale > 0), and compact dependent views, spanning the same application query modules and test_kno_r07_knowledge_queries.py. AR-HO-KNO-COMPACT-4 strengthens INV-FM7P08 by making impact and dependent compact by default (preserving explicit compact=false) and adding the bounded record(compact=true) view contract, with no other live invariants rendered stale. INV-FM7P08 remains in its live parent family FAM-ZPQR9K, whose guarantee governs bounded drafting and verification queries on knowledge_read.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-5",
+      "reasoning": "INV-KTGZFV already owns the exact core guarantee that knowledge_read remains one read-only MCP tool with minimal selector parameters within CAP-L4 role byte budgets, the 500-character raw description ceiling, and the 5,000-token tool-answer exception; AR-HO-KNO-COMPACT-5 clarifies its selector signature to place view before optional memoryRoot (resolved from contractPath or repo_id) and make compact nullable (bool | None = None) with zero added parameters. INV-KTGZFV belongs to the live family FAM-ZPQR9K, whose guarantee still directly covers this updated registration and token-bound contract, and no other live invariant conflicts or is rendered stale.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-KTGZFV"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-6",
+      "reasoning": "No existing live invariant owns resolving an omitted memoryRoot from contractPath or configured repo_id while refusing a bare repo_id inside a leaf enclosure: INV-4NNXH1 pairs an already-selected memoryRoot to its code repository, INV-KTGZFV governs MCP tool selector registration and token/description ceilings, INV-753SKJFF governs converted canonical root selection over legacy/DB roots, and INV-YHCVE3 governs task-scoped registered file-card reads. Neither FAM-TBXG7G (code-tree pairing/propagation), FAM-ZPQR9K (bounded FTS5/impact/records/dependent query views), nor FAM-7B6N3Y4Q (write/publication canonical root foundation) genuinely covers this standalone memoryRoot defaulting and enclosure-guard invariant, so it should be minted as MINT_NEW and UNGROUPED with no stale secondary targets.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-7",
+      "reasoning": "INV-YSQJ5K already owns the exact same Tier-2 knowledge references, plan-review criteria, curator family obligations, and brief/impact templates documentation guarantee, and AR-HO-KNO-COMPACT-7 updates and strengthens it to document optional memoryRoot modes, compact=true defaults on impact/dependent (with explicit compact=false exceptions), bounded record(compact=true), single impact sweeps, and batched recordIds. No other live invariant conflicts or is rendered stale (INV-4BJMGY governs Tier-1 capsules and INV-WHEFVS governs brief input/output delegation). INV-YSQJ5K is ungrouped in the snapshot, and no live family (such as runtime-scoped FAM-ZPQR9K, FAM-TBXG7G, or file-brief FAM-0TR1G5, while FAM-YGXZTQ is retired) covers Tier-2 documentation/templates, so it remains UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-YSQJ5K"
+    }
+  ]
+}

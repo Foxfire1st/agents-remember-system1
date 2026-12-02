@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "AR-HO-LRL-BUDGET-5",
+  "reasoning": "No existing live invariant owns per-master sidecar attribution for cached knowledge indexes: existing knowledge-index cache invariants govern build locking (INV-5SX7YZ), in-process build sharing (INV-8SMQAE), temp-file pruning (INV-2B865P), format/model-keyed reuse (INV-AYMK61), cold-pair child builds (INV-8JNQJQ), and in-memory stage tables (INV-1VRJ6K), none of which conflict with or are staled by this sidecar rule. Likewise, no live family covers knowledge-index cache budgeting or master attribution (FAM-4ZNEN9, FAM-61DY2V, FAM-EASWS6, and FAM-K65H24 govern reviewer reuse, gated leaf publication, generation-qualified content reuse, and task-review limits respectively). Because AR-HO-LRL-BUDGET-5 jointly defines the shared cache's master-attributed budget and eviction behavior alongside its leaf siblings AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7, it should be minted as a new invariant and propose a new family.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

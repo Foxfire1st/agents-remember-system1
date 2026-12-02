@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-V05YXP",
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "Bootstrap start answers report actual seat identity and dashboard address in accordance with host start loading guarantees in FAM-V05YXP.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-Q5J2ZC",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "Unbound role start refuses with caller-has-no-binding and dashboard pointer, adhering to named refusal rules in FAM-Q5J2ZC.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N17BB4",
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "Second-copy warnings follow launch receipts and task server configuration as specified in launch choices family FAM-N17BB4.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N17BB4",
+      "item_id": "AR-HO-DASH-START-4",
+      "reasoning": "Role start answers and first messages indicate second copy status based on exclusion records and ACP instruction, governed by FAM-N17BB4.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-7EBNVZ",
+      "item_id": "AR-HO-DASH-START-5",
+      "reasoning": "Cold Bootstrap view provisions runtime scaffold and answers with real catalog when host is absent, matching old-build handling in FAM-7EBNVZ.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-V05YXP",
+      "item_id": "AR-HO-DASH-START-6",
+      "reasoning": "Bootstrap starts from dashboard role launcher as a free agent without bound task documents, fitting host start loading in FAM-V05YXP.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

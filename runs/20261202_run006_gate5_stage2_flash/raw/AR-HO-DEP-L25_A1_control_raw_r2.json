@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "Live invariant INV-QBWBNV already owns the serving layer's injected-port and no-upward-import guarantee across mcp/src/agents_remember/serving/_app_lifespan.py and mcp/tests/test_provider_limit_layering.py, where it previously permitted pre-existing imports alongside the injected usage-read port. Extending the rule so the serving lifespan reaches both usage reads and turn ends through the injected host, imports no bridge module, and asserts both in test_provider_limit_layering.py strengthens INV-QBWBNV without rendering sibling provider-limit invariants (INV-4T6KSE, INV-2PVK9H, INV-4DQMNE) stale. INV-QBWBNV currently belongs to no live family, and no live family guarantee in the snapshot covers serving-layer import boundaries, so it remains UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ]
+}

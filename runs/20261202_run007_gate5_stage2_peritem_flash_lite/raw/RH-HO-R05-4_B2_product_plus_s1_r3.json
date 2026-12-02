@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "PROPOSE_NEW_FAMILY",
+  "family_id": null,
+  "item_id": "RH-HO-R05-4",
+  "reasoning": "No existing live invariant covers VitePress site configuration, MathJax 3 SVG rendering, base path settings, editorial light palette tokens, and the four globally registered Vue components (VerificationBanner, ConceptReveal, ConceptHover, ZoomTabs). Therefore, minting a new invariant and proposing a new family is required.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

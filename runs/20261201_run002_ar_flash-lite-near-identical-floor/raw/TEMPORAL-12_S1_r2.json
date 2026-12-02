@@ -1,0 +1,132 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-1",
+      "reasoning": "Verified via snapshot files; no existing invariant covers declared dependency constraint ranges and weekly lock refresh through Renovate or fallback.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-2",
+      "reasoning": "Verified via snapshot files; no existing invariant covers dashboard test bootstrap supplying inert object URLs for jsdom 31 compatibility.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-KYDGK6",
+      "item_id": "TEMPORAL-12-3",
+      "reasoning": "Verified via snapshot files; panel group contracts align with FAM-KYDGK6 knowledge reading place and update existing layout behavior.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4A68A2"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-4",
+      "reasoning": "Verified via snapshot files; no existing invariant covers the specific dependency policy and canvas kit bytes/totals documentation state.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-5",
+      "reasoning": "Verified via snapshot files; no existing invariant covers reaching the agent host solely through typed HostPort bound in composition roots.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-6",
+      "reasoning": "Updates bundled Paseo host contract from 0.16.2 (INV-JS6GJ7) to 0.17.4 across contracts, lock, and plugin SDK.",
+      "secondary_target_inv_ids": [
+        "INV-JS6GJ7"
+      ],
+      "target_inv_id": "INV-JS6GJ7"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-7",
+      "reasoning": "Verified via snapshot files; no existing invariant covers tool progress advisory and phase-scoped channel reporting.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-8",
+      "reasoning": "Verified via snapshot files; no existing invariant covers byte-identical lock entries for excluded dependency families.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-9",
+      "reasoning": "Clarifies and updates INV-C9JJFK for dashboard compilation on TypeScript 7 with explicit node types and single compiler-program seam.",
+      "secondary_target_inv_ids": [
+        "INV-C9JJFK"
+      ],
+      "target_inv_id": "INV-C9JJFK"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-10",
+      "reasoning": "Verified via snapshot files; no existing invariant covers shared sidebar toggle hiding mounted panel in place with aria-hidden and inert state.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-11",
+      "reasoning": "Strengthens INV-K5MG2M regarding jsdom CSS.escape stand-in following CSSOM identifier serialization under jsdom 31.",
+      "secondary_target_inv_ids": [
+        "INV-K5MG2M"
+      ],
+      "target_inv_id": "INV-K5MG2M"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "TEMPORAL-12-12",
+      "reasoning": "Updates INV-QQ8TQ7 from tree-sitter 0.26.1 to 0.27.0 across pyproject, uv.lock, wheel, and PinnedDependencyTests.",
+      "secondary_target_inv_ids": [
+        "INV-QQ8TQ7"
+      ],
+      "target_inv_id": "INV-QQ8TQ7"
+    }
+  ]
+}

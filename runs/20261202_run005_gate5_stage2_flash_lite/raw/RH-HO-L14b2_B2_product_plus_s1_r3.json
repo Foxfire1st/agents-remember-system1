@@ -1,0 +1,16 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b2-1",
+      "reasoning": "Candidate RH-HO-L14b2-1 updates live invariant INV-QDCDJD in family FAM-S1B3TM by removing the temporary Stage 06-07 allowlist exemptions and enforcing strict zero-exemption compliance across all SVGs under docs/assets.",
+      "secondary_target_inv_ids": [
+        "INV-QDCDJD"
+      ],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ]
+}

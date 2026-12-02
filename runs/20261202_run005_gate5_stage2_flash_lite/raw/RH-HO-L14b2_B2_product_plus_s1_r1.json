@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "weaken",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b2-1",
+      "reasoning": "Candidate draft claims permanent 100% enforcement with zero allowlist exemptions, directly contradicting the live invariant INV-QDCDJD in family FAM-S1B3TM which explicitly permits and tracks temporary allowlist exceptions. Therefore, this is an update weakening/removing exemptions or proposing a change, but since INV-QDCDJD already owns the core guarantee, UPDATE_EXISTING with effect weaken/replace applies. Wait, let's check whether it's an update to INV-QDCDJD or SKIP_DUPLICATE. The draft statement says 'with zero allowlist exemptions', whereas INV-QDCDJD explicitly permits allowlist exemptions. Thus, updating INV-QDCDJD to remove allowlist exemptions would weaken/change the rule. Target is INV-QDCDJD, family is FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ]
+}

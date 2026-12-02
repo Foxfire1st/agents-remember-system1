@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b1-1",
+      "reasoning": "INV-QDCDJD already owns the XML-parsed SVG quality gate and stale-checked temporary allowlist under docs/assets, and this draft shrinks the temporary allowlist exception from fifteen Stage 03-07 asset keys to six Stage 06-07 asset keys, strengthening the 10.5px font-size requirement across the graduated SVGs. Keep INV-QDCDJD in its existing live family FAM-S1B3TM, whose validation guarantee covers this SVG quality gate; no other live invariant is rendered stale or conflicted (INV-V207JN only references validate_svg_assets generally).",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ]
+}

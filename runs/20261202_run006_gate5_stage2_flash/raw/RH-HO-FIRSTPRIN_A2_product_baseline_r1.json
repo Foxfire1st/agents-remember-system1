@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-FIRSTPRIN-1",
+      "reasoning": "INV-VGNZKV already owns the exact VitePress shell, build-time MathJax 3 SVG configuration, VITEPRESS_BASE/siteTitle rules, editorial light palette, and script-off Vue components across the same 7 site/ files. The draft strengthens INV-VGNZKV by specifying that ZoomTabs defaults Level 1 to 'first-principles' while preserving legacy 'abitur' URL aliases, and stays in its existing live family FAM-033QTE with no conflicting or stale secondary invariants.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ]
+}

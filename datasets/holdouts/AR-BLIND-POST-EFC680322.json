@@ -1,0 +1,849 @@
+{
+  "schema": "ar-frozen-blind-holdout/v2.1",
+  "name": "AR-BLIND-POST-EFC680322",
+  "frozen_at": "2026-12-02T02:38:27.061811+00:00",
+  "repo_key": "ar",
+  "repo_path": "/home/firefox/projects/ar-coordination/memory-repos/ar-agents-remember",
+  "cutoff_sha": "efc680322",
+  "allow_pre_cutoff_era": false,
+  "excluded_candidates": [
+    {
+      "suite": "AR-HO-BUG-L76",
+      "reason": "Auto-excluded by Gate 1 near-copy check (`INV-1ZKP4R`, `INV-CAAWDR`, `INV-VDWN33` had `cos 0.986-0.989` vs train)."
+    },
+    {
+      "suite": "AR-HO-DEP-L19",
+      "reason": "Auto-excluded by Gate 1 near-copy check (`INV-JS6GJ7` had `cos 0.9976` vs train)."
+    },
+    {
+      "suite": "AR-HO-DEP-L13",
+      "commit_sha": "4411f48a0b87fadabfc83b37dbceb53a315795c7",
+      "reason": "Auto-excluded by Gate 1 cutoff-memory near-copy check (`INV-QQ8TQ7` version-number bump `0.25->0.27.0` had `cos 0.9999` vs cutoff `efc680322`)."
+    },
+    {
+      "suite": "TEMPORAL-12 / BLIND-POST-10 / DEP-L8 / BUG-L77 / BUG-L32 / BUG-L78",
+      "reason": "Previously evaluated in `run001`..`run003`; registered in `dev_inspected_registry.json` as DEV."
+    },
+    {
+      "suite": "AR-HO-DEP-L14",
+      "item_id": "AR-HO-DEP-L14-1",
+      "inv_id": "INV-7WZB6F",
+      "reason": "Auto-excluded by Gate 1 item-level DEV registry (exact text already evaluated as TEMPORAL-12-3 in 20261201_run002_ar_flash-lite-near-identical-floor)."
+    },
+    {
+      "suite": "AR-HO-DEP-L14",
+      "item_id": "AR-HO-DEP-L14-2",
+      "inv_id": "INV-8QBF57",
+      "reason": "Auto-excluded by Gate 1 item-level DEV registry (exact text already evaluated as TEMPORAL-12-10 in 20261201_run002_ar_flash-lite-near-identical-floor)."
+    },
+    {
+      "suite": "AR-HO-DEP-L14",
+      "item_id": "AR-HO-DEP-L14-3",
+      "inv_id": "INV-G4CKZ7",
+      "reason": "Auto-excluded by Gate 1 item-level DEV registry (exact text already evaluated as BLIND-POST-10-2 in 20261201_run003_ar_flash-lite-blind-verification)."
+    },
+    {
+      "suite": "AR-HO-DEP-L18",
+      "item_id": "AR-HO-DEP-L18-1",
+      "inv_id": "INV-K5MG2M",
+      "reason": "Auto-excluded by Gate 1 item-level DEV registry (exact text already evaluated as TEMPORAL-12-11 in 20261201_run002_ar_flash-lite-near-identical-floor)."
+    },
+    {
+      "suite": "AR-HO-DEP-L18",
+      "item_id": "AR-HO-DEP-L18-2",
+      "inv_id": "INV-Q3KBXN",
+      "reason": "Auto-excluded by Gate 1 item-level DEV registry (exact text already evaluated as TEMPORAL-12-2 in 20261201_run002_ar_flash-lite-near-identical-floor)."
+    },
+    {
+      "suite": "AR-HO-DEP-L25",
+      "item_id": "AR-HO-DEP-L25-2",
+      "inv_id": "INV-7W8HBG",
+      "reason": "Auto-excluded by Gate 1 item-level DEV registry (exact text already evaluated as TEMPORAL-12-5 in 20261201_run002_ar_flash-lite-near-identical-floor)."
+    },
+    {
+      "suite": "AR-HO-DEP-L25",
+      "item_id": "AR-HO-DEP-L25-3",
+      "inv_id": "INV-A5SQPQ",
+      "reason": "Auto-excluded by Gate 1 item-level DEV registry (exact text already evaluated as BLIND-POST-10-8 in 20261201_run003_ar_flash-lite-blind-verification)."
+    }
+  ],
+  "inv_id_repeat_counts": {},
+  "suites": [
+    {
+      "suite_key": "AR-HO-DEP-L20",
+      "era": "post_cutoff",
+      "commit_sha": "a92ab19adcfc5aa6c23653cced3aff83759d85c3",
+      "base_sha": "5b039e2fc925fd2b207b5a6f6e0a4f71791453d3",
+      "commit_date": "2026-11-29 14:12:50 +0100",
+      "commit_message": "memory(261125-DEP-L20): curate DEP-R19@v1 toolchain delivery, 43-row history, three .dagger cards and re-anchored references",
+      "items": [
+        {
+          "item_id": "AR-HO-DEP-L20-1",
+          "title": "Certification-profile consumers equal the source-observed set",
+          "draft_statement": "The certification profile's declared test consumers are exactly the tests the source observes reading it (197 after the repair, once L10 added `mcp/tests/test_tool_progress.py` and the tip maintenance commit `9366a2c17` declared it), so the ownership graph resolves the declaration instead of refusing it as lifecycle-consumer-mismatch.",
+          "statement_sha256": "894bd17eeca9cd855f876208730ec7c78740f588f15e542aaf8d6794399aac9c",
+          "applicability": "The certification-profile entry of the repository-input consumer declaration used by DependencyOwnershipGraph, and the selector pin and canonical digest that measure it.",
+          "touched_files": [
+            "mcp/certification-profile-v1.json",
+            "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py",
+            "mcp/tests/test_dependency_ownership_ast_helpers.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-FRMTDQ",
+            "from_rev": 1,
+            "to_rev": 2,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "post_cutoff_target",
+          "max_cos_vs_train": 0.7409,
+          "max_cos_vs_cutoff": 0.8183,
+          "near_copy_cutoff_ge_094": false
+        }
+      ]
+    },
+    {
+      "suite_key": "AR-HO-LRL-BUDGET",
+      "era": "post_cutoff",
+      "commit_sha": "d6893bba1be79cb436358d388dc1693ea3cc73ae",
+      "base_sha": "ffa3c3b93bdb4b19070ab8d96d966e2e2880d06b",
+      "commit_date": "2026-11-29 17:16:10 +0100",
+      "commit_message": "Record the index budget and attribution rules",
+      "items": [
+        {
+          "item_id": "AR-HO-LRL-BUDGET-1",
+          "title": "Eviction takes retired masters first and never breaks a guarantee",
+          "draft_statement": "Eviction over the total removes the files only retired or completed masters hold first, then the least recently used files of active masters above their ceiling, then the least recently used files across active masters, never takes an active master below its guarantee, and reports the shortfall it cannot fit.",
+          "statement_sha256": "7c751ca7cdd0b0d35376a9ffd7d36a1372e66cea07e0cd078ff8327686b454a8",
+          "applicability": "Every cache eviction pass over the byte budget.",
+          "touched_files": [
+            "mcp/src/agents_remember/memory/knowledge_index/budget.py",
+            "mcp/src/agents_remember/memory/knowledge_index/cache.py",
+            "mcp/tests/test_knowledge_index_access_time.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-3SZ4RV",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.6596,
+          "max_cos_vs_cutoff": 0.6803,
+          "near_copy_cutoff_ge_094": false
+        },
+        {
+          "item_id": "AR-HO-LRL-BUDGET-2",
+          "title": "The cache reports its budget and decisions read-only",
+          "draft_statement": "The cache reports its total, budget, each master's repository-qualified usage with guarantee and ceiling and state, and the last pass's decisions, writes one structured line for each eviction pass, and the report only reads.",
+          "statement_sha256": "0607f54f614039f8db01f60b5dcad69c2f6ed6cfb3f669bfdd2b29a23d653ab9",
+          "applicability": "Every read of the cache's working-set report and every eviction pass.",
+          "touched_files": [
+            "mcp/src/agents_remember/cli/knowledge_index.py",
+            "mcp/src/agents_remember/memory/knowledge_index/budget.py",
+            "mcp/src/agents_remember/memory/knowledge_index/cache.py",
+            "mcp/tests/test_knowledge_index.py",
+            "mcp/tests/test_knowledge_index_access_time.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-86H6NP",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.6574,
+          "max_cos_vs_cutoff": 0.6458,
+          "near_copy_cutoff_ge_094": false
+        },
+        {
+          "item_id": "AR-HO-LRL-BUDGET-3",
+          "title": "A pass re-derives each master's state before it decides",
+          "draft_statement": "Each master's state is re-derived from its own task document whenever a pass plans or a report is read, so a master that completed after its indexes were cached is reclaimed first and keeps no guarantee, while a document that cannot be read keeps the master active.",
+          "statement_sha256": "c090a5c7a11670627e20a43def6f679ac12ba7e8f87251d982fa208e2eeaf473",
+          "applicability": "Every eviction pass and every report over cached indexes attributed to a master.",
+          "touched_files": [
+            "mcp/src/agents_remember/memory/knowledge_index/attribution.py",
+            "mcp/src/agents_remember/memory/knowledge_index/cache.py",
+            "mcp/tests/test_knowledge_index_access_time.py",
+            "mcp/tests/test_review_master_claim.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-8YZEEZ",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.7556,
+          "max_cos_vs_cutoff": 0.7556,
+          "near_copy_cutoff_ge_094": false
+        },
+        {
+          "item_id": "AR-HO-LRL-BUDGET-4",
+          "title": "The cache states its total, guarantee and ceiling as one budget",
+          "draft_statement": "The knowledge-index cache holds at most 16 GiB in total and gives every active master a 2 GiB guarantee and a 4 GiB ceiling, refusing a negative size, a guarantee above its ceiling and a ceiling above its total.",
+          "statement_sha256": "073d442060610546f44d429aed0a88ce15e44e390b724f2ecc331614b27aee49",
+          "applicability": "Every knowledge-index cache the product constructs and the budget it applies to one cache directory.",
+          "touched_files": [
+            "mcp/src/agents_remember/errors.py",
+            "mcp/src/agents_remember/memory/knowledge_index/budget.py",
+            "mcp/src/agents_remember/memory/knowledge_index/cache.py",
+            "mcp/tests/test_knowledge_index_access_time.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-AG086Z",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.6565,
+          "max_cos_vs_cutoff": 0.6357,
+          "near_copy_cutoff_ge_094": false
+        },
+        {
+          "item_id": "AR-HO-LRL-BUDGET-5",
+          "title": "Each cached index records the masters it serves",
+          "draft_statement": "Every index a review open serves records the master that open serves, identified by repository and sprint name, in a bounded sidecar on both a reuse and a build, so a tree two masters read counts once in the total and once in each master's usage.",
+          "statement_sha256": "2ddb4b1a289a27b011969f7a1caf9e9f9b7fb4945a65bbf954b006e028c97b7c",
+          "applicability": "Each knowledge-index file a review open builds or reuses in the shared cache.",
+          "touched_files": [
+            "mcp/src/agents_remember/memory/knowledge_index/attribution.py",
+            "mcp/src/agents_remember/memory/knowledge_index/cache.py",
+            "mcp/tests/test_knowledge_index_access_time.py",
+            "mcp/tests/test_review_git_trees.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-EE0CH3",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.7178,
+          "max_cos_vs_cutoff": 0.7129,
+          "near_copy_cutoff_ge_094": false
+        },
+        {
+          "item_id": "AR-HO-LRL-BUDGET-6",
+          "title": "Every review open states the master whose working set it builds",
+          "draft_statement": "Every review open states the master it serves, on the live, drafted, recorded reopen, delivered comparison, legacy recorded range and contract-bound source realization routes, and a cold side build receives the same claim as its parent, so a built index is attributed exactly like a warm reuse.",
+          "statement_sha256": "f9a0c773172347c6ed77b288f5a20895440990b6c4eeb387a6286c19c170dcc7",
+          "applicability": "Every review open that builds or reuses a memory index: live, drafted, recorded reopen, delivered comparison, legacy recorded range and contract-bound source realization.",
+          "touched_files": [
+            "mcp/src/agents_remember/application/review_delivered_comparison.py",
+            "mcp/src/agents_remember/application/review_legacy_comparison.py",
+            "mcp/src/agents_remember/application/review_master_claim.py",
+            "mcp/src/agents_remember/application/review_side_build.py",
+            "mcp/src/agents_remember/application/review_source_realization_link.py",
+            "mcp/tests/test_review_delivered_comparison.py",
+            "mcp/tests/test_review_git_trees.py",
+            "mcp/tests/test_review_side_build.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-TPVGD9",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.6454,
+          "max_cos_vs_cutoff": 0.6512,
+          "near_copy_cutoff_ge_094": false
+        },
+        {
+          "item_id": "AR-HO-LRL-BUDGET-7",
+          "title": "The budget leaves the cache's locks, reuse and markers unchanged",
+          "draft_statement": "The per-destination build locks, the eviction directory guard, reuse by memory-tree key and the no-digest private namespace are unchanged, the zero-byte usage marker keeps its behavior, and the file just built or opened is never evicted.",
+          "statement_sha256": "0ddd95086dee48f3dd751474b8b581c1fad0ca215bdf3316f0f23031acb644e3",
+          "applicability": "Every cache the budget change touches: build locks, the directory guard, reuse, the private namespace, the usage marker and the just-built file.",
+          "touched_files": [
+            "mcp/src/agents_remember/memory/knowledge_index/cache.py",
+            "mcp/tests/test_knowledge_index_build_identity.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-WQF7HK",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.7323,
+          "max_cos_vs_cutoff": 0.7243,
+          "near_copy_cutoff_ge_094": false
+        }
+      ]
+    },
+    {
+      "suite_key": "AR-HO-BUG-L74",
+      "era": "post_cutoff",
+      "commit_sha": "9ee80041a98346e4d25764d972308a33310b2a26",
+      "base_sha": "771fc4eaaf2e637aaa4095c761abeb0daa6790aa",
+      "commit_date": "2026-11-30 20:31:36 +0100",
+      "commit_message": "memory: 261112-BUG-L74 bounded stdio memory test",
+      "items": [
+        {
+          "item_id": "AR-HO-BUG-L74-1",
+          "title": "The native test's server ends on every exit path, an outside kill included",
+          "draft_statement": "The server child of the native stdio memory test ends on every exit path of the test: the client transport stops it when the session ends, the test fails after killing its process group if it outlived that shutdown, and a kernel parent-death signal ends it when the test process is killed from outside.",
+          "statement_sha256": "e349dea517c4c25854e9f69be08494e9dfa5e5b94998fa9a1b9486a5169e27c6",
+          "applicability": "Every run of the native stdio bounded-memory regression that starts a server child.",
+          "touched_files": [
+            "mcp/tests/mcp_memory_bounded_stdio_support.py",
+            "mcp/tests/test_mcp_memory_bounded_stdio.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-B2S3J6",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.6687,
+          "max_cos_vs_cutoff": 0.7132,
+          "near_copy_cutoff_ge_094": false
+        },
+        {
+          "item_id": "AR-HO-BUG-L74-2",
+          "title": "Native stdio memory session and calls are bounded, expiry names the stage",
+          "draft_statement": "The native stdio memory test bounds its whole server session at 1800 seconds, each call at 300 seconds and initialize at 60 seconds, and on expiry fails with a message that names the stage the session was in.",
+          "statement_sha256": "878d5f23693b2cf2020a7010f330426ac77b8f4bafa411df2b75c00b1e570745",
+          "applicability": "Every run of the native stdio bounded-memory regression through the shared stdio driver.",
+          "touched_files": [
+            "mcp/tests/mcp_memory_bounded_stdio_support.py",
+            "mcp/tests/test_mcp_memory_bounded_stdio.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-ES76S7",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.7191,
+          "max_cos_vs_cutoff": 0.7488,
+          "near_copy_cutoff_ge_094": false
+        }
+      ]
+    },
+    {
+      "suite_key": "AR-HO-DASH-START",
+      "era": "post_cutoff",
+      "commit_sha": "fce85ac439c1e7000fdaaaaeaae619dedd31a95d",
+      "base_sha": "7d275d0b7d592363360dbc176fb94f8a3f8bc7f3",
+      "commit_date": "2026-11-30 23:27:52 +0100",
+      "commit_message": "Record the dashboard-only start and the receipt warning",
+      "items": [
+        {
+          "item_id": "AR-HO-DASH-START-1",
+          "title": "Bootstrap start answer names its seat and dashboard address",
+          "draft_statement": "The registered Bootstrap success response preserves its actual seat identity and names the dashboard address where the developer continues the setup, reporting a dashboard that does not answer instead of publishing it.",
+          "statement_sha256": "f029a4c3af1010a0ca208c4a161e39e495a17ed7c5082ddf1f131056b12f2583",
+          "applicability": "The success answer of a registered Bootstrap role start, whether the host was already running or was prepared by that call.",
+          "touched_files": [
+            "mcp/src/agents_remember/application/landing_answer_shapes.py",
+            "mcp/src/agents_remember/cli/role_start_answer.py",
+            "mcp/src/agents_remember/models/role_agents.py",
+            "mcp/tests/test_mik_r196_dashboard_address_truth.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-0GPNBS",
+            "from_rev": 1,
+            "to_rev": 2,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "pre_cutoff_target_unseen",
+          "max_cos_vs_train": 0.6558,
+          "max_cos_vs_cutoff": 0.8794,
+          "near_copy_cutoff_ge_094": false
+        },
+        {
+          "item_id": "AR-HO-DASH-START-2",
+          "title": "Unbound role_start refuses with the dashboard pointer",
+          "draft_statement": "A tool server that no AR role launch started refuses `role_start` with `caller-has-no-binding` and a pointer to the dashboard; every free seat, Bootstrap included, starts from the dashboard role launcher, and `role_message` from such a server stays refused.",
+          "statement_sha256": "0a85ee427ad9cd864514405805627c3f97e0c99f9fcc1e7fe2f8bd75134bc013",
+          "applicability": "An unbound tool server calling role_start or role_message, and the dashboard's parentless start selection.",
+          "touched_files": [
+            "mcp/src/agents_remember/application/role_launch_context.py",
+            "mcp/src/agents_remember/cli/paseo_role_caller.py",
+            "mcp/src/agents_remember/cli/paseo_role_start.py",
+            "mcp/src/agents_remember/cli/role_launch_request_rules.py",
+            "mcp/tests/test_mik_r196_bootstrap_delivery.py",
+            "mcp/tests/test_paseo_role_tools_start.py",
+            "skills/l-01-agent-lifecycles/core/authority.md",
+            "skills/l-01-agent-lifecycles/core/launcher.md"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-85VB61",
+            "from_rev": 2,
+            "to_rev": 3,
+            "pre_fams": [
+              "FAM-CR0HHJ"
+            ],
+            "post_fams": [
+              "FAM-CR0HHJ"
+            ],
+            "existing_target_fams": [
+              "FAM-CR0HHJ"
+            ]
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "pre_cutoff_target_unseen",
+          "max_cos_vs_train": 0.7555,
+          "max_cos_vs_cutoff": 0.8533,
+          "near_copy_cutoff_ge_094": false
+        },
+        {
+          "item_id": "AR-HO-DASH-START-3",
+          "title": "Second-copy warning follows the launch receipt",
+          "draft_statement": "A role seat started with a task server carries the receipt-derived warning that it may also load the AR tool server registered in the user's harness, unless the launch's exclusion record or ACP instruction keeps that copy out; a seat with no task server carries no warning.",
+          "statement_sha256": "82cf65f94226fdbead71f0310376d80adf51e7a4fe45b366a223fd571ed01066",
+          "applicability": "A role seat started through the host, judged from the launch receipt's second-copy facts.",
+          "touched_files": [
+            "mcp/src/agents_remember/application/agent_binding.py",
+            "mcp/src/agents_remember/cli/role_launch_outcome.py",
+            "mcp/src/agents_remember/cli/role_launch_second_copy.py",
+            "mcp/src/agents_remember/cli/role_start_answer.py",
+            "mcp/tests/test_paseo_launch_outcomes.py",
+            "mcp/tests/test_role_single_server.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-EMEW6K",
+            "from_rev": 1,
+            "to_rev": 2,
+            "pre_fams": [
+              "FAM-QDEPNF"
+            ],
+            "post_fams": [
+              "FAM-QDEPNF"
+            ],
+            "existing_target_fams": [
+              "FAM-QDEPNF"
+            ]
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "pre_cutoff_target_in_val",
+          "max_cos_vs_train": 0.7112,
+          "max_cos_vs_cutoff": 0.7454,
+          "near_copy_cutoff_ge_094": false
+        },
+        {
+          "item_id": "AR-HO-DASH-START-4",
+          "title": "Second-copy finding follows the launch record",
+          "draft_statement": "The role start's answer says for each agent whether a second copy is loaded, derived from the launch's exclusion record or from its ACP instruction that gives the session the request's servers alone; the first message keeps the sentence on which of the two servers to use only where the copy is not kept out.",
+          "statement_sha256": "4e1b57e2f99f7aac038841d06f96092269e6ca6d4bd879b4126a4e90716db209",
+          "applicability": "Role-start and leaf-seat-set answers and compiled first messages.",
+          "touched_files": [
+            "mcp/src/agents_remember/application/agent_binding.py",
+            "mcp/src/agents_remember/cli/paseo_role_start.py",
+            "mcp/src/agents_remember/cli/role_launch_preparation.py",
+            "mcp/src/agents_remember/cli/role_launch_second_copy.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-HFREW1",
+            "from_rev": 1,
+            "to_rev": 2,
+            "pre_fams": [
+              "FAM-QDEPNF"
+            ],
+            "post_fams": [
+              "FAM-QDEPNF"
+            ],
+            "existing_target_fams": [
+              "FAM-QDEPNF"
+            ]
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "pre_cutoff_target_unseen",
+          "max_cos_vs_train": 0.6779,
+          "max_cos_vs_cutoff": 0.948,
+          "near_copy_cutoff_ge_094": true
+        },
+        {
+          "item_id": "AR-HO-DASH-START-5",
+          "title": "The cold Bootstrap view installs the host and reads its choices",
+          "draft_statement": "On a machine where the host is absent or unreachable, Bootstrap's first launcher view runs the same first-run provision the cold start runs \u2014 the scaffold, the runtime block once and the host \u2014 and then answers with the host's real harness, model, effort and mode catalog; a bridge failure that is not an absent or unreachable runtime provisions nothing.",
+          "statement_sha256": "88a657421d511a41b1af501dcaf321d35eb24b538b833be53b37015c77da0de2",
+          "applicability": "A Bootstrap launcher options request when the host is absent or unreachable, or when its answer holds no real catalog.",
+          "touched_files": [
+            "dashboard/src/cockpit/RoleLauncher.row.test.tsx",
+            "dashboard/src/cockpit/role-launcher/ColdStartNotice.tsx",
+            "dashboard/src/cockpit/roleChatExecutionView.ts",
+            "mcp/src/agents_remember/cli/role_launch_cold.py",
+            "mcp/src/agents_remember/cli/role_launch_routes.py",
+            "mcp/src/agents_remember/kernel/primitives/fresh_host.py",
+            "mcp/tests/test_pnt_sandbox_settings.py",
+            "mcp/tests/test_role_launch_routes.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-XY3SMD",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.7131,
+          "max_cos_vs_cutoff": 0.7208,
+          "near_copy_cutoff_ge_094": false
+        },
+        {
+          "item_id": "AR-HO-DASH-START-6",
+          "title": "Bootstrap starts from the dashboard role launcher",
+          "draft_statement": "The dashboard role launcher offers Bootstrap as a free agent with the same harness, model, effort and mode choices as the other roles, binds no task document and no parent, and starts through the same first-run dispatch and parentless selection table as every free seat.",
+          "statement_sha256": "548c9c3981100227304cb7bb2380501a5d460c0a4213cc306224494ba20455ff",
+          "applicability": "A Bootstrap start from the dashboard role launcher.",
+          "touched_files": [
+            "dashboard/src/cockpit/role-launcher/RoleLauncher.standalone.test.tsx",
+            "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx",
+            "dashboard/src/cockpit/roleLaunchModel.ts",
+            "mcp/src/agents_remember/models/role_launcher.py",
+            "mcp/tests/test_mik_r196_bootstrap_one_call.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-Y9RR2B",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.706,
+          "max_cos_vs_cutoff": 0.7183,
+          "near_copy_cutoff_ge_094": false
+        }
+      ]
+    },
+    {
+      "suite_key": "AR-HO-DEP-L25",
+      "era": "post_cutoff",
+      "commit_sha": "03f25e1ce4d2f7eae597cebad3df89c67b997195",
+      "base_sha": "2d1ca3017e749df202cd9799858b8821fbd94323",
+      "commit_date": "2026-12-01 15:42:50 +0100",
+      "commit_message": "memory(261125-DEP-L25): curate HostPort routing, sync-5/6 anchor heal, and 128/19 catalog counts",
+      "items": [
+        {
+          "item_id": "AR-HO-DEP-L25-1",
+          "title": "The serving tick reads the host through the injected port",
+          "draft_statement": "The serving lifespan reaches usage reads and turn ends through the injected host, imports no bridge module, and the provider-limit layering test asserts both.",
+          "statement_sha256": "ea42a229ed8e8827bb23c9d4eb96884241bc9b79eb6a5c02fceefbe5aae5927f",
+          "applicability": "The serving lifespan's per-tick usage reads and turn-end reads.",
+          "touched_files": [
+            "mcp/src/agents_remember/serving/_app_lifespan.py",
+            "mcp/tests/test_provider_limit_layering.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-310NFF",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.6678,
+          "max_cos_vs_cutoff": 0.6862,
+          "near_copy_cutoff_ge_094": false
+        }
+      ]
+    },
+    {
+      "suite_key": "AR-HO-KNO-COMPACT",
+      "era": "post_cutoff",
+      "commit_sha": "3c2a5ebb9881a2e844e858a4ede8ab85b3df3b63",
+      "base_sha": "071b9d0b744be0802ab3afee65764baab6159547",
+      "commit_date": "2026-12-01 18:50:54 +0100",
+      "commit_message": "Curate knowledge_read optional memoryRoot, compact defaults, bounded compact records, and crew hint updates",
+      "items": [
+        {
+          "item_id": "AR-HO-KNO-COMPACT-1",
+          "title": "impact and dependent default to compact=true via shared effective_compact",
+          "draft_statement": "impact and dependent answer compact by default, an explicit compact=false returns the full shape, and the impact continuation digest binds the resolved boolean.",
+          "statement_sha256": "e39a15fa9beca5da9d77dba451141167899ddfd9a32c3fd4eb3579bc3eede2d6",
+          "applicability": "All knowledge_read view dispatchers reading ReadToolRequest.compact (impact, search, dependent, and record).",
+          "touched_files": [
+            "mcp/src/agents_remember/application/knowledge_queries.py",
+            "mcp/src/agents_remember/mcp/tools/knowledge_views/marks_rows.py",
+            "mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py",
+            "mcp/tests/test_knowledge_read_defaults.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-32YB23",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-ZPQR9K"
+            ],
+            "existing_target_fams": [
+              "FAM-ZPQR9K"
+            ]
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.6241,
+          "max_cos_vs_cutoff": 0.6588,
+          "near_copy_cutoff_ge_094": false
+        },
+        {
+          "item_id": "AR-HO-KNO-COMPACT-2",
+          "title": "Tier-1 role capsules cue knowledge_read views and batching within ceilings",
+          "draft_statement": "All eight non-Bootstrap roles name knowledge_read and their role-appropriate views (including Reviewer's single code-lane impact sweep over changed files with compact default plus memory-lane dependent(staleOnly=true), and Curator's batched recordIds up to 25 in records) in Tier-1 capsules within all 37 compiled capsule ceilings and all wire token ceilings without touching Bootstrap, core/every-role.md, or shared operations/coordination.md.",
+          "statement_sha256": "9ed9fbcde72f5e3af4583c84eb7dabb164d9b4c0d385d445cda1e62cd087d2b0",
+          "applicability": "Tier-1 role capsules for Architect, Orchestrator, Manager, Worker, Reviewer, Investigator, Curator, and Consolidator.",
+          "touched_files": [
+            "mcp/tests/test_l84_unique_detail_pointers.py",
+            "mcp/tests/test_role_wire_token_budgets.py",
+            "skills/l-01-agent-lifecycles/operations/closeout.md",
+            "skills/l-01-agent-lifecycles/operations/consolidation.md",
+            "skills/l-01-agent-lifecycles/operations/curation.md",
+            "skills/l-01-agent-lifecycles/operations/planning.md",
+            "skills/l-01-agent-lifecycles/roles/architect.md",
+            "skills/l-01-agent-lifecycles/roles/consolidator.md",
+            "skills/l-01-agent-lifecycles/roles/curator.md",
+            "skills/l-01-agent-lifecycles/roles/investigator.md",
+            "skills/l-01-agent-lifecycles/roles/manager.md",
+            "skills/l-01-agent-lifecycles/roles/orchestrator.md",
+            "skills/l-01-agent-lifecycles/roles/reviewer.md",
+            "skills/l-01-agent-lifecycles/roles/worker.md"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-4BJMGY",
+            "from_rev": 1,
+            "to_rev": 2,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "pre_cutoff_target_unseen",
+          "max_cos_vs_train": 0.7343,
+          "max_cos_vs_cutoff": 0.9525,
+          "near_copy_cutoff_ge_094": true
+        },
+        {
+          "item_id": "AR-HO-KNO-COMPACT-3",
+          "title": "record(compact=true) bounds large records inside 5,000 tokens in tool layer",
+          "draft_statement": "record(compact=true) keeps a large record's identities, paths, locators and currentness states while bounding its timeline and list sections inside the 5,000-token answer bound.",
+          "statement_sha256": "adc95ad0c40359cc182b4998e11ffd1e332121dd1b641132d2224ab2dae735d6",
+          "applicability": "Mounted knowledge_read view='record' when effective_compact resolves True, covering invariant, family, and dependent records.",
+          "touched_files": [
+            "mcp/src/agents_remember/mcp/tools/knowledge.py",
+            "mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py",
+            "mcp/tests/test_knowledge_read_defaults.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-7VSV2E",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [
+              "FAM-ZPQR9K"
+            ],
+            "existing_target_fams": [
+              "FAM-ZPQR9K"
+            ]
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.6775,
+          "max_cos_vs_cutoff": 0.6852,
+          "near_copy_cutoff_ge_094": false
+        },
+        {
+          "item_id": "AR-HO-KNO-COMPACT-4",
+          "title": "knowledge_read serves bounded impact, search, records, dependent, compact record",
+          "draft_statement": "knowledge_read serves bounded impact (compact by default), search, verbatim batch records (with inline staleAnchors when stale > 0), dependent (compact by default, preserving explicit compact=false), and bounded record(compact=true) views that satisfy their token budgets and field contracts.",
+          "statement_sha256": "cf58960f89cd61ac35a7037e37a9812eebdbab2defff3f7a3ba65fff56029a2d",
+          "applicability": "Drafting, verification, and large-record queries served by knowledge_read views impact, search, records, dependent, and record(compact=true).",
+          "touched_files": [
+            "mcp/src/agents_remember/application/knowledge_impact.py",
+            "mcp/src/agents_remember/application/knowledge_queries.py",
+            "mcp/src/agents_remember/application/knowledge_reader/marks_compact.py",
+            "mcp/src/agents_remember/application/knowledge_reader/records_batch.py",
+            "mcp/src/agents_remember/application/knowledge_search.py",
+            "mcp/tests/test_kno_r07_knowledge_queries.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-FM7P08",
+            "from_rev": 1,
+            "to_rev": 2,
+            "pre_fams": [
+              "FAM-ZPQR9K"
+            ],
+            "post_fams": [
+              "FAM-ZPQR9K"
+            ],
+            "existing_target_fams": [
+              "FAM-ZPQR9K"
+            ]
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "pre_cutoff_target_unseen",
+          "max_cos_vs_train": 0.7307,
+          "max_cos_vs_cutoff": 0.9731,
+          "near_copy_cutoff_ge_094": true
+        },
+        {
+          "item_id": "AR-HO-KNO-COMPACT-5",
+          "title": "knowledge_read keeps minimal selectors, optional memoryRoot, 500-char desc",
+          "draft_statement": "knowledge_read remains one read-only MCP tool with minimal selector parameters (placing view before optional memoryRoot resolved from contractPath or repo_id, and nullable compact: bool | None = None alongside KNO-L5's masterId and KNO-R07's eight selectors with zero added parameters) within CAP-L4 role byte budgets and the 500-character raw description ceiling, with its tool-answer exception at 5,000 tokens.",
+          "statement_sha256": "33984e983ad9caacd79279b91d334860398b8a0aff3bf6db124f2d479b5b672a",
+          "applicability": "Mounted MCP knowledge_read registration, role tool schemas, and tool-answer token budgets.",
+          "touched_files": [
+            "mcp/src/agents_remember/mcp/registration/knowledge.py",
+            "mcp/src/agents_remember/models/tools/tool_answer.py",
+            "mcp/tests/test_kno_r07_knowledge_queries.py",
+            "mcp/tests/test_role_tool_scope.py",
+            "mcp/tests/test_tool_descriptions.py"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-KTGZFV",
+            "from_rev": 2,
+            "to_rev": 3,
+            "pre_fams": [
+              "FAM-ZPQR9K"
+            ],
+            "post_fams": [
+              "FAM-ZPQR9K"
+            ],
+            "existing_target_fams": [
+              "FAM-ZPQR9K"
+            ]
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "pre_cutoff_target_in_train",
+          "max_cos_vs_train": 0.9632,
+          "max_cos_vs_cutoff": 0.9632,
+          "near_copy_cutoff_ge_094": true
+        },
+        {
+          "item_id": "AR-HO-KNO-COMPACT-6",
+          "title": "Optional memoryRoot via contractPath or repo_id with leaf-enclosure guard",
+          "draft_statement": "knowledge_read resolves memoryRoot from contractPath or a configured repo_id when it is omitted, and refuses a bare repo_id inside a leaf enclosure so a leaf seat never reads the official memory tree.",
+          "statement_sha256": "4445a1a7741dc344ac27f2c843ed3e354708ca2d324b7eafa526b34117aff2d5",
+          "applicability": "knowledge_read calls via MCP or direct Python ReadToolRequest when memoryRoot is omitted or explicitly supplied.",
+          "touched_files": [
+            "mcp/src/agents_remember/application/knowledge_read_defaults.py",
+            "mcp/tests/test_knowledge_read_defaults.py"
+          ],
+          "historical_truth": {
+            "action": "MINT_NEW",
+            "inv_id": "INV-XBFEEQ",
+            "from_rev": null,
+            "to_rev": 1,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "new_mint_no_target",
+          "max_cos_vs_train": 0.7725,
+          "max_cos_vs_cutoff": 0.8543,
+          "near_copy_cutoff_ge_094": false
+        },
+        {
+          "item_id": "AR-HO-KNO-COMPACT-7",
+          "title": "Tier-2 references and templates document knowledge_read defaults and views",
+          "draft_statement": "Tier-2 knowledge references, plan-review criteria, curator family obligations, and brief/impact templates document all eleven knowledge_read views, optional memoryRoot (contractPath for leaf seats, repo_id for official trees), default compact=true on impact and dependent (explicit compact=false for full guarantees, familySiblings, or moved-link receipt rows), bounded record(compact=true), single impact sweeps, batched recordIds (up to 25), and role-scoped anti-overreach boundaries while preserving that retrieved claims never replace reading code or running tests.",
+          "statement_sha256": "f8b94179623500ca803354c974b0fa841a56188007bbfb3be21ac654ffbbf3e7",
+          "applicability": "Tier-2 knowledge references (commands.md, use.md), plan-review criteria, curator family-obligations detail, and impact/manager/curator brief templates.",
+          "touched_files": [
+            "mcp/tests/test_instruction_consistency.py",
+            "mcp/tests/test_role_capsule_manifest_edges.py",
+            "skills/l-01-agent-lifecycles/criteria/plan-review.md",
+            "skills/l-01-agent-lifecycles/reference/curator/family-obligations.md",
+            "skills/l-01-agent-lifecycles/reference/knowledge/commands.md",
+            "skills/l-01-agent-lifecycles/reference/knowledge/use.md",
+            "skills/l-01-agent-lifecycles/templates/curator-brief.md",
+            "skills/l-01-agent-lifecycles/templates/impact-analysis.md",
+            "skills/l-01-agent-lifecycles/templates/manager-brief.md"
+          ],
+          "historical_truth": {
+            "action": "UPDATE_EXISTING",
+            "inv_id": "INV-YSQJ5K",
+            "from_rev": 1,
+            "to_rev": 2,
+            "pre_fams": [],
+            "post_fams": [],
+            "existing_target_fams": []
+          },
+          "dedup_first_per_inv": true,
+          "target_origin": "pre_cutoff_target_unseen",
+          "max_cos_vs_train": 0.7507,
+          "max_cos_vs_cutoff": 0.8827,
+          "near_copy_cutoff_ge_094": false
+        }
+      ]
+    }
+  ],
+  "verified_against_dataset": "/home/firefox/projects/ar-coordination/experiments/decision-model/datasets/dataset_v4.1/all_records.json",
+  "verified_against_dataset_sha256": "d161c9b8b5d56e2510fd7907289ca8dd8584e328deac508aef76d20db95757eb",
+  "target_origin_counts": {
+    "post_cutoff_target": 1,
+    "new_mint_no_target": 15,
+    "pre_cutoff_target_unseen": 6,
+    "pre_cutoff_target_in_val": 1,
+    "pre_cutoff_target_in_train": 1
+  }
+}

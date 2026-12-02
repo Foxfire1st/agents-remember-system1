@@ -1,0 +1,10 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-ZPQR9K",
+  "item_id": "AR-HO-KNO-COMPACT-5",
+  "reasoning": "Candidate AR-HO-KNO-COMPACT-5 updates existing invariant INV-KTGZFV (belonging to live family FAM-ZPQR9K) by explicitly incorporating optional memoryRoot resolution and nullable compact parameters alongside minimal selectors while preserving the 500-character description ceiling and 5,000-token tool-answer exception.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": "INV-KTGZFV"
+}

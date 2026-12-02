@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-4ZNEN9",
+  "item_id": "AR-HO-LRL-BUDGET-5",
+  "reasoning": "No existing live invariant governs recording served masters in a bounded sidecar on cache reuse and builds. It joins FAM-4ZNEN9 (Exact live reviewer reuse) as a new distinct rule ensuring multi-master attribute accounting for shared knowledge indexes.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

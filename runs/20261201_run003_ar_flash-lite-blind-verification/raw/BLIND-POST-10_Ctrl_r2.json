@@ -1,0 +1,104 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-1",
+      "reasoning": "No live invariant in the snapshot covers certification profile lock digests spanning both runtime lock files; verified against snapshot invariant set.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-2",
+      "reasoning": "No live invariant in the snapshot governs sidebar panel collapse via separator drag past the collapse threshold; verified against snapshot invariant set.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-3",
+      "reasoning": "No live invariant in the snapshot mandates that Panda 2 configuration explicitly name both preset packages; verified against snapshot invariant set.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-4",
+      "reasoning": "No live invariant in the snapshot covers selecting Coverage.py ctrace core for Python test runs on CPython 3.14; verified against snapshot invariant set.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-5",
+      "reasoning": "No live invariant in the snapshot specifies the precise version resolutions for the dashboard's six named Node dependencies; verified against snapshot invariant set.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-6",
+      "reasoning": "No live invariant in the snapshot covers dashboard test bootstrap restoration of jsdom Storage when Node defines shadowing accessors; verified against snapshot invariant set.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-7",
+      "reasoning": "No live invariant in the snapshot specifies reading the explainer Playwright version at import from a generated package-data lock; verified against snapshot invariant set.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-8",
+      "reasoning": "No live invariant in the snapshot governs callers catching host-neutral failure bases rather than adapter-specific ones; verified against snapshot invariant set.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-9",
+      "reasoning": "No live invariant in the snapshot mandates that tool call log records carry ordered phase durations; verified against snapshot invariant set.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-POST-10-10",
+      "reasoning": "No live invariant in the snapshot specifies fast hook and guard test failures on a stale Playwright carrier; verified against snapshot invariant set.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "UNGROUPED",
+  "family_id": null,
+  "item_id": "RH-HO-R05-4",
+  "reasoning": "No existing invariant in the snapshot covers the VitePress site configuration, MathJax 3 SVG math, configurable VITEPRESS_BASE, editorial light palette tokens, or the four script-off-readable Vue components (ConceptHover, ConceptReveal, VerificationBanner, ZoomTabs). Therefore, RH-HO-R05-4 is minted as a new standalone invariant.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

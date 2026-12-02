@@ -1,0 +1,10 @@
+{
+  "action": "MINT_NEW",
+  "effect": "introduce",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-AW30YS",
+  "item_id": "AR-HO-DASH-START-6",
+  "reasoning": "The candidate invariant introduces a new rule regarding Bootstrap starting from the dashboard role launcher as a free agent with matching choice composition and selector behavior, which is not owned by any existing invariant. It joins the existing family FAM-AW30YS covering compact launcher controls and preserves information. Verified via live snapshot invariants INV-63Z0MN, INV-3DKC7T, and family FAM-AW30YS.",
+  "secondary_target_inv_ids": [],
+  "target_inv_id": null
+}

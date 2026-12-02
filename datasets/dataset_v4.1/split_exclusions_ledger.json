@@ -1,0 +1,942 @@
+[
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-115RDW8H",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L177.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-115RDW8H__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-115RDW8H",
+    "from_rev": 3,
+    "to_rev": 4,
+    "history_file": "260928-MIK-L89.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-115RDW8H__3to4"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-2K9NMR",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L57.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-2K9NMR__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-2MWAYK",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L96.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-2MWAYK__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-3NAQA6",
+    "from_rev": 3,
+    "to_rev": 4,
+    "history_file": "260928-MIK-L202.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-3NAQA6__3to4"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-48203N",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261112-BUG-L9.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-48203N__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-4E130M",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L76.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-4E130M__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-5PPM67",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L168.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-5PPM67__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-5PPM67",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L168-attempt-2.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-5PPM67__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-6S505X",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L200.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-6S505X__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-74578B97",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L57.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-74578B97__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-7TMGB0",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L174.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-7TMGB0__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-7VGMWY",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261112-BUG-L33.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-7VGMWY__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-8BYGSPZF",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L168.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-8BYGSPZF__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-8CNH3X",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261112-KNO-L8.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-8CNH3X__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-8P06Y0",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L140.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-8P06Y0__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-9NCBGQSY",
+    "from_rev": 3,
+    "to_rev": 4,
+    "history_file": "260928-MIK-L37-attempt-2.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-9NCBGQSY__3to4"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-9NCBGQSY",
+    "from_rev": 4,
+    "to_rev": 5,
+    "history_file": "260928-MIK-L26.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-9NCBGQSY__4to5"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-9XEW06",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L96.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-9XEW06__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-9ZKYWQ",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L86.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-9ZKYWQ__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-9ZKYWQ",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L104.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-9ZKYWQ__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-AJKQV2",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261112-BUG-L58.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-AJKQV2__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-AY7A8V",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L89.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-AY7A8V__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-B37MWR",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L186.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-B37MWR__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-BMFR2T",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L89.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-BMFR2T__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-C4PDDP",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L200.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-C4PDDP__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-CD2A7H",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L200.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-CD2A7H__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-D0QATN",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L75.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-D0QATN__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-D0QATN",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L140.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-D0QATN__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-D0QATN",
+    "from_rev": 3,
+    "to_rev": 4,
+    "history_file": "261112-BUG-L62.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-D0QATN__3to4"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-D91D5G",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L82.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-D91D5G__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-DEDX8T",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L89.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-DEDX8T__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-DMAS27",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L162.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-DMAS27__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-DY0898",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261125-DEP-L3.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-DY0898__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-DZB7MC",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L53.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-DZB7MC__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-E27J2R",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261112-BUG-L20.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-E27J2R__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-E27J2R",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "261112-BUG-L32.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-E27J2R__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-EA9XDB",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261112-BUG-L12.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-EA9XDB__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-EF52CQ",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L57.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-EF52CQ__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-EJ38J1",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261112-BUG-L62.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-EJ38J1__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-EZ8QKFX6",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L57.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-EZ8QKFX6__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-F0WP8H",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L54.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-F0WP8H__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-F0WP8H",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L193.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-F0WP8H__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-F0WP8H",
+    "from_rev": 3,
+    "to_rev": 4,
+    "history_file": "260928-MIK-L202.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-F0WP8H__3to4"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-H1BCMX",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L183.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-H1BCMX__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-H1BCMX",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "261112-BUG-L15.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-H1BCMX__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-HC2KB7",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L57.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-HC2KB7__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-JV7S6Y",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261112-BUG-L58.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-JV7S6Y__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-KBXRZC",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L57.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-KBXRZC__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-KKJYVB40",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L86.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-KKJYVB40__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-KSCJ1Q",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L140.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-KSCJ1Q__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-KSCJ1Q",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "261112-BUG-L62.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-KSCJ1Q__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-KYKYPR",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261112-KNO-L5.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-KYKYPR__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-MC654E0T",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L57.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-MC654E0T__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-MC654E0T",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L89.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-MC654E0T__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-MCVSM81V",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L86.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-MCVSM81V__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-N9D91D",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L112.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-N9D91D__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-N9D91D",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "261112-BUG-L31.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-N9D91D__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-N9D91D",
+    "from_rev": 3,
+    "to_rev": 4,
+    "history_file": "261124-CAP-L1.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-N9D91D__3to4"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-NSG0D4",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L86.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-NSG0D4__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-NZ27V7",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "261125-DEP-L4.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-NZ27V7__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-P0643N",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261125-DEP-L5.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-P0643N__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-PB6BZ0",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261125-DEP-L2.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-PB6BZ0__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-PPGGTW",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L109.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-PPGGTW__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-Q2VTFP",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L54.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-Q2VTFP__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-Q2VTFP",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L193.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-Q2VTFP__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-QQ8TQ7",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261112-KNO-L11.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-QQ8TQ7__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-RBJQVS",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L54.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-RBJQVS__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-RBJQVS",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L193.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-RBJQVS__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-RBJQVS",
+    "from_rev": 3,
+    "to_rev": 4,
+    "history_file": "260928-MIK-L202.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-RBJQVS__3to4"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-RTQCXN",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261112-KNO-L5.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-RTQCXN__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-S34RA5",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L89.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-S34RA5__1to2"
+  },
+  {
+    "kind": "r1_scope_hijack_or_revert_drop",
+    "inv_id": "INV-S545PW",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L89.json",
+    "r1_pair_id": "V4-TRN-0334",
+    "reason": "Scope hijack (cos=0.4622, overlap=0.078): L37 disclosure rule replaced by unrelated identifier-grouping cardinality rule.",
+    "key": "INV-S545PW__2to3"
+  },
+  {
+    "kind": "r1_scope_hijack_or_revert_drop",
+    "inv_id": "INV-SJ6T7P",
+    "from_rev": 3,
+    "to_rev": 4,
+    "history_file": "261125-DEP-L2.json",
+    "r1_pair_id": "V4-TRN-0338",
+    "reason": "Exact (B, A) revert duplicate of INV-SJ6T7P rev 2->3 inside validation; deduplicated.",
+    "key": "INV-SJ6T7P__3to4"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-T0EWDB7H",
+    "from_rev": 3,
+    "to_rev": 4,
+    "history_file": "260928-MIK-L57.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-T0EWDB7H__3to4"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-VPXD65",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261112-BUG-L58.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-VPXD65__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-VWRJR7",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261112-BUG-L52.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-VWRJR7__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-WQZ2WFCN",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L86.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-WQZ2WFCN__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-WR2WAJ",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L89.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-WR2WAJ__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-X5E9WH",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L96.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-X5E9WH__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-XG226D",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261112-BUG-L33.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-XG226D__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-XJ42YM",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L168.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-XJ42YM__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-XN0FG8",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L54.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-XN0FG8__2to3"
+  },
+  {
+    "kind": "r1_scope_hijack_or_revert_drop",
+    "inv_id": "INV-XZYGEB",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L184.json",
+    "r1_pair_id": "V4-TRN-0394",
+    "reason": "2/3 drop (Opus + Riemann): general task-status table replaced by narrow paused-timer tooltip rule (keep rev 1->2 V4R2-TRN-0311 as 1).",
+    "key": "INV-XZYGEB__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-Y7WR54",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L140.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-Y7WR54__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-YEQENJ",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "261112-BUG-L60.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-YEQENJ__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-YFAHQM",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L140.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-YFAHQM__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-Z3DDAX",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L54.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-Z3DDAX__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-Z3DDAX",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L193.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-Z3DDAX__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-Z3DDAX",
+    "from_rev": 3,
+    "to_rev": 4,
+    "history_file": "260928-MIK-L202.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-Z3DDAX__3to4"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-ZD9BK1",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L76.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-ZD9BK1__1to2"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-ZD9BK1",
+    "from_rev": 2,
+    "to_rev": 3,
+    "history_file": "260928-MIK-L88.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-ZD9BK1__2to3"
+  },
+  {
+    "kind": "val_live_pinned_transition_exclusion",
+    "inv_id": "INV-ZNXX7H",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L174.json",
+    "in_val_live_active_ids": true,
+    "reason": "Excluded from train/val_hist to guarantee overlap(val_hist, val_live) == 0 and overlap(train, val_live) == 0.",
+    "key": "INV-ZNXX7H__1to2"
+  },
+  {
+    "kind": "r1_scope_hijack_or_revert_drop",
+    "inv_id": "INV-ZPHKZB",
+    "from_rev": 1,
+    "to_rev": 2,
+    "history_file": "260928-MIK-L183.json",
+    "r1_pair_id": "V4-TRN-0425",
+    "reason": "2/3 drop (Opus + Riemann): retained-asset evidence retention replaced by part-map duplicate/membership schema check.",
+    "key": "INV-ZPHKZB__1to2"
+  }
+]

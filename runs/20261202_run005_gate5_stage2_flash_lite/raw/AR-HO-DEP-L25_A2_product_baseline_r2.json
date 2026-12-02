@@ -1,0 +1,16 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-FD58VB",
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "INV-QBWBNV establishes that a layer never imports upward with serving layer declared ports and composition root bindings, while INV-2PVK9H, INV-JDZG62, and INV-KM9V3K under family FAM-FD58VB govern the serving lifespan provider limits, usage reads through injected host ports, and test-asserted layering. Thus AR-HO-DEP-L25-1 updates existing invariant INV-QBWBNV while joining family FAM-FD58VB.",
+      "secondary_target_inv_ids": [
+        "INV-QBWBNV"
+      ],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ]
+}

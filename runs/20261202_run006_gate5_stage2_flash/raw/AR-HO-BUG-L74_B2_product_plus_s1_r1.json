@@ -1,0 +1,24 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-BUG-L74-1",
+      "reasoning": "No existing live invariant owns server-child termination for the native stdio memory test: INV-FZY2XS governs workload completeness and memory/growth bounds, INV-HHZP57 (in FAM-TYKA3T) governs the dashboard reviewer's worklist child, and INV-0ZEX0D/INV-2S0FEY/INV-W4XGR4 (in FAM-TG3WK0) govern selector loops, reader protocol waits, and tool sweep budgets. No existing live family (including FAM-TG3WK0, FAM-3FTGSA, FAM-98S8TF, or FAM-CAG581) covers the native stdio memory test driver's subprocess lifecycle, so this belongs with AR-HO-BUG-L74-2 in a new family covering bounded, leak-free native stdio test server execution.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-BUG-L74-2",
+      "reasoning": "No existing live invariant governs the 1800s session, 300s call, and 60s initialize deadlines or stage-named expiry failures of the native stdio memory test: INV-FZY2XS checks 3-cycle completion and memory limits, INV-HYYYX5 checks 4,000-token tree-view paging, and INV-2S0FEY/INV-W4XGR4 (in FAM-TG3WK0) govern the separate reader protocol exercise and entry-point sweep. Because no live family covers the native stdio memory regression's subprocess lifecycle, this belongs with AR-HO-BUG-L74-1 in a new family pairing bounded session/call timeouts with guaranteed child cleanup.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

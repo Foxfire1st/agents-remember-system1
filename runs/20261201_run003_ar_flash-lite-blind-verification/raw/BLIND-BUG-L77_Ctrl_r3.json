@@ -1,0 +1,54 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L77-1",
+      "reasoning": "No existing live invariant covers the acceptance relay paragraph rules for notifying the waiting owner, so this rule is minted as a new invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L77-2",
+      "reasoning": "Clarifies existing live invariant INV-1ZKP4R by detailing the exact conditions under which the Paseo plugin sends a parent a line about a child'\\''s turn end.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L77-3",
+      "reasoning": "Existing live invariant INV-1ZKP4R already fully guarantees the silent role-agent turn-end notification and wake policy.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-1ZKP4R"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L77-4",
+      "reasoning": "No existing live invariant governs the logging requirement that turn ends yielding no parent line still write a row to turn-ends.jsonl with parentLine 'none', requiring a new invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "BLIND-BUG-L77-5",
+      "reasoning": "Existing live invariant INV-CAAWDR already fully covers declared helper and background wait checks and their cap.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-CAAWDR"
+    }
+  ]
+}

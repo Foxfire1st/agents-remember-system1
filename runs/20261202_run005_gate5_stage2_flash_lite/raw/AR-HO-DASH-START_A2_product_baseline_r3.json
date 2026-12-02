@@ -1,0 +1,64 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-0TR1G5",
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "Verified against existing live invariant INV-0GPNBS which guarantees the Bootstrap success response structure and dashboard/chat continuation.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "Verified against existing live invariant INV-85VB61 which governs unbound role_start and role_message refusal.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "Verified against existing live invariant INV-HFREW1 which governs second-copy warnings and exclusion record derivation.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-HFREW1"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-RT2XDA",
+      "item_id": "AR-HO-DASH-START-4",
+      "reasoning": "Verified against existing live invariant INV-RTQCXN which governs role_start_set deferred held seats and replacement behavior.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-RTQCXN"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N6S3XT",
+      "item_id": "AR-HO-DASH-START-5",
+      "reasoning": "Verified against existing live invariant INV-JV7S6Y which governs eager launch and held-seat open binding confirmation and retries.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-JV7S6Y"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-N6S3XT",
+      "item_id": "AR-HO-DASH-START-6",
+      "reasoning": "Verified against existing live invariant INV-VD1BVN and peer members of FAM-N6S3XT regarding seat identity and mismatch turn-end handling.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VD1BVN"
+    }
+  ]
+}

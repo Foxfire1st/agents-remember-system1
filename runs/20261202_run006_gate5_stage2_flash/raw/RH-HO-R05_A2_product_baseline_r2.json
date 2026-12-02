@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-1",
+      "reasoning": "No live invariant in the snapshot governs .github/workflows/quality.yml site-build-check, .gitignore exclusions for generated site/docs outputs, or splitting GitHub Pages deployment to ar-rh-proof-skeleton; INV-H9CTX9 only covers rh-validate packaging and scripts/check-quality.sh parity. Existing families FAM-AWJSBW, FAM-ZD4QRG, and FAM-S1B3TM cover Phase 0 audit, Phase 1 extraction, and validation, so this item should be minted as new and grouped into a new static-site compilation and VitePress deployment family alongside RH-HO-R05-2, RH-HO-R05-3, and RH-HO-R05-4.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-2",
+      "reasoning": "No live invariant covers Markdown compilation transforms in src/rh_pipeline/site/markdown_transforms.py; INV-9NDAGK (in FAM-S1B3TM) governs read-only directive resolution and Level-1 jargon validation in src/rh_pipeline/validate/jargon.py, which is a distinct lifecycle phase. Mint as new and propose a new static-site compilation and VitePress deployment family together with RH-HO-R05-1, RH-HO-R05-3, and RH-HO-R05-4.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-3",
+      "reasoning": "No live invariant owns compile_site, rh-build-site in pyproject.toml, or atomic VitePress page rendering and stale-file pruning; INV-01DVB3 (FAM-ZD4QRG), INV-7MVB06 (FAM-AWJSBW), and INV-H9CTX9 (FAM-S1B3TM) govern separate CLI entry points (rh-extract, rh-audit, rh-validate) and remain valid without conflict. Mint as new and propose a new static-site compilation and VitePress deployment family together with RH-HO-R05-1, RH-HO-R05-2, and RH-HO-R05-4.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "RH-HO-R05-4",
+      "reasoning": "No live invariant in the snapshot covers VitePress configuration, build-time MathJax 3 SVG rendering, light-monograph CSS tokens, or the VerificationBanner, ConceptReveal, ConceptHover, and ZoomTabs Vue components under site/, and none of FAM-AWJSBW, FAM-S1B3TM, or FAM-ZD4QRG covers the static-site frontend shell. Mint as new and propose a new static-site compilation and VitePress deployment family alongside RH-HO-R05-1, RH-HO-R05-2, and RH-HO-R05-3.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "While INV-H9CTX9, INV-9NDAGK, INV-ZN8F2W, and INV-T2XTNN govern the rh-validate CLI and validator mechanics and INV-VGNZKV governs the VitePress shell (including 56-slug sidebar alignment), no live invariant owns the paired-memory live corpus regression contract requiring zero run_memory_checks findings, preserved Stage 05-07 thesis anchors and exact Level-1 ledger tokens, and 56-card sidebar alignment together without conflicting with any existing invariant. Neither FAM-S1B3TM (validator suite rules) nor FAM-033QTE (Phase 4 site compiler and VitePress theme) has a guarantee covering Stage 05-07 content anchors/tokens alongside both validation and config.mts sidebar alignment, so RH-HO-L13b-1 should be minted as UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ]
+}

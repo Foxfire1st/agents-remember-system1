@@ -1,0 +1,12 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-FD58VB",
+  "item_id": "AR-HO-DEP-L25-1",
+  "reasoning": "Candidate draft AR-HO-DEP-L25-1 strengthens existing invariant INV-QBWBNV by detailing the serving lifespan per-tick usage reads and turn-end reads through the injected port with provider-limit layering test coverage. It belongs to live family FAM-FD58VB governing early limit resets and window-scoped suppressions.",
+  "secondary_target_inv_ids": [
+    "INV-QBWBNV"
+  ],
+  "target_inv_id": "INV-QBWBNV"
+}

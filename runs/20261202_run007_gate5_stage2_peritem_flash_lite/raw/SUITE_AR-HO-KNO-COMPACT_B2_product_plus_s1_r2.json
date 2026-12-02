@@ -1,0 +1,77 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-1",
+      "reasoning": "The candidate draft updates the existing guarantee owned by INV-FM7P08 and FAM-ZPQR9K concerning compact defaults and shared effective_compact handling across knowledge_read impact, search, dependent, and record views. Therefore, we use UPDATE_EXISTING targeting INV-FM7P08, join existing family FAM-ZPQR9K, and clarify how effective_compact binds the resolved boolean across views.",
+      "secondary_target_inv_ids": [
+        "INV-DGH0R7",
+        "INV-SDDMXE"
+      ],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-2",
+      "reasoning": "Candidate AR-HO-KNO-COMPACT-2 updates existing live invariant INV-4BJMGY to explicitly incorporate role-appropriate views for Reviewer and Curator (batched recordIds up to 25 and impact sweeps). Since INV-4BJMGY is ungrouped in the snapshot, the updated invariant remains UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4BJMGY"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-3",
+      "reasoning": "Candidate draft AR-HO-KNO-COMPACT-3 clarifies the mechanics of record(compact=true) within knowledge_read, complementing existing live invariants INV-FM7P08 and INV-KTGZFV under live family FAM-ZPQR9K.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-4",
+      "reasoning": "Existing live invariant INV-FM7P08 in family FAM-ZPQR9K already owns this exact core guarantee regarding knowledge_read query views (impact, search, records, and dependent), and the draft clarifies compact default rules and explicit compact=false preservation.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-5",
+      "reasoning": "Updates existing live invariant INV-KTGZFV within live family FAM-ZPQR9K to reflect the refined parameter ordering (view before optional memoryRoot) and nullable compact parameter for knowledge_read within existing bounds.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-KTGZFV"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-TBXG7G",
+      "item_id": "AR-HO-KNO-COMPACT-6",
+      "reasoning": "Candidate AR-HO-KNO-COMPACT-6 clarifies and refines existing live invariant INV-4NNXH1 in family FAM-TBXG7G by specifying that knowledge_read resolves memoryRoot from contractPath or a configured repo_id when omitted, while refusing a bare repo_id inside a leaf enclosure.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4NNXH1"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-7",
+      "reasoning": "The draft revises and expands existing live invariant INV-YSQJ5K, which already owns the guarantee that Tier-2 references and templates document knowledge_read defaults and views. It joins live family FAM-ZPQR9K, which covers knowledge_read query views and reference documentation.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-YSQJ5K"
+    }
+  ]
+}

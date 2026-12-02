@@ -1,0 +1,12 @@
+{
+  "action": "UPDATE_EXISTING",
+  "effect": "strengthen",
+  "family_action": "JOIN_EXISTING",
+  "family_id": "FAM-TBXG7G",
+  "item_id": "AR-HO-KNO-COMPACT-6",
+  "reasoning": "Candidate draft AR-HO-KNO-COMPACT-6 refines knowledge_read memoryRoot resolution from contractPath or repo_id and leaf-enclosure guarding. It builds directly upon and strengthens live invariant INV-4NNXH1 within family FAM-TBXG7G (Automatic code-tree pairing and working-tree propagation).",
+  "secondary_target_inv_ids": [
+    "INV-4NNXH1"
+  ],
+  "target_inv_id": "INV-4NNXH1"
+}
