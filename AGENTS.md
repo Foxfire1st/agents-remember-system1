@@ -82,9 +82,10 @@ An independent cold review + a clean blind re-run exposed **10 concrete failures
 
 ## Directory Ownership Layout
 
-Every file inside `experiments/decision-model/` belongs in one clear home:
+Every file inside `/home/firefox/projects/agents-remember-system1/` belongs in one clear home:
 
-- `src/preflight/` — active System-1 inference engines (`curator_preflight_v2.py`, `curator_preflight_onnx.py`)
+- `tasks/` — versioned strategy plans & revisions (`NNN-plan-vM-<slug>.md`)
+- `src/preflight/` — active System-1 inference engines (`curator_preflight_v41.py`, `curator_preflight_v2.py`, `curator_preflight_onnx.py`)
 - `src/training/` — active model training & data-mining code
 - `src/export/` — model export (`fp16`, ONNX) & CPU/GPU hardware benchmarks
 - `src/eval/` — run scaffolding (`new_run.py`), shared strict scorer, & ancestry leakage checker
