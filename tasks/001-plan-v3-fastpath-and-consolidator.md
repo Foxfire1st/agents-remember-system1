@@ -1,7 +1,7 @@
 # Plan 001 (v3) — Consolidator-First System 1, Rubric-Clean Calibration & Batched Fast-Path Evaluation
 
 - **Date:** `2026-12-02`
-- **Status:** **`Active` (Ratified by Unanimous Architect Consensus — 3/3 `AGREE`: Opus `13432227`, Riemann `98c9ab3e`, DeepSeek `6697d147`)**
+- **Status:** **`Active` (Track A Whole-Memory Consolidator Active; Track B Frozen/Superseded by [Plan 002 v1](002-plan-v1-diff-to-dossier-curator.md) per `D1140` same-lock amendment — Ratified 3/3 `AGREE`: Opus `13432227`, Riemann `98c9ab3e`, DeepSeek `6697d147`)**
 - **Supersedes:** [v2](001-plan-v2-fastpath-and-consolidator.md) (v1 & v2 preserved unchanged as historical record)
 - **Grounded in:**
   - Phase 1 + Track A Empirical Findings: [`research/03-phase1-and-track-a-empirical-findings.md`](../research/03-phase1-and-track-a-empirical-findings.md)
@@ -101,7 +101,10 @@ Before touching any training script or weights, execute and commit **three manda
 
 ---
 
-## 5. Phase 4 Track B — Fresh v2 Blind Warm Batched-Transaction Benchmark
+## 5. Phase 4 Track B — Fresh v2 Blind Warm Batched-Transaction Benchmark *(FROZEN / SUPERSEDED BY PLAN 002 v1 — `D1140`)*
+
+> [!NOTE]
+> **Same-Lock Amendment (`2026-12-02`, `D1140`):** Per unanimous 3/3 Council agreement and Developer approval (`D1140`), **Track B (downstream post-draft Curator fast-path) is formally FROZEN and superseded by [`Plan 002 (v1)`](002-plan-v1-diff-to-dossier-curator.md)** so both plans never compete for the same post-cutoff evaluation pool. **Plan 001 v3 Track A (Whole-Memory Consolidator)** remains **Active and independent**, and supplies the locked `T3`/`T4` checkpoints into Plan 002 Phase 2. The original Track B text is preserved below solely for historical traceability.
 
 *Pre-registration rule:* Commit `protocols/pre_registration_track_b_v2.md` (v2 hold-out SHA, v2 item-level zero-overlap registry, prompt-template SHAs, CPU host/threads, and the **`B` vs `A2` stop rule**) in Git **before** launching any run!
 

@@ -1,27 +1,27 @@
 # Plan 002 (v1 Rev 3) — Upstream Diff-to-Dossier Curator System 1 (`ar-curation-bundle/v1` → `ar-system1-dossier/v1`)
 
 - **Date:** `2026-12-02`
-- **Status:** **`DRAFT (Rev 3 — Final Council Lock Polish) — Pending Final Council Sign-Off & 4 Developer Decisions`**
-- **Companion AR Ticket Draft:** [`tasks/002-ar-small-feature-ticket-draft.md`](002-ar-small-feature-ticket-draft.md) (`FEA-R04@v1` / `261130-FEA-L4` on `agents-remember` small-features master `261130-FEA`)
-- **Relationship to Active Plan 001 (v3):** [`tasks/001-plan-v3-fastpath-and-consolidator.md`](001-plan-v3-fastpath-and-consolidator.md)
+- **Status:** **`Active` (Ratified `2026-12-02` — 3/3 Unanimous Architect Council `AGREE` [Riemann `98c9ab3e`, Opus `13432227`, DeepSeek `6697d147`] + Developer Approval `D1140`)**
+- **Companion AR Ticket:** [`tasks/002-ar-small-feature-ticket-draft.md`](002-ar-small-feature-ticket-draft.md) (`FEA-R04@v1` / `261130-FEA-L4` on `agents-remember` small-features master `261130-FEA`, approved `D1140`)
+- **Relationship to Plan 001 (v3):** [`tasks/001-plan-v3-fastpath-and-consolidator.md`](001-plan-v3-fastpath-and-consolidator.md)
   - **Plan 001 v3 Track A (Whole-Memory Consolidator)** remains **Active, independent, and unaffected** — repository-wide cross-file duplicate & missing-family consolidation solves memory debt invisible to any single-leaf diff view, and supplies the locked `T3`/`T4` checkpoints for Phase 2.
-  - **Plan 001 v3 Track B (Downstream Fast-Path):** If ratified, Plan 002 (v1) **supersedes Track B via a mandatory same-lock amendment to Plan 001 v3's Active text** freezing Track B (so both plans never compete for the same small post-cutoff evaluation pool or leave contradictory Active sections).
+  - **Plan 001 v3 Track B (Downstream Fast-Path):** **Frozen / Superseded by Plan 002 (v1)** via same-lock amendment in Plan 001 v3 (`D1140`), so both plans never compete for the same small post-cutoff evaluation pool.
 - **Grounded In:**
   - Upstream Hunk & History Data Inventory (Rev 2 with `gt_32768` & paired `T3`/`T4` bounds): [`reports/phase1/upstream_hunk_data_inventory.md`](../reports/phase1/upstream_hunk_data_inventory.md) & [`.json`](../reports/phase1/upstream_hunk_data_inventory.json)
   - Phase 1 Zero-LLM Ceilings & Track A Synthesis: [`research/03-phase1-and-track-a-empirical-findings.md`](../research/03-phase1-and-track-a-empirical-findings.md)
   - System-1 Models, Calibration & Tooling Research: [`research/01-system1-models-and-architectures.md`](../research/01-system1-models-and-architectures.md), [`research/02-training-calibration-and-tooling.md`](../research/02-training-calibration-and-tooling.md)
-  - Architect Council Reviews (Rounds 1–2): [`reviews/drafts/002-plan-v1/{riemann,opus,deepseek}.md`](../reviews/drafts/002-plan-v1/)
+  - Architect Council Reviews (Rounds 1–3, 3/3 `AGREE`): [`reviews/drafts/002-plan-v1/{riemann,opus,deepseek}.md`](../reviews/drafts/002-plan-v1/)
   - Verified AR Baseline: `agents-remember @ 6ac80c9f5`, `ar-agents-remember @ d1c038ea4`, `ar-rh-proof-skeleton @ 23d47f061f93`
 
 > [!IMPORTANT]
-> ### Developer Decision Box (4 Explicit Developer Rulings Required Before Ratification & Dispatch)
-> Council `AGREE` confirms technical soundness, but **four explicit Developer rulings** are required at lock time:
-> 1. **Same-Lock Amendment to Plan 001 v3:** Approve freezing Plan 001 v3 **Track B** in the exact same Git lock that ratifies Plan 002 (v1), while keeping Plan 001 v3 **Track A (Whole-Memory Consolidator)** Active and independent.
-> 2. **Unified Efficiency Stop-Rule Bar:** Set ONE Developer-owned efficiency bar across Plans 001 & 002 (reconciling Plan 002's provisional `>= 20%` net wall-time + uncached-token reduction over `A2_worklist_bundle` vs Plan 001 v3's provisional `>= 25%` over `A2_diff`, plus the Phase 0 triage-time gate threshold, provisionally `>= 25%` remaining `A2` triage share).
-> 3. **Explicit `"go"` on `FEA-R04@v1`:** Approve [`FEA-R04@v1` / `261130-FEA-L4`](002-ar-small-feature-ticket-draft.md) as a standalone AR small feature on `261130-FEA` (Council sign-off does not substitute for Developer approval of the requirement packet).
-> 4. **`INV-QCMCJX` Report-Write Policy for `knowledge_read` (`Opus R2-1`):** `INV-QCMCJX` currently marks report-writing `knowledge_diff` as `readOnlyHint: false` (`writers`/`consolidation_proposal` writing reports under `true` is an existing unaddressed gap). Choose:
->    - **Option (i):** Declare an explicit report-artifact exception for `knowledge_read` report views under `<enclosure>/reports/` AND update `INV-QCMCJX` in `FEA-R04@v1`'s `expectedKnowledgeEffects` (closing the `writers`/`consolidation_proposal` gap with the same wording), **OR**
->    - **Option (ii):** Keep `INV-QCMCJX` unchanged and route the bundle pair to the sweep-exempt coordination `/logs/<day-detail>/` directory instead of `<enclosure>/reports/`.
+> ### Locked Developer Rulings (`D1140`, `2026-12-02`)
+> All four Developer decisions are **locked**:
+> 1. **Same-Lock Amendment to Plan 001 v3:** **Approved** — Plan 001 v3 **Track B** is formally frozen/superseded by Plan 002 (v1), while Plan 001 v3 **Track A (Whole-Memory Consolidator)** remains `Active` and independent.
+> 2. **Unified Efficiency Stop-Rule Bar:** **Locked at `>= 20%` net reduction** in Curator wall time (including System-1 CPU time) + uncached tokens over `A2_worklist_bundle` (with non-inferiority recall guarantee), plus **`>= 25%`** remaining `A2` triage wall-time share for the Phase 0 triage-time gate.
+> 3. **Explicit `"go"` on `FEA-R04@v1`:** **Approved (`intentReview: go`)** — [`FEA-R04@v1` / `261130-FEA-L4`](002-ar-small-feature-ticket-draft.md) dispatched on `261130-FEA` as a standalone ML-free AR small feature.
+> 4. **`INV-QCMCJX` Report-Write Policy (`Opus R2-1`):** **Option (i) locked** — `curation_bundle` writes its atomic pair to `<enclosure>/reports/` (matching `writers` & `consolidation_proposal`), the real-view read-only sweep explicitly exempts only that report pair, and **`INV-QCMCJX` is updated in `FEA-R04@v1`'s `expectedKnowledgeEffects`** to document the declared report-artifact exception for `knowledge_read` report views (closing the existing `writers`/`consolidation_proposal` gap with the same wording).
+> 5. **Future Distribution Note (Post-Validation):** Once a working model clears Phase 2/3 gates, weights are intended to be published on **HuggingFace** so `agents-remember` users have a simple download route to run the model locally. The exact pull/install mechanism is intentionally deferred until model efficacy is proven; `agents-remember` remains 100% ML-free and zero-external-ML-dependency throughout Phases 0–3.
+> 6. **Non-Blocking Implementation Notes Adopted (`DeepSeek Round 3`):** Compute `bundleDigest` over the pre-insertion payload (with `bundleDigest` omitted or fixed placeholder, and Markdown rendered before insertion) so the digest is non-self-referential and tested for recomputability; guard against 16-hex filename collisions cleanly (or use full digest / collision refusal).
 
 ---
 

@@ -1,7 +1,7 @@
 # AR Small Feature Ticket Draft — `FEA-R04@v1` / `261130-FEA-L4`: Deterministic Pre-Curation Diff-to-Worklist Bundle (`knowledge_read view="curation_bundle"` & CLI `--bundle-dir`)
 
 - **Date:** `2026-12-02`
-- **Status:** **`DRAFT (Rev 3 — Final Council Lock Polish) — Pending Developer Ruling on Decision #4 & Explicit "go"`** *(DO NOT execute `task_doc`, GitHub issue creation, or `role_message` dispatch until Council + Developer sign-off!)*
+- **Status:** **`Approved & Dispatched (`FEA-R04@v1` / `261130-FEA-L4`, `D1140` — 3/3 Council `AGREE`, Developer `"go"`, `INV-QCMCJX` Option (i) locked)`**
 - **Verified Target Baseline (Read-Only Check):**
   - `agents-remember` `main` HEAD: `6ac80c9f5` (`clean git status`)
   - `ar-agents-remember` `main` HEAD: `d1c038ea4` (`indexState: complete`, `memoryDirty: false`)
