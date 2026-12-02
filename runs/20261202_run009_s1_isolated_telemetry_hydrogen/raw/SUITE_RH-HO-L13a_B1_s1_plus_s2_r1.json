@@ -1,0 +1,21 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-L13a-1",
+      "reasoning": "INV-VGNZKV already owns the exact VitePress site configuration, MathJax 3 SVG build setup, navbar framing, editorial light palette, and script-off Vue component guarantees; the draft strengthens it by adding 1:1 unique Foundational Concepts sidebar /concepts/<slug> link alignment with live docs/concepts/*.md. No other live invariant conflicts or is rendered stale, and INV-VGNZKV remains covered by live family FAM-033QTE.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ],
+  "conversation_ids": [
+    "08ddeea4-a929-4cad-877c-497bc171d9d9"
+  ],
+  "tool_breakdown": {
+    "read_file": 3,
+    "run_command": 1
+  }
+}

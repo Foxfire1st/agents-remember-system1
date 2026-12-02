@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "arm": "A1_base_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "065666d4-a703-4e55-a798-eda6b7fb6677",
+  "wall_sec": 40.251,
+  "process_wall_sec": 42.041,
+  "num_turns": 1,
+  "tool_calls": 14,
+  "tool_breakdown": {
+    "read_file": 7,
+    "run_command": 7
+  },
+  "tokens": {
+    "input_tokens": 44337,
+    "output_tokens": 4284,
+    "thinking_tokens": 2888,
+    "cache_read_tokens": 195919,
+    "total_tokens": 48621
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-7",
+    "reasoning": "No single live invariant owns this combined budget-preservation rule: INV-5SX7YZ covers per-destination build locks and the eviction directory guard, INV-AYMK61 covers memory-tree-key reuse and the no-digest private namespace, and neither covers the zero-byte usage marker or non-eviction of the just-built/opened file. Mint as a new non-conflicting invariant alongside AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-6, and propose a new family for the leaf's knowledge-index cache budget guarantees since no existing live family (such as FAM-ZPQR9K for knowledge_read queries) covers cache eviction and budget accounting.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

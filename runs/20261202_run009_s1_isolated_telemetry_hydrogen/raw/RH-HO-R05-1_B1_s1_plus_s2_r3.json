@@ -1,0 +1,37 @@
+{
+  "suite_key": "RH-HO-R05",
+  "item_id": "RH-HO-R05-1",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "ac5527aa-6d1f-4441-a5e3-fdf94b17ca9e",
+  "wall_sec": 28.796,
+  "process_wall_sec": 30.535,
+  "num_turns": 1,
+  "tool_calls": 8,
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 3
+  },
+  "tokens": {
+    "input_tokens": 34955,
+    "output_tokens": 3035,
+    "thinking_tokens": 2112,
+    "cache_read_tokens": 103168,
+    "total_tokens": 37990
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "RH-HO-R05-1",
+    "reasoning": "No live invariant in the snapshot governs CI site-build-check, .gitignore generated-output exclusions, or the GitHub Pages deployment split (live ungrouped invariants INV-N55EQ7 and INV-SVRW7Z cover src/rh_pipeline package ownership and the Python file-size gate). None of the three live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) covers the Phase 5 static-site build and publishing pipeline, so RH-HO-R05-1 should be minted as MINT_NEW and grouped with its RH-HO-R05 sibling drafts (RH-HO-R05-2, RH-HO-R05-3, RH-HO-R05-4) under PROPOSE_NEW_FAMILY.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

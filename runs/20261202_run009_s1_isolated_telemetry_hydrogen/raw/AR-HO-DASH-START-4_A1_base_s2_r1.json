@@ -1,0 +1,39 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-4",
+  "arm": "A1_base_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "76c49b31-a2fa-4a0f-9516-c739f6d37bf0",
+  "wall_sec": 50.905,
+  "process_wall_sec": 52.861,
+  "num_turns": 1,
+  "tool_calls": 10,
+  "tool_breakdown": {
+    "read_file": 3,
+    "run_command": 7
+  },
+  "tokens": {
+    "input_tokens": 48999,
+    "output_tokens": 5065,
+    "thinking_tokens": 3539,
+    "cache_read_tokens": 250843,
+    "total_tokens": 54064
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "clarify",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-QDEPNF",
+    "item_id": "AR-HO-DASH-START-4",
+    "reasoning": "INV-HFREW1 already owns the exact core guarantee for role-start second-copy reporting and the first-message server instruction, and this draft updates it to also derive exclusion from an ACP instruction giving the session only the request's servers. Keep INV-HFREW1's existing live family FAM-QDEPNF, whose per-launch tool-policy guarantee still covers this rule. INV-ZKEF8F is listed as a secondary target because its claim that ACP harnesses lack any mechanism to keep one server out and always report a second copy loaded is rendered stale by the ACP instruction.",
+    "secondary_target_inv_ids": [
+      "INV-ZKEF8F"
+    ],
+    "target_inv_id": "INV-HFREW1"
+  }
+}

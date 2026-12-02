@@ -1,0 +1,21 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "No existing live invariant owns the paired-memory live explainer corpus regression checks in test_post_13b_corpus_invariants.py (INV-H9CTX9 covers the generic rh-validate CLI and INV-VGNZKV covers VitePress site config, while neither covers Stage 05-07 thesis/ledger tokens or live corpus zero-finding parity). Because this cross-cutting regression invariant spans validator checks, stage content, and VitePress sidebar alignment in a single-item leaf without fitting FAM-S1B3TM or FAM-033QTE alone, it is minted as MINT_NEW and kept UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ],
+  "conversation_ids": [
+    "d1d44d5f-b624-43b8-a224-5eca331fdf0a"
+  ],
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 3
+  }
+}

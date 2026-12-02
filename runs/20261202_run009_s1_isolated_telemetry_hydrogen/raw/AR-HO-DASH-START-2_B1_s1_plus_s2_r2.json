@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-2",
+  "arm": "B1_s1_plus_s2",
+  "rep": 2,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "2d6df6a1-a872-45d1-8fb9-84878495d926",
+  "wall_sec": 27.761,
+  "process_wall_sec": 29.6,
+  "num_turns": 1,
+  "tool_calls": 12,
+  "tool_breakdown": {
+    "read_file": 6,
+    "run_command": 6
+  },
+  "tokens": {
+    "input_tokens": 43921,
+    "output_tokens": 4216,
+    "thinking_tokens": 2636,
+    "cache_read_tokens": 163544,
+    "total_tokens": 48137
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "replace",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-CR0HHJ",
+    "item_id": "AR-HO-DASH-START-2",
+    "reasoning": "AR-HO-DASH-START-2 replaces INV-85VB61's rule for unbound MCP role_start: instead of forwarding unbound role_start to the dashboard's start function, an unbound tool server now refuses role_start with caller-has-no-binding and a dashboard pointer while keeping role_message refused and routing free seats (including Bootstrap) through the dashboard role launcher. It remains in live family FAM-CR0HHJ, which governs keeping one host-owned parentless launch authority.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-85VB61"
+  }
+}

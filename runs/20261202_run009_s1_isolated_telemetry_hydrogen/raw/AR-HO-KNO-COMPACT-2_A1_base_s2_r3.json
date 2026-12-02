@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-KNO-COMPACT",
+  "item_id": "AR-HO-KNO-COMPACT-2",
+  "arm": "A1_base_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "fe8cc533-7c53-4137-b4a3-2bb212f17bc0",
+  "wall_sec": 43.144,
+  "process_wall_sec": 44.999,
+  "num_turns": 1,
+  "tool_calls": 9,
+  "tool_breakdown": {
+    "read_file": 4,
+    "run_command": 5
+  },
+  "tokens": {
+    "input_tokens": 42504,
+    "output_tokens": 3454,
+    "thinking_tokens": 2450,
+    "cache_read_tokens": 189782,
+    "total_tokens": 45958
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "replace",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-KNO-COMPACT-2",
+    "reasoning": "Updates live INV-4BJMGY, which already owns the guarantee that all eight non-Bootstrap roles name knowledge_read and role-appropriate views in Tier-1 capsules within all 37 compiled capsule ceilings and wire token ceilings without touching Bootstrap, core/every-role.md, or operations/coordination.md. The draft revises the view cues from dependent(compact=true) to compact defaults, Reviewer's single code-lane impact sweep plus memory-lane dependent(staleOnly=true), and Curator's batched recordIds up to 25 in records. INV-4BJMGY is ungrouped and no live family covers Tier-1 role capsule instruction cues.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-4BJMGY"
+  }
+}

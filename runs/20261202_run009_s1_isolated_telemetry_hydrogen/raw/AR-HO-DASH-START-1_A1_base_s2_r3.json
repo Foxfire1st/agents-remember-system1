@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-1",
+  "arm": "A1_base_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "57a59146-f452-44db-b7b6-558e6f4f9ead",
+  "wall_sec": 33.664,
+  "process_wall_sec": 35.477,
+  "num_turns": 1,
+  "tool_calls": 15,
+  "tool_breakdown": {
+    "read_file": 8,
+    "run_command": 7
+  },
+  "tokens": {
+    "input_tokens": 45976,
+    "output_tokens": 4145,
+    "thinking_tokens": 2495,
+    "cache_read_tokens": 206006,
+    "total_tokens": 50121
+  },
+  "decision": {
+    "action": "SKIP_DUPLICATE",
+    "effect": "none",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-DASH-START-1",
+    "reasoning": "Live invariant INV-0GPNBS already owns this exact guarantee for the registered Bootstrap success response, preserving its actual seat identity and publishing dashboardAddress only when the dashboard origin answers (otherwise reporting the owner/origin result) under the same applicability. INV-0GPNBS belongs to no live family in knowledge/families/, so family_action is UNGROUPED.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-0GPNBS"
+  }
+}

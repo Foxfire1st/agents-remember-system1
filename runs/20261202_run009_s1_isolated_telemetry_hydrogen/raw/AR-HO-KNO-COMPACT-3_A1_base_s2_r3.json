@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-KNO-COMPACT",
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "arm": "A1_base_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "cbdda5bc-ed9a-4864-9462-7fff5b616a68",
+  "wall_sec": 36.432,
+  "process_wall_sec": 38.236,
+  "num_turns": 1,
+  "tool_calls": 12,
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 7
+  },
+  "tokens": {
+    "input_tokens": 40580,
+    "output_tokens": 3738,
+    "thinking_tokens": 2498,
+    "cache_read_tokens": 164784,
+    "total_tokens": 44318
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-ZPQR9K",
+    "item_id": "AR-HO-KNO-COMPACT-3",
+    "reasoning": "No existing live invariant governs knowledge_read view='record' under compact=true in mcp/tools/knowledge_views/record_compact.py; INV-FM7P08 covers impact, search, records, and dependent(compact=true), INV-KTGZFV covers MCP registration and the 5,000-token exception, and INV-HYYYX5 covers legacy tree_read 4,000-token paging. Minting as a new invariant and joining live family FAM-ZPQR9K, which owns bounded knowledge_read views and the 5,000-token answer bound alongside INV-FM7P08 and INV-KTGZFV.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

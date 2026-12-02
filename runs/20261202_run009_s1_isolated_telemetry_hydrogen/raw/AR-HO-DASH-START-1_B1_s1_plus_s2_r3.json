@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-1",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "a292831c-f1ce-44fa-a71a-f5830d14d76f",
+  "wall_sec": 31.56,
+  "process_wall_sec": 36.084,
+  "num_turns": 1,
+  "tool_calls": 7,
+  "tool_breakdown": {
+    "read_file": 2,
+    "run_command": 5
+  },
+  "tokens": {
+    "input_tokens": 37207,
+    "output_tokens": 4019,
+    "thinking_tokens": 2712,
+    "cache_read_tokens": 100980,
+    "total_tokens": 41226
+  },
+  "decision": {
+    "action": "SKIP_DUPLICATE",
+    "effect": "none",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-DASH-START-1",
+    "reasoning": "INV-0GPNBS already owns this exact applicability and core guarantee: preserving the registered Bootstrap start response's actual seat identity, naming its dashboard address, and reporting when the dashboard origin does not answer instead of publishing dashboardAddress. INV-0GPNBS is ungrouped, and FAM-CAG581 covers paced background watch/healing rather than Bootstrap start answers, so family_action is UNGROUPED.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-0GPNBS"
+  }
+}

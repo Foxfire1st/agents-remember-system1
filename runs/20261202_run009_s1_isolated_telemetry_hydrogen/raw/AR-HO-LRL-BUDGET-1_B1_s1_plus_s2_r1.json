@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "arm": "B1_s1_plus_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "c099934e-fa05-4e67-a8d7-b93d6db336d8",
+  "wall_sec": 41.503,
+  "process_wall_sec": 43.409,
+  "num_turns": 1,
+  "tool_calls": 18,
+  "tool_breakdown": {
+    "read_file": 7,
+    "run_command": 11
+  },
+  "tokens": {
+    "input_tokens": 32410,
+    "output_tokens": 4427,
+    "thinking_tokens": 2772,
+    "cache_read_tokens": 312367,
+    "total_tokens": 36837
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-1",
+    "reasoning": "No live invariant in the snapshot governs master-aware byte-budget eviction order (retired/completed masters first, then above-ceiling active LRU, then active LRU while preserving each active master's guarantee and reporting any shortfall); existing knowledge-index invariants such as INV-2B865P (build temporary file pruning), INV-5SX7YZ (build locks and directory guard), and INV-AYMK61 (reuse identity and metadata) address distinct mechanisms. None of the live families (including FAM-4ZNEN9, FAM-HBNM5A, FAM-SDS92V, and FAM-8SX6BT) cover this cache-budget contract, whereas the seven sibling drafts in AR-HO-LRL-BUDGET jointly define it and warrant a new family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-1",
+  "arm": "A1_base_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "d244a4e4-caf3-40b2-b589-aa29f21f1b68",
+  "wall_sec": 45.736,
+  "process_wall_sec": 47.569,
+  "num_turns": 1,
+  "tool_calls": 18,
+  "tool_breakdown": {
+    "read_file": 8,
+    "run_command": 10
+  },
+  "tokens": {
+    "input_tokens": 49902,
+    "output_tokens": 4816,
+    "thinking_tokens": 2464,
+    "cache_read_tokens": 258973,
+    "total_tokens": 54718
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "replace",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-DASH-START-1",
+    "reasoning": "INV-0GPNBS already owns the core guarantee for the registered Bootstrap role-start success response preserving its seat identity and dashboard continuation (including reporting non-answering dashboard origins instead of publishing dashboardAddress). The draft updates INV-0GPNBS by focusing the statement on seat identity and the dashboard continuation address without the earlier chatAddress clause. INV-0GPNBS is ungrouped and no live family in knowledge/families/ covers this guarantee.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-0GPNBS"
+  }
+}

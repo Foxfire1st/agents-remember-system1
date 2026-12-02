@@ -1,0 +1,87 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-1",
+      "reasoning": "No existing live invariant owns the rule that impact and dependent default to compact=true via shared effective_compact while explicit compact=false returns full shape and binds the resolved boolean in the impact continuation digest (distinct from INV-FM7P08, INV-KTGZFV, and INV-DGH0R7). It belongs in live family FAM-ZPQR9K, whose guarantee covers bounded impact and compact dependent queries on knowledge_read.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-2",
+      "reasoning": "AR-HO-KNO-COMPACT-2 directly updates live INV-4BJMGY, which already owns the guarantee that all eight non-Bootstrap roles name knowledge_read and role-appropriate views in Tier-1 capsules within all 37 compiled capsule and wire token ceilings without touching Bootstrap, core/every-role.md, or operations/coordination.md. The draft strengthens INV-4BJMGY by adding Reviewer's single code-lane impact sweep with compact default plus memory-lane dependent(staleOnly=true) and Curator's batched recordIds up to 25 in records. INV-4BJMGY is ungrouped and no live family in knowledge/families/ covers Tier-1 role capsule instruction cues (FAM-ZPQR9K covers the MCP tool and SQLite index implementation), so family_action remains UNGROUPED with no secondary targets.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-4BJMGY"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-3",
+      "reasoning": "No live invariant in the snapshot governs compact bounding of knowledge_read view='record' in the tool layer: INV-FM7P08 covers impact, search, batch records, and compact dependent; INV-KTGZFV covers MCP registration, selectors, and the 5,000-token exception ceiling; INV-HYYYX5 covers legacy tree_read 4,000-token paging; and INV-94DCJ5 covers Knowledge reader record page layout. Mint AR-HO-KNO-COMPACT-3 as MINT_NEW and attach it to live family FAM-ZPQR9K, whose joint guarantee covers bounded knowledge_read retrieval inside the 5,000-token bound.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-4",
+      "reasoning": "INV-FM7P08 already owns the knowledge_read bounded impact, search, records (with inline staleAnchors), and compact dependent view contract across the same five application files and mcp/tests/test_kno_r07_knowledge_queries.py; AR-HO-KNO-COMPACT-4 strengthens it by adding default-compact impact/dependent behavior (preserving explicit compact=false) and bounded record(compact=true) views. Keeping INV-FM7P08 in its existing live family FAM-ZPQR9K preserves its joint guarantee for bounded knowledge_read drafting and verification queries.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FM7P08"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-ZPQR9K",
+      "item_id": "AR-HO-KNO-COMPACT-5",
+      "reasoning": "INV-KTGZFV already owns the core guarantee that knowledge_read remains one read-only MCP tool with minimal selectors, a <=500-character description, CAP-L4 role byte budgets, and a 5,000-token tool-answer exception; the draft clarifies parameter ordering (view before optional memoryRoot) and nullable compact: bool | None = None with zero added parameters. INV-KTGZFV belongs to live family FAM-ZPQR9K, whose guarantee still covers this invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-KTGZFV"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-6",
+      "reasoning": "No existing live invariant owns resolving an omitted memoryRoot from contractPath or repo_id with a leaf-enclosure guard against bare repo_id: INV-KTGZFV governs MCP selector schema/description/token ceilings and INV-4NNXH1 governs pairing memoryRoot to its code repository rather than resolving memoryRoot itself. None of the live families (including FAM-ZPQR9K and FAM-TBXG7G) have a guarantee covering omitted-memoryRoot resolution and leaf-seat memory isolation, so this is a standalone UNGROUPED invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-KNO-COMPACT-7",
+      "reasoning": "Live invariant INV-YSQJ5K already owns the exact same applicability and core guarantee for Tier-2 knowledge references (commands.md, use.md), plan-review criteria, curator family-obligations, and brief/impact templates documenting knowledge_read views and anti-overreach boundaries. AR-HO-KNO-COMPACT-7 updates INV-YSQJ5K to also document optional memoryRoot (contractPath/repo_id), default compact=true on impact and dependent (with explicit compact=false exceptions), bounded record(compact=true), single impact sweeps, and batched recordIds up to 25. INV-YSQJ5K is standalone (not in any live family such as FAM-ZPQR9K, which covers the runtime MCP tool and SQLite index), so it remains UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-YSQJ5K"
+    }
+  ],
+  "conversation_ids": [
+    "41625c72-4306-4fdb-8244-dc38ac72c200",
+    "9a7c915a-bf7e-441f-9b9d-694c67bf7660",
+    "4837e895-3c6d-447c-a594-26aec3510ee3",
+    "ece0a8a5-d164-400a-9a7a-4d825830bb0a",
+    "088bf79a-d07a-4cd8-823f-f8598e146c9f",
+    "313ef413-955e-41a3-9209-e9d7cdcb2f56",
+    "165da1d2-55ba-4b47-8bf3-04bfb20d8c78"
+  ],
+  "tool_breakdown": {
+    "read_file": 35,
+    "run_command": 41
+  }
+}

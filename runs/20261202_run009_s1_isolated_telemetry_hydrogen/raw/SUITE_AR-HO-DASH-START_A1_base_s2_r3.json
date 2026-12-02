@@ -1,0 +1,78 @@
+{
+  "decisions": [
+    {
+      "action": "SKIP_DUPLICATE",
+      "effect": "none",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-1",
+      "reasoning": "Live invariant INV-0GPNBS already owns this exact guarantee for the registered Bootstrap success response, preserving its actual seat identity and publishing dashboardAddress only when the dashboard origin answers (otherwise reporting the owner/origin result) under the same applicability. INV-0GPNBS belongs to no live family in knowledge/families/, so family_action is UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-0GPNBS"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "replace",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-CR0HHJ",
+      "item_id": "AR-HO-DASH-START-2",
+      "reasoning": "INV-85VB61 already owns unbound MCP role_start and role_message behavior alongside the dashboard's parentless start selection; AR-HO-DASH-START-2 replaces the prior unbound role_start delegation with an explicit caller-has-no-binding refusal pointing to the dashboard role launcher while keeping unbound role_message refused. Keep INV-85VB61's existing live family FAM-CR0HHJ, whose guarantee covers parentless start authority and host-owned selection boundaries.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-85VB61"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-3",
+      "reasoning": "INV-HFREW1 already owns the core guarantee that a launched role seat's second-copy warning/status is derived from its launch receipt and exclusion record. AR-HO-DASH-START-3 clarifies and updates this rule by adding the ACP instruction as another way the second copy is kept out and specifying that a seat with no task server carries no warning. Keeping INV-HFREW1's live family FAM-QDEPNF, which governs truthful per-launch product-tool policy and protective task-server warnings.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-HFREW1"
+    },
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-QDEPNF",
+      "item_id": "AR-HO-DASH-START-4",
+      "reasoning": "INV-HFREW1 already owns this exact core guarantee and applicability (\"Role-start and leaf-seat-set answers and compiled first messages\"), and AR-HO-DASH-START-4 extends it by allowing secondCopyLoaded and the first-message server sentence to be derived from the launch's ACP instruction (giving the session the request's servers alone) in addition to the exclusion record. Keep INV-HFREW1 in its existing live family FAM-QDEPNF, whose per-launch tool-policy guarantee still covers this rule; INV-ZKEF8F and INV-EMEW6K remain scoped to pinned Paseo 0.11.1 and are not rendered stale.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-HFREW1"
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-5",
+      "reasoning": "No existing live invariant owns first-run provisioning during a Bootstrap launcher options request: INV-D3VXYX covers cold Bootstrap role-start dispatch rather than the launcher options view, and INV-QZKWWY/INV-VNT8DT cover disconnect cancellation and metadata bridge calls for options. Neither FAM-N17BB4 (choice resolution against host offerings) nor FAM-QDY93G (build-owned host install/provision lifecycle) covers Bootstrap's cold launcher-options provisioning branch, so this is a standalone new invariant.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-DASH-START-6",
+      "reasoning": "No live invariant owns offering Bootstrap in the dashboard role launcher as a free agent through the first-run dispatch and parentless selection table (INV-85VB61 covers unbound MCP role_start and parentless selection for Architect without a document, while INV-D3VXYX, INV-0GPNBS, INV-RNPZRD, and INV-63Z0MN govern cold scaffold prep, success response, model-only override, and launcher feature preservation). Adding Bootstrap to the dashboard role launcher renders INV-3ZXAD9's '8 launcher roles' count stale. None of the existing live families (such as FAM-CR0HHJ or FAM-RT2XDA) cover this Bootstrap dashboard-start contract, which belongs with its AR-HO-DASH-START siblings in a new family.",
+      "secondary_target_inv_ids": [
+        "INV-3ZXAD9"
+      ],
+      "target_inv_id": null
+    }
+  ],
+  "conversation_ids": [
+    "57a59146-f452-44db-b7b6-558e6f4f9ead",
+    "56a9cf30-a3b5-4cb0-b4ce-d0f3811cb7ff",
+    "7e9585b8-ab3b-479c-9e8f-678928a89a1f",
+    "24b97e21-db8f-4807-a5d9-cc590aebfd84",
+    "beaa3169-2f49-4088-98e8-7efe883efbe3",
+    "99f3ec8c-23d3-4df1-bcc0-297a3bf50270"
+  ],
+  "tool_breakdown": {
+    "read_file": 44,
+    "run_command": 53
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-6",
+  "arm": "B1_s1_plus_s2",
+  "rep": 2,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "7403047d-62d3-4e39-94aa-4f97d5e20cc8",
+  "wall_sec": 51.415,
+  "process_wall_sec": 53.343,
+  "num_turns": 1,
+  "tool_calls": 10,
+  "tool_breakdown": {
+    "read_file": 4,
+    "run_command": 6
+  },
+  "tokens": {
+    "input_tokens": 45839,
+    "output_tokens": 3822,
+    "thinking_tokens": 1874,
+    "cache_read_tokens": 218407,
+    "total_tokens": 49661
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-6",
+    "reasoning": "No live invariant owns the guarantee that every review open states the master it serves and propagates that claim to cold side builds (distinct from INV-8JNQJQ on child-process pair building, INV-1VRJ6K/INV-EYDVZP on stage-table telemetry, and INV-AYMK61 on index reuse keying), and no live invariant conflicts with it. No existing live family covers memory-index working-set cache budgeting and master attribution (FAM-2HBJREC2, FAM-R6R095RW, FAM-4ZNEN9, and FAM-K65H24 govern unrelated guarantees), whereas the sibling drafts AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 belong together in a new family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

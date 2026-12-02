@@ -1,0 +1,37 @@
+{
+  "suite_key": "RH-HO-R05",
+  "item_id": "RH-HO-R05-1",
+  "arm": "A1_base_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "210efb74-f354-427d-afd6-ad64f938942a",
+  "wall_sec": 23.979,
+  "process_wall_sec": 25.935,
+  "num_turns": 1,
+  "tool_calls": 7,
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 2
+  },
+  "tokens": {
+    "input_tokens": 31214,
+    "output_tokens": 2800,
+    "thinking_tokens": 1926,
+    "cache_read_tokens": 83607,
+    "total_tokens": 34014
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": "null",
+    "item_id": "RH-HO-R05-1",
+    "reasoning": "No live invariant in the snapshot governs .github/workflows/quality.yml site-build-check, .gitignore site/docs exclusions, or the dual-repo Pages deployment split (INV-H9CTX9 covers only rh-validate CLI and scripts/check-quality.sh, and INV-N55EQ7 excludes CI). None of the three live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) cover static-site compilation, VitePress build verification, or Pages deployment, so RH-HO-R05-1 should be minted as MINT_NEW and grouped with its RH-HO-R05 sibling site-build drafts via PROPOSE_NEW_FAMILY.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

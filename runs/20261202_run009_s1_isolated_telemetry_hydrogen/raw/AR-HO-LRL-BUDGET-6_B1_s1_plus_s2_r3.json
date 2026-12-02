@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-6",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "20392f31-98f8-482d-838a-87ddfc69e4b2",
+  "wall_sec": 44.024,
+  "process_wall_sec": 45.855,
+  "num_turns": 1,
+  "tool_calls": 14,
+  "tool_breakdown": {
+    "read_file": 6,
+    "run_command": 8
+  },
+  "tokens": {
+    "input_tokens": 35961,
+    "output_tokens": 4384,
+    "thinking_tokens": 2903,
+    "cache_read_tokens": 277920,
+    "total_tokens": 40345
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-6",
+    "reasoning": "No live invariant in the snapshot owns master working-set attribution on review opens or cold side builds (distinct from cold-pair child process building in INV-8JNQJQ, cache-state/span reporting in INV-Y3FDN6, stage-table telemetry in INV-1VRJ6K, and index-key reuse in INV-AYMK61), and no live family (including FAM-2HBJREC2, FAM-R6R095RW, FAM-4ZNEN9, and FAM-AWDGE2) covers cache master-budget attribution, so this belongs with its AR-HO-LRL-BUDGET siblings in a new family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

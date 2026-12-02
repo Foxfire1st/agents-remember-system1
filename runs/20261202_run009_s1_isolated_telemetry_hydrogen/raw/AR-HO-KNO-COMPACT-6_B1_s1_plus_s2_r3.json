@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-KNO-COMPACT",
+  "item_id": "AR-HO-KNO-COMPACT-6",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "5b416c21-17c3-44dc-82db-04b9edaf1917",
+  "wall_sec": 31.124,
+  "process_wall_sec": 33.071,
+  "num_turns": 1,
+  "tool_calls": 14,
+  "tool_breakdown": {
+    "read_file": 8,
+    "run_command": 6
+  },
+  "tokens": {
+    "input_tokens": 21326,
+    "output_tokens": 4349,
+    "thinking_tokens": 2727,
+    "cache_read_tokens": 146428,
+    "total_tokens": 25675
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-KNO-COMPACT-6",
+    "reasoning": "No live invariant in the snapshot owns knowledge_read resolving an omitted memoryRoot from contractPath or configured repo_id with a bare repo_id refusal inside leaf enclosures: INV-4NNXH1 (FAM-TBXG7G) pairs memoryRoot to its CodeTree, INV-KTGZFV (FAM-ZPQR9K) governs MCP selector registration and token/description ceilings, and INV-753SKJFF (FAM-7B6N3Y4Q) governs canonical text root selection over legacy DBs. Because none of FAM-TBXG7G, FAM-ZPQR9K, or FAM-7B6N3Y4Q covers omitted-memoryRoot resolution and leaf-enclosure guarding, this is minted as a standalone UNGROUPED invariant.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-5",
+  "arm": "A1_base_s2",
+  "rep": 2,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "d953196c-8700-46d0-b814-362116ee6c1c",
+  "wall_sec": 39.524,
+  "process_wall_sec": 41.435,
+  "num_turns": 1,
+  "tool_calls": 13,
+  "tool_breakdown": {
+    "read_file": 8,
+    "run_command": 5
+  },
+  "tokens": {
+    "input_tokens": 42787,
+    "output_tokens": 4171,
+    "thinking_tokens": 2866,
+    "cache_read_tokens": 163043,
+    "total_tokens": 46958
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-DASH-START-5",
+    "reasoning": "No live invariant owns Bootstrap's cold launcher options view provisioning the host and returning its real catalog: INV-D3VXYX covers cold Bootstrap role-start dispatch rather than the launcher options request, and INV-QZKWWY and INV-VNT8DT cover options disconnect cancellation and single-call metadata projection respectively. It does not belong to FAM-QDY93G (build-owned install and dashboard start/stop host lifecycle) or FAM-GDXSJG (surface propagation of launch choices and packaged onboarding text), so it is minted as a standalone UNGROUPED invariant.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

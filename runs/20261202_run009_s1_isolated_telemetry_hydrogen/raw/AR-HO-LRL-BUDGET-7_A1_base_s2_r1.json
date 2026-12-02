@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "arm": "A1_base_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "eabbb952-27f4-41f9-874c-992bb7f1d531",
+  "wall_sec": 36.207,
+  "process_wall_sec": 38.059,
+  "num_turns": 1,
+  "tool_calls": 10,
+  "tool_breakdown": {
+    "read_file": 4,
+    "run_command": 6
+  },
+  "tokens": {
+    "input_tokens": 40324,
+    "output_tokens": 3696,
+    "thinking_tokens": 2626,
+    "cache_read_tokens": 157081,
+    "total_tokens": 44020
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-7",
+    "reasoning": "No existing live invariant owns this cross-cutting preservation guarantee (which spans build locks/directory guard in INV-5SX7YZ, reuse/private namespace in INV-AYMK61, plus zero-byte usage marker behavior and never evicting the just-built or opened file), and it does not conflict with INV-5SX7YZ, INV-AYMK61, INV-8SMQAE, or INV-2B865P. No live family covers knowledge-index cache budget and eviction, and this draft belongs with its AR-HO-LRL-BUDGET leaf siblings in a new family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

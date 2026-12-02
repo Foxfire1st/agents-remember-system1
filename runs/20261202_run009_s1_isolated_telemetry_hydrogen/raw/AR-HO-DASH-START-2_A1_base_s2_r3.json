@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-2",
+  "arm": "A1_base_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "56a9cf30-a3b5-4cb0-b4ce-d0f3811cb7ff",
+  "wall_sec": 45.559,
+  "process_wall_sec": 47.442,
+  "num_turns": 1,
+  "tool_calls": 11,
+  "tool_breakdown": {
+    "read_file": 4,
+    "run_command": 7
+  },
+  "tokens": {
+    "input_tokens": 47059,
+    "output_tokens": 2777,
+    "thinking_tokens": 1602,
+    "cache_read_tokens": 274167,
+    "total_tokens": 49836
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "replace",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-CR0HHJ",
+    "item_id": "AR-HO-DASH-START-2",
+    "reasoning": "INV-85VB61 already owns unbound MCP role_start and role_message behavior alongside the dashboard's parentless start selection; AR-HO-DASH-START-2 replaces the prior unbound role_start delegation with an explicit caller-has-no-binding refusal pointing to the dashboard role launcher while keeping unbound role_message refused. Keep INV-85VB61's existing live family FAM-CR0HHJ, whose guarantee covers parentless start authority and host-owned selection boundaries.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-85VB61"
+  }
+}

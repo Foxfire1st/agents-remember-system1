@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-5",
+  "arm": "A1_base_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "0a83e411-b931-4be8-9b5c-e388e4a6cb85",
+  "wall_sec": 62.844,
+  "process_wall_sec": 64.697,
+  "num_turns": 1,
+  "tool_calls": 20,
+  "tool_breakdown": {
+    "read_file": 8,
+    "run_command": 12
+  },
+  "tokens": {
+    "input_tokens": 51865,
+    "output_tokens": 4774,
+    "thinking_tokens": 2925,
+    "cache_read_tokens": 281300,
+    "total_tokens": 56639
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-5",
+    "reasoning": "No live invariant governs per-master attribution in a bounded sidecar for cached knowledge-index files (INV-AYMK61 governs reuse identity and serving-build digest metadata, INV-5SX7YZ governs build locks, and INV-1VRJ6K governs in-memory review stage tables), so this is a distinct coexisting rule to mint. No live family covers shared knowledge-index cache budget accounting (FAM-K65H24 covers task-review finding budgets and FAM-QWVGDSYX covers authored source-landing attribution), and AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 together form a cohesive new family for master-attributed cache budgeting.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

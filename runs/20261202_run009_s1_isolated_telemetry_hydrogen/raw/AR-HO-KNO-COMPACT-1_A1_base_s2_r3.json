@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-KNO-COMPACT",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "arm": "A1_base_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "1e71eccd-cbf9-46a9-8b6b-b20e2392a71b",
+  "wall_sec": 40.995,
+  "process_wall_sec": 42.956,
+  "num_turns": 1,
+  "tool_calls": 15,
+  "tool_breakdown": {
+    "read_file": 6,
+    "run_command": 9
+  },
+  "tokens": {
+    "input_tokens": 45826,
+    "output_tokens": 5034,
+    "thinking_tokens": 3558,
+    "cache_read_tokens": 213375,
+    "total_tokens": 50860
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-ZPQR9K",
+    "item_id": "AR-HO-KNO-COMPACT-1",
+    "reasoning": "No existing live invariant owns the shared effective_compact default-true contract for impact and dependent views, explicit compact=false full-shape opt-out, or impact continuation digest binding (INV-FM7P08 only covers bounded view contracts and INV-DGH0R7 only covers include_moving_commit=True in marks.py), so this must be minted as MINT_NEW with no conflicting or stale secondary targets. It joins live family FAM-ZPQR9K alongside INV-FM7P08 and INV-KTGZFV because its compact-by-default dispatch and digest binding directly support FAM-ZPQR9K's guarantee of bounded impact and compact dependent queries on knowledge_read.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

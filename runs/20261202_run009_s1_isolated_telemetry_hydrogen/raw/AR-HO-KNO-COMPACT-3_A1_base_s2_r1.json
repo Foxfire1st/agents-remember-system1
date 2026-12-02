@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-KNO-COMPACT",
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "arm": "A1_base_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "4837e895-3c6d-447c-a594-26aec3510ee3",
+  "wall_sec": 57.354,
+  "process_wall_sec": 59.28,
+  "num_turns": 1,
+  "tool_calls": 15,
+  "tool_breakdown": {
+    "read_file": 6,
+    "run_command": 9
+  },
+  "tokens": {
+    "input_tokens": 40520,
+    "output_tokens": 5019,
+    "thinking_tokens": 2998,
+    "cache_read_tokens": 356933,
+    "total_tokens": 45539
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-ZPQR9K",
+    "item_id": "AR-HO-KNO-COMPACT-3",
+    "reasoning": "No live invariant in the snapshot governs compact bounding of knowledge_read view='record' in the tool layer: INV-FM7P08 covers impact, search, batch records, and compact dependent; INV-KTGZFV covers MCP registration, selectors, and the 5,000-token exception ceiling; INV-HYYYX5 covers legacy tree_read 4,000-token paging; and INV-94DCJ5 covers Knowledge reader record page layout. Mint AR-HO-KNO-COMPACT-3 as MINT_NEW and attach it to live family FAM-ZPQR9K, whose joint guarantee covers bounded knowledge_read retrieval inside the 5,000-token bound.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

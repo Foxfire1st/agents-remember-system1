@@ -1,0 +1,37 @@
+{
+  "suite_key": "RH-HO-R05",
+  "item_id": "RH-HO-R05-2",
+  "arm": "B1_s1_plus_s2",
+  "rep": 2,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "7d748d99-6759-491b-90f3-a2e0d9a00364",
+  "wall_sec": 24.749,
+  "process_wall_sec": 26.527,
+  "num_turns": 1,
+  "tool_calls": 6,
+  "tool_breakdown": {
+    "read_file": 3,
+    "run_command": 3
+  },
+  "tokens": {
+    "input_tokens": 32404,
+    "output_tokens": 2660,
+    "thinking_tokens": 1799,
+    "cache_read_tokens": 82425,
+    "total_tokens": 35064
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "RH-HO-R05-2",
+    "reasoning": "No existing invariant in the snapshot covers src/rh_pipeline/site/markdown_transforms.py or expand_concept_directives; INV-9NDAGK only governs validation in src/rh_pipeline/validate/jargon.py, and none of the three live families (FAM-AWJSBW, FAM-S1B3TM, FAM-ZD4QRG) cover the rh-build-site static site compiler. Minting as MINT_NEW and proposing a new family alongside the sibling RH-HO-R05 site-compiler drafts.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

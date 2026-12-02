@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-6",
+  "arm": "B1_s1_plus_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "80fac254-3345-401d-a3ef-868a787aa3f1",
+  "wall_sec": 35.699,
+  "process_wall_sec": 37.466,
+  "num_turns": 1,
+  "tool_calls": 17,
+  "tool_breakdown": {
+    "read_file": 11,
+    "run_command": 6
+  },
+  "tokens": {
+    "input_tokens": 48345,
+    "output_tokens": 5402,
+    "thinking_tokens": 3079,
+    "cache_read_tokens": 186530,
+    "total_tokens": 53747
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-DASH-START-6",
+    "reasoning": "No existing live invariant owns offering Bootstrap as a free agent in the dashboard role launcher (INV-85VB61 governs unbound MCP role_start and Architect without a document, and INV-D3VXYX/INV-RNPZRD govern cold runtime scaffold and model-only provider binding). None of the live launcher families (FAM-AW30YS, FAM-N17BB4, FAM-RT2XDA, FAM-CR0HHJ) cover Bootstrap's admission as a free seat in the dashboard role launcher, so this should be minted as UNGROUPED.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

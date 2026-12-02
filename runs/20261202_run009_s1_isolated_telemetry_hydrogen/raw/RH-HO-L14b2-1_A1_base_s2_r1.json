@@ -1,0 +1,37 @@
+{
+  "suite_key": "RH-HO-L14b2",
+  "item_id": "RH-HO-L14b2-1",
+  "arm": "A1_base_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "c2a500e7-aace-40f9-b06d-4f0265e5d884",
+  "wall_sec": 19.057,
+  "process_wall_sec": 20.94,
+  "num_turns": 1,
+  "tool_calls": 9,
+  "tool_breakdown": {
+    "read_file": 6,
+    "run_command": 3
+  },
+  "tokens": {
+    "input_tokens": 32574,
+    "output_tokens": 2616,
+    "thinking_tokens": 1644,
+    "cache_read_tokens": 70178,
+    "total_tokens": 35190
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "strengthen",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-S1B3TM",
+    "item_id": "RH-HO-L14b2-1",
+    "reasoning": "INV-QDCDJD already owns the XML-parsed SVG quality gate across src/rh_pipeline/validate/svg.py, src/rh_pipeline/cli/validate.py, and src/rh_pipeline/site/compiler.py, and explicitly noted the temporary 6-file Stage 06-07 allowlist expiring in Leaf 14b2. Removing all allowlist exemptions strengthens INV-QDCDJD to permanent 100% enforcement while keeping it in its existing live family FAM-S1B3TM.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-QDCDJD"
+  }
+}

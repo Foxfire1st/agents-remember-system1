@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-5",
+  "arm": "B1_s1_plus_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "e794719e-a59a-412d-b64a-e3a7288365fd",
+  "wall_sec": 34.915,
+  "process_wall_sec": 37.041,
+  "num_turns": 1,
+  "tool_calls": 12,
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 7
+  },
+  "tokens": {
+    "input_tokens": 42007,
+    "output_tokens": 5377,
+    "thinking_tokens": 3604,
+    "cache_read_tokens": 132061,
+    "total_tokens": 47384
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-DASH-START-5",
+    "reasoning": "No live invariant owns cold-start provisioning during a Bootstrap launcher options request: INV-D3VXYX covers Bootstrap role_start scaffold preparation, and INV-7W2HF6 covers unconfigured-sandbox admission. None of FAM-QDY93G, FAM-RT2XDA, or FAM-N17BB4 covers auto-provisioning the scaffold, runtime block, and host from the Bootstrap launcher view; together with the AR-HO-DASH-START sibling drafts (e.g., AR-HO-DASH-START-6), this belongs in a new family for dashboard-driven Bootstrap start.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

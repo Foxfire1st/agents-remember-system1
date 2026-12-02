@@ -1,0 +1,39 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-4",
+  "arm": "B1_s1_plus_s2",
+  "rep": 2,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "ed0dc525-92ce-4f24-a630-b85145d90e8e",
+  "wall_sec": 33.624,
+  "process_wall_sec": 35.619,
+  "num_turns": 1,
+  "tool_calls": 9,
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 4
+  },
+  "tokens": {
+    "input_tokens": 42379,
+    "output_tokens": 4325,
+    "thinking_tokens": 3114,
+    "cache_read_tokens": 159112,
+    "total_tokens": 46704
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "clarify",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-QDEPNF",
+    "item_id": "AR-HO-DASH-START-4",
+    "reasoning": "AR-HO-DASH-START-4 updates live invariant INV-HFREW1 (both govern reporting whether a second copy is loaded in role-start/leaf-seat-set answers and keeping the server-selection sentence in the first message only when not excluded), adding the ACP instruction that gives the session the request's servers alone alongside the launch exclusion record. It stays in INV-HFREW1's live family FAM-QDEPNF, and flags INV-ZKEF8F as a secondary target because INV-ZKEF8F claims the host offers no per-launch suppression for ACP harnesses.",
+    "secondary_target_inv_ids": [
+      "INV-ZKEF8F"
+    ],
+    "target_inv_id": "INV-HFREW1"
+  }
+}

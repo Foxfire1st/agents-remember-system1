@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "25e53982-3ca4-4c55-b10f-8a40d412af8e",
+  "wall_sec": 37.285,
+  "process_wall_sec": 39.208,
+  "num_turns": 1,
+  "tool_calls": 12,
+  "tool_breakdown": {
+    "read_file": 6,
+    "run_command": 6
+  },
+  "tokens": {
+    "input_tokens": 41859,
+    "output_tokens": 3889,
+    "thinking_tokens": 2685,
+    "cache_read_tokens": 190202,
+    "total_tokens": 45748
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-1",
+    "reasoning": "No existing live invariant owns master-aware byte-budget eviction ordering for the knowledge-index cache: INV-2B865P only governs dead-builder temporary files, INV-5SX7YZ governs build and directory locks, and INV-AYMK61 governs index namespace reuse and metadata. No existing live family (such as FAM-4ZNEN9 or FAM-HBNM5A) covers knowledge-index cache byte-budget management, whereas all seven drafts in leaf AR-HO-LRL-BUDGET jointly define this budget mechanism and belong in a new family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

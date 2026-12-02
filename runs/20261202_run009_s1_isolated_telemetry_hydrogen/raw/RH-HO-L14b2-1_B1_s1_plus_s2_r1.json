@@ -1,0 +1,37 @@
+{
+  "suite_key": "RH-HO-L14b2",
+  "item_id": "RH-HO-L14b2-1",
+  "arm": "B1_s1_plus_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "9e31ba68-4ccf-4529-83a5-70ca59c7b45c",
+  "wall_sec": 16.137,
+  "process_wall_sec": 17.924,
+  "num_turns": 1,
+  "tool_calls": 5,
+  "tool_breakdown": {
+    "read_file": 4,
+    "run_command": 1
+  },
+  "tokens": {
+    "input_tokens": 29230,
+    "output_tokens": 1852,
+    "thinking_tokens": 1095,
+    "cache_read_tokens": 41220,
+    "total_tokens": 31082
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "strengthen",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-S1B3TM",
+    "item_id": "RH-HO-L14b2-1",
+    "reasoning": "INV-QDCDJD already owns the XML-parsed docs/assets SVG quality gate (viewBox, title, desc, unique IDs, and 10.5px authored font floor) across src/rh_pipeline/validate/svg.py, rh-validate, and rh-build-site, and this draft strengthens it by removing the temporary six-file Stage 06-07 allowlist. INV-QDCDJD remains a member of live family FAM-S1B3TM, whose validation-suite guarantee directly covers XML-parsed SVG asset quality, and no other live invariant in the snapshot conflicts with or is rendered stale by this change.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-QDCDJD"
+  }
+}

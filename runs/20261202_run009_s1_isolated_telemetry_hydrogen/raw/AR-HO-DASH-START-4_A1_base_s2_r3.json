@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-4",
+  "arm": "A1_base_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "24b97e21-db8f-4807-a5d9-cc590aebfd84",
+  "wall_sec": 37.89,
+  "process_wall_sec": 39.806,
+  "num_turns": 1,
+  "tool_calls": 14,
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 9
+  },
+  "tokens": {
+    "input_tokens": 49597,
+    "output_tokens": 4544,
+    "thinking_tokens": 3101,
+    "cache_read_tokens": 277992,
+    "total_tokens": 54141
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "strengthen",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-QDEPNF",
+    "item_id": "AR-HO-DASH-START-4",
+    "reasoning": "INV-HFREW1 already owns this exact core guarantee and applicability (\"Role-start and leaf-seat-set answers and compiled first messages\"), and AR-HO-DASH-START-4 extends it by allowing secondCopyLoaded and the first-message server sentence to be derived from the launch's ACP instruction (giving the session the request's servers alone) in addition to the exclusion record. Keep INV-HFREW1 in its existing live family FAM-QDEPNF, whose per-launch tool-policy guarantee still covers this rule; INV-ZKEF8F and INV-EMEW6K remain scoped to pinned Paseo 0.11.1 and are not rendered stale.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-HFREW1"
+  }
+}

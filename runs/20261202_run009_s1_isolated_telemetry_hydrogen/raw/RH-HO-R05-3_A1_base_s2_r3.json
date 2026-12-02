@@ -1,0 +1,37 @@
+{
+  "suite_key": "RH-HO-R05",
+  "item_id": "RH-HO-R05-3",
+  "arm": "A1_base_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "5673d1ed-8bd4-47c5-9e2e-4ce203dc7fce",
+  "wall_sec": 28.597,
+  "process_wall_sec": 30.566,
+  "num_turns": 1,
+  "tool_calls": 13,
+  "tool_breakdown": {
+    "read_file": 10,
+    "run_command": 3
+  },
+  "tokens": {
+    "input_tokens": 21407,
+    "output_tokens": 3433,
+    "thinking_tokens": 2029,
+    "cache_read_tokens": 152424,
+    "total_tokens": 24840
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "RH-HO-R05-3",
+    "reasoning": "No existing live invariant owns compile_site, src/rh_pipeline/site/{compiler,renderers}.py, or the rh-build-site CLI (INV-7MVB06, INV-01DVB3, and INV-H9CTX9 cover rh-audit, rh-extract, and rh-validate respectively, and INV-N55EQ7 is the general package-ownership rule), so RH-HO-R05-3 should be minted as MINT_NEW with no stale or conflicting secondary targets. None of the three live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) cover VitePress static-site compilation, and RH-HO-R05-3 belongs together with its sibling drafts RH-HO-R05-1, RH-HO-R05-2, and RH-HO-R05-4 in a new site-build pipeline family (PROPOSE_NEW_FAMILY).",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

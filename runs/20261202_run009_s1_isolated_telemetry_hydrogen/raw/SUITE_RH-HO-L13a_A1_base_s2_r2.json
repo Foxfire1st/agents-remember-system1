@@ -1,0 +1,21 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-L13a-1",
+      "reasoning": "INV-VGNZKV already owns the VitePress editorial light shell, build-time MathJax 3 SVG, VITEPRESS_BASE, navbar title framing, and script-off Vue component guarantees; RH-HO-L13a-1 strengthens it with unique Foundational Concepts sidebar /concepts/<slug> links aligned 1:1 with live docs/concepts/*.md (verified by tests/unit/test_concept_corpus_alignment.py). Keep its existing live family FAM-033QTE, with no conflicting or stale secondary invariants.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ],
+  "conversation_ids": [
+    "b4cc5b29-cdde-4d02-9b3f-8658883d5f0e"
+  ],
+  "tool_breakdown": {
+    "read_file": 2,
+    "run_command": 4
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-KNO-COMPACT",
+  "item_id": "AR-HO-KNO-COMPACT-5",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "e1299842-a51d-43fb-aeae-e89a1e733c24",
+  "wall_sec": 20.432,
+  "process_wall_sec": 22.444,
+  "num_turns": 1,
+  "tool_calls": 7,
+  "tool_breakdown": {
+    "read_file": 3,
+    "run_command": 4
+  },
+  "tokens": {
+    "input_tokens": 33286,
+    "output_tokens": 2303,
+    "thinking_tokens": 1523,
+    "cache_read_tokens": 87043,
+    "total_tokens": 35589
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "clarify",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-ZPQR9K",
+    "item_id": "AR-HO-KNO-COMPACT-5",
+    "reasoning": "AR-HO-KNO-COMPACT-5 updates live invariant INV-KTGZFV, which already owns the guarantee that knowledge_read remains one read-only MCP tool with minimal selector parameters within CAP-L4 role byte budgets, the 500-character raw description ceiling, and the 5,000-token tool-answer exception, by clarifying view-before-memoryRoot ordering, nullable compact: bool | None = None, and zero added parameters. Distinct pairing invariant INV-4NNXH1 governs memoryRoot-to-code-repository resolution rather than MCP selector/budget surface. INV-KTGZFV remains a member of live family FAM-ZPQR9K, whose guarantee covers knowledge_read staying a single read-only MCP tool within schema byte and description ceilings.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-KTGZFV"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "suite_key": "RH-HO-README",
+  "item_id": "RH-HO-README-1",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "7fa79da1-f0ae-46a7-bdb0-dc182084f0a5",
+  "wall_sec": 9.441,
+  "process_wall_sec": 11.431,
+  "num_turns": 1,
+  "tool_calls": 3,
+  "tool_breakdown": {
+    "read_file": 2,
+    "run_command": 1
+  },
+  "tokens": {
+    "input_tokens": 27940,
+    "output_tokens": 1215,
+    "thinking_tokens": 686,
+    "cache_read_tokens": 38410,
+    "total_tokens": 29155
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "strengthen",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-033QTE",
+    "item_id": "RH-HO-README-1",
+    "reasoning": "Live invariant INV-VGNZKV already owns the VitePress MathJax 3 SVG, VITEPRESS_BASE, editorial light palette, and script-off Vue components guarantee, and the draft strengthens it by adding the compact navbar siteTitle 'RH Proof Explainer' inside the 272px sidebar header while retaining the full HTML title. INV-VGNZKV belongs to live family FAM-033QTE, whose Phase 4 static-site compiler and VitePress theme guarantee still covers it, with no other conflicting invariants.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-VGNZKV"
+  }
+}

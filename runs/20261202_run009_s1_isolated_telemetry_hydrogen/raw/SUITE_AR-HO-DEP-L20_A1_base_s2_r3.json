@@ -1,0 +1,21 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "INV-FRMTDQ (\"Certification-profile consumers equal the source-observed set\") already owns this exact core guarantee for mcp/certification-profile-v1.json and DependencyOwnershipGraph, and this draft updates its consumer count from 196 to 197 after L10 added mcp/tests/test_tool_progress.py. Neither INV-FRMTDQ nor related guard INV-W6KWXS belongs to any live family in knowledge/families/, so the invariant remains UNGROUPED with no secondary conflicting or stale invariants.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ],
+  "conversation_ids": [
+    "06d22099-d2ed-448b-b27e-d17d4f9bf93a"
+  ],
+  "tool_breakdown": {
+    "read_file": 3,
+    "run_command": 6
+  }
+}

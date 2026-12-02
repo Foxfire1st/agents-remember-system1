@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-6",
+  "arm": "A1_base_s2",
+  "rep": 2,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "b0e67c19-be65-4f97-b75f-05a1873d27af",
+  "wall_sec": 52.656,
+  "process_wall_sec": 54.726,
+  "num_turns": 1,
+  "tool_calls": 25,
+  "tool_breakdown": {
+    "read_file": 18,
+    "run_command": 7
+  },
+  "tokens": {
+    "input_tokens": 61510,
+    "output_tokens": 5664,
+    "thinking_tokens": 3215,
+    "cache_read_tokens": 401871,
+    "total_tokens": 67174
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-DASH-START-6",
+    "reasoning": "No live invariant owns offering Bootstrap as a free agent in the dashboard role launcher with standard harness, model, effort, and mode choices and parentless first-run dispatch (distinct from INV-85VB61 on unbound MCP role_start, INV-AJ0X9B on standalone masters, and INV-D3VXYX on cold runtime scaffold preparation). Existing launcher and host-plane families (FAM-RT2XDA, FAM-GDXSJG, FAM-CR0HHJ) do not cover dashboard Bootstrap free-seat admission, while the AR-HO-DASH-START sibling drafts together form a cohesive new family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

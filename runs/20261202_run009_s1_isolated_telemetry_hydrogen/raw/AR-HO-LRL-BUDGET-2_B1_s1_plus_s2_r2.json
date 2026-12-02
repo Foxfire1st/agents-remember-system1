@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-2",
+  "arm": "B1_s1_plus_s2",
+  "rep": 2,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "631b4434-38eb-4556-b58b-746e65c379ed",
+  "wall_sec": 31.233,
+  "process_wall_sec": 33.034,
+  "num_turns": 1,
+  "tool_calls": 9,
+  "tool_breakdown": {
+    "read_file": 4,
+    "run_command": 5
+  },
+  "tokens": {
+    "input_tokens": 42904,
+    "output_tokens": 3321,
+    "thinking_tokens": 2068,
+    "cache_read_tokens": 162201,
+    "total_tokens": 46225
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-2",
+    "reasoning": "No existing live invariant owns the knowledge-index cache's read-only working-set budget report or structured per-pass eviction logging; existing cache invariants INV-5SX7YZ (build locks), INV-AYMK61 (index reuse key), INV-6WXVEA (concurrent deletion tolerance), and INV-2B865P (temp file pruning) govern distinct mechanics. None of the live families (including FAM-CAG581 and FAM-K65H24) cover knowledge-index cache budgeting, while all seven sibling drafts in AR-HO-LRL-BUDGET form a cohesive new family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

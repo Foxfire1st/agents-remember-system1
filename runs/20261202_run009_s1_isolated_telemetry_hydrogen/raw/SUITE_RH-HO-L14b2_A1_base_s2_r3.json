@@ -1,0 +1,21 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b2-1",
+      "reasoning": "INV-QDCDJD already owns the XML-parsed SVG quality gate over <memory>/docs/assets/**/*.svg across src/rh_pipeline/validate/svg.py, cli/validate.py, and site/compiler.py, previously with a temporary 6-file Stage 06-07 allowlist scheduled to expire in Leaf 14b2. Removing all allowlist exemptions strengthens INV-QDCDJD to permanent 100% enforcement while remaining within live family FAM-S1B3TM, which already includes INV-QDCDJD and covers XML-parsed SVG asset validation.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ],
+  "conversation_ids": [
+    "f0f2ae42-38d6-4af3-aee9-1c4a6f71e419"
+  ],
+  "tool_breakdown": {
+    "read_file": 2,
+    "run_command": 5
+  }
+}

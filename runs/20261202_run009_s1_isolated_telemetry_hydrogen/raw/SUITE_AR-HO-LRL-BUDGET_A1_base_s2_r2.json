@@ -1,0 +1,87 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-1",
+      "reasoning": "No existing invariant in the snapshot owns per-master byte-budget eviction ordering, active-master guarantees/ceilings, or shortfall reporting; existing cache invariants (INV-AYMK61, INV-5SX7YZ, INV-6WXVEA, INV-2B865P) govern index reuse keys, build/eviction locks, concurrent-deletion tolerance, and temp-file pruning without conflicting. No live family covers knowledge-index cache budgeting (FAM-EASWS6 and FAM-ZPQR9K are unrelated), and all seven sibling drafts in AR-HO-LRL-BUDGET jointly define the per-master cache budget and eviction mechanism, warranting a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-2",
+      "reasoning": "No existing live invariant owns read-only working-set budget reporting or structured eviction-pass logging for the knowledge-index cache (distinct from INV-AYMK61 on index reuse keys, INV-5SX7YZ on build/evict locks, and INV-2B865P on temp-file pruning). No live family (including FAM-4ZNEN9) covers knowledge-index cache budget governance, and the seven AR-HO-LRL-BUDGET sibling drafts jointly define this new cache-budget contract, so a new family should be proposed.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-3",
+      "reasoning": "No existing live invariant in knowledge/invariants/ owns re-deriving each master's state from its task document during cache eviction planning or budget reporting (existing knowledge-index cache invariants such as INV-5SX7YZ, INV-2B865P, and INV-AYMK61 cover build locks, temp-file pruning, and format/revision-keyed reuse). No live family in knowledge/families/ covers this master-attributed cache budget guarantee, and this draft belongs together with its AR-HO-LRL-BUDGET-1..7 leaf siblings as a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-4",
+      "reasoning": "No existing live invariant in the snapshot governs the knowledge-index cache's 16 GiB total, 2 GiB active-master guarantee, 4 GiB ceiling, or its budget parameter validation (existing cache invariants INV-5SX7YZ, INV-8SMQAE, INV-AYMK61, and INV-2B865P cover build locks, in-process miss sharing, reuse identity, and temp-file pruning without conflicting). No live family covers this cache budget mechanism, and AR-HO-LRL-BUDGET-4 works jointly with sibling drafts AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 to enforce master-aware cache budgeting and eviction, warranting PROPOSE_NEW_FAMILY.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-5",
+      "reasoning": "No existing live invariant owns per-master index attribution in a bounded sidecar; existing cache invariants such as INV-AYMK61 (reuse keying and serving-build digest metadata), INV-5SX7YZ (build locks), INV-2B865P (temp-file eviction), and INV-8JNQJQ (cold pair child builds) govern distinct, non-conflicting aspects of the knowledge-index cache. Because AR-HO-LRL-BUDGET-5 works jointly with its sibling drafts AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7 to enforce master-attributed cache budgeting and eviction\u2014and no existing live family in knowledge/families/ covers this guarantee\u2014it should be minted as MINT_NEW with PROPOSE_NEW_FAMILY.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-6",
+      "reasoning": "No existing live invariant in knowledge/invariants/ governs master-claim attribution across review open routes or propagating a parent's master claim to a cold side build (distinct from child-process side-build execution in INV-8JNQJQ, index-reuse keying in INV-AYMK61, and stage-table recording in INV-1VRJ6K and INV-EYDVZP). No existing live family in knowledge/families/ covers the cache working-set budget mechanism, while this draft belongs together with its AR-HO-LRL-BUDGET leaf siblings (AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7) in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-7",
+      "reasoning": "Neither INV-5SX7YZ (build locks and eviction directory guard) nor INV-AYMK61 (memory-tree key reuse and private no-digest namespace) owns the combined preservation guarantee for the cache budget change, nor do they cover preserving the zero-byte usage marker or never evicting the just-built or just-opened file. Because no existing live family covers the knowledge-index cache budget and eviction policy (INV-5SX7YZ, INV-AYMK61, INV-8SMQAE, and INV-2B865P are all ungrouped) and multiple sibling drafts in AR-HO-LRL-BUDGET belong together under this budget contract, minting as MINT_NEW with PROPOSE_NEW_FAMILY is appropriate.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ],
+  "conversation_ids": [
+    "e4565d4e-60aa-4f88-a847-8cc2faf2d375",
+    "22f1f877-1ab5-4a0f-a8db-60acab5256c9",
+    "7538d952-3c9a-4384-ab20-67d9fca72ae6",
+    "bc0f2c6e-3c2f-4e2a-a07e-190c74dba591",
+    "aa591552-b36c-4162-aa29-d42c49bd730a",
+    "d1218ca2-af12-484c-93f0-703d15c338ac",
+    "f5182b01-ff71-4142-92a1-f792845eeccb"
+  ],
+  "tool_breakdown": {
+    "read_file": 49,
+    "run_command": 56
+  }
+}

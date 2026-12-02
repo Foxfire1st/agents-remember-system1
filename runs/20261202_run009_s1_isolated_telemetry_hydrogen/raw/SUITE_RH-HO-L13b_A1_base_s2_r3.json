@@ -1,0 +1,21 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "RH-HO-L13b-1",
+      "reasoning": "No existing live invariant owns the paired-memory live corpus regression guarantee in tests/unit/test_post_13b_corpus_invariants.py and src/rh_pipeline/cli/validate.py::run_memory_checks (Stage 05-07 thesis anchors, exact Level-1 ledger tokens, and 56-card VitePress sidebar alignment, while INV-VGNZKV covers VitePress site config and INV-H9CTX9/INV-9NDAGK/INV-ZN8F2W/INV-T2XTNN cover validator mechanics). Neither FAM-S1B3TM nor FAM-033QTE genuinely covers this combined live-corpus content and cross-repo alignment guarantee, so it is minted as UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ],
+  "conversation_ids": [
+    "3033c7ad-9659-4bd1-ae03-0e195872f42d"
+  ],
+  "tool_breakdown": {
+    "read_file": 8,
+    "run_command": 4
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-5",
+  "arm": "A1_base_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "04bc8932-af4f-425d-86ab-a8f25b378069",
+  "wall_sec": 39.14,
+  "process_wall_sec": 41.027,
+  "num_turns": 1,
+  "tool_calls": 20,
+  "tool_breakdown": {
+    "read_file": 12,
+    "run_command": 8
+  },
+  "tokens": {
+    "input_tokens": 33934,
+    "output_tokens": 4632,
+    "thinking_tokens": 2682,
+    "cache_read_tokens": 296725,
+    "total_tokens": 38566
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-5",
+    "reasoning": "No existing live invariant owns recording the served master (repository and sprint name) in a bounded sidecar on both reuse and build for per-master cache usage; existing cache invariants such as INV-AYMK61, INV-5SX7YZ, INV-8SMQAE, INV-2B865P, and INV-8JNQJQ govern reuse identity, build locks, in-process miss joining, temp pruning, and cold pair building without conflict. Neither those invariants nor any existing live family (e.g., FAM-ZPQR9K, FAM-4ZNEN9, FAM-61DY2V, FAM-7ZPFMC) covers shared cache budgeting, so this should be minted as new and grouped with the AR-HO-LRL-BUDGET sibling drafts into a new family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

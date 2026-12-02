@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-3",
+  "arm": "B1_s1_plus_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "7a610b18-b97f-448e-8c4f-9edad3b115d1",
+  "wall_sec": 42.867,
+  "process_wall_sec": 44.839,
+  "num_turns": 2,
+  "tool_calls": 12,
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 7
+  },
+  "tokens": {
+    "input_tokens": 50315,
+    "output_tokens": 4551,
+    "thinking_tokens": 2567,
+    "cache_read_tokens": 276630,
+    "total_tokens": 54866
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-3",
+    "reasoning": "No live invariant in the snapshot governs master-attributed cache eviction or re-deriving a master's state from its task document before eviction planning or reporting; existing cache invariants (INV-AYMK61, INV-5SX7YZ, INV-8SMQAE, INV-2B865P) cover index-reuse keying, per-destination build locks, in-process build sharing, and temporary-file pruning. No live family covers master-attributed cache budgeting (FAM-CAG581 covers dashboard background work and FAM-4ZNEN9 covers live reviewer source/conversion reuse), whereas the AR-HO-LRL-BUDGET-1..7 sibling drafts jointly define master-attributed cache budgeting and eviction and belong together in a new family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

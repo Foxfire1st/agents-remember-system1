@@ -1,0 +1,21 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-033QTE",
+      "item_id": "RH-HO-STAGE07-1",
+      "reasoning": "Live invariant INV-VGNZKV already owns the VitePress MathJax 3 SVG, VITEPRESS_BASE, compact navbar siteTitle, editorial light palette, and script-off Vue components guarantee, and RH-HO-STAGE07-1 strengthens it by adding the 8192 MB Node V8 heap cap on docs:build. Keeping its existing live family FAM-033QTE, which covers the Phase 4 static-site compiler and VitePress theme pipeline.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-VGNZKV"
+    }
+  ],
+  "conversation_ids": [
+    "938d8e53-c321-449e-ba2a-d13ead623193"
+  ],
+  "tool_breakdown": {
+    "read_file": 2,
+    "run_command": 4
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-KNO-COMPACT",
+  "item_id": "AR-HO-KNO-COMPACT-2",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "3a1b24e0-73a5-4242-a354-b2c9c40f20fc",
+  "wall_sec": 25.623,
+  "process_wall_sec": 27.383,
+  "num_turns": 1,
+  "tool_calls": 8,
+  "tool_breakdown": {
+    "read_file": 4,
+    "run_command": 4
+  },
+  "tokens": {
+    "input_tokens": 33604,
+    "output_tokens": 3114,
+    "thinking_tokens": 1946,
+    "cache_read_tokens": 89546,
+    "total_tokens": 36718
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "strengthen",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-KNO-COMPACT-2",
+    "reasoning": "AR-HO-KNO-COMPACT-2 updates the same core guarantee owned by live INV-4BJMGY (Tier-1 capsules for all eight non-Bootstrap roles naming knowledge_read and role-appropriate views within all 37 compiled capsule and wire token ceilings without touching Bootstrap, core/every-role.md, or operations/coordination.md), strengthening it with Reviewer's compact impact / dependent(staleOnly=true) cues and Curator's batched recordIds up to 25. INV-4BJMGY is standalone and neither FAM-C20KNR (code-tree single-open/caching internals) nor FAM-ZPQR9K (MCP tool schema/query backend) covers Tier-1 role instruction capsules, so it remains UNGROUPED.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-4BJMGY"
+  }
+}

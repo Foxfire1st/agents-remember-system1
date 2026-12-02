@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-2",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "04c503c8-0dbb-41a1-86b7-d4c61a6663df",
+  "wall_sec": 29.212,
+  "process_wall_sec": 30.966,
+  "num_turns": 1,
+  "tool_calls": 12,
+  "tool_breakdown": {
+    "read_file": 8,
+    "run_command": 4
+  },
+  "tokens": {
+    "input_tokens": 24305,
+    "output_tokens": 3864,
+    "thinking_tokens": 2511,
+    "cache_read_tokens": 147762,
+    "total_tokens": 28169
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-2",
+    "reasoning": "No live invariant in the snapshot owns the knowledge-index cache's read-only budget/decision report or per-eviction-pass structured log line: existing cache invariants (INV-5SX7YZ, INV-AYMK61, INV-6WXVEA, INV-2B865P, INV-8SMQAE) govern build locks, index reuse keys, concurrent-deletion tolerance, temp-file pruning, and in-process build sharing, while INV-1VRJ6K, INV-GESG7R, and INV-1K90VW govern Intent review page stages rather than cache budget reporting. No live family (including FAM-CAG581, FAM-K65H24, FAM-4ZNEN9, and FAM-71PC5P) covers this cache budget and eviction-reporting contract, which belongs with the AR-HO-LRL-BUDGET sibling drafts in a new family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

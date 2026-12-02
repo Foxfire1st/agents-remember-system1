@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-1",
+  "arm": "B1_s1_plus_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "b94176bf-259d-4071-b452-622553bdb021",
+  "wall_sec": 25.349,
+  "process_wall_sec": 27.179,
+  "num_turns": 2,
+  "tool_calls": 5,
+  "tool_breakdown": {
+    "read_file": 2,
+    "run_command": 3
+  },
+  "tokens": {
+    "input_tokens": 32357,
+    "output_tokens": 3647,
+    "thinking_tokens": 2513,
+    "cache_read_tokens": 87934,
+    "total_tokens": 36004
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "clarify",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-DASH-START-1",
+    "reasoning": "INV-0GPNBS already owns the core guarantee and identical applicability for the registered Bootstrap role_start success response, including publishing dashboardAddress only when the dashboard origin answers; this draft narrows and clarifies that statement around dashboard-address reporting. INV-0GPNBS has no existing family, and FAM-CAG581 covers paced dashboard background healing/probes rather than Bootstrap start answer formatting, so it remains UNGROUPED.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-0GPNBS"
+  }
+}

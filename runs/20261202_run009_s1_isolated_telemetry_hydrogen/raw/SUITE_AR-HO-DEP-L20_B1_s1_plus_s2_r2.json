@@ -1,0 +1,21 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "INV-FRMTDQ already owns the exact guarantee that the certification profile's declared test consumers equal the source-observed set for DependencyOwnershipGraph, and AR-HO-DEP-L20-1 updates the post-repair count from 196 to 197 after L10 added mcp/tests/test_tool_progress.py and commit 9366a2c17 declared it. Coexisting invariants INV-YYFPVG (layers.toml consumers) and INV-W6KWXS (integration guards) remain valid. Neither INV-FRMTDQ nor any live family in knowledge/families/ groups this guarantee, and this is a single-item leaf, so it stays UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ],
+  "conversation_ids": [
+    "7ca09902-1e7c-4b5b-81e5-ac380f1db42e"
+  ],
+  "tool_breakdown": {
+    "read_file": 3,
+    "run_command": 3
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-6",
+  "arm": "A1_base_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "99f3ec8c-23d3-4df1-bcc0-297a3bf50270",
+  "wall_sec": 49.516,
+  "process_wall_sec": 51.374,
+  "num_turns": 1,
+  "tool_calls": 26,
+  "tool_breakdown": {
+    "read_file": 11,
+    "run_command": 15
+  },
+  "tokens": {
+    "input_tokens": 60742,
+    "output_tokens": 6873,
+    "thinking_tokens": 4558,
+    "cache_read_tokens": 362336,
+    "total_tokens": 67615
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-DASH-START-6",
+    "reasoning": "No live invariant owns offering Bootstrap in the dashboard role launcher as a free agent through the first-run dispatch and parentless selection table (INV-85VB61 covers unbound MCP role_start and parentless selection for Architect without a document, while INV-D3VXYX, INV-0GPNBS, INV-RNPZRD, and INV-63Z0MN govern cold scaffold prep, success response, model-only override, and launcher feature preservation). Adding Bootstrap to the dashboard role launcher renders INV-3ZXAD9's '8 launcher roles' count stale. None of the existing live families (such as FAM-CR0HHJ or FAM-RT2XDA) cover this Bootstrap dashboard-start contract, which belongs with its AR-HO-DASH-START siblings in a new family.",
+    "secondary_target_inv_ids": [
+      "INV-3ZXAD9"
+    ],
+    "target_inv_id": null
+  }
+}

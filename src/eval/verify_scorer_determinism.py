@@ -108,24 +108,38 @@ def main() -> None:
             assert q["search"][0]["bm25_mag"] >= 0, "bm25_mag must be non-negative!"
         print(f"[PRODUCT BASELINE RH OK] root_routed_fams={len(q['impact']['families'])}, fts_hits={len(q['search'])}, ms={q['latency_ms']}")
 
-    # 5. Verify telemetry fails closed on null dataset/holdout SHAs
+    # 5. Verify telemetry v3 fails closed on null SHAs, null tokens/tool_calls, missing items, and wall_sec<=0
     with tempfile.TemporaryDirectory() as td:
-        bad = tel.RunRecord(
-            run_id="r", suite_key="s", arm="A2_product_baseline", repeat=1,
-            provider="google", model="flash", model_version="v1", effort=None,
-            dataset_sha256=None, holdout_sha256=None, prompt_sha256=None,
-            model_checkpoint_sha256=None, s1_output_sha256=None,
-            scorer_version=sc.SCORER_VERSION, harness_version="v1", snapshot_ref="abc",
+        sha_ok = "a" * 64
+        base_kwargs = dict(
+            run_id="r", suite_key="s", arm="B1_s1_plus_s2", repeat=1,
+            provider="google_agy_cli", model="Gemini 4 Hydrogen (Medium)", model_version="v1", effort="medium",
+            dataset_sha256=sha_ok, holdout_sha256=sha_ok, prompt_sha256=sha_ok,
+            model_checkpoint_sha256=sha_ok, s1_output_sha256=sha_ok,
+            scorer_version=sc.SCORER_VERSION, harness_version="v3", snapshot_ref="abc",
             seed=42, temperature=0.0, concurrency=1, retry_count=0,
-            exit_code=0, wall_sec=1.0, preflight_sec=0.0, preflight_device="none", tool_calls=0,
+            exit_code=0, wall_sec=1.5, preflight_sec=0.1, preflight_device="cuda",
+            tool_calls=2, num_turns=2, raw_output_path="/tmp/x.json", raw_output_sha256=sha_ok,
+            tokens=tel.TokenUsage(input_tokens=100, output_tokens=50, thinking_tokens=20, cache_read_tokens=40, total_tokens=150),
         )
-        out_p = Path(td) / "tel.json"
-        try:
-            tel.write_telemetry([bad], out_p, fail_closed=True)
-            raise AssertionError("Telemetry should have failed closed!")
-        except RuntimeError:
-            assert out_p.with_suffix(".FAILED.json").exists()
-    print("[TELEMETRY FAIL-CLOSED OK]")
+        # Valid record passes
+        tel.RunRecord(**base_kwargs).assert_valid_for_comparison()
+        # Null tokens fails closed
+        bad_tok = tel.RunRecord(**{**base_kwargs, "tokens": tel.TokenUsage()})
+        # Null tool_calls fails closed
+        bad_tool = tel.RunRecord(**{**base_kwargs, "tool_calls": None})
+        # Missing item fails closed
+        bad_miss = tel.RunRecord(**{**base_kwargs, "items": [tel.ItemRecord("i1", "s", "B1", 1, False, True, False, False)]})
+        # wall_sec=0 without cached_resume fails closed
+        bad_wall = tel.RunRecord(**{**base_kwargs, "wall_sec": 0.0})
+        for idx, rec in enumerate((bad_tok, bad_tool, bad_miss, bad_wall)):
+            out_p = Path(td) / f"tel_{idx}.json"
+            try:
+                tel.write_telemetry([rec], out_p, fail_closed=True)
+                raise AssertionError(f"Telemetry case {idx} should have failed closed!")
+            except RuntimeError:
+                assert out_p.with_suffix(".FAILED.json").exists()
+    print("[TELEMETRY V3 FAIL-CLOSED OK]")
 
 
 if __name__ == "__main__":

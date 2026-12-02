@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-KNO-COMPACT",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "cefb32c3-a722-4b02-ba25-abe4eeae1332",
+  "wall_sec": 27.316,
+  "process_wall_sec": 29.206,
+  "num_turns": 1,
+  "tool_calls": 15,
+  "tool_breakdown": {
+    "read_file": 11,
+    "run_command": 4
+  },
+  "tokens": {
+    "input_tokens": 43335,
+    "output_tokens": 4132,
+    "thinking_tokens": 2597,
+    "cache_read_tokens": 162977,
+    "total_tokens": 47467
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-ZPQR9K",
+    "item_id": "AR-HO-KNO-COMPACT-1",
+    "reasoning": "No existing live invariant owns the compact=true default for impact and dependent via shared effective_compact, explicit compact=false full-shape opt-out, or binding the resolved boolean in the impact continuation digest (INV-FM7P08 covers view budgets/field contracts and INV-DGH0R7 covers include_moving_commit defaulting to True). Minting as MINT_NEW and joining FAM-ZPQR9K, whose guarantee covers bounded drafting and verification queries on knowledge_read (including compact dependent and bounded impact), rather than FAM-C20KNR which is scoped to single-open code tree reuse and per-call caching.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

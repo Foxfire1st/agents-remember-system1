@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "arm": "A1_base_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "222e9b1d-6014-44a7-ac97-1cf77d15b286",
+  "wall_sec": 42.975,
+  "process_wall_sec": 44.9,
+  "num_turns": 2,
+  "tool_calls": 11,
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 6
+  },
+  "tokens": {
+    "input_tokens": 46796,
+    "output_tokens": 3794,
+    "thinking_tokens": 2030,
+    "cache_read_tokens": 203501,
+    "total_tokens": 50590
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-1",
+    "reasoning": "No existing live invariant owns the master-aware cache byte-budget eviction order (retired/completed masters first, then active masters above ceiling, then active masters down to their guarantee, and shortfall reporting); existing cache invariants INV-5SX7YZ, INV-AYMK61, INV-6WXVEA, and INV-2B865P govern build/eviction locking, index reuse identity, concurrent deletion tolerance, and build-temp pruning without conflict. No live family in knowledge/families/ covers knowledge-index cache budgeting, and the AR-HO-LRL-BUDGET sibling drafts (AR-HO-LRL-BUDGET-1 through AR-HO-LRL-BUDGET-7) belong together in a new family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

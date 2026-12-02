@@ -1,0 +1,37 @@
+{
+  "suite_key": "RH-HO-L14b2",
+  "item_id": "RH-HO-L14b2-1",
+  "arm": "B1_s1_plus_s2",
+  "rep": 2,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "51016710-9602-4c61-8f4e-33e6f7352b6e",
+  "wall_sec": 20.359,
+  "process_wall_sec": 22.21,
+  "num_turns": 1,
+  "tool_calls": 6,
+  "tool_breakdown": {
+    "read_file": 2,
+    "run_command": 4
+  },
+  "tokens": {
+    "input_tokens": 30263,
+    "output_tokens": 2058,
+    "thinking_tokens": 1063,
+    "cache_read_tokens": 62370,
+    "total_tokens": 32321
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "strengthen",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-S1B3TM",
+    "item_id": "RH-HO-L14b2-1",
+    "reasoning": "RH-HO-L14b2-1 updates live INV-QDCDJD by removing the temporary six-file Stage 06-07 allowlist exemption (which INV-QDCDJD itself noted was expiring in Leaf 14b2) and strengthening the XML-parsed SVG quality gate to 100% enforcement across docs/assets. INV-QDCDJD already belongs to live family FAM-S1B3TM, whose deterministic validation guarantee continues to cover this rule.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-QDCDJD"
+  }
+}

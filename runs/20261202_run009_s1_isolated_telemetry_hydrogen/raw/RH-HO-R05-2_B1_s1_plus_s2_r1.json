@@ -1,0 +1,37 @@
+{
+  "suite_key": "RH-HO-R05",
+  "item_id": "RH-HO-R05-2",
+  "arm": "B1_s1_plus_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "31ecaef0-1f38-4c9c-8cff-e378ca866315",
+  "wall_sec": 24.414,
+  "process_wall_sec": 26.149,
+  "num_turns": 1,
+  "tool_calls": 8,
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 3
+  },
+  "tokens": {
+    "input_tokens": 29761,
+    "output_tokens": 2350,
+    "thinking_tokens": 1456,
+    "cache_read_tokens": 65763,
+    "total_tokens": 32111
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "RH-HO-R05-2",
+    "reasoning": "No existing live invariant covers site-compilation Markdown transforms in src/rh_pipeline/site/markdown_transforms.py; INV-9NDAGK only covers read-only jargon validation in src/rh_pipeline/validate/jargon.py and remains complementary. None of the three live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) cover the rh-build-site pipeline, whereas RH-HO-R05-2 belongs with its RH-HO-R05 siblings (RH-HO-R05-1, RH-HO-R05-3, RH-HO-R05-4) in a new site-compilation family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

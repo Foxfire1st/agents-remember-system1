@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-4",
+  "arm": "B1_s1_plus_s2",
+  "rep": 2,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "1be5cf73-0a1a-4074-bc78-bf14eacf5953",
+  "wall_sec": 39.305,
+  "process_wall_sec": 41.705,
+  "num_turns": 1,
+  "tool_calls": 13,
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 8
+  },
+  "tokens": {
+    "input_tokens": 52618,
+    "output_tokens": 4117,
+    "thinking_tokens": 2538,
+    "cache_read_tokens": 222724,
+    "total_tokens": 56735
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-4",
+    "reasoning": "No live invariant owns the knowledge-index cache's 16 GiB total, 2 GiB active-master guarantee, 4 GiB ceiling, and budget parameter validation; INV-AYMK61 governs index reuse keys and metadata, INV-5SX7YZ governs build/eviction locks, INV-2B865P governs dead-builder temp pruning, and INV-PHS9T7 is an unrelated 16 MiB event-river bound. No live family covers knowledge-index cache budgeting, while AR-HO-LRL-BUDGET-4 and its sibling drafts (AR-HO-LRL-BUDGET-1 through 7) together define a new family for per-master knowledge-index cache budgeting and eviction.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

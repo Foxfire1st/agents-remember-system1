@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-6",
+  "arm": "A1_base_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "687287e4-b6be-4044-8f01-df4e658ef909",
+  "wall_sec": 51.004,
+  "process_wall_sec": 52.746,
+  "num_turns": 1,
+  "tool_calls": 27,
+  "tool_breakdown": {
+    "read_file": 19,
+    "run_command": 8
+  },
+  "tokens": {
+    "input_tokens": 62996,
+    "output_tokens": 6976,
+    "thinking_tokens": 4330,
+    "cache_read_tokens": 387168,
+    "total_tokens": 69972
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-DASH-START-6",
+    "reasoning": "No live invariant owns offering Bootstrap in the dashboard role launcher as a free agent with the same harness, model, effort, and mode choices and parentless first-run dispatch; existing Bootstrap invariants (INV-D3VXYX, INV-RNPZRD, INV-0GPNBS) cover cold scaffold preparation, model-only overrides, and success responses, while INV-85VB61 covers unbound MCP role_start and parentless selection for other roles such as Architect. No live family (such as FAM-N17BB4, FAM-RT2XDA, FAM-AW30YS, or FAM-CR0HHJ) has a guarantee covering this standalone launcher-admission rule, and none of the checked invariants are conflicted or rendered stale.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

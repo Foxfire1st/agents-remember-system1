@@ -1,0 +1,21 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "INV-QBWBNV already owns the serving-tick injected-port and no-upward-import layering guarantee guarded by mcp/tests/test_provider_limit_layering.py. The draft clarifies this same guarantee for serving/_app_lifespan.py by specifying that usage reads and turn-end reads use the injected host without importing a bridge module, with both asserted by test_provider_limit_layering.py. INV-QBWBNV is standalone and not a member of any live family in knowledge/families/.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ],
+  "conversation_ids": [
+    "a114d979-270d-40b3-b1ab-40a2c0cdad3d"
+  ],
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 5
+  }
+}

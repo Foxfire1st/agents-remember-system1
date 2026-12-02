@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-BUG-L74",
+  "item_id": "AR-HO-BUG-L74-1",
+  "arm": "B1_s1_plus_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "4465e57d-fcc1-4805-87a8-5730b9ec3e35",
+  "wall_sec": 31.138,
+  "process_wall_sec": 33.254,
+  "num_turns": 1,
+  "tool_calls": 13,
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 8
+  },
+  "tokens": {
+    "input_tokens": 37477,
+    "output_tokens": 4090,
+    "thinking_tokens": 2544,
+    "cache_read_tokens": 131171,
+    "total_tokens": 41567
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-BUG-L74-1",
+    "reasoning": "No live invariant owns server-child termination for the native stdio bounded-memory test: INV-HHZP57 governs the dashboard reviewer worklist child, and INV-FZY2XS governs the three-cycle memory/growth stress assertions on the same test rather than process cleanup. Existing families FAM-3FTGSA (module-boundary resets and private tmux servers) and FAM-98S8TF (dashboard/source hang guards and producer opportunities) do not cover native stdio test server-child lifetime. Together with sibling AR-HO-BUG-L74-2 (bounded native stdio session/calls and stage-named expiry), this belongs in a new family for the native stdio bounded-memory test harness.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

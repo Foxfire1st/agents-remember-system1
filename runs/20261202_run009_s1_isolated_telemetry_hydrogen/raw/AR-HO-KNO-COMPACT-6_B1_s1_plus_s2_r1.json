@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-KNO-COMPACT",
+  "item_id": "AR-HO-KNO-COMPACT-6",
+  "arm": "B1_s1_plus_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "06b58199-2187-4ca9-8ca9-c9bee960d98e",
+  "wall_sec": 32.71,
+  "process_wall_sec": 34.647,
+  "num_turns": 1,
+  "tool_calls": 15,
+  "tool_breakdown": {
+    "read_file": 11,
+    "run_command": 4
+  },
+  "tokens": {
+    "input_tokens": 41778,
+    "output_tokens": 4674,
+    "thinking_tokens": 2738,
+    "cache_read_tokens": 130783,
+    "total_tokens": 46452
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-KNO-COMPACT-6",
+    "reasoning": "No live invariant owns optional memoryRoot resolution from contractPath or configured repo_id with a leaf-enclosure refusal on bare repo_id: INV-4NNXH1 (in FAM-TBXG7G) pairs an already-resolved memoryRoot to its code repository, INV-753SKJFF (in FAM-7B6N3Y4Q) governs canonical text-root vs unconverted-root selection, and INV-KTGZFV (in FAM-ZPQR9K) governs minimal MCP selectors and token/description ceilings. Because neither FAM-TBXG7G nor FAM-7B6N3Y4Q nor FAM-ZPQR9K covers this standalone memoryRoot-resolution and enclosure-guard guarantee, mint AR-HO-KNO-COMPACT-6 as UNGROUPED.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "JOIN_EXISTING",
+      "family_id": "FAM-S1B3TM",
+      "item_id": "RH-HO-L14b1-1",
+      "reasoning": "INV-QDCDJD already owns the exact XML-parsed SVG quality gate and temporary allowlist guarantee under src/rh_pipeline/validate/svg.py, rh-validate, and rh-build-site. The draft strengthens INV-QDCDJD by shrinking the temporary allowlist exception from fifteen Stage 03-07 asset keys to six Stage 06-07 asset keys, while remaining a member of live family FAM-S1B3TM.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QDCDJD"
+    }
+  ],
+  "conversation_ids": [
+    "ce8c4404-cc3c-40a0-93e6-8f398b9ed8ee"
+  ],
+  "tool_breakdown": {
+    "read_file": 2,
+    "run_command": 3
+  }
+}

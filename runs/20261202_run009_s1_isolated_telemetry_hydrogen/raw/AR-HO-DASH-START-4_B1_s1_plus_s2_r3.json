@@ -1,0 +1,39 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-4",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "8390ab06-0b24-416f-841f-9e53ca43768a",
+  "wall_sec": 27.148,
+  "process_wall_sec": 29.091,
+  "num_turns": 1,
+  "tool_calls": 6,
+  "tool_breakdown": {
+    "read_file": 3,
+    "run_command": 3
+  },
+  "tokens": {
+    "input_tokens": 32825,
+    "output_tokens": 3165,
+    "thinking_tokens": 2272,
+    "cache_read_tokens": 87196,
+    "total_tokens": 35990
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "clarify",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-QDEPNF",
+    "item_id": "AR-HO-DASH-START-4",
+    "reasoning": "AR-HO-DASH-START-4 directly updates live invariant INV-HFREW1, preserving its core guarantee and applicability while expanding the second-copy derivation to include an ACP instruction that gives the session the request's servers alone. It remains in INV-HFREW1's live family FAM-QDEPNF, and flags INV-ZKEF8F as a secondary target because INV-ZKEF8F's claim that ACP launches cannot keep a server out of a launch and always report a second copy loaded is rendered partially stale.",
+    "secondary_target_inv_ids": [
+      "INV-ZKEF8F"
+    ],
+    "target_inv_id": "INV-HFREW1"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "suite_key": "RH-HO-R05",
+  "item_id": "RH-HO-R05-4",
+  "arm": "B1_s1_plus_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "3f7cee9f-79e1-41c1-98be-388e19d097de",
+  "wall_sec": 24.098,
+  "process_wall_sec": 25.792,
+  "num_turns": 1,
+  "tool_calls": 8,
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 3
+  },
+  "tokens": {
+    "input_tokens": 28825,
+    "output_tokens": 2157,
+    "thinking_tokens": 1214,
+    "cache_read_tokens": 65084,
+    "total_tokens": 30982
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "RH-HO-R05-4",
+    "reasoning": "No existing invariant in knowledge/invariants/ (including System-1 candidates INV-EWYG1N, INV-BEGWB0, INV-0SYK8A, INV-Y5X0FK, INV-ZN8F2W, and INV-D1FB14) covers the VitePress site configuration, MathJax 3 SVG math, or the script-off Vue components under site/. None of the three live families (FAM-AWJSBW, FAM-ZD4QRG, FAM-S1B3TM) cover the static site shell, and RH-HO-R05-4 belongs with its RH-HO-R05 sibling drafts (RH-HO-R05-1, RH-HO-R05-2, RH-HO-R05-3) in a new site-build and VitePress presentation family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

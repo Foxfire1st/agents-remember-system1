@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DEP-L20",
+  "item_id": "AR-HO-DEP-L20-1",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "61a815bd-c3b2-441b-a02a-5544e437a590",
+  "wall_sec": 21.014,
+  "process_wall_sec": 22.708,
+  "num_turns": 1,
+  "tool_calls": 6,
+  "tool_breakdown": {
+    "read_file": 3,
+    "run_command": 3
+  },
+  "tokens": {
+    "input_tokens": 34799,
+    "output_tokens": 2278,
+    "thinking_tokens": 1595,
+    "cache_read_tokens": 99411,
+    "total_tokens": 37077
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "clarify",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-DEP-L20-1",
+    "reasoning": "INV-FRMTDQ already owns this exact guarantee for the certification-profile entry in DependencyOwnershipGraph; the draft updates the declared/observed consumer count from 196 to 197 after L10 added mcp/tests/test_tool_progress.py and commit 9366a2c17 declared it. INV-YYFPVG (layers.toml) and INV-W6KWXS (integration guard) remain valid and non-conflicting, and INV-FRMTDQ belongs to no live family in knowledge/families/.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-FRMTDQ"
+  }
+}

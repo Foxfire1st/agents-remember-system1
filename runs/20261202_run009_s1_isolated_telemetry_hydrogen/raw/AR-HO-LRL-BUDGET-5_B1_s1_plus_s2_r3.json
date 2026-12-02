@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-5",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "dfeefa2d-f5b6-4e34-b2d7-fd4da6f93dd7",
+  "wall_sec": 37.6,
+  "process_wall_sec": 39.442,
+  "num_turns": 1,
+  "tool_calls": 14,
+  "tool_breakdown": {
+    "read_file": 6,
+    "run_command": 8
+  },
+  "tokens": {
+    "input_tokens": 45146,
+    "output_tokens": 3964,
+    "thinking_tokens": 2218,
+    "cache_read_tokens": 211414,
+    "total_tokens": 49110
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-5",
+    "reasoning": "No existing live invariant (such as INV-AYMK61, INV-2B865P, INV-5SX7YZ, or INV-8JNQJQ) governs recording served masters in a bounded sidecar on index reuse/build or per-master usage accounting, so this must be minted as MINT_NEW with no stale/conflicting secondary targets. No existing live family (including FAM-4ZNEN9, FAM-MEH3SB, FAM-AWDGE2, or FAM-XZ5BR65G) covers knowledge-index cache budgeting and master attribution, while all seven AR-HO-LRL-BUDGET sibling drafts jointly define that new cache-budget mechanism, warranting PROPOSE_NEW_FAMILY.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

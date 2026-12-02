@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-5",
+  "arm": "A1_base_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "beaa3169-2f49-4088-98e8-7efe883efbe3",
+  "wall_sec": 49.294,
+  "process_wall_sec": 51.111,
+  "num_turns": 1,
+  "tool_calls": 20,
+  "tool_breakdown": {
+    "read_file": 13,
+    "run_command": 7
+  },
+  "tokens": {
+    "input_tokens": 51972,
+    "output_tokens": 6138,
+    "thinking_tokens": 4241,
+    "cache_read_tokens": 278219,
+    "total_tokens": 58110
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-DASH-START-5",
+    "reasoning": "No existing live invariant owns first-run provisioning during a Bootstrap launcher options request: INV-D3VXYX covers cold Bootstrap role-start dispatch rather than the launcher options view, and INV-QZKWWY/INV-VNT8DT cover disconnect cancellation and metadata bridge calls for options. Neither FAM-N17BB4 (choice resolution against host offerings) nor FAM-QDY93G (build-owned host install/provision lifecycle) covers Bootstrap's cold launcher-options provisioning branch, so this is a standalone new invariant.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

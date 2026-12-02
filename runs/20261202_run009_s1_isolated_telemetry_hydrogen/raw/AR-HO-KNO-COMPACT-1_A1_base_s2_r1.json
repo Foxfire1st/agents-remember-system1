@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-KNO-COMPACT",
+  "item_id": "AR-HO-KNO-COMPACT-1",
+  "arm": "A1_base_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "41625c72-4306-4fdb-8244-dc38ac72c200",
+  "wall_sec": 30.249,
+  "process_wall_sec": 32.053,
+  "num_turns": 1,
+  "tool_calls": 16,
+  "tool_breakdown": {
+    "read_file": 9,
+    "run_command": 7
+  },
+  "tokens": {
+    "input_tokens": 45847,
+    "output_tokens": 3985,
+    "thinking_tokens": 2353,
+    "cache_read_tokens": 207474,
+    "total_tokens": 49832
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-ZPQR9K",
+    "item_id": "AR-HO-KNO-COMPACT-1",
+    "reasoning": "No existing live invariant owns the rule that impact and dependent default to compact=true via shared effective_compact while explicit compact=false returns full shape and binds the resolved boolean in the impact continuation digest (distinct from INV-FM7P08, INV-KTGZFV, and INV-DGH0R7). It belongs in live family FAM-ZPQR9K, whose guarantee covers bounded impact and compact dependent queries on knowledge_read.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 """
-Gate 4 — Fail-Closed Per-Run & Per-Item Telemetry Schema (`src/eval/telemetry.py`, v2).
+Gate 4/5 — Fail-Closed Per-Run & Per-Item Telemetry Schema (`src/eval/telemetry.py`, v3).
 
-Enforces DeepSeek + Opus + Riemann + Grok requirements:
+Enforces strict resource & integrity accounting on every benchmark run:
   - Per-run `RunRecord` AND per-item `ItemRecord` schemas.
+  - Captures wall time (preflight + LLM), tool_calls + tool_breakdown, num_turns,
+    and full token usage (uncached input, output, thinking, cache_read, total).
   - Truly fail-closed `assert_valid_for_comparison()`: rejects missing/malformed
-    `dataset_sha256`, `holdout_sha256` (on blind runs), `prompt_sha256`,
-    `raw_output_path`, `raw_output_sha256`, `scorer_version`, `snapshot_ref`,
-    `seed`, `temperature`, `exit_code != 0`, `parse_error`, or `concurrency < 1`.
+    hashes, non-zero exit codes, parse errors, missing items (`ItemRecord.missing`),
+    non-positive wall_sec (unless explicitly flagged `cached_resume=True`), AND
+    missing/null `tool_calls` or `tokens` (`input_tokens`, `output_tokens`, `total_tokens`)
+    on LLM arms (`preflight_only=False`).
   - When `fail_closed=True`, writes invalid records to a `.FAILED.json` sidecar before
-    raising so evidence of a crashed run is never silently discarded.
+    raising so evidence of a crashed or incomplete run is never silently discarded.
 """
 
 from __future__ import annotations
@@ -28,6 +31,7 @@ HEX_SHA_RE = re.compile(r"^[0-9a-f]{12,64}$")
 class TokenUsage:
     input_tokens: int | None = None
     output_tokens: int | None = None
+    thinking_tokens: int | None = None
     cache_read_tokens: int | None = None
     total_tokens: int | None = None
 
@@ -36,6 +40,12 @@ class TokenUsage:
         if self.input_tokens is None or self.output_tokens is None:
             return None
         return self.input_tokens + self.output_tokens
+
+    @property
+    def total_incl_cache(self) -> int | None:
+        if self.input_tokens is None or self.output_tokens is None:
+            return None
+        return self.input_tokens + self.output_tokens + (self.cache_read_tokens or 0)
 
 
 @dataclass
@@ -61,7 +71,7 @@ class ItemRecord:
 class RunRecord:
     run_id: str
     suite_key: str
-    arm: str  # "A1_control_raw" | "A2_product_baseline" | "B2_product_plus_s1"
+    arm: str
     repeat: int
     provider: str
     model: str
@@ -84,7 +94,12 @@ class RunRecord:
     preflight_sec: float
     preflight_device: str  # "none" | "cpu" | "cuda"
     tool_calls: int | None
+    num_turns: int | None = None
+    tool_breakdown: dict[str, int] = field(default_factory=dict)
+    conversation_id: str | None = None
+    cached_resume: bool = False
     is_blind_holdout: bool = True
+    require_resource_telemetry: bool = True
     tokens: TokenUsage = field(default_factory=TokenUsage)
     parse_error: str | None = None
     raw_output_path: str | None = None
@@ -115,10 +130,28 @@ class RunRecord:
             raise ValueError(f"Missing scorer_version or snapshot_ref in {tag}")
         if self.seed is None or self.temperature is None:
             raise ValueError(f"Missing seed or temperature in {tag}")
+        missing_items = [it.item_id for it in self.items if it.missing]
+        if missing_items:
+            raise ValueError(f"Missing item predictions in {tag}: {missing_items}")
+        if self.require_resource_telemetry:
+            if not self.cached_resume and self.wall_sec <= 0.0:
+                raise ValueError(f"Non-positive wall_sec={self.wall_sec} without cached_resume=True in {tag}")
+            if self.tool_calls is None or self.tool_calls < 0:
+                raise ValueError(f"Missing or negative tool_calls in {tag}: {self.tool_calls!r}")
+            if (
+                self.tokens.input_tokens is None
+                or self.tokens.output_tokens is None
+                or self.tokens.total_tokens is None
+                or self.tokens.input_tokens < 0
+                or self.tokens.output_tokens < 0
+                or self.tokens.total_tokens <= 0
+            ):
+                raise ValueError(f"Missing or zero token telemetry in {tag}: {self.tokens!r}")
 
     def to_dict(self) -> dict[str, Any]:
         d = asdict(self)
         d["tokens"]["uncached_in_plus_out"] = self.tokens.uncached_in_plus_out
+        d["tokens"]["total_incl_cache"] = self.tokens.total_incl_cache
         return d
 
 

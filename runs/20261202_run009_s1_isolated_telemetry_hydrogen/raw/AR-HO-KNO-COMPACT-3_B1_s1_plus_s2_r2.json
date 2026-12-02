@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-KNO-COMPACT",
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "arm": "B1_s1_plus_s2",
+  "rep": 2,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "e8ef8f1e-7e6b-4418-ae12-c01941fc7386",
+  "wall_sec": 38.924,
+  "process_wall_sec": 40.916,
+  "num_turns": 2,
+  "tool_calls": 16,
+  "tool_breakdown": {
+    "read_file": 7,
+    "run_command": 9
+  },
+  "tokens": {
+    "input_tokens": 53191,
+    "output_tokens": 4629,
+    "thinking_tokens": 2634,
+    "cache_read_tokens": 266446,
+    "total_tokens": 57820
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-ZPQR9K",
+    "item_id": "AR-HO-KNO-COMPACT-3",
+    "reasoning": "No existing live invariant governs compact projection of view='record' inside the 5,000-token bound (INV-FM7P08 covers impact, search, records, and compact dependent; INV-AJBF9F covers record-view link/anchor assessment parity; INV-KTGZFV covers selector parameters and the 5,000-token ceiling). AR-HO-KNO-COMPACT-3 should be minted as MINT_NEW and attached to live family FAM-ZPQR9K, which owns bounded drafting and verification queries on knowledge_read inside the 5,000-token bound.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

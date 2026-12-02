@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-2",
+  "arm": "A1_base_s2",
+  "rep": 2,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "b62b64b6-8d5b-423a-9f98-961fc4d70e2f",
+  "wall_sec": 39.566,
+  "process_wall_sec": 41.417,
+  "num_turns": 1,
+  "tool_calls": 14,
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 9
+  },
+  "tokens": {
+    "input_tokens": 46713,
+    "output_tokens": 4100,
+    "thinking_tokens": 2756,
+    "cache_read_tokens": 210073,
+    "total_tokens": 50813
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "replace",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-CR0HHJ",
+    "item_id": "AR-HO-DASH-START-2",
+    "reasoning": "INV-85VB61 currently owns the unbound MCP role_start and parentless start selection contract (and unbound role_message refusal), which AR-HO-DASH-START-2 replaces by having an unbound tool server refuse role_start with caller-has-no-binding and a dashboard pointer while keeping free seats (including Bootstrap) on the dashboard role launcher and role_message refused. INV-85VB61 belongs to live family FAM-CR0HHJ, whose single-host-plane guarantee for parentless starts still fits.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-85VB61"
+  }
+}

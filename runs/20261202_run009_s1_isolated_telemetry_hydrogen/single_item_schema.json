@@ -1,0 +1,66 @@
+{
+  "type": "object",
+  "properties": {
+    "item_id": {
+      "type": "string"
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "MINT_NEW",
+        "UPDATE_EXISTING",
+        "SKIP_DUPLICATE"
+      ]
+    },
+    "target_inv_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "secondary_target_inv_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "effect": {
+      "type": "string",
+      "enum": [
+        "introduce",
+        "clarify",
+        "strengthen",
+        "weaken",
+        "replace",
+        "none"
+      ]
+    },
+    "family_action": {
+      "type": "string",
+      "enum": [
+        "JOIN_EXISTING",
+        "PROPOSE_NEW_FAMILY",
+        "UNGROUPED"
+      ]
+    },
+    "family_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reasoning": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "item_id",
+    "action",
+    "target_inv_id",
+    "secondary_target_inv_ids",
+    "effect",
+    "family_action",
+    "family_id",
+    "reasoning"
+  ]
+}

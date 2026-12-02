@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-5",
+  "arm": "A1_base_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "9d4159b4-a79c-40e8-a2fb-71fe69fceb52",
+  "wall_sec": 45.827,
+  "process_wall_sec": 47.695,
+  "num_turns": 1,
+  "tool_calls": 21,
+  "tool_breakdown": {
+    "read_file": 12,
+    "run_command": 9
+  },
+  "tokens": {
+    "input_tokens": 59569,
+    "output_tokens": 5847,
+    "thinking_tokens": 3827,
+    "cache_read_tokens": 416569,
+    "total_tokens": 65416
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-DASH-START-5",
+    "reasoning": "No existing live invariant covers a Bootstrap launcher options request provisioning the host when absent or unreachable: INV-D3VXYX covers cold Bootstrap role_start/dispatch preparation, INV-9XEW06 covers CLI provision/status/stop, and INV-QZKWWY covers disconnect cancellation on POST /api/role-launch/options. No live family's guarantee (including FAM-QDY93G and FAM-GDXSJG) covers cold-start provisioning from the Bootstrap launcher options view, so this is minted as a standalone ungrouped invariant.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

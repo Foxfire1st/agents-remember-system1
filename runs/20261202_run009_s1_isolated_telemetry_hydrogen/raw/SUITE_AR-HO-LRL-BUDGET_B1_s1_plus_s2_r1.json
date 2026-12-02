@@ -1,0 +1,87 @@
+{
+  "decisions": [
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-1",
+      "reasoning": "No live invariant in the snapshot governs master-aware byte-budget eviction order (retired/completed masters first, then above-ceiling active LRU, then active LRU while preserving each active master's guarantee and reporting any shortfall); existing knowledge-index invariants such as INV-2B865P (build temporary file pruning), INV-5SX7YZ (build locks and directory guard), and INV-AYMK61 (reuse identity and metadata) address distinct mechanisms. None of the live families (including FAM-4ZNEN9, FAM-HBNM5A, FAM-SDS92V, and FAM-8SX6BT) cover this cache-budget contract, whereas the seven sibling drafts in AR-HO-LRL-BUDGET jointly define it and warrant a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-2",
+      "reasoning": "No existing live invariant in knowledge/invariants/ (including cache/index invariants such as INV-AYMK61, INV-5SX7YZ, INV-6WXVEA, INV-2B865P, and INV-8SMQAE) owns read-only reporting of the knowledge-index cache budget, per-master repository-qualified usage/guarantee/ceiling/state, and last eviction pass decisions. None of the live families (including FAM-CAG581, FAM-K65H24, FAM-4ZNEN9, and FAM-71PC5P) cover the knowledge-index working-set budget, while the AR-HO-LRL-BUDGET-1..7 sibling drafts together form a cohesive new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-3",
+      "reasoning": "No live invariant in the snapshot governs master-attributed cache eviction or re-deriving a master's state from its task document before eviction planning or reporting; existing cache invariants (INV-AYMK61, INV-5SX7YZ, INV-8SMQAE, INV-2B865P) cover index-reuse keying, per-destination build locks, in-process build sharing, and temporary-file pruning. No live family covers master-attributed cache budgeting (FAM-CAG581 covers dashboard background work and FAM-4ZNEN9 covers live reviewer source/conversion reuse), whereas the AR-HO-LRL-BUDGET-1..7 sibling drafts jointly define master-attributed cache budgeting and eviction and belong together in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-4",
+      "reasoning": "No existing invariant in the snapshot governs the knowledge-index cache's 16 GiB total, 2 GiB active-master guarantee, and 4 GiB ceiling budget: INV-5SX7YZ, INV-8SMQAE, INV-2B865P, and INV-AYMK61 cover build locks, in-process build sharing, temp-file pruning, and index reuse keys without conflict, while INV-PHS9T7 (FAM-V8AH28) governs the workspace tool-event river's 16 MiB ceiling. No live family (such as FAM-K65H24 or FAM-QH2SJV) covers knowledge-index cache storage budgets, and the seven AR-HO-LRL-BUDGET sibling drafts jointly form a new cache-budget and master-aware eviction family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-5",
+      "reasoning": "No live invariant in the snapshot owns per-master attribution in a bounded sidecar for cached knowledge-index files (INV-AYMK61 governs reuse keys/build-digest metadata, INV-5SX7YZ governs build/directory locks, and INV-2B865P governs temp-file pruning). None of the live families (including FAM-4ZNEN9, FAM-EASWS6, or FAM-MEH3SB) cover shared knowledge-index cache budgeting or master attribution, whereas all seven AR-HO-LRL-BUDGET sibling drafts together define the new master-attributed cache budget mechanism.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-6",
+      "reasoning": "No existing live invariant owns master-claim attribution on review opens and cold side builds; INV-8JNQJQ covers two-child cold pair building, INV-EYDVZP and INV-1VRJ6K cover per-open stage/timing telemetry, and INV-5SX7YZ/INV-8SMQAE cover cache-directory locking and in-process miss joining without master attribution. None of the live families (including FAM-2HBJREC2, FAM-4ZNEN9, and FAM-K65H24) govern memory-index cache budgeting and master working-set attribution, whereas all seven AR-HO-LRL-BUDGET sibling drafts together form a joint cache-budget guarantee, so this should be minted and proposed as part of a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    },
+    {
+      "action": "MINT_NEW",
+      "effect": "introduce",
+      "family_action": "PROPOSE_NEW_FAMILY",
+      "family_id": null,
+      "item_id": "AR-HO-LRL-BUDGET-7",
+      "reasoning": "MINT_NEW because no single live invariant owns the combined non-regression guarantee that the budget change preserves per-destination build locks and the directory guard (INV-5SX7YZ), memory-tree-key reuse and the no-digest private namespace (INV-AYMK61), zero-byte usage marker behavior, and protection of the just-built or opened file from eviction. None of the live families (including FAM-EASWS6, which explicitly excludes eviction) cover the knowledge-index cache budget, while the seven AR-HO-LRL-BUDGET leaf drafts belong together in a new family.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": null
+    }
+  ],
+  "conversation_ids": [
+    "c099934e-fa05-4e67-a8d7-b93d6db336d8",
+    "c409347c-a4b7-4a01-8fe3-eb29241aa169",
+    "7a610b18-b97f-448e-8c4f-9edad3b115d1",
+    "abab228b-8d05-4bb3-9223-86c8ad8ba77a",
+    "c885b54b-6f51-44c3-a98d-27e0ae699233",
+    "f1ebef80-ac18-4799-bf51-50a0b4af700c",
+    "bf7b4445-7875-4021-bbb5-cb05b4c4bb35"
+  ],
+  "tool_breakdown": {
+    "read_file": 45,
+    "run_command": 56
+  }
+}

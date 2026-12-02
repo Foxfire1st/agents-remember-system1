@@ -12,6 +12,7 @@ models_export/
 # Local regenerable embedding caches, archives & exported git-archive snapshots
 cache/
 **/snapshots/
+**/raw_streams/
 *.npz
 *.tar
 datasets/dataset_v4/work/cut_live_embs.npz

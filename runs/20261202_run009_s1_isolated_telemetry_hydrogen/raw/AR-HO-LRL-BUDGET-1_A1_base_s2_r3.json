@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-1",
+  "arm": "A1_base_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "37efda6a-6b44-4a74-8d08-ba10e6edcf0a",
+  "wall_sec": 35.131,
+  "process_wall_sec": 37.108,
+  "num_turns": 1,
+  "tool_calls": 14,
+  "tool_breakdown": {
+    "read_file": 4,
+    "run_command": 10
+  },
+  "tokens": {
+    "input_tokens": 48135,
+    "output_tokens": 3990,
+    "thinking_tokens": 2647,
+    "cache_read_tokens": 269652,
+    "total_tokens": 52125
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-1",
+    "reasoning": "No existing live invariant owns master-aware byte-budget eviction of SQLite knowledge-index files: INV-2B865P covers only build temporary files (explicitly excluding ordinary SQLite eviction), INV-5SX7YZ covers build/evict locks, INV-8SMQAE covers in-process cold build sharing, and INV-AYMK61 covers index reuse keying. No live family covers knowledge-index cache budgeting or eviction, and the seven sibling drafts in AR-HO-LRL-BUDGET jointly define the master-aware cache budget, master tracking, eviction ordering, and reporting contract, so this should be minted as MINT_NEW with PROPOSE_NEW_FAMILY.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

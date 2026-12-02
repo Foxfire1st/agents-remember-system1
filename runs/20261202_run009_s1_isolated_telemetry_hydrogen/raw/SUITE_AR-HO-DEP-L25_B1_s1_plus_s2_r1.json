@@ -1,0 +1,21 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "INV-QBWBNV already owns the serving-layer non-upward-import / injected-port guarantee guarded by mcp/tests/test_provider_limit_layering.py. The draft strengthens and specifies that guarantee for serving/_app_lifespan.py so both per-tick usage reads and turn-end reads go through the injected host without importing a bridge module. INV-QBWBNV is ungrouped, and none of the candidate families (including FAM-FD58VB, which governs provider-limit reset/suppression semantics rather than serving-layer dependency boundaries) cover this guarantee.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ],
+  "conversation_ids": [
+    "73f4a684-79cd-410a-b69d-e636cfecee93"
+  ],
+  "tool_breakdown": {
+    "read_file": 6,
+    "run_command": 7
+  }
+}

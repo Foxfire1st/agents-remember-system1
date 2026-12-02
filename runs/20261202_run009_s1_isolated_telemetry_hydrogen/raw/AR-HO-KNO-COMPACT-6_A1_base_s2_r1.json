@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-KNO-COMPACT",
+  "item_id": "AR-HO-KNO-COMPACT-6",
+  "arm": "A1_base_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "313ef413-955e-41a3-9209-e9d7cdcb2f56",
+  "wall_sec": 35.31,
+  "process_wall_sec": 37.205,
+  "num_turns": 1,
+  "tool_calls": 13,
+  "tool_breakdown": {
+    "read_file": 7,
+    "run_command": 6
+  },
+  "tokens": {
+    "input_tokens": 45010,
+    "output_tokens": 4276,
+    "thinking_tokens": 2936,
+    "cache_read_tokens": 199994,
+    "total_tokens": 49286
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-KNO-COMPACT-6",
+    "reasoning": "No existing live invariant owns resolving an omitted memoryRoot from contractPath or repo_id with a leaf-enclosure guard against bare repo_id: INV-KTGZFV governs MCP selector schema/description/token ceilings and INV-4NNXH1 governs pairing memoryRoot to its code repository rather than resolving memoryRoot itself. None of the live families (including FAM-ZPQR9K and FAM-TBXG7G) have a guarantee covering omitted-memoryRoot resolution and leaf-seat memory isolation, so this is a standalone UNGROUPED invariant.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

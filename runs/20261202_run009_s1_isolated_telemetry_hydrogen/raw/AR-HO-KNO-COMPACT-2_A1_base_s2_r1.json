@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-KNO-COMPACT",
+  "item_id": "AR-HO-KNO-COMPACT-2",
+  "arm": "A1_base_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "9a7c915a-bf7e-441f-9b9d-694c67bf7660",
+  "wall_sec": 28.298,
+  "process_wall_sec": 30.344,
+  "num_turns": 1,
+  "tool_calls": 9,
+  "tool_breakdown": {
+    "read_file": 4,
+    "run_command": 5
+  },
+  "tokens": {
+    "input_tokens": 22635,
+    "output_tokens": 3123,
+    "thinking_tokens": 2054,
+    "cache_read_tokens": 175141,
+    "total_tokens": 25758
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "strengthen",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-KNO-COMPACT-2",
+    "reasoning": "AR-HO-KNO-COMPACT-2 directly updates live INV-4BJMGY, which already owns the guarantee that all eight non-Bootstrap roles name knowledge_read and role-appropriate views in Tier-1 capsules within all 37 compiled capsule and wire token ceilings without touching Bootstrap, core/every-role.md, or operations/coordination.md. The draft strengthens INV-4BJMGY by adding Reviewer's single code-lane impact sweep with compact default plus memory-lane dependent(staleOnly=true) and Curator's batched recordIds up to 25 in records. INV-4BJMGY is ungrouped and no live family in knowledge/families/ covers Tier-1 role capsule instruction cues (FAM-ZPQR9K covers the MCP tool and SQLite index implementation), so family_action remains UNGROUPED with no secondary targets.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-4BJMGY"
+  }
+}

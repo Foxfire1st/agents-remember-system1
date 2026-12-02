@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-KNO-COMPACT",
+  "item_id": "AR-HO-KNO-COMPACT-3",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "8da1b7dc-6a37-4b36-be15-04a3ae39688c",
+  "wall_sec": 37.503,
+  "process_wall_sec": 39.243,
+  "num_turns": 2,
+  "tool_calls": 12,
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 7
+  },
+  "tokens": {
+    "input_tokens": 43543,
+    "output_tokens": 4992,
+    "thinking_tokens": 3011,
+    "cache_read_tokens": 183720,
+    "total_tokens": 48535
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-ZPQR9K",
+    "item_id": "AR-HO-KNO-COMPACT-3",
+    "reasoning": "No live invariant governs knowledge_read view='record' with compact=true (record_compact.py); INV-FM7P08 covers impact, search, records, and dependent (compact=true), and INV-KTGZFV covers selectors and the 5,000-token tool-answer exception. Attaching this new invariant to live family FAM-ZPQR9K keeps all bounded knowledge_read query views and 5,000-token answer contracts together without conflicting with any existing invariant.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

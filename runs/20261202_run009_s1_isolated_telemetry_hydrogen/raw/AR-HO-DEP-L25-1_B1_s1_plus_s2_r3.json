@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DEP-L25",
+  "item_id": "AR-HO-DEP-L25-1",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "7b9b4f07-1fc9-4ff7-857c-9d548197f7b1",
+  "wall_sec": 39.942,
+  "process_wall_sec": 42.081,
+  "num_turns": 1,
+  "tool_calls": 13,
+  "tool_breakdown": {
+    "read_file": 6,
+    "run_command": 7
+  },
+  "tokens": {
+    "input_tokens": 41981,
+    "output_tokens": 4722,
+    "thinking_tokens": 3120,
+    "cache_read_tokens": 162911,
+    "total_tokens": 46703
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "clarify",
+    "family_action": "UNGROUPED",
+    "family_id": null,
+    "item_id": "AR-HO-DEP-L25-1",
+    "reasoning": "INV-QBWBNV already owns the serving-layer dependency-boundary guarantee (declaring/using an injected port for host reads in the serving tick without upward imports, guarded by mcp/tests/test_provider_limit_layering.py). AR-HO-DEP-L25-1 clarifies that concrete realization in serving/_app_lifespan.py for per-tick usage reads and turn-end reads through the injected host with no bridge import. INV-QBWBNV is ungrouped, and FAM-FD58VB's guarantee covers early limit resets and window-scoped suppressions rather than serving-layer port-injection layering, so this remains UNGROUPED.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-QBWBNV"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-6",
+  "arm": "B1_s1_plus_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "f1ebef80-ac18-4799-bf51-50a0b4af700c",
+  "wall_sec": 31.998,
+  "process_wall_sec": 34.058,
+  "num_turns": 1,
+  "tool_calls": 11,
+  "tool_breakdown": {
+    "read_file": 6,
+    "run_command": 5
+  },
+  "tokens": {
+    "input_tokens": 42148,
+    "output_tokens": 3484,
+    "thinking_tokens": 2289,
+    "cache_read_tokens": 163309,
+    "total_tokens": 45632
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-6",
+    "reasoning": "No existing live invariant owns master-claim attribution on review opens and cold side builds; INV-8JNQJQ covers two-child cold pair building, INV-EYDVZP and INV-1VRJ6K cover per-open stage/timing telemetry, and INV-5SX7YZ/INV-8SMQAE cover cache-directory locking and in-process miss joining without master attribution. None of the live families (including FAM-2HBJREC2, FAM-4ZNEN9, and FAM-K65H24) govern memory-index cache budgeting and master working-set attribution, whereas all seven AR-HO-LRL-BUDGET sibling drafts together form a joint cache-budget guarantee, so this should be minted and proposed as part of a new family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

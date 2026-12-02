@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-3",
+  "arm": "B1_s1_plus_s2",
+  "rep": 3,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "82fcd87d-c512-471b-b281-c2b163ba41ea",
+  "wall_sec": 33.62,
+  "process_wall_sec": 35.447,
+  "num_turns": 1,
+  "tool_calls": 12,
+  "tool_breakdown": {
+    "read_file": 4,
+    "run_command": 8
+  },
+  "tokens": {
+    "input_tokens": 42222,
+    "output_tokens": 4502,
+    "thinking_tokens": 2827,
+    "cache_read_tokens": 187334,
+    "total_tokens": 46724
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "clarify",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-QDEPNF",
+    "item_id": "AR-HO-DASH-START-3",
+    "reasoning": "INV-HFREW1 already owns the guarantee that the second-copy status and protective task-server instruction are derived from the launch's exclusion record. AR-HO-DASH-START-3 clarifies this same guarantee by specifying that the receipt-derived warning is carried only when a role seat is started with a task server and is suppressed by either the exclusion record or an ACP instruction. INV-HFREW1 belongs to live family FAM-QDEPNF, which continues to cover this per-launch tool-policy and protective-warning contract.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-HFREW1"
+  }
+}

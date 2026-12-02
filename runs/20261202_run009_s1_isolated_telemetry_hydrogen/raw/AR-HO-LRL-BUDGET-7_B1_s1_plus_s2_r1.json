@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-7",
+  "arm": "B1_s1_plus_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "bf7b4445-7875-4021-bbb5-cb05b4c4bb35",
+  "wall_sec": 37.415,
+  "process_wall_sec": 39.456,
+  "num_turns": 1,
+  "tool_calls": 14,
+  "tool_breakdown": {
+    "read_file": 6,
+    "run_command": 8
+  },
+  "tokens": {
+    "input_tokens": 43853,
+    "output_tokens": 5249,
+    "thinking_tokens": 3001,
+    "cache_read_tokens": 136394,
+    "total_tokens": 49102
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-7",
+    "reasoning": "MINT_NEW because no single live invariant owns the combined non-regression guarantee that the budget change preserves per-destination build locks and the directory guard (INV-5SX7YZ), memory-tree-key reuse and the no-digest private namespace (INV-AYMK61), zero-byte usage marker behavior, and protection of the just-built or opened file from eviction. None of the live families (including FAM-EASWS6, which explicitly excludes eviction) cover the knowledge-index cache budget, while the seven AR-HO-LRL-BUDGET leaf drafts belong together in a new family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

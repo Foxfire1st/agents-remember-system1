@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-LRL-BUDGET",
+  "item_id": "AR-HO-LRL-BUDGET-4",
+  "arm": "B1_s1_plus_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "abab228b-8d05-4bb3-9223-86c8ad8ba77a",
+  "wall_sec": 45.925,
+  "process_wall_sec": 47.942,
+  "num_turns": 1,
+  "tool_calls": 16,
+  "tool_breakdown": {
+    "read_file": 7,
+    "run_command": 9
+  },
+  "tokens": {
+    "input_tokens": 61032,
+    "output_tokens": 4847,
+    "thinking_tokens": 2742,
+    "cache_read_tokens": 393323,
+    "total_tokens": 65879
+  },
+  "decision": {
+    "action": "MINT_NEW",
+    "effect": "introduce",
+    "family_action": "PROPOSE_NEW_FAMILY",
+    "family_id": null,
+    "item_id": "AR-HO-LRL-BUDGET-4",
+    "reasoning": "No existing invariant in the snapshot governs the knowledge-index cache's 16 GiB total, 2 GiB active-master guarantee, and 4 GiB ceiling budget: INV-5SX7YZ, INV-8SMQAE, INV-2B865P, and INV-AYMK61 cover build locks, in-process build sharing, temp-file pruning, and index reuse keys without conflict, while INV-PHS9T7 (FAM-V8AH28) governs the workspace tool-event river's 16 MiB ceiling. No live family (such as FAM-K65H24 or FAM-QH2SJV) covers knowledge-index cache storage budgets, and the seven AR-HO-LRL-BUDGET sibling drafts jointly form a new cache-budget and master-aware eviction family.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": null
+  }
+}

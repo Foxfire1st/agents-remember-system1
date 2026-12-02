@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-KNO-COMPACT",
+  "item_id": "AR-HO-KNO-COMPACT-5",
+  "arm": "A1_base_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "088bf79a-d07a-4cd8-823f-f8598e146c9f",
+  "wall_sec": 22.697,
+  "process_wall_sec": 24.664,
+  "num_turns": 1,
+  "tool_calls": 6,
+  "tool_breakdown": {
+    "read_file": 3,
+    "run_command": 3
+  },
+  "tokens": {
+    "input_tokens": 29958,
+    "output_tokens": 2352,
+    "thinking_tokens": 1565,
+    "cache_read_tokens": 86659,
+    "total_tokens": 32310
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "clarify",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-ZPQR9K",
+    "item_id": "AR-HO-KNO-COMPACT-5",
+    "reasoning": "INV-KTGZFV already owns the core guarantee that knowledge_read remains one read-only MCP tool with minimal selectors, a <=500-character description, CAP-L4 role byte budgets, and a 5,000-token tool-answer exception; the draft clarifies parameter ordering (view before optional memoryRoot) and nullable compact: bool | None = None with zero added parameters. INV-KTGZFV belongs to live family FAM-ZPQR9K, whose guarantee still covers this invariant.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-KTGZFV"
+  }
+}

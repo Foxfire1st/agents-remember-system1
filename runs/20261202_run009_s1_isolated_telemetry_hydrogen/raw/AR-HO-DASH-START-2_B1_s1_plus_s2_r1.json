@@ -1,0 +1,37 @@
+{
+  "suite_key": "AR-HO-DASH-START",
+  "item_id": "AR-HO-DASH-START-2",
+  "arm": "B1_s1_plus_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "04278375-b3be-4bac-ba88-078e8620917c",
+  "wall_sec": 35.806,
+  "process_wall_sec": 37.864,
+  "num_turns": 1,
+  "tool_calls": 9,
+  "tool_breakdown": {
+    "read_file": 4,
+    "run_command": 5
+  },
+  "tokens": {
+    "input_tokens": 40377,
+    "output_tokens": 3412,
+    "thinking_tokens": 1985,
+    "cache_read_tokens": 154827,
+    "total_tokens": 43789
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "replace",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-CR0HHJ",
+    "item_id": "AR-HO-DASH-START-2",
+    "reasoning": "INV-85VB61 already owns the unbound MCP role_start / role_message and parentless dashboard start boundary, and the draft replaces its earlier fallback-to-dashboard-start behavior with explicit refusal (caller-has-no-binding plus dashboard pointer) while keeping role_message refused and free seats on the dashboard launcher. INV-85VB61 belongs to live family FAM-CR0HHJ, whose single host-plane guarantee still covers this boundary.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-85VB61"
+  }
+}

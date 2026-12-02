@@ -1,0 +1,37 @@
+{
+  "suite_key": "RH-HO-FIRSTPRIN",
+  "item_id": "RH-HO-FIRSTPRIN-1",
+  "arm": "A1_base_s2",
+  "rep": 2,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "820a0ffb-96c4-47f8-b4da-d0bc62fbf5db",
+  "wall_sec": 26.394,
+  "process_wall_sec": 28.242,
+  "num_turns": 1,
+  "tool_calls": 8,
+  "tool_breakdown": {
+    "read_file": 5,
+    "run_command": 3
+  },
+  "tokens": {
+    "input_tokens": 33959,
+    "output_tokens": 2464,
+    "thinking_tokens": 1462,
+    "cache_read_tokens": 107864,
+    "total_tokens": 36423
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "strengthen",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-033QTE",
+    "item_id": "RH-HO-FIRSTPRIN-1",
+    "reasoning": "INV-VGNZKV already owns the VitePress shell, MathJax 3 SVG, light palette, and script-off Vue components guarantee, and this draft strengthens it by specifying that ZoomTabs defaults Level 1 to 'first-principles' with legacy 'abitur' URL aliases. INV-VGNZKV belongs to live family FAM-033QTE, which continues to cover it, and no other live invariants conflict.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-VGNZKV"
+  }
+}

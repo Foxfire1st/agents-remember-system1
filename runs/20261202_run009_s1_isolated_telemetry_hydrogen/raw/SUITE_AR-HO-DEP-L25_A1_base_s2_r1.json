@@ -1,0 +1,21 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "strengthen",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L25-1",
+      "reasoning": "Live invariant INV-QBWBNV already owns the serving-tick host-read layering guarantee guarded by mcp/tests/test_provider_limit_layering.py, including that serving reads cross through an injected port without upward imports. AR-HO-DEP-L25-1 strengthens INV-QBWBNV by specifying that serving/_app_lifespan.py reaches both usage reads and turn ends through the injected host, imports no bridge module, and has test_provider_limit_layering.py assert both. INV-QBWBNV is ungrouped and no live family in knowledge/families/ covers this layering contract, so family_action is UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-QBWBNV"
+    }
+  ],
+  "conversation_ids": [
+    "52109b89-2163-44fa-a694-457ad35e33df"
+  ],
+  "tool_breakdown": {
+    "read_file": 6,
+    "run_command": 6
+  }
+}

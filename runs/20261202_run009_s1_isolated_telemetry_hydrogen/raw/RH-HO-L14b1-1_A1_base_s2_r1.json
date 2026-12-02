@@ -1,0 +1,37 @@
+{
+  "suite_key": "RH-HO-L14b1",
+  "item_id": "RH-HO-L14b1-1",
+  "arm": "A1_base_s2",
+  "rep": 1,
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "retry_count": 0,
+  "cached_resume": false,
+  "conversation_id": "673f886c-93fb-4669-af46-2594ac33348c",
+  "wall_sec": 22.035,
+  "process_wall_sec": 23.955,
+  "num_turns": 1,
+  "tool_calls": 9,
+  "tool_breakdown": {
+    "read_file": 4,
+    "run_command": 5
+  },
+  "tokens": {
+    "input_tokens": 32751,
+    "output_tokens": 2685,
+    "thinking_tokens": 1526,
+    "cache_read_tokens": 92262,
+    "total_tokens": 35436
+  },
+  "decision": {
+    "action": "UPDATE_EXISTING",
+    "effect": "strengthen",
+    "family_action": "JOIN_EXISTING",
+    "family_id": "FAM-S1B3TM",
+    "item_id": "RH-HO-L14b1-1",
+    "reasoning": "INV-QDCDJD already owns the XML-parsed SVG quality gate and stale-checked temporary allowlist under docs/assets; the draft narrows the temporary allowlist from fifteen Stage 03-07 asset keys to six Stage 06-07 asset keys, strengthening INV-QDCDJD. INV-QDCDJD belongs to live family FAM-S1B3TM, whose guarantee explicitly covers XML-parsed SVG asset quality and the temporary allowlist, so it remains in FAM-S1B3TM.",
+    "secondary_target_inv_ids": [],
+    "target_inv_id": "INV-QDCDJD"
+  }
+}

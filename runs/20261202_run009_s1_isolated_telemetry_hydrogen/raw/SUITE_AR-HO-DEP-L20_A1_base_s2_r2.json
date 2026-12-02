@@ -1,0 +1,21 @@
+{
+  "decisions": [
+    {
+      "action": "UPDATE_EXISTING",
+      "effect": "clarify",
+      "family_action": "UNGROUPED",
+      "family_id": null,
+      "item_id": "AR-HO-DEP-L20-1",
+      "reasoning": "INV-FRMTDQ already owns this exact guarantee (identical title and applicability for the certification-profile entry of the DependencyOwnershipGraph consumer declaration) and needs only an update from 196 to 197 consumers to reflect mcp/tests/test_tool_progress.py and commit 9366a2c17. INV-W6KWXS (path existence/completeness guard) and INV-YYFPVG (layers.toml consumers) remain valid and non-conflicting. Neither INV-FRMTDQ nor any live family in knowledge/families/ covers this guarantee, so it remains UNGROUPED.",
+      "secondary_target_inv_ids": [],
+      "target_inv_id": "INV-FRMTDQ"
+    }
+  ],
+  "conversation_ids": [
+    "e5e5259c-9206-4225-ad42-8ae2a4674164"
+  ],
+  "tool_breakdown": {
+    "read_file": 3,
+    "run_command": 6
+  }
+}
