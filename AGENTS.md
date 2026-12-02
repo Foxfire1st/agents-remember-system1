@@ -77,9 +77,9 @@ An independent cold review + a clean blind re-run exposed **10 concrete failures
      - `reviews/runs/roundN/<reviewer>.md` (e.g., `grok.md`)
      - `reviews/feedback/roundN/<seat>.md` (e.g., `opus.md`, `deepseek.md`, `riemann.md`, `neon.md`)
      - `reviews/datasets/dataset_v4/roundN/<seat>.md` (dataset relabeling audit rounds until all seats are `SATISFIED`).
-7. **No Local Home Paths in Tracked Files:**
+7. **No Local Home Paths in Tracked Files (Prefer Repo- & Sibling-Relative Paths):**
    - Never commit hardcoded local user home paths (`/home/<user>/` or `/Users/<user>/`) in code, configs, manifests, logs, or docs.
-   - In Python scripts, always use `Path(__file__).resolve()`, `Path.home()`, or repo-relative paths (and call `.expanduser()` when reading `~/` paths from JSON/configs). In prose, logs, and JSON metadata, use repo-relative paths or `~/`.
+   - In Python scripts and configs, prefer **repo-relative paths** (`datasets/...`, `models/...`) and **sibling-relative paths** (`Path(__file__).resolve().parents[N] / "ar-coordination/..."` or `../ar-coordination/...`) rather than assuming `~/projects/`, so anyone cloning this repo beside `ar-coordination` can run scripts out of the box.
    - Enforced locally by `.git/hooks/pre-commit` (which blocks commits containing local home paths) and the gitignored helper `tools/local_scrub_paths.py --fix`.
 
 ---

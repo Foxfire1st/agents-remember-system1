@@ -20,8 +20,8 @@ EXP_DIR = Path(__file__).resolve().parents[2]
 RUNS_DIR = EXP_DIR / "runs"
 
 REPO_PATHS = {
-    "ar": Path.home() / "projects/ar-coordination/memory-repos/ar-agents-remember",
-    "rh": Path.home() / "projects/ar-coordination/memory-repos/ar-rh-proof-skeleton",
+    "ar": Path(__file__).resolve().parents[3] / "ar-coordination/memory-repos/ar-agents-remember",
+    "rh": Path(__file__).resolve().parents[3] / "ar-coordination/memory-repos/ar-rh-proof-skeleton",
 }
 
 

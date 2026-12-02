@@ -26,7 +26,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(PROJECT_ROOT / "datasets" / "dataset_v4"))
 import build_dataset_v4 as b  # noqa: E402
 
-AR_REPO = Path.home() / "projects/ar-coordination/memory-repos/ar-agents-remember"
+AR_REPO = Path(__file__).resolve().parents[3] / "ar-coordination/memory-repos/ar-agents-remember"
 V4_DIR = PROJECT_ROOT / "datasets" / "dataset_v4"
 V41_DIR = PROJECT_ROOT / "datasets" / "dataset_v4.1"
 WORK_DIR = V41_DIR / "work"

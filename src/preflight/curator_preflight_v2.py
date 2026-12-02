@@ -38,7 +38,7 @@ PROJECT_ROOT = SCRIPT_DIR.parents[1]
 sys.path.insert(0, str(PROJECT_ROOT / "archive" / "scripts"))
 from train_spec_relation_v3 import build_diff_spans  # noqa: E402
 
-DEFAULT_MEMORY_ROOT = Path.home() / "projects/ar-coordination/memory-repos/ar-agents-remember"
+DEFAULT_MEMORY_ROOT = Path(__file__).resolve().parents[3] / "ar-coordination/memory-repos/ar-agents-remember"
 FAM_V2_DIR = PROJECT_ROOT / "models" / "ar-family-router-v2"
 SPEC_V31_DIR = PROJECT_ROOT / "models" / "ar-spec-relation-v3.1"
 SPEC_V3_DIR = SPEC_V31_DIR if SPEC_V31_DIR.exists() else (PROJECT_ROOT / "models" / "ar-spec-relation-v3")

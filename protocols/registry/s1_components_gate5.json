@@ -3,9 +3,9 @@
     "name": "ar-spec-relation-v4.1",
     "repo_key": "ar",
     "cutoff_sha": "efc68032278dd824aea8ba21d91db690cd5d2b93",
-    "dataset_path": "~/projects/agents-remember-system1/datasets/dataset_v4.1/all_records.json",
+    "dataset_path": "datasets/dataset_v4.1/all_records.json",
     "status": "clean_at_cutoff_efc680322",
-    "checkpoint_dir": "~/projects/agents-remember-system1/models/ar-spec-relation-v4.1-t5combo-vhbest",
+    "checkpoint_dir": "models/ar-spec-relation-v4.1-t5combo-vhbest",
     "model_checkpoint_sha256": "5d84ac73468b023a3d5952018d59ccd22699b4658d7b02ef6086d480cfacf50c",
     "winning_arm": "T5_combo",
     "winning_seed": 137,
@@ -15,7 +15,7 @@
     "name": "ar-family-router-v2-efc680322",
     "repo_key": "ar",
     "cutoff_sha": "efc68032278dd824aea8ba21d91db690cd5d2b93",
-    "checkpoint_dir": "~/projects/agents-remember-system1/models/ar-family-router-v2-efc680322",
+    "checkpoint_dir": "models/ar-family-router-v2-efc680322",
     "model_checkpoint_sha256": "c0fa4af5a4ff54ee3d6bf80e09a20ce1a81ba109c0cc5a43f1b6667f74459af0",
     "status": "retrained_clean_at_cutoff_efc680322"
   }

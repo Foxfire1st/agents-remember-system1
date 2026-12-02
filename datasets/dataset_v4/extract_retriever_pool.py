@@ -22,7 +22,7 @@ from sentence_transformers import SentenceTransformer
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_dataset_v4 as b  # noqa: E402
 
-OUT_DIR = Path.home() / "projects/agents-remember-system1/datasets/dataset_v4/work"
+OUT_DIR = Path(__file__).resolve().parents[2] / "datasets/dataset_v4/work"
 
 
 def main() -> None:

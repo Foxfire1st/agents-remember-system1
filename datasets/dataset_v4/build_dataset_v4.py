@@ -37,10 +37,10 @@ import numpy as np
 import torch
 from sentence_transformers import SentenceTransformer
 
-BASE_DIR = Path.home() / "projects/agents-remember-system1"
+BASE_DIR = Path(__file__).resolve().parents[2]
 OUT_DIR = BASE_DIR / "datasets" / "dataset_v4"
 V3_DIR = BASE_DIR / "datasets" / "dataset_v3"
-AR_REPO = Path.home() / "projects/ar-coordination/memory-repos/ar-agents-remember"
+AR_REPO = Path(__file__).resolve().parents[3] / "ar-coordination/memory-repos/ar-agents-remember"
 
 CUTOFF_SHA = "efc680322"  # 2026-11-28 22:38 +0100
 EMB_MODEL = "BAAI/bge-large-en-v1.5"

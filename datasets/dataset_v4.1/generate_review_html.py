@@ -30,7 +30,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-OUT_DIR = Path.home() / "projects/agents-remember-system1/datasets/dataset_v4.1"
+OUT_DIR = Path(__file__).resolve().parents[2] / "datasets/dataset_v4.1"
 
 
 HTML_TEMPLATE = r"""<!DOCTYPE html>

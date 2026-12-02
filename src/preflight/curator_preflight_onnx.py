@@ -33,7 +33,7 @@ from tokenizers import Tokenizer
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parents[1]
-DEFAULT_MEMORY_ROOT = Path.home() / "projects/ar-coordination/memory-repos/ar-agents-remember"
+DEFAULT_MEMORY_ROOT = Path(__file__).resolve().parents[3] / "ar-coordination/memory-repos/ar-agents-remember"
 DEFAULT_EXPORT_DIR = PROJECT_ROOT / "models_export" / "onnx_int8"
 
 CURATOR_LABELS = [

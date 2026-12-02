@@ -124,7 +124,8 @@ def main() -> None:
     }
 
     for hname, ho, hsha in loaded_holdouts:
-        repo = Path(ho["repo_path"]).expanduser()
+        _repo_raw = Path(ho["repo_path"]).expanduser()
+        repo = _repo_raw if _repo_raw.is_absolute() else (PROJECT_ROOT / _repo_raw).resolve()
         repo_key = ho["repo_key"]
         for s in ho["suites"]:
             skey = s["suite_key"]

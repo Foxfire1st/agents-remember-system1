@@ -9,7 +9,7 @@ import asyncio
 import json
 from pathlib import Path
 
-WORK_DIR = Path.home() / "projects/agents-remember-system1/datasets/dataset_v4/work"
+WORK_DIR = Path(__file__).resolve().parents[2] / "datasets/dataset_v4/work"
 POOL_PATH = WORK_DIR / "retriever_pool_to_adjudicate.json"
 OUT_PATH = WORK_DIR / "adjudicated_retriever_pool.json"
 
