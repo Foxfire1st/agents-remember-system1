@@ -1,13 +1,13 @@
-# Plan 001 (v3 — DRAFT Rev 2) — Consolidator-First System 1, Rubric-Clean Calibration & Batched Fast-Path Evaluation
+# Plan 001 (v3) — Consolidator-First System 1, Rubric-Clean Calibration & Batched Fast-Path Evaluation
 
 - **Date:** `2026-12-02`
-- **Status:** **`DRAFT (Rev 2 — Pending Final Architect Sign-Off from Opus 13432227, DeepSeek, Riemann)`**
-- **Supersedes (upon unanimous `AGREE`):** [v2](001-plan-v2-fastpath-and-consolidator.md) (v1 & v2 preserved unchanged as historical record)
+- **Status:** **`Active` (Ratified by Unanimous Architect Consensus — 3/3 `AGREE`: Opus `13432227`, Riemann `98c9ab3e`, DeepSeek `6697d147`)**
+- **Supersedes:** [v2](001-plan-v2-fastpath-and-consolidator.md) (v1 & v2 preserved unchanged as historical record)
 - **Grounded in:**
   - Phase 1 + Track A Empirical Findings: [`research/03-phase1-and-track-a-empirical-findings.md`](../research/03-phase1-and-track-a-empirical-findings.md)
   - Track A Precision Audit: [`reports/consolidator/precision_audit.md`](../reports/consolidator/precision_audit.md)
   - System-1 SOTA Research: [`research/01-system1-models-and-architectures.md`](../research/01-system1-models-and-architectures.md), [`research/02-training-calibration-and-tooling.md`](../research/02-training-calibration-and-tooling.md)
-  - Round 1 Architect Reviews Incorporated: [`reviews/drafts/001-plan-v3/{opus,deepseek,riemann}.md`](../reviews/drafts/001-plan-v3/)
+  - Architect Reviews & Sign-Offs: [`reviews/drafts/001-plan-v3/{opus,deepseek,riemann}.md`](../reviews/drafts/001-plan-v3/)
 
 ---
 
@@ -15,8 +15,8 @@
 
 Phase 1 (zero-LLM ceilings + SOTA research), Phase 2 (DEV v3 lock + fail-closed leakage checker), and Track A v1 (first whole-memory Consolidator sweep + audit) are **completed and verified (`DM-035`, `DM-036`)**:
 
-1. **Immediate Zero-ML Product Win Available Today (Opus N8):**
-   All **13/13** actionable duplicate/subsumption catches surfaced by Track A v1 in live `ar-agents-remember @ d1c038ea4` (including the 3-way cross-file clique `{INV-MVYAQ0, INV-Y0S1BZ, INV-ZJTNZY}`, cross-file clone `INV-1B87DB ↔ INV-E20AY2`, and duplicated SLA `INV-6NJ5ZH ↔ INV-E27J2R`) were **already labeled `label = 1` in `dataset_v4.1`** (`11` in `val_live`, `2` in `train`) — proving that adjudicated live duplicate debt still sits unconsolidated in memory. Listing every `dataset_v4.1` `label = 1` pair whose invariants are both still live yields an immediate zero-ML proposal list for an AR consolidation master today.
+1. **Immediate Zero-ML Product Win Available Today (Opus N8 + DeepSeek Note 1):**
+   All **13/13** actionable duplicate/subsumption catches surfaced by Track A v1 in live `ar-agents-remember @ d1c038ea4` (including the 3-way cross-file clique `{INV-MVYAQ0, INV-Y0S1BZ, INV-ZJTNZY}`, cross-file clone `INV-1B87DB ↔ INV-E20AY2`, and duplicated SLA `INV-6NJ5ZH ↔ INV-E27J2R`) were **already labeled `label = 1` in `dataset_v4.1`** (`11` in `val_live`, `2` in `train`) — proving that adjudicated live duplicate debt still sits unconsolidated in memory. Listing every `dataset_v4.1` `label = 1` pair whose invariants are both still live — **explicitly formatted as a candidate review queue (never an auto-merge list) and flagging/excluding the known contradicted `label = 1` FPs (`AR-DUP-X01`, `AR-DUP-X06`) pending `label_rubric_v5.md`** — yields an immediate zero-ML input queue for an AR consolidation master today.
 2. **Track A v1 Stratified Audit Scope (Not Yet Discovery Precision — Opus N1/N3/N6, DeepSeek F1–F3):**
    - **Stratified sample (`10` same-file + `15` cross-file; single score-aware grader):**
      - AR Same-File (`shared_files > 0`, `N = 10`): Actionable (`dup + subs`) **P@5 = 100.0%** (strict `dup`-only: **80.0%**), **P@10 = 90.0%** (strict `dup`: **60.0%**).
@@ -60,6 +60,7 @@ Before touching any training script or weights, execute and commit **three manda
      - A stratified random sample across the full `p_ens >= 0.50` band (for unbiased precision + Clopper-Pearson / cluster-bootstrap CIs);
      - A random sample of **dropped (`cos < 0.7128`) and sub-threshold pairs** (for true **recall** measurement, Opus N3);
      - A random sample of the `107` unaudited high-confidence AR missing-family proposals.
+   - **Two-way sealing guard (Opus Round 2 lock requirement):** Enforce **zero `inv_id`-cluster overlap in BOTH directions** between `CONSOLIDATOR-AUDIT-V2-SEALED.json` and `dataset_v5` (all splits, including newly mined pre-cutoff hard negatives) AND the fresh calibration split, verified fail-closed before any training begins.
    - **Grading protocol:** Grade **blind** (no `p_ens`, no rank, no guard flags shown) with **two independent graders**, report **Cohen's $\kappa$**, adjudicate disagreements, and report precision separately for **pairs absent from `dataset_v4.1` (true discovery precision)** vs previously labeled pairs!
 3. **Commit `protocols/pre_registration_phase3.md` in Git:**
    - Must lock before any training: exact `dataset_v5` split SHAs, fresh disjoint calibration split (`val_live` is partly spent — state exact positive & negative cluster counts $K_{\text{pos,cal}}, K_{\text{neg,cal}}$ per bucket!), exact model candidates, product-specific calibration objectives (FDR for Consolidator vs achievable $\alpha_{\text{FN}}$ for Track B), OOD thresholds, CPU host & thread count, and acceptance/stop gates.
@@ -115,13 +116,13 @@ Before touching any training script or weights, execute and commit **three manda
    - **`B_conformal_s1_gated`:** Live Tier-0 + Conformal S1-Gated System 2 (skips collision search on confident `NO_OP` and confident mints; System 2 still writes every real memory record; low-confidence family IDs hidden).
 3. **Pre-Registered Stop Rule (`B` vs `A2_diff` — Opus N9):**
    - The decisive comparison for shipping live Curator ML is **`B_conformal_s1_gated` vs `A2_diff`** (not vs `A1_base_s2`).
-   - **Go bar:** Zero regression on changed-item strict Action+Target or family accuracy (paired McNemar + target-clustered CI), near-zero false actions on unchanged haystack items (respecting calibrated $\alpha_{\text{FN}}$), **AND** `>= 25%` net reduction in **both** harness wall time and uncached `input + output` tokens over `A2_diff` (reported alongside honest E2E Curator savings scaled by Phase 1.2's `10% / 20% / 35%` turn share).
+   - **Go bar:** Zero regression on changed-item strict Action+Target or family accuracy (paired McNemar + target-clustered CI), near-zero false actions on unchanged haystack items (respecting calibrated $\alpha_{\text{FN}}$), **AND** `>= 25%` net reduction in **both** harness wall time and uncached `input + output` tokens over `A2_diff` *(provisional Architect default — subject to developer confirmation before committing `pre_registration_track_b_v2.md`)*, reported alongside honest E2E Curator savings scaled by Phase 1.2's `10% / 20% / 35%` turn share.
    - **Stop rule:** If `B_conformal_s1_gated` does not clear that bar over `A2_diff`, **stop Track B, ship deterministic `A2_diff` for live curation, and focus System 1 exclusively on the Whole-Memory Consolidator**.
 
 ---
 
 ## 6. Exit Criteria (Summary)
 
-1. **Immediate Zero-ML Quick Win:** Export the live `dataset_v4.1` known-debt list (`13+` live duplicate/subsumption pairs) for developer review / optional AR consolidation pass.
+1. **Immediate Zero-ML Quick Win:** Export the live `dataset_v4.1` known-debt **candidate review queue** (never an auto-merge list; excluding/flagging contradicted `AR-DUP-X01`/`AR-DUP-X06`) for developer review / optional AR consolidation pass.
 2. **Track A v2 (Consolidator):** Uncapped 2-stage CPU sweep (`4,595+` pairs) passing `13/13` known-catch retention, measured recall on dropped/seeded pairs, `0` RH in-distribution FPs, and blind double-graded discovery precision (Cohen's $\kappa$ reported) on `CONSOLIDATOR-AUDIT-V2-SEALED.json` within reviewer-load FDR budget.
 3. **Track B (Live Curator Fast-Path):** Pass the `B_conformal_s1_gated` vs `A2_diff` stop rule on the fresh v2 blind warm batched hold-out — or cleanly stop and ship `A2_diff`.

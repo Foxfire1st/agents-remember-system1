@@ -388,3 +388,12 @@ Timestamps use local `CET` (`UTC+1`), grounded in artifact creation times and re
     - **AR Combined Top-15 (`p_ens`-sorted):** **P@10 = `90.0%` (`9/10`)**, **P@15 = `86.7%` (`13/15`)**.
     - **RH Specificity:** **`0` in-distribution FPs at `p_ens >= 0.50` (`100%` specificity)**; the `1` low-cosine OOD pair (`cos=0.6636`, `delta_sym=0.3703`) was automatically caught and demoted by the OOD guards.
     - **AR Missing-Family Proposals (Top 15 of 122 high-conf `p >= 0.85, margin >= 0.25`):** Strict `TRUE_FAMILY_FIT` **P@5 = `80.0%` (`4/5`)**, **P@10 = `70.0%` (`7/10`)**, **P@15 = `66.7%` (`10/15`)** (`86.7%` incl. `3` borderline; `3` verbatim-clause + `3` zero-shared-file catches; RH rejected `3/3` standalone invariants cleanly).
+
+
+### `DM-037` — `2026-12-02 11:51 CET` — Plan 001 (v3) Ratified Unanimously (3/3 Architect `AGREE`) & Locked as `Active`
+- **Status:** Executed — **`Active`** (`tasks/001-plan-v3-fastpath-and-consolidator.md`, superseding `v2`)
+- **Unanimous Architect Sign-Offs (`reviews/drafts/001-plan-v3/`):**
+  - **Opus (`13432227`):** `AGREE` (with two-way `inv_id`-cluster disjoint sealing guard added at lock + Track B `>= 25%` go bar flagged for developer confirmation).
+  - **Riemann (`98c9ab3e`):** `AGREE` (`research/README.md` link & `alpha_FN` wording polished at lock).
+  - **DeepSeek (`6697d147`):** `AGREE` (zero-ML known-debt export marked candidate review queue excluding contradicted `AR-DUP-X01`/`AR-DUP-X06`; sealed audit slice & fresh disjoint calibration split locked as hard pre-Phase-3 gates).
+- **Key Consensus Locks:** `cutoff = efc680322` retained; Track A v1 restated honestly as known-debt re-surfacing (`13/13` previously labeled in `dataset_v4.1`, `0/8` unseen); unified `label_rubric_v5.md` + explicit drop/flip list (incl. `9` `V41-XID-*` pairs) required before training; separate Consolidator FDR (proposal-only AR contract) vs Track B reachable finite-sample $\alpha_{\text{FN}}$ (`2`-bucket Platt calibration); uncapped Stage-3 2-stage CPU cascade (`4,595+` eligible pairs vs `~93 min` FP32 baseline); lean backbones (`ModernBERT-large` primary, `Ettin-encoder-400m` fallback, `gte-multilingual-reranker-base` for Family v3, conditional `Qwen3-Reranker-0.6B`); and `B_conformal_s1_gated` vs `A2_diff` stop rule.

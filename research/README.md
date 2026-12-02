@@ -1,6 +1,6 @@
 # System-1 Research Index (`agents-remember-system1`)
 
-> **Purpose:** Literature survey, architecture comparison, calibration math, empirical audits, and local serving playbook grounding [**Plan 001 (v3 — DRAFT)**](../tasks/001-plan-v3-fastpath-and-consolidator.md) for our local hardware (**AMD RX 7900 XTX 24 GB / ROCm 6.4** and **x86 CPU ONNX / GGUF**).
+> **Purpose:** Literature survey, architecture comparison, calibration math, empirical audits, and local serving playbook grounding [**Plan 001 (v3)**](../tasks/001-plan-v3-fastpath-and-consolidator.md) for our local hardware (**AMD RX 7900 XTX 24 GB / ROCm 6.4** and **x86 CPU ONNX / GGUF**).
 
 ---
 
@@ -34,7 +34,7 @@ Phase 1's two zero-LLM empirical audits sharpen exactly where System 1 can—and
 - **Actionable fix:**
   1. **Tier 0 *(unmeasured target `< 0.1 ms` once `RapidFuzz` is installed; Track A v1 ran stdlib `difflib` at `1.95 ms/pair` with `0` exact/cosmetic hits)*:** Canonical normalization + `RapidFuzz` + critical-token diff (numbers, negations, identifiers, paths) to filter exact/cosmetic `NO_OP`s at zero neural cost.
   2. **Tier 1 (Hierarchical Neural Head / Instruction Reranker):** Decompose into `P(same_guarantee)` + conditional `P(noop | same)` (or benchmark instruction-steered `Qwen3-Reranker-0.6B/4B` & constrained `/no_think` logprob scoring on `Qwen3-1.7B` for low-label semantic-delta detection).
-  3. **Safety Gate (Asymmetric Risk):** Combine **CRC bounds** ($\alpha_{\text{FN}} = 0.02$ on cluster-exchangeable calibration positives) with **3-seed disagreement ($\sigma_{\text{seed}}$)**, **order-symmetry gap ($\Delta_{\text{sym}}$)**, **cosine-floor guard (`cos < 0.68`)**, and **penultimate `[CLS]` Mahalanobis OOD distance**. System 1 never directly mutates memory; every real update and uncertain/OOD item escalates to System 2.
+  3. **Safety Gate (Asymmetric Risk):** Combine **reachable finite-sample CRC bounds** ($1/(K_{\text{pos,cal}} + 1) \le \alpha_{\text{FN}}$ on a fresh disjoint cluster-exchangeable calibration split; separate FDR control for Consolidator) with **3-seed disagreement ($\sigma_{\text{seed}}$)**, **order-symmetry gap ($\Delta_{\text{sym}}$)**, **cosine-floor guard (`cos < 0.68`)**, and **penultimate `[CLS]` Mahalanobis OOD distance**. System 1 never directly mutates memory; every real update and uncertain/OOD item escalates to System 2.
 
 ### 3. Phase 4 Track A — Whole-Memory CPU Consolidator Sweep
 - **Why not naive `DeBERTa-v3` INT8:** Disentangled attention activation outliers collapsed dynamic INT8 ONNX (`val_live` F1 `0.7209 → 0.2545`), and weight-only `MatMulNBits` ran slower than PyTorch CPU. Keep **ONNX FP32** (`0.000005` logit parity, `~203 ms/pair`) for current `DeBERTa-v3` baselines, and benchmark quantization-clean RoPE encoders (`ModernBERT-large` / `Ettin-encoder-400m` mixed-precision INT8) or GGUF `Q4_K_M`/`Q8_0` `Qwen3-Reranker-0.6B` via `llama.cpp`.

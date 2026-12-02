@@ -4,7 +4,7 @@
 
 > **Status: Active research workbench.** Nothing here runs inside `agents-remember` yet.
 > So far, the local pair classifier outperforms cosine similarity on hard pairs (with overlapping confidence intervals at n = 164), while inside the live Curator loop no accuracy benefit over file-scoped lookup has been shown.
-> Next: lock Phase 2 eval guardrails, run the whole-memory Consolidator duplicate/family scan, calibrate conformal fast-path gating, and benchmark quantization-clean SOTA backbones ([Plan 001 v2](tasks/001-plan-v2-fastpath-and-consolidator.md)).
+> Next: reconcile the v5 label rubric, seal a blind double-graded Consolidator audit slice, run the uncapped 2-stage CPU Consolidator cascade (`ModernBERT-large`), and test warm batched fast-path gating against `A2_diff` ([Plan 001 v3](tasks/001-plan-v3-fastpath-and-consolidator.md)).
 
 ---
 
@@ -34,7 +34,7 @@ flowchart LR
     S1 -->|"Whole-memory batch<br/>(cross-file scan)"| CON["Consolidator Proposals<br/>Cross-file duplicates &<br/>missing family groupings"]
 ```
 
-*Caption: Proposed design under [Plan 001 v2](tasks/001-plan-v2-fastpath-and-consolidator.md). Not yet running inside `agents-remember`.*
+*Caption: Proposed design under [Plan 001 v3](tasks/001-plan-v3-fastpath-and-consolidator.md). Not yet running inside `agents-remember`.*
 
 ### The Two Local Models
 1. **Spec-Relation Classifier (`DeBERTa-v3-large`, ~838 MB FP16 / ~1.67 GB FP32):** Scores `(candidate, existing_invariant)` pairs on `P(same_guarantee)` — separating *"same core rule being revised"* from *"related but distinct coexisting rule."*
@@ -107,12 +107,12 @@ To isolate System 1 cleanly and fix missing resource telemetry, [`run009`](runs/
 
 ## Active Roadmap
 
-Every strategy and its revisions are tracked as standalone documents under [`tasks/`](tasks/README.md). Our current plan — [**Plan 001 (v2)**](tasks/001-plan-v2-fastpath-and-consolidator.md), revised after Phase 1 zero-LLM audits ([`reports/phase1/`](reports/phase1/)) and System-1 SOTA research ([`research/`](research/README.md)) — has four steps:
+Every strategy and its revisions are tracked as standalone documents under [`tasks/`](tasks/README.md). Our current plan — [**Plan 001 (v3)**](tasks/001-plan-v3-fastpath-and-consolidator.md), ratified unanimously by all three peer Architects ([`reviews/drafts/001-plan-v3/`](reviews/drafts/001-plan-v3/)) — has four steps:
 
-1. **Phase 1 *(Done)* — Empirical ceilings & SOTA survey:** Confirmed full uncapped `A2` (`impact` + FTS5) hits 100% recall on 505 historical single-leaf updates (while `impact(leaf_files)` dumps a median of 114 candidates/leaf with 65.5% top-12 truncation), bounded real Curator collision/family turn share at 10–35% (`20%` central), and mapped 2025–2026 models, conformal risk control, and serving tools.
-2. **Phase 2 *(Next)* — Tighten evaluation guardrails:** Register all 35 reused v1 items in `dev_inspected_registry.json`, make `check_leakage_ancestry.py` fail closed on every omitted flag or git error, and commit future pre-registrations in Git before running.
-3. **Track A *(Pulled forward)* — Whole-memory Consolidator batch:** Scan live memory trees across file boundaries to surface hidden cross-file duplicate debt and missing family groupings, then measure top-proposal precision directly.
-4. **Phase 3 & Track B — Calibration, SOTA backbones & batched fast-path benchmark:** Fix family-router over-joining with standalone negatives + Platt/Beta + Conformal Risk Control (CRC), add deterministic + neural `NO_OP` separation, benchmark quantization-clean backbones (`ModernBERT`/`Ettin`, `Qwen3-Reranker`, `GTE-ModernColBERT-v1`), and run a fresh v2 blind warm batched-transaction benchmark (`Base S2` vs `A2 + diff` vs `Live Conformal S1-Gated S2`).
+1. **Phases 1, 2 & Track A v1 *(Done)*:** Confirmed full uncapped `A2` hits 100% recall on 505 historical single-leaf updates (while `impact(leaf_files)` dumps a median of 114 candidates/leaf with 65.5% top-12 truncation), bounded real Curator collision/family turn share at 10–35% (`20%` central), locked all 35 reused v1 items in `dev_inspected_registry.json` v3 with a fail-closed leakage checker, and completed the first whole-memory Consolidator sweep (`13/13` known unconsolidated duplicates re-surfaced; `0/8` unseen audited pairs; `67%` Stage-3 cap exposed).
+2. **Pre-Phase-3 Gates *(Next)*:** Pin one unified `protocols/label_rubric_v5.md` with an explicit drop/flip list (including the 9 `V41-XID-*` pairs and contradicted `X01`/`X06`), seal a fresh blind double-graded Consolidator audit slice (`CONSOLIDATOR-AUDIT-V2-SEALED.json`, two-way `inv_id`-cluster disjoint from training & calibration), and export the immediate zero-ML live known-debt candidate queue.
+3. **Phase 3 — Lean Retraining, Uncapped Cascade & Split Calibration:** Retrain Family Router v3 with standalone negatives (`bge-reranker-base` vs `gte-multilingual-reranker-base`), benchmark `ModernBERT-large` (`Ettin-encoder-400m` fallback) in an uncapped 2-stage CPU cascade (`4,595+` eligible pairs vs `~93 min` FP32 baseline), and separate **Consolidator FDR control** (proposal-only AR contract) from **Track B reachable finite-sample $\alpha_{\text{FN}}$** via 2-bucket (`same_file` vs `cross_file`) Platt calibration.
+4. **Track B — Fresh v2 Blind Warm Batched-Transaction Benchmark:** Freeze untouched `efc680322..d1c038ea4` AR leaves (locked at `item_id + statement_sha256 + inv_id`), compare `A1_base_s2` vs `A2_diff` vs `B_conformal_s1_gated` on mixed changed + unchanged haystack items under a pre-registered `B` vs `A2_diff` stop rule.
 
 ---
 

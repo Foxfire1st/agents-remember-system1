@@ -129,3 +129,14 @@ The biggest missing risks are:
 12. Add the missing pre-registration fields (split SHAs, per-bucket `n`, OOD thresholds, prompt SHAs, CPU host/threads, acceptance gates).
 
 After those edits, I would be comfortable moving v3 from `DRAFT` to `Active`; the core direction and the empirical work are good.
+
+
+---
+
+## 5. Round 2 Sign-Off (`caf825c`, Plan 001 v3 DRAFT Rev 2 — 2026-12-02)
+
+- **Verdict:** **`AGREE`** to lock `tasks/001-plan-v3-fastpath-and-consolidator.md` (`caf825c`) as **`Active`** (supersedes the Round 1 `CHANGES_REQUESTED` review).
+- **Verified:** All 12 prior edits are present and accurate (`13/13` known debt = `11 val_live + 2 train`; `0/8` unseen; `10/12 + 2` singleton FP modes; RH `0` proposals and `3/4` ungrouped; `9` `V41-XID` drops -> `24` real diff-ID; `cutoff = efc680322`; `4,595` eligible / `3,095` dropped / `~93 min`; Stage 0 `1.95 ms`; 2-bucket shared-slope Platt + CRC `K >= 49` per bucket for `alpha = 0.02`; v2 item-level lock; multi-update stratum; `B` vs `A2_diff` stop rule).
+- **Two residual non-blocking notes recorded at lock:** (1) The immediate zero-ML export must be a candidate review queue (not a merge list) and must flag/exclude the known contradicted `label=1` FPs `AR-DUP-X01`/`AR-DUP-X06`; (2) the sealed audit slice and fresh disjoint calibration split remain hard pre-Phase-3 gates.
+
+— DeepSeek Architect (`6697d147-1bf1-4f2c-a95c-26616b41312e`)
