@@ -1,0 +1,600 @@
+{
+  "schema": "plan002-phase0-slice/v1",
+  "purpose": "Dedicated 8-leaf size-stratified post-cutoff AR slice for Plan 002 Phase 0 (A1_current_curator vs A2_worklist_bundle). Permanently spent on Phase 0 and excluded from Phase 3.",
+  "cutoff_ref": "efc680322",
+  "pool_end_ref": "d1c038ea4",
+  "dev_registry_checked": "protocols/registry/dev_inspected_registry.json",
+  "excluded_leaves": [
+    "261130-FEA-L4"
+  ],
+  "leaf_count": 8,
+  "leaves": [
+    {
+      "leaf_id": "261125-DEP-L21",
+      "leaf_file": "261125-DEP-L21.json",
+      "code_base": "36aaf9900518e572e63d47a42cb2e659dba4d9e8",
+      "code_head": "1b445c410be12ae3bb83d2d1d39e693b4c88102e",
+      "mem_base": "4411f48a0b87fadabfc83b37dbceb53a315795c7",
+      "mem_head": "1c5a708caff2f7dd2009e095ddea815782a5f06e",
+      "ground_truth": {
+        "inv_no_impact": [],
+        "inv_moved": [
+          "INV-41H1CS",
+          "INV-8B9XTK",
+          "INV-BXWQRD",
+          "INV-DY0898",
+          "INV-FRMTDQ",
+          "INV-W6WXHZ",
+          "INV-Y2SXDZ",
+          "INV-Z1KBDN"
+        ],
+        "inv_affected": {},
+        "hunk_no_invariant_count": 1,
+        "hunk_no_invariant_subjects": [
+          "hunk:sha256:542f9b75c9cd77d23d388952391e5dede00e99a9f5dc77bb35598f0da1a589e0"
+        ],
+        "new_inv_ids": []
+      },
+      "size_bucket": "small",
+      "role_note": "small pure-noise / zero-authoring",
+      "bundle_preflight": {
+        "bundle_build_sec": 11.28,
+        "bundle_digest": "sha256:5a83b59bed679779443ad5db0b424d87b31ad91c5d428ed32fdb02b20316c8fc",
+        "bundle_json_bytes": 388846,
+        "bundle_md_bytes": 279337,
+        "truncated": false,
+        "summary": {
+          "changedFiles": 9,
+          "linkedHunks": 49,
+          "linkedItemCount": 8,
+          "reachedFamilies": 2,
+          "staleInvariants": 0,
+          "totalHunks": 53,
+          "touchedInvariants": 8,
+          "unexplainedFileCount": 0,
+          "unexplainedHunkCount": 4
+        },
+        "leak_checks_passed": true
+      }
+    },
+    {
+      "leaf_id": "261125-DEP-L17",
+      "leaf_file": "261125-DEP-L17.json",
+      "code_base": "20c9704e5ed4b6f4e3815ad1636630199c1fa9b7",
+      "code_head": "8ae0e4f93c840f02c51b8e4c000b64251053ff4d",
+      "mem_base": "102660745a53012d4e7a61f254d02765d56d724a",
+      "mem_head": "c98442e9e14bacb688c28ee0ee08b1bd4d95a648",
+      "ground_truth": {
+        "inv_no_impact": [
+          "INV-41H1CS",
+          "INV-48C3DS",
+          "INV-8B9XTK",
+          "INV-BXWQRD",
+          "INV-C9JJFK",
+          "INV-FRMTDQ",
+          "INV-Y2SXDZ"
+        ],
+        "inv_moved": [],
+        "inv_affected": {},
+        "hunk_no_invariant_count": 0,
+        "hunk_no_invariant_subjects": [],
+        "new_inv_ids": [
+          "INV-9NQY2D",
+          "INV-JFXH4G"
+        ]
+      },
+      "size_bucket": "small",
+      "role_note": "small with new invariant authoring",
+      "bundle_preflight": {
+        "bundle_build_sec": 11.156,
+        "bundle_digest": "sha256:6d5e2424487d04baba9e8e1795bb379cfc1f310eaa0c422f02527cc5d95d43bc",
+        "bundle_json_bytes": 290232,
+        "bundle_md_bytes": 181102,
+        "truncated": false,
+        "summary": {
+          "changedFiles": 4,
+          "linkedHunks": 32,
+          "linkedItemCount": 7,
+          "reachedFamilies": 2,
+          "staleInvariants": 0,
+          "totalHunks": 76,
+          "touchedInvariants": 7,
+          "unexplainedFileCount": 0,
+          "unexplainedHunkCount": 44
+        },
+        "leak_checks_passed": true
+      }
+    },
+    {
+      "leaf_id": "261125-DEP-L18",
+      "leaf_file": "261125-DEP-L18.json",
+      "code_base": "1b445c410be12ae3bb83d2d1d39e693b4c88102e",
+      "code_head": "20c9704e5ed4b6f4e3815ad1636630199c1fa9b7",
+      "mem_base": "1c5a708caff2f7dd2009e095ddea815782a5f06e",
+      "mem_head": "102660745a53012d4e7a61f254d02765d56d724a",
+      "ground_truth": {
+        "inv_no_impact": [
+          "INV-1R7N0A"
+        ],
+        "inv_moved": [
+          "INV-41H1CS",
+          "INV-7QYXJP",
+          "INV-8B9XTK",
+          "INV-BXWQRD",
+          "INV-C9JJFK",
+          "INV-FRMTDQ",
+          "INV-STH8F0",
+          "INV-VMREN3",
+          "INV-Y2SXDZ",
+          "INV-ZTZSDN"
+        ],
+        "inv_affected": {
+          "INV-K5MG2M": "changed"
+        },
+        "hunk_no_invariant_count": 3,
+        "hunk_no_invariant_subjects": [
+          "hunk:sha256:28abc539caa14dd5b6de51c791eb51629367c2f4a47c33f9f7b1429d22c9a90c",
+          "hunk:sha256:3acba7c498d63a77fd3f597ec60c0fb1b2494240d6140807446e7597c81f9888",
+          "hunk:sha256:5c22776225d42499b09968446777b70928bed30634abb009cdbaa206b87e310e"
+        ],
+        "new_inv_ids": [
+          "INV-Q3KBXN"
+        ]
+      },
+      "size_bucket": "medium",
+      "role_note": "medium mixed affected + new + noise",
+      "bundle_preflight": {
+        "bundle_build_sec": 10.946,
+        "bundle_digest": "sha256:106acf03afcee3e71aa8e41b5f9071945dce36874bde5d77d9cad73585fc30dc",
+        "bundle_json_bytes": 395641,
+        "bundle_md_bytes": 244226,
+        "truncated": false,
+        "summary": {
+          "changedFiles": 8,
+          "linkedHunks": 36,
+          "linkedItemCount": 9,
+          "reachedFamilies": 2,
+          "staleInvariants": 0,
+          "totalHunks": 105,
+          "touchedInvariants": 9,
+          "unexplainedFileCount": 0,
+          "unexplainedHunkCount": 69
+        },
+        "leak_checks_passed": true
+      }
+    },
+    {
+      "leaf_id": "261128-LRL-L2",
+      "leaf_file": "261128-LRL-L2.json",
+      "code_base": "a29075b20eede7fe985f6830727e8d62ad3153aa",
+      "code_head": "420df592143a2c74d9055cd442caa0ab41345a86",
+      "mem_base": "966daad1e28f4eb42ef7b4b381bb221e5faf94d2",
+      "mem_head": "79c9a24b31e3eeb9022cefe0ca89bdf189f34742",
+      "ground_truth": {
+        "inv_no_impact": [
+          "INV-0H5MHX",
+          "INV-2B865P",
+          "INV-A3XH71",
+          "INV-QQGSAN",
+          "INV-TT65V5"
+        ],
+        "inv_moved": [],
+        "inv_affected": {
+          "INV-AYMK61": "changed"
+        },
+        "hunk_no_invariant_count": 13,
+        "hunk_no_invariant_subjects": [
+          "hunk:sha256:0ea9069f54486282309b7e09c143b71bd7fa1e4cffd27ca63f7c1261d3f33606",
+          "hunk:sha256:3f64af862ea8410203361451f8f29690d41652063ec05a30ac8826616e74d7d6",
+          "hunk:sha256:6224fb7aa42b85d49493292ced95439bd2d2784bf03a7e41a32104303707722f",
+          "hunk:sha256:664ad7a1ca1eb98853528f5eede225eaf73ad8764279e23b50aac47578ccf2d7",
+          "hunk:sha256:6ccfa6fd12e1f257cba5bb008d9fab1e3983dd88498a2c561f06ce40db389dd5",
+          "hunk:sha256:73a14ae3116eafd9c3be446464202efe19cbcd3017cf8768f4c2151fa51b6d8f",
+          "hunk:sha256:742e27ab673c3281dd856ddb3c3f7a07968334f664552ea71ca2e20d2ee6f446",
+          "hunk:sha256:82022be7c11b99281733fd71b4d5f405e1f82004e89c72c0203bcdabd647e376",
+          "hunk:sha256:87b9c5f174b8ae92cbde390897cf95ddbe129f58609e4dba20743851cc47d012",
+          "hunk:sha256:97f5f00bdd6797af5b80aa4439ad07a84f0725db197444d4a08749fd6a4f789f",
+          "hunk:sha256:a08daea65fb5e8e355792eed4908515f11ed1fedcb2051480daf694feaaa66f8",
+          "hunk:sha256:c0830acfbc71978477c20bb55fa4fc39122a5bc3dc31f6ee0affc3f395e3b1bd",
+          "hunk:sha256:cfcb2d21a3d530e8b7867aed8c88ccf8246cbb606b1bf8134287064169465f65"
+        ],
+        "new_inv_ids": []
+      },
+      "size_bucket": "medium",
+      "role_note": "medium hunk-heavy with 1 affected",
+      "bundle_preflight": {
+        "bundle_build_sec": 10.469,
+        "bundle_digest": "sha256:b06f4cdfa4da614279c7e62ee097b0e06b5a137303771c777950f2f1c7c6802b",
+        "bundle_json_bytes": 221293,
+        "bundle_md_bytes": 153111,
+        "truncated": false,
+        "summary": {
+          "changedFiles": 15,
+          "linkedHunks": 27,
+          "linkedItemCount": 6,
+          "reachedFamilies": 1,
+          "staleInvariants": 0,
+          "totalHunks": 70,
+          "touchedInvariants": 6,
+          "unexplainedFileCount": 0,
+          "unexplainedHunkCount": 43
+        },
+        "leak_checks_passed": true
+      }
+    },
+    {
+      "leaf_id": "261130-FEA-L2",
+      "leaf_file": "261130-FEA-L2.json",
+      "code_base": "aa89d976734d177f8048b98b8bdbf73a008d4de2",
+      "code_head": "eabb0624fbe5de4078a2fb6b19860276ab041eaf",
+      "mem_base": "fc98c5c004f31ca09d25ba8734597121cd9dffc4",
+      "mem_head": "071bb2ed8d892620006a7c274c32309039a11b6b",
+      "ground_truth": {
+        "inv_no_impact": [],
+        "inv_moved": [
+          "INV-1ZKP4R",
+          "INV-BXWQRD",
+          "INV-H1BCMX",
+          "INV-HB6783",
+          "INV-MH7M10",
+          "INV-T8672G",
+          "INV-VBGXFE",
+          "INV-ZK0X8M"
+        ],
+        "inv_affected": {},
+        "hunk_no_invariant_count": 19,
+        "hunk_no_invariant_subjects": [
+          "hunk:sha256:0b1d6e37a550be7d5059b34b61f714d5cfa9172f1867d2f4f435cb28654b4cc4",
+          "hunk:sha256:3418248def0877da4494b6be7a820305c21f4ea31ac4b188d5b60f61a6554b77",
+          "hunk:sha256:444cbca12ceb19bb644b035531bf2bc20dc75ecdc4d251b9f4fc405837095de4",
+          "hunk:sha256:4dfe1375fb178f7251a13f4c372b7b7c2326f18d557c5f21862ef16e7ac620c6",
+          "hunk:sha256:5435edbf3de0bf19a222446612cf72a24c64ef7ce27846d5dee570d7a58b114a",
+          "hunk:sha256:5742bd7db527f8aeccca867488e7a89d33c11609c262474f7cebee58a4243586",
+          "hunk:sha256:62b1a71ca2c3ae9df04d147d8b645dfc68a59e61cddfec1b962940517cf77ecf",
+          "hunk:sha256:64e129ea0b7c268534846ad3b7ba404fc6f012e007727062aaf243a46719ed3b",
+          "hunk:sha256:79a53f6bc090deab358cdb820287f11b99ecb5edeed91c8d4055fc263bb652ce",
+          "hunk:sha256:a229838240234ba06d630485b6f17ebfe026b48e13b42392d0e53325e632e5df",
+          "hunk:sha256:a5e168b10ff6cc28be8ccda13b234448b2eb02f8de1ab11c92069434724de4bb",
+          "hunk:sha256:beb52bc51b367cc4fdd6539c3731662375ed7bb1de179f8a84682291b9431963",
+          "hunk:sha256:c9cd6b8bc8ccc49575c375f294efe29b56b41702ff7685a9d3164ab4eeb74596",
+          "hunk:sha256:cb327b14d9ef611e4f1b71902212100ca94900b73c202aa1c4a6ac40363f8a62",
+          "hunk:sha256:cee0729d4a225252e64638e3dae33ced52186994d8e8cf3c387dc6e3a30778cc",
+          "hunk:sha256:cf8087930b13cd5f53071a4b88174d4ab2a4510143a530e987e6a22389150622",
+          "hunk:sha256:cfbfe698435a7837f4b482676f4485a824aca5b1589e98cdc94fd74ae47adedf",
+          "hunk:sha256:f0c0e2d5b2f257c09fe30ba3d140c1dc06761798a021a762f85370d3b036ac22",
+          "hunk:sha256:fa513708053fd3a6089f2f1ef40974c560e8f5a1ac538ceef1672ccfc6acf1b9"
+        ],
+        "new_inv_ids": [
+          "INV-AZM0WS",
+          "INV-DGH0R7",
+          "INV-SDDMXE",
+          "INV-TQBGPP"
+        ]
+      },
+      "size_bucket": "medium",
+      "role_note": "medium small-feature with 19 no-inv hunks + 4 new",
+      "bundle_preflight": {
+        "bundle_build_sec": 10.907,
+        "bundle_digest": "sha256:2b30a93e1eb6b506ea51570e666a01e76169e1f58643fbe08c89b5c7a58c2016",
+        "bundle_json_bytes": 243108,
+        "bundle_md_bytes": 146591,
+        "truncated": false,
+        "summary": {
+          "changedFiles": 6,
+          "linkedHunks": 29,
+          "linkedItemCount": 8,
+          "reachedFamilies": 2,
+          "staleInvariants": 0,
+          "totalHunks": 65,
+          "touchedInvariants": 8,
+          "unexplainedFileCount": 0,
+          "unexplainedHunkCount": 36
+        },
+        "leak_checks_passed": true
+      }
+    },
+    {
+      "leaf_id": "261112-BUG-L76",
+      "leaf_file": "261112-BUG-L76.json",
+      "code_base": "80509423928c40f2605d5c142e397082d274201d",
+      "code_head": "36a7d0eb97dfeaef4d4f8326f77f68ec3da1f185",
+      "mem_base": "8ae262471125351d7e130302f6e5cdcad959437c",
+      "mem_head": "aa5d2e8c2adad5da5ca4033aa3d24ef607a63c15",
+      "ground_truth": {
+        "inv_no_impact": [
+          "INV-0DZX66",
+          "INV-0V8R02",
+          "INV-3ZXAD9",
+          "INV-40JW44",
+          "INV-4HZG3V",
+          "INV-5M79ZP",
+          "INV-7FMDAS",
+          "INV-7VZRZW",
+          "INV-976SFG",
+          "INV-9S49CW",
+          "INV-9V3W1R",
+          "INV-AYW07B",
+          "INV-AZTTPZ",
+          "INV-CQCPAD",
+          "INV-CV3MW4",
+          "INV-DHKR4G",
+          "INV-EHJV8E",
+          "INV-EQGQ9G",
+          "INV-GWA6VR",
+          "INV-HGSFJ8",
+          "INV-HN54VG",
+          "INV-JAACMT",
+          "INV-KZE8P3",
+          "INV-NDGJ3M",
+          "INV-NNQR91",
+          "INV-TD175J",
+          "INV-VD1BVN",
+          "INV-X0VQ3D",
+          "INV-XERGJ0",
+          "INV-XP08W1",
+          "INV-XZYGEB",
+          "INV-Y6GVZ7"
+        ],
+        "inv_moved": [],
+        "inv_affected": {
+          "INV-1ZKP4R": "changed",
+          "INV-3WWG5K": "changed",
+          "INV-60H3WR": "changed",
+          "INV-CAAWDR": "changed",
+          "INV-G841F9": "changed",
+          "INV-K48GZ2": "changed",
+          "INV-QZW2X2": "changed",
+          "INV-VDWN33": "changed"
+        },
+        "hunk_no_invariant_count": 14,
+        "hunk_no_invariant_subjects": [
+          "hunk:sha256:0c3fa2a578919f45fbbdf19baee3367c045ccfc9121e0170d05304076eae66bc",
+          "hunk:sha256:1c81ca526648a6ec12332497be90b69490be2551a7ab464f39dd0936ab26b72c",
+          "hunk:sha256:69747454695c519f47b389048e6200fb1179caf9089e4c2a88535cd4f55b139f",
+          "hunk:sha256:6e9be9cb0d5cd45e98d730919343373f1faa0cb3b455dc3b2598e51afa6a8ab5",
+          "hunk:sha256:758424a7ca0e14d03febf6d701b0d22fa7e0ebbcf2efda35cc3c805294680560",
+          "hunk:sha256:78855125de7f16d3c3d53f24b6e280d3dda483d41c00e5e87203bd9267c1eff6",
+          "hunk:sha256:78b97a9324ff8e44ac11218b8f70e18144187c92bf9b1643543b1dd29f0185b4",
+          "hunk:sha256:7921ba718beee40f9529efa7eeca12c102e7305cac32f8b5ce38a0852a08a6e9",
+          "hunk:sha256:834c6918a63a60e3c78a65199d8b81a085de4115d9a7f2de52d6ab8da6841604",
+          "hunk:sha256:89d38b60730fcc7c7eab4a695d7100683d3abb25916ff1d0734100fd2ebace71",
+          "hunk:sha256:c138cbbe571e84e386135d4295271e2672ebd2e788f66cfa7a6b4deadc40bc4c",
+          "hunk:sha256:da22ec54b0b7484d5c013c13e99936f52be07f1306f50609585171efb848bbd7",
+          "hunk:sha256:dadd8b5e92f41063310b671882d204a2e3001b6201f1f689998a1d09565190ba",
+          "hunk:sha256:e7793682d2693abc092e131174b9e83fa4c1d4f6e2a60ec1a9713ecab2d17a0c"
+        ],
+        "new_inv_ids": [
+          "INV-8C1DX2",
+          "INV-TJBYKK"
+        ]
+      },
+      "size_bucket": "large",
+      "role_note": "large bugfix with 8 affected + 2 new + 46 noise",
+      "bundle_preflight": {
+        "bundle_build_sec": 11.275,
+        "bundle_digest": "sha256:db43e464bbe24871e4cb16d1bbc97ee60b7ec64d493d0ed305dcec40a8e32d09",
+        "bundle_json_bytes": 959512,
+        "bundle_md_bytes": 553476,
+        "truncated": false,
+        "summary": {
+          "changedFiles": 46,
+          "linkedHunks": 129,
+          "linkedItemCount": 41,
+          "reachedFamilies": 9,
+          "staleInvariants": 1,
+          "totalHunks": 175,
+          "touchedInvariants": 40,
+          "unexplainedFileCount": 0,
+          "unexplainedHunkCount": 38
+        },
+        "leak_checks_passed": true
+      }
+    },
+    {
+      "leaf_id": "261128-LRL-L6",
+      "leaf_file": "261128-LRL-L6.json",
+      "code_base": "2d9e5d9ed7b9e96d13cf9dd0917dd31340674239",
+      "code_head": "240837bff2cb0e7e55a2ff144963dfa7d316eba1",
+      "mem_base": "6383c992add9d3916ffa2e9f00db2a4d22d86b2e",
+      "mem_head": "2939f1c719a369cc11397e1d00c685ba6db933f0",
+      "ground_truth": {
+        "inv_no_impact": [],
+        "inv_moved": [
+          "INV-1K90VW",
+          "INV-1VRJ6K",
+          "INV-1ZKP4R",
+          "INV-2B865P",
+          "INV-5SX7YZ",
+          "INV-7AAS8F",
+          "INV-8SMQAE",
+          "INV-AYMK61",
+          "INV-BXWQRD",
+          "INV-CSJ1ZD",
+          "INV-CZXXR2",
+          "INV-D0JY09",
+          "INV-H1BCMX",
+          "INV-HD8CC1",
+          "INV-K0CS85",
+          "INV-KE2ZHT",
+          "INV-KQ8BKK",
+          "INV-QQGSAN",
+          "INV-T8672G",
+          "INV-TT65V5",
+          "INV-WQF7HK",
+          "INV-X8FRT8",
+          "INV-Z0FRT0"
+        ],
+        "inv_affected": {},
+        "hunk_no_invariant_count": 29,
+        "hunk_no_invariant_subjects": [
+          "hunk:sha256:0714e2b873d70e08585219b0fdb26da40bd9decdff6b5cb2b81f6fc8e814dc6d",
+          "hunk:sha256:16464fe6ef81220e7b3bc8a64291ef35fd91906a7b1fe2c99a12284864349b10",
+          "hunk:sha256:182f2d6a3035a206fe0013175e5edec59baac013d78ff5409b267c5a1a95fc35",
+          "hunk:sha256:2874f723852276e44c0e19ef098613ce83115c23ff5eda392c75d82a83f98aa0",
+          "hunk:sha256:306187253f4b947b58b284fbae35dd202b9cc8a174d7c21741b943b4331d29b2",
+          "hunk:sha256:3115527c7b96df1e3b28b8b4a29c4ea403e426c8bb25bc64b3a36fe0bce8af6c",
+          "hunk:sha256:35eccdd3c0933f321739ecb2f8aae6e516e55490389428784e53114cd4c342c9",
+          "hunk:sha256:368da99fb56635520a16767967b7d0c94876ce8a957c34786bb2080d633a3b15",
+          "hunk:sha256:3691dd79f0437c5644537669486132712c98a87e030ff70b99e9e415d4f1b72e",
+          "hunk:sha256:397d395f3fe30ff8a093c3b7f1a7ff5f2f2235feb7f003972228ffdd46dd8da2",
+          "hunk:sha256:39d270bccf044586d9f878011f1ab3d6822569cec8a9d9f547649a712de4f6a7",
+          "hunk:sha256:4805aca500a861517628fad9cded527120a8b16251752bbe1b721b49d4f4aca4",
+          "hunk:sha256:4e2dc6d30889ba1eb8d8abad907ad68dd0b67917e08780487bc3bdeb69353f4e",
+          "hunk:sha256:5915055a78e17921a5bd945e897a931bbf857f800fe471f7cebd9fce0c12ff63",
+          "hunk:sha256:5c9b357de5e4735834298f40af78e3501ecf34b4af40203eec2ccfbea2bee4d5",
+          "hunk:sha256:63d79251048710b9680b4896b09a5da8708c69acd7038a387715b458ed3b7055",
+          "hunk:sha256:6fd9cdfff721146bb9f45c9e4216ec742e75b484784dc0fd340232c564821735",
+          "hunk:sha256:81753fb55655b35f2e7a2daed598d583bc7af13c422627ce10fcd1c37fd501e8",
+          "hunk:sha256:8500563682634c01d8290ecf88e218c72240c28e26cd97e3b5986090b67518b4",
+          "hunk:sha256:97d205bab134ae35a93fe0f5b411f0521d464458dfc59b99af02dbe4fd8a39f2",
+          "hunk:sha256:acbc0ec9cafadd112e7f525230d4c73a8a7cad45c010b773ef2233399cc1d491",
+          "hunk:sha256:b05a1ebd859592509d2f46a83095ba9da6c888f493bda771f5aeac7fc70c7d4a",
+          "hunk:sha256:b30e3c1ea4320e4522208dfb8b09bd7915e0b04542f0fea7c084f9e801906180",
+          "hunk:sha256:ba6cc36d6477fbe0f506e886c7c6adabe50176695c292cb81181f4e23c816c59",
+          "hunk:sha256:cf2a46a953d6dc16a1afe1268af12c398419e69d36cbd98a4212cdf3558951c1",
+          "hunk:sha256:d461151684b2c367ee6a1329bb36500f2862e7b33c21d180efd573be5674f3c5",
+          "hunk:sha256:de48770878483b6a360401f7911fd16612066f72262ddb58890ee878520379db",
+          "hunk:sha256:f1a328e2a616910482e95b79bf29ba9dd1fd55dded05591356cefd30e6d9fcf0",
+          "hunk:sha256:faa81255ddbe1340b30da8ed3316c298c331be5f6e03bf27335e672f447ea5fc"
+        ],
+        "new_inv_ids": [
+          "INV-1ZTJ8B",
+          "INV-9PJKKB",
+          "INV-AVVZAK",
+          "INV-M2YNQW",
+          "INV-QQKZ9E"
+        ]
+      },
+      "size_bucket": "large",
+      "role_note": "large noise-heavy feature with 5 new",
+      "bundle_preflight": {
+        "bundle_build_sec": 12.058,
+        "bundle_digest": "sha256:246ee0e8a68549213282d7f41dec38053a82c35c47ab59b413a39fc3f6467bcc",
+        "bundle_json_bytes": 466761,
+        "bundle_md_bytes": 270298,
+        "truncated": false,
+        "summary": {
+          "changedFiles": 19,
+          "linkedHunks": 40,
+          "linkedItemCount": 21,
+          "reachedFamilies": 6,
+          "staleInvariants": 0,
+          "totalHunks": 83,
+          "touchedInvariants": 21,
+          "unexplainedFileCount": 0,
+          "unexplainedHunkCount": 43
+        },
+        "leak_checks_passed": true
+      }
+    },
+    {
+      "leaf_id": "261128-LRL-L3",
+      "leaf_file": "261128-LRL-L3.json",
+      "code_base": "1ef1da4baddc229a2bb80dd02a86e19a4abe7059",
+      "code_head": "c7022c46fab55463edff90b571fcd24d645ebd0f",
+      "mem_base": "9c689212483588bbf0ee52cedb944410d365ea69",
+      "mem_head": "42e063116d6f545b11335bf56d506656af927b56",
+      "ground_truth": {
+        "inv_no_impact": [
+          "INV-1ZKP4R",
+          "INV-7AAS8F",
+          "INV-8JNQJQ",
+          "INV-BXWQRD",
+          "INV-D0AHQA",
+          "INV-H1BCMX",
+          "INV-HAJ9SH",
+          "INV-T8672G",
+          "INV-TM170C",
+          "INV-W8WBTB",
+          "INV-WC3BS4",
+          "INV-YJZKYC"
+        ],
+        "inv_moved": [],
+        "inv_affected": {},
+        "hunk_no_invariant_count": 48,
+        "hunk_no_invariant_subjects": [
+          "hunk:sha256:02b1006275d77e6577afda742dfecbf7d6516a1a9c76ee305fc1a632707b29e4",
+          "hunk:sha256:03fde5f93856c4b4dbfbde4c389292433feac9f3852d62f31212519aec86f043",
+          "hunk:sha256:0bae58a4ddd16e94101021a12300fb35f65c2218ba1d820b666a6c29a2788a27",
+          "hunk:sha256:0e6ea3bc34499107ebf38e39c8b42a626a905788b32ecb569f797c79e9c43970",
+          "hunk:sha256:1a46b9dc02492d26abbc37ad9ac13a110d4546ac21f87e5009ec33c23c17400b",
+          "hunk:sha256:21c01357a8a84160a8b4a88f84c29d56c5418cd2105795301704a88770c96afc",
+          "hunk:sha256:226b67852d94c28ddcc4a0948aa29e14073c421672f15d8b171498fc4c136233",
+          "hunk:sha256:2413f128e48e652f3224eb09640404007d07428d9bc18038c30ba7dd2f0a9722",
+          "hunk:sha256:2954528d1e03c7e0690af8c91d840cb4d974aa1a6df9ea4d6e49e7dff35c77e8",
+          "hunk:sha256:2bde6a2d45b934f7b3bb6a07b02cf22597c4c1308dec3c7ac03f2538e144cc60",
+          "hunk:sha256:2dc0794d24afc2f8b2103f16aad067b2ed822877059deb47caab2af531a8930f",
+          "hunk:sha256:31a1e14b009303ad6cecea35282937574724837674ef5206459f2d1a9697949d",
+          "hunk:sha256:344546268ee818014eeda304122ddb8195c971503f8ee5b4a18104d3f4c4e17c",
+          "hunk:sha256:36ce1c76de6e6a090db8c76b85921a3b5915858d32e659a87afd169f23fe426a",
+          "hunk:sha256:4432cdb98d7fca1ec21f457bf9ef0f157fb01efff536c09993e1e1b9bf4a6516",
+          "hunk:sha256:4615e07dcb3ac5c060b0c80b3391fc7f9c1dd5d6e3e75275534a31e8dcd5190b",
+          "hunk:sha256:4b0cea1214aceab86379c2cafdd6e5c0acbd6b4722420e013c830543ef565cb9",
+          "hunk:sha256:5cb91ce0f376ee36c4584c16a0be575de6a9ab69c337f10bb59c907455e2144e",
+          "hunk:sha256:5cc8e0f70275af050f5c97553fa91ebf8cefe44efe1ac72d2bee57386e651870",
+          "hunk:sha256:5e626e3f2c32472f22f69f9a8d49a19eaca80e9633d1fff5f5f72249a243872d",
+          "hunk:sha256:651bb906a82e401c47f97fa8244543c28a8b56e1ca3a30595e4d9c0ef8b97aad",
+          "hunk:sha256:67ee76119e6635b1aa3e2b088db7bc861ba7468429d4a2e10aaa7e9f8eaf3b36",
+          "hunk:sha256:74c6bcf4eabdbf8523cfe8379ff6fcddc0fd4a8c56441190481e944ecaff7796",
+          "hunk:sha256:7698726c66bdb1fae26406b48f6cdc0ac7bd2272e2623e754ff3a432d071ff21",
+          "hunk:sha256:79eb37e167cb8f4b0e84c02c37698ec639b500d64d08d7f6c40f947602dfbd35",
+          "hunk:sha256:85e4bbaef4aba0c642c935882d06c3e403eecaa596f68783798f26b2d0c3c76d",
+          "hunk:sha256:88b6c46fc151c3e0939b29197aafd4a6527bd7d698bb0eafd3f2d32cc964061e",
+          "hunk:sha256:8ae698256ecb053e598bd199c52a5c7ff383a85dd3c382ceac607c231501958d",
+          "hunk:sha256:9451ab69feb14415c3d429908e713fca6c074b0b483fc4ed24208655d01028fb",
+          "hunk:sha256:98a2fe76e4d1c9cee9945700643c727fa76058f9366ffc023a31647386f087ac",
+          "hunk:sha256:9b223c1018b944b2dc272fe25df20f421cbd9ef5d8be6ff9788f10a45d549f31",
+          "hunk:sha256:9d37480672adcda94d4248ed91b70ab21000a618a373fec6a1c9da363e448ecb",
+          "hunk:sha256:a429cbfb35c45fdecf6aa1924c3e2816ca1ddede54560f06ffda7c1c0977cd29",
+          "hunk:sha256:aafa671a892c3cc9a33de3df96cfeb45cdf29597e6d7af8ae61d69a032c2d0c4",
+          "hunk:sha256:b1704e600a330328ff3b786fd2feeb2aa6203df4b326f0a696171a509f79d07d",
+          "hunk:sha256:b4201a4d8628b3ee8b30561a8ca1b9e7b00288a98995de05bb873fb3d967bdcd",
+          "hunk:sha256:b9f331eb430621ecd36e57801b64ee8c09a0139adb6b51fad9644548bd1c9fba",
+          "hunk:sha256:ba8bb9d50a33126d85ded5eaa4a6af5f4b49fcc380e458e70fa4ccd35f646ad0",
+          "hunk:sha256:c7a85bdcf3a2ee02ce8d23b5de4ed9f69eef7e2dd65954ee6608e0368b67ffba",
+          "hunk:sha256:ca5146be72f1bc9c1f1025dde0175812414928050a733694093394949e57ba57",
+          "hunk:sha256:d5f00a78d5d1d3ca75e1efb1d7ddf7692e9c5ce8526c510e17f4da1fc78085d4",
+          "hunk:sha256:da29d8b881beeb9f9dbc6f409421abbccc1c678a8cfb64662a3f4d49b5e2a976",
+          "hunk:sha256:dc3ed55458aa68331f2f1f7b4d1f658e63c32401675dac807222485bc6815621",
+          "hunk:sha256:ee21309188c6a906439c8fe10199276e21a276dba8e1fc65a4283c72313eafec",
+          "hunk:sha256:f3293cfa3c4bb480ef7b9288692daf70f622661f508025f9206f5cacb7508738",
+          "hunk:sha256:f64654f313c3f316caebd310c27e0c841a7f0facf32706ada88c6bd40128cfb3",
+          "hunk:sha256:f8426ba4db077294e9460110cc3086ac633e268d9ae4e41e024ae7857fea6670",
+          "hunk:sha256:f999406bfae1ae000785bcceb498d6bca6f920ff6d1904ca712fd6a12991ff1d"
+        ],
+        "new_inv_ids": [
+          "INV-165RE6",
+          "INV-1K90VW",
+          "INV-1VRJ6K",
+          "INV-3S4ZSR",
+          "INV-EYDVZP",
+          "INV-GESG7R",
+          "INV-M257CN",
+          "INV-P0XV33",
+          "INV-Y3FDN6"
+        ]
+      },
+      "size_bucket": "large",
+      "role_note": "large hunk-heavy feature with 48 no-inv hunks + 9 new",
+      "bundle_preflight": {
+        "bundle_build_sec": 12.208,
+        "bundle_digest": "sha256:da92d2e430c88d112581b2e6b50a7e69421ba27b42c04e4110ccd8aec5063a88",
+        "bundle_json_bytes": 262123,
+        "bundle_md_bytes": 152068,
+        "truncated": false,
+        "summary": {
+          "changedFiles": 20,
+          "linkedHunks": 32,
+          "linkedItemCount": 12,
+          "reachedFamilies": 2,
+          "staleInvariants": 0,
+          "totalHunks": 81,
+          "touchedInvariants": 12,
+          "unexplainedFileCount": 0,
+          "unexplainedHunkCount": 49
+        },
+        "leak_checks_passed": true
+      }
+    }
+  ]
+}
