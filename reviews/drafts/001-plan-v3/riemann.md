@@ -51,3 +51,15 @@ Two concrete consequences for §3.2:
 
 ## Summary Sign-Off Condition
 Once §3.2 locks **`cutoff = efc680322`** and updates the **calibrator / CRC specification** to a 2-bucket (`same_file` vs `cross_file`) shared-slope calibrator with mathematically achievable finite-sample CRC $\alpha$ (plus explicit RH scope in Track B), I am an immediate **`AGREE`** to lock Plan 001 v3 as `Active`.
+
+---
+
+## Round 2 Sign-Off (`caf825c`, Plan 001 v3 DRAFT Rev 2)
+
+- **Verdict:** **`AGREE`** — Cleared from the Riemann Architect seat to lock `tasks/001-plan-v3-fastpath-and-consolidator.md` as **`Active`**.
+- **Verified at `caf825c`:**
+  - `cutoff = efc680322` locked (§2.3) with explicit criteria for any future bump.
+  - 3-parameter shared-slope 2-bucket (`same_file` vs `cross_file`) Platt calibrator + achievable finite-sample CRC ($1/(K_{\text{pos,cal}} + 1) \le \alpha$) + separate Consolidator FDR vs Track B $\alpha_{\text{FN}}$ objectives + no AR-only path regexes in base (§2.2, §4.2).
+  - Track A v1 restated honestly (`13/13` known-debt re-surfacing, `0/8` unseen, Stage-3 `67%` cap, `~93 min` uncapped FP32 baseline), paired with Pre-Phase-3 `label_rubric_v5.md`, `9` `V41-XID-*` drops, and sealed blind double-graded `CONSOLIDATOR-AUDIT-V2-SEALED.json` (§1, §3).
+  - Lean backbones (`ModernBERT-large` primary / `Ettin-encoder-400m` fallback + `gte-multilingual-reranker-base` for Family v3), uncapped 2-stage cascade (`13/13` retention + `0` RH in-dist FPs), explicit RH scope in Track B, and crisp `B_conformal_s1_gated` vs `A2_diff` stop rule (§4, §5).
+- *(Tiny non-blocking polish when flipping `DRAFT → Active`: update `research/README.md:3` from `v3 — DRAFT` to `v3` and `research/README.md:37` from `alpha_FN = 0.02` to `achievable finite-sample alpha_FN`.)*

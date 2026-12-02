@@ -7,7 +7,7 @@
   - Phase 1 + Track A Empirical Findings: [`research/03-phase1-and-track-a-empirical-findings.md`](../research/03-phase1-and-track-a-empirical-findings.md)
   - Track A Precision Audit: [`reports/consolidator/precision_audit.md`](../reports/consolidator/precision_audit.md)
   - System-1 SOTA Research: [`research/01-system1-models-and-architectures.md`](../research/01-system1-models-and-architectures.md), [`research/02-training-calibration-and-tooling.md`](../research/02-training-calibration-and-tooling.md)
-  - Round 1 Architect Reviews Incorporated: [`reviews/plans/plan001_v3/{opus,deepseek,riemann}.md`](../reviews/plans/plan001_v3/)
+  - Round 1 Architect Reviews Incorporated: [`reviews/drafts/001-plan-v3/{opus,deepseek,riemann}.md`](../reviews/drafts/001-plan-v3/)
 
 ---
 

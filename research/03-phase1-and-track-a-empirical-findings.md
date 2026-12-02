@@ -7,7 +7,7 @@
   - Phase 1.2 Curator Turn Share: [`reports/phase1/curator_turn_share.md`](../reports/phase1/curator_turn_share.md)
   - Track A Consolidator Sweeps: [`reports/consolidator/ar_memory_consolidator_sweep.md`](../reports/consolidator/ar_memory_consolidator_sweep.md), [`rh_memory_consolidator_sweep.md`](../reports/consolidator/rh_memory_consolidator_sweep.md)
   - Track A Precision Audit: [`reports/consolidator/precision_audit.md`](../reports/consolidator/precision_audit.md)
-  - Peer Architect Audits of Plan 001 v3: [`reviews/plans/plan001_v3/{opus,deepseek,riemann}.md`](../reviews/plans/plan001_v3/)
+  - Peer Architect Audits of Plan 001 v3: [`reviews/drafts/001-plan-v3/{opus,deepseek,riemann}.md`](../reviews/drafts/001-plan-v3/)
 
 ---
 

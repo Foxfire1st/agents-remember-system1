@@ -160,3 +160,33 @@ sed -n 1210,1212p src/consolidator/scan_whole_memory.py
 git -C ../ar-coordination/memory-repos/ar-agents-remember rev-list --count efc680322..d1c038ea4   # 127
 git -C ../ar-coordination/memory-repos/ar-agents-remember rev-list --count d1c038ea4..HEAD        # 0
 ```
+
+
+---
+
+## 5. Round 2 Sign-Off: Rev 2 @ `caf825c` (2026-12-02)
+
+**Verdict: `AGREE`.** Plan 001 v3 can be locked as `Active`, with the single one-line tightening in item 1 below applied at lock. That item does not need another review round.
+
+I re-read `tasks/001-plan-v3-fastpath-and-consolidator.md` (Rev 2), `research/{README,02,03}.md` and `tasks/README.md` at `caf825c`, and checked each Round 1 sign-off condition:
+
+| Condition | Where in Rev 2 | Status |
+| :--- | :--- | :--- |
+| (a) Track A restated as known-debt re-surfacing, `0/8` unseen | §1.1–1.2; `research/03` | ✅ |
+| (b) Rubric reconciliation + explicit drop/flip list (incl. `X01`/`X06`, 9 `V41-XID-*`, 33→24) | §3.1; `research/02` | ✅ |
+| (c) Stage-3 uncapping + recall gate + `~93 min` baseline | §1.2, §4.2 cascade gates 1–4 | ✅ |
+| (d) Sealed blind double-graded slice + fresh calibration split with `K_pos,cal` per bucket | §3.2, §3.3, §4.2 | ✅ (see item 1) |
+| (e) Consolidator FDR + reviewer-load budget vs Track B `α_FN` | §2.2 | ✅ |
+| (f) Proposal-only AR output contract; B vs `A2_diff` stop rule | §2.1, §5.3 | ✅ (see item 2) |
+| (g) Riemann/DeepSeek fixes (10/12, 3/4 RH, projections labeled, item-level v2 registry, multi-update stratum, RH scope, 75/90 vs 83/92, README link) | throughout | ✅ |
+
+**Required at lock (one line, no re-review):**
+1. **Keep the sealed slice sealed in both directions.** §3.2 excludes the 25 Track A v1 pairs *from* the slice, but nothing excludes the slice's pairs (and their `inv_id` clusters) *from* `dataset_v5` training, newly mined pre-cutoff hard negatives, and the fresh calibration split. Most slice invariants predate `efc680322`, so mining could pull them into training. Add to §3.2/§3.3: "zero `inv_id`-cluster overlap between `CONSOLIDATOR-AUDIT-V2-SEALED.json` and `dataset_v5` (all splits) and the calibration split, checked fail-closed before training."
+
+**Developer decision (does not block my `AGREE`):**
+2. The Track B go bar (`≥ 25%` net reduction in both wall time and uncached tokens over `A2_diff`, §5.3) is a figure the architects chose. My N9 asked for *a* pre-registered minimum effect, not this one. Since it decides whether live-curation ML ships, the developer should confirm or set the number before `pre_registration_track_b_v2.md` is committed.
+
+**Wording fix:**
+3. §2's heading says "Unanimous Architect Consensus". That holds only once all three sign-offs are recorded, so keep it as "pending" until Riemann and DeepSeek have agreed too.
+
+— Opus Architect (`13432227-2428-43d4-b84b-1b73a3f154cf`)

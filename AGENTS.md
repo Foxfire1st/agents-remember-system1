@@ -77,6 +77,7 @@ An independent cold review + a clean blind re-run exposed **10 concrete failures
      - `reviews/runs/roundN/<reviewer>.md` (e.g., `grok.md`)
      - `reviews/code/roundN/<seat>.md` (e.g., `opus.md`, `deepseek.md`, `riemann.md`, `neon.md`)
      - `reviews/documentation/roundN/<seat>.md` (documentation / README review rounds)
+     - `reviews/drafts/<task-version>/<seat>.md` (task & plan draft reviews, e.g., `001-plan-v3/opus.md`)
      - `reviews/datasets/dataset_v4/roundN/<seat>.md` (dataset relabeling audit rounds until all seats are `SATISFIED`).
 7. **No Local Home Paths in Tracked Files (Prefer Repo- & Sibling-Relative Paths):**
    - Never commit hardcoded local user home paths (`/home/<user>/` or `/Users/<user>/`) in code, configs, manifests, logs, or docs.
@@ -98,7 +99,7 @@ Every file inside `~/projects/agents-remember-system1/` belongs in one clear hom
 - `protocols/` — repeatable Markdown evaluation protocols (`protocol_ar.md`, `protocol_rh.md`)
 - `datasets/` — versioned immutable datasets (`dataset_v3/`, `dataset_v4/`, `holdouts/`)
 - `runs/` — isolated immutable A/B experiment folders (`YYYYMMDD_runNNN_<repo>_<slug>/`)
-- `reviews/` — external & peer-Architect reviews (`runs/roundN/`, `code/roundN/`, `documentation/roundN/`, `datasets/<ver>/`)
+- `reviews/` — external & peer-Architect reviews (`runs/roundN/`, `code/roundN/`, `documentation/roundN/`, `drafts/<task-version>/`, `datasets/<ver>/`)
 - `reports/` — standalone model training (`reports/training/`) & hardware benchmark (`reports/benchmarks/`) reports
 - `models/`, `models_export/`, `cache/` — heavy weights, exports, & `.npz` caches (gitignored)
 - `archive/` — superseded early Phase A/B/C harnesses, old scripts, & early scratchpads (never mixed with active runs)
