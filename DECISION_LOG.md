@@ -343,3 +343,12 @@ Timestamps use local `CET` (`UTC+1`), grounded in artifact creation times and re
     - `FastPath_Strict` (`S2` only if `0.15 <= P < 0.85`, `14/35` calls): `33.00/35` Strict AT, `13.00/13` Fam, `-56.6%` wall, `-57.2%` tools, `-57.3%` uncached, `-60.2%` total tokens.
     - `FastPath_Moderate` (`S2` only if `0.25 <= P < 0.80`, `6/35` calls): `33.00/35` Strict AT, `13.00/13` Fam, `-81.1%` wall, `-80.1%` tools, `-80.8%` uncached, `-81.7%` total tokens.
   - **Key Diagnostic Catch:** `ar-family-router-v2` still over-joins standalone items when run standalone (`Ungrouped 5/18` at `p_fam >= 0.50` vs `S2` `8.33–8.67/18`), and both `S1` mint FPs (`AR-HO-LRL-BUDGET-4`/`7`) had `cos < 0.67` (caught `3/3` by `S2`).
+
+
+### `DM-033` — `2026-12-02 08:52 CET` — Opus Round 3 Cold Audit Archived (`reviews/runs/round3/opus.md`) — All 4 Cold Audits Complete
+- **Status:** Archived (`reviews/runs/round3/opus.md`, 104 lines; Gate 1 answer-leakage `PASS`, confirmatory status `EXPLORATORY_ONLY`, `NOT_SHOWN` verdict confirmed robust)
+- **Key Findings & Adopted Process Fixes:**
+  - Confirms zero answer leakage, exact re-score reproducibility on `run007`/`run008`, and clean `c0fa4af5` family-router retrain.
+  - Flags same exploratory deviations as Grok/DeepSeek (`T5_combo` & seed `137` `argmax(val_hist)` not in pre-reg; pre-reg edited at `03:43` post-Stage 1; `B2` dropped `40` `A2` statements on `19/35` items so `B2-A2` confounded layout + S1; unreported `run007` ungrouped regression `9.00 → 5.67`; `A2 -28.5%` wall unverified without tokens).
+  - Additional checker hardening queued before v2 freeze: make `check_leakage_ancestry.py` fail closed on omitted `--components`, omitted DEV registry, git rc=128, or `--allow-skip-cos`; add RH cutoff-memory check; add `run005`–`run009` (all 35 v1 items) to `protocols/registry/dev_inspected_registry.json`; log prompt-template SHA in every `MANIFEST.json`.
+  - Recommends two high-leverage next steps: (1) zero-LLM measurement of historical `impact(files)` miss rate (exact accuracy ceiling for Curator S1), and (2) whole-memory **Consolidator batch** duplicate/subsumption/family proposals (where `impact` cannot help and S1's ~0.69 F1 on two-record pairs directly targets duplicate & family quality).
