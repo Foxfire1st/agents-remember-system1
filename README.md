@@ -4,7 +4,7 @@
 
 > **Status: Active research workbench.** Nothing here runs inside `agents-remember` yet.
 > So far, the local pair classifier outperforms cosine similarity on hard pairs (with overlapping confidence intervals at n = 164), while inside the live Curator loop no accuracy benefit over file-scoped lookup has been shown.
-> Next: measure real-world recall and Curator cost ceilings, test whole-memory duplicate/family cleanup, and evaluate batched fast-path gating ([Plan 001](tasks/001-plan-v1-fastpath-and-consolidator.md)).
+> Next: lock Phase 2 eval guardrails, run the whole-memory Consolidator duplicate/family scan, calibrate conformal fast-path gating, and benchmark quantization-clean SOTA backbones ([Plan 001 v2](tasks/001-plan-v2-fastpath-and-consolidator.md)).
 
 ---
 
@@ -34,7 +34,7 @@ flowchart LR
     S1 -->|"Whole-memory batch<br/>(cross-file scan)"| CON["Consolidator Proposals<br/>Cross-file duplicates &<br/>missing family groupings"]
 ```
 
-*Caption: Proposed design under [Plan 001](tasks/001-plan-v1-fastpath-and-consolidator.md). Not yet running inside `agents-remember`.*
+*Caption: Proposed design under [Plan 001 v2](tasks/001-plan-v2-fastpath-and-consolidator.md). Not yet running inside `agents-remember`.*
 
 ### The Two Local Models
 1. **Spec-Relation Classifier (`DeBERTa-v3-large`, ~838 MB FP16 / ~1.67 GB FP32):** Scores `(candidate, existing_invariant)` pairs on `P(same_guarantee)` — separating *"same core rule being revised"* from *"related but distinct coexisting rule."*
@@ -107,12 +107,12 @@ To isolate System 1 cleanly and fix missing resource telemetry, [`run009`](runs/
 
 ## Active Roadmap
 
-Every strategy and its revisions are tracked as standalone documents under [`tasks/`](tasks/README.md). Our current plan — [**Plan 001 (v1)**](tasks/001-plan-v1-fastpath-and-consolidator.md) — has four steps:
+Every strategy and its revisions are tracked as standalone documents under [`tasks/`](tasks/README.md). Our current plan — [**Plan 001 (v2)**](tasks/001-plan-v2-fastpath-and-consolidator.md), revised after Phase 1 zero-LLM audits ([`reports/phase1/`](reports/phase1/)) and System-1 SOTA research ([`research/`](research/README.md)) — has four steps:
 
-1. **Measure real-world ceilings first (zero LLM cost):** Quantify how often `impact(files)` misses historical update targets across full repo history, and measure what fraction of a real Curator turn is spent on collision/family search vs reading code and writing records.
-2. **Tighten evaluation guardrails:** Register all 35 reused v1 items in `dev_inspected_registry.json`, make `check_leakage_ancestry.py` fail closed on every omitted flag or git error, and commit future pre-registrations in Git before running.
-3. **Fix System 1's two concrete flaws:** Calibrate the family router to stop over-joining standalone rules, and add a deterministic normalized-diff + neural gate to separate unchanged `SKIP_DUPLICATE` items from meaningful updates.
-4. **Validate System 1 in its two product roles:** Run a whole-memory CPU **Consolidator batch** to surface cross-file duplicates and missing family groupings, and run a **fresh v2 blind batched-transaction benchmark** comparing Base System 2, deterministic `A2 + diff`, and live S1-gated System 2 on mixed changed + unchanged items.
+1. **Phase 1 *(Done)* — Empirical ceilings & SOTA survey:** Confirmed full uncapped `A2` (`impact` + FTS5) hits 100% recall on 505 historical single-leaf updates (while `impact(leaf_files)` dumps a median of 114 candidates/leaf with 65.5% top-12 truncation), bounded real Curator collision/family turn share at 10–35% (`20%` central), and mapped 2025–2026 models, conformal risk control, and serving tools.
+2. **Phase 2 *(Next)* — Tighten evaluation guardrails:** Register all 35 reused v1 items in `dev_inspected_registry.json`, make `check_leakage_ancestry.py` fail closed on every omitted flag or git error, and commit future pre-registrations in Git before running.
+3. **Track A *(Pulled forward)* — Whole-memory Consolidator batch:** Scan live memory trees across file boundaries to surface hidden cross-file duplicate debt and missing family groupings, then measure top-proposal precision directly.
+4. **Phase 3 & Track B — Calibration, SOTA backbones & batched fast-path benchmark:** Fix family-router over-joining with standalone negatives + Platt/Beta + Conformal Risk Control (CRC), add deterministic + neural `NO_OP` separation, benchmark quantization-clean backbones (`ModernBERT`/`Ettin`, `Qwen3-Reranker`, `GTE-ModernColBERT-v1`), and run a fresh v2 blind warm batched-transaction benchmark (`Base S2` vs `A2 + diff` vs `Live Conformal S1-Gated S2`).
 
 ---
 

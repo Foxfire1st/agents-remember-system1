@@ -8,4 +8,5 @@ Every distinct strategy, roadmap, or major revision in `agents-remember-system1`
   - Increment `vM` for a **revision of the same strategy** (`001-plan-v1-…`, `001-plan-v2-…`), keeping earlier revisions intact as historical record.
 
 ## Active Index
-- [001-plan-v1-fastpath-and-consolidator.md](001-plan-v1-fastpath-and-consolidator.md) — **Active (`2026-12-02`)**: Measure real-world recall ceiling & Curator turn share, fix family over-grouping and unchanged-item detection, then validate System 1 in two concrete product roles (whole-memory Consolidator cleanup + batched-transaction fast-path gating).
+- [001-plan-v2-fastpath-and-consolidator.md](001-plan-v2-fastpath-and-consolidator.md) — **Active (`2026-12-02`)**: Revised after Phase 1 zero-LLM audits and System-1 SOTA research; pulls Track A Whole-Memory Consolidator forward alongside Phase 2 guardrails, adds Platt/Beta + Split Conformal Risk Control (CRC) + OOD gating, and benchmarks quantization-clean SOTA upgrades (`ModernBERT`/`Ettin`, `gte-multilingual-reranker-base`, `Qwen3-Reranker`, `GTE-ModernColBERT-v1`).
+- [001-plan-v1-fastpath-and-consolidator.md](001-plan-v1-fastpath-and-consolidator.md) — *Superseded by v2 (`2026-12-02`)*: Initial plan before Phase 1 empirical ceilings and System-1 SOTA survey.
