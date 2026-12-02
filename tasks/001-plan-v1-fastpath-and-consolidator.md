@@ -54,7 +54,7 @@ Close every remaining audit item flagged in Round 3 ([grok.md](../reviews/runs/r
    - Calibrate / raise the standalone family threshold, hide low-confidence family IDs (`AGENTS.md` rule 10), and route uncertain family joins to System 2 rather than auto-joining.
 2. **Separate "unchanged / already covered (`SKIP_DUPLICATE` / `NO_OP`)" from "real update (`UPDATE_EXISTING`)":**
    - Current `DeBERTa-v3-large` scores both *"same rule, unchanged"* and *"same rule, meaningfully updated"* near `P ≈ 0.95+`.
-   - Add an explicit unchanged-item / semantic-delta check (combining deterministic normalized diff + S1 confidence) so System 1 can cleanly filter out unchanged "nothing to do" items without wasting System-2 calls.
+   - Put a `< 0.1 ms` deterministic normalized-text / diff pre-check in front of `DeBERTa` so exact unchanged haystack items are caught before neural inference, plus a semantic-delta check for paraphrases so System 1 can cleanly filter out unchanged "nothing to do" items without wasting System-2 calls.
 
 ---
 
@@ -74,7 +74,7 @@ Run two clean, pre-registered evaluations (both with mandatory fail-closed wall 
 - **Realistic batched format** (eliminating `run009`'s 35 cold-start artifact):
   - Evaluate per-leaf / per-transaction in a warm session, **mixing real changed items (`UPDATE_EXISTING` + `MINT_NEW`) with real unchanged `NO_OP / SKIP_DUPLICATE` haystack items** from the same snapshots.
   - Keep the exact structured JSON scoring form so changed-item accuracy, family accuracy, and false-action rate on unchanged items are all measured strictly.
-  - Compare **Base System 2** vs **Live S1-Gated System 2** (skipping collision deliberation on confident `NO_OP` and confident mints while System 2 still writes every real record) on full **wall time, tool calls, uncached/cached/total tokens, and accuracy**.
+  - Compare **Base System 2** vs **Deterministic `A2 + diff` (`impact(files)` + FTS5 + word-diff spans, zero ML)** vs **Live S1-Gated System 2** (skipping collision deliberation on confident `NO_OP` and confident mints while System 2 still writes every real record) on full **wall time, tool calls, uncached/cached/total tokens, and accuracy**.
 
 ---
 

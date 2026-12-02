@@ -1,120 +1,139 @@
 # agents-remember-system1
 
-**A fast, local "System 1" screening layer for [`agents-remember`](https://github.com/Foxfire1st/agents-remember) — built to catch duplicate rules, suggest family groupings, and keep expensive LLM Curators focused only on decisions that genuinely need reasoning.**
+**Local "System 1" screening models and fail-closed evaluation harness for [`agents-remember`](https://github.com/Foxfire1st/agents-remember).**
+
+> **Status: Active research workbench.** Nothing here runs inside `agents-remember` yet.
+> So far, the local pair classifier outperforms cosine similarity on hard pairs (with overlapping confidence intervals at n = 164), while inside the live Curator loop no accuracy benefit over file-scoped lookup has been shown.
+> Next: measure real-world recall and Curator cost ceilings, test whole-memory duplicate/family cleanup, and evaluate batched fast-path gating ([Plan 001](tasks/001-plan-v1-fastpath-and-consolidator.md)).
 
 ---
 
 ## Why This Exists
 
-`agents-remember` maintains a living memory of architectural guarantees ("invariants") and groups related guarantees into "families" as a codebase evolves. Whenever a coding task finishes, an LLM **System-2 Curator** has to check candidate rules against hundreds or thousands of existing ones to decide:
+In plain terms, `agents-remember` maintains a persistent knowledge base alongside a codebase:
+- An **invariant** is a durable engineering rule or guarantee (for example, *"telemetry writes fail closed on null tokens"*).
+- A **family** is a named group of closely related invariants.
+- A **Curator (System 2)** is an LLM agent that updates this memory after code changes: deciding whether a candidate rule is already covered, revises an existing rule, or should be added as new, and whether it belongs in a family.
+- **System 1** is a fast local classifier that runs before (or alongside) the LLM at zero API token cost.
 
-- **Is this already covered?** (`SKIP_DUPLICATE` / unchanged)
-- **Does it revise an existing rule?** (`UPDATE_EXISTING` -> exact `INV-ID`)
-- **Is it genuinely new?** (`MINT_NEW`)
-- **Does it belong to an existing family, a new family, or stand alone?** (`JOIN_EXISTING` / `PROPOSE_NEW_FAMILY` / `UNGROUPED`)
+Today, the Curator already uses deterministic file-scoped lookup (`knowledge_read` impact on touched files plus full-text search), which works well when an updated rule lives on the same files. Two product gaps remain:
+1. **Cross-file duplicates and missed updates:** File-scoped lookup cannot easily catch a near-duplicate written against different files or rephrased without shared keywords.
+2. **Family grouping and screening cost:** Family grouping is inconsistent, and asking a full LLM Curator to search and verify large batches of candidate or unchanged rules burns significant wall time and tokens.
 
-Asking an LLM to grep and read through 1,400+ memory records on every candidate is slow, token-heavy, and still prone to two real product weaknesses: **minting near-duplicates** across files and **inconsistent family grouping**.
-
-This repository is the research, training, and fail-closed evaluation workbench for **System 1** — lightweight local neural models (`bge-large` embeddings + `DeBERTa-v3-large` cross-encoder + structural family router) that run in milliseconds on local GPU or CPU with **zero API tokens**.
+This repository tests whether local neural models (`BAAI/bge-large-en-v1.5` retrieval, a `DeBERTa-v3-large` pair classifier, and a `BAAI/bge-reranker-base` family router) can close those gaps honestly and measurably.
 
 ---
 
-## How System 1 and System 2 Work Together
+## Proposed Architecture (Plan 001 — Not Yet Integrated)
 
 ```mermaid
 flowchart LR
     C["Candidate Rule(s) or<br/>Full Memory Sweep"] --> S1["System 1 (Local, $0 tokens)<br/>Spec-Relation + Family Router"]
-    S1 -->|"Clear no-op / confident mint<br/>(skip collision search)"| FP["Fast Path<br/>S2 writes record directly<br/>or skips unchanged item"]
+    S1 -->|"Clear no-op / confident new rule<br/>(skip collision search)"| FP["Fast Path<br/>S2 writes record directly<br/>or skips unchanged item"]
     S1 -->|"Uncertain collision or<br/>ambiguous family join"| S2["System 2 (LLM Curator)<br/>Full reasoning & verification"]
     S1 -->|"Whole-memory batch<br/>(cross-file scan)"| CON["Consolidator Proposals<br/>Cross-file duplicates &<br/>missing family groupings"]
 ```
 
+*Caption: Proposed design under [Plan 001](tasks/001-plan-v1-fastpath-and-consolidator.md). Not yet running inside `agents-remember`.*
+
 ### The Two Local Models
-1. **Spec-Relation Classifier (`DeBERTa-v3-large`):** Scores `(candidate, existing_invariant)` pairs on `P(same_guarantee)` — distinguishing *"same core guarantee being updated"* from *"related but distinct coexisting rule"* (a subtle boundary where plain cosine similarity struggles).
-2. **Family Router (`bge-large` + structural features):** Ranks live families (`P(join)`) that may cover an invariant based on semantic similarity, file-anchor overlap, and family guarantees.
+1. **Spec-Relation Classifier (`DeBERTa-v3-large`, ~838 MB FP16 / ~1.67 GB FP32):** Scores `(candidate, existing_invariant)` pairs on `P(same_guarantee)` — separating *"same core rule being revised"* from *"related but distinct coexisting rule."*
+2. **Family Router (`BAAI/bge-reranker-base` + structural features, ~547 MB FP16 / ~1.08 GB FP32):** Ranks candidate live families (`P(join)`) using semantic similarity and file-anchor overlap. Candidate retrieval uses `BAAI/bge-large-en-v1.5` embeddings.
+
+Measured local speed: roughly **0.27 s/item on GPU** (9.5 s total for 35 items in `run009`), and **~203 ms/pair on CPU** (ONNX FP32, so ~1–2 s per item across multiple candidates).
+
+### Concrete Example: Why Cosine Similarity Isn't Enough
+```text
+Draft rule:  "Telemetry validation must reject null token counts and write a .FAILED.json sidecar."
+Candidate A: "Telemetry validation fails closed on malformed SHAs and writes a .FAILED.json sidecar."
+             -> cosine 0.88 | System-1 P(same) = 0.94 -> UPDATE existing rule
+Candidate B: "Run reports are generated directly from results.json without hand-editing."
+             -> cosine 0.81 | System-1 P(same) = 0.08 -> DISTINCT coexisting rule (mint new)
+```
+Plain embedding similarity struggles in the 0.75–0.90 band where two rules share the same file and vocabulary but govern different guarantees.
 
 ### Guiding Principle: Asymmetric Risk
 > **Calling System 2 slightly more often is cheap and correctable. Missing a real collision or silently making a bad edit is data loss.**
 
-System 1 is **advisory and gating only** — System 2 always authors the final memory write. An overly cautious escalation costs a few extra seconds; failing to escalate a real duplicate silently fragments memory. We still work to sharpen System 1's precision (especially reducing eager family over-grouping), while keeping gating thresholds biased toward **high recall and zero data loss**.
+System 1 is **advisory today**. If adopted, a fast path would let System 1 skip System 2's collision *search* on confident unchanged or clearly novel items, while **System 2 still authors every memory write**. Gating thresholds are biased toward high recall and zero data loss rather than aggressive skipping.
 
 ---
 
 ## Where We Are Today (Honest Results)
 
-We treat this repo like a lab notebook: every win, dead end, and regression is recorded verbatim in [`DECISION_LOG.md`](DECISION_LOG.md) and cold-audited by four independent reviewers ([`reviews/runs/round3/`](reviews/runs/round3/)).
+We treat this repository like a lab notebook: every win, failed run, and regression is recorded in [`DECISION_LOG.md`](DECISION_LOG.md) and cold-audited by **four independent AI reviewers** (three peer Architect agents — Opus, DeepSeek, and Riemann — plus Grok, archived verbatim under [`reviews/`](reviews/)).
 
-### 1. Offline Pair Classification (`dataset_v4.1` — `973` audited pairs)
-Inside the hard high-cosine ambiguity band (`val_live`, `164` pairs, human spot-checked at `100%` blind agreement on `14/14` stratified pairs and `15/17` dissent majority), `DeBERTa-v3-large` decisively outperforms cosine similarity:
+### 1. Offline Pair Classification (`dataset_v4.1`)
+`dataset_v4.1` contains **973 labelled pairs** (745 LLM-adjudicated: 509 train, 72/101 `val_hist`, 164/164 `val_live`, including all 438 negatives; 228 historical revisions remain unaudited). Human spot-checking so far covers **14 of 100** stratified pairs judged blind (14/14 agreement; lower 95% Wilson bound ~77%) plus **17/17** panel-dissent pairs (15 agreed with the panel majority, 2 rejected as ambiguous).
 
-| Model (`val_live`, 164 hard pairs) | F1 `[95% CI]` | PR-AUC | Accuracy |
+On the 164 hard high-cosine `val_live` pairs (unbiased cluster-bootstrap estimates from [`v41_stage1_unbiased_ci.json`](reports/training/v41_stage1_unbiased_ci.json) and [`v41_t5_combo.json`](reports/training/v41_t5_combo.json)), `DeBERTa-v3-large` outperforms cosine similarity, though confidence intervals still overlap at n = 164:
+
+| Model (`val_live`, 164 hard pairs, thr = 0.50) | F1 [95% CI] | PR-AUC | Accuracy |
 | --- | :---: | :---: | :---: |
-| `bge-large` cosine baseline (`>= 0.805`) | `0.500` `[0.293, 0.677]` | `0.443` | `76.8%` |
-| **Pre-registered `T3` 3-seed ensemble** | **`0.699`** `[0.546, 0.832]` | `0.774` | **`84.8%`** |
-| Pre-registered `T2` 3-seed ensemble | `0.691` `[0.544, 0.822]` | **`0.786`** | `84.2%` |
-| Exploratory `T5_combo` 3-seed ensemble | `0.695` `[0.564, 0.800]` | `0.775` | `82.3%` |
+| `bge-large` cosine baseline (thr = 0.805) | 0.500 [0.293, 0.677] | 0.443 | 76.8% |
+| Same-ID-capped (≤50%) 3-seed ensemble (`T3`) | 0.699 [0.546, 0.832] | 0.774 | 84.8% |
+| Audited-only 3-seed ensemble (`T2`) | 0.691 [0.544, 0.822] | 0.786 | 84.2% |
+| Exploratory combined 3-seed ensemble (`T5_combo`) | 0.695 [0.564, 0.800] | 0.775 | 82.3% |
 
-*Note on quantization:* Uncalibrated dynamic `INT8` ONNX quantization collapsed `DeBERTa-v3-large` F1 from `0.72 → 0.25` due to disentangled-attention activation outliers and is **not used**. Full `onnx_fp32` preserves exact `0.000005` probability parity at **`~203 ms/pair` on 8 CPU threads** ([benchmark report](reports/benchmarks/v41_cpu_onnx_benchmark.json)).
+*Methodological caveats:* `protocols/pre_registration_gate5.md` was edited after Stage 1 results to update hold-out SHA digests and was not yet under Git control, so this is not a clean confirmatory test. In addition, the Stage 2 runs (`run005`–`run009`) used a single exploratory checkpoint (`T5_combo` seed 137, chosen outside the pre-registered rule — see [`reviews/runs/round3/opus.md`](reviews/runs/round3/opus.md) and [`grok.md`](reviews/runs/round3/grok.md)).
 
-### 2. What Didn't Work: Bolting Hints Onto a Full LLM That Already Runs on 100% of Items
-In Gate 5 (`run007` on `flash_lite`, `run008` on `flash`), we tested pasting System-1 hints alongside a deterministic `knowledge_read` (`impact(files)` + FTS5) dump while still calling the LLM on **all 35 items**:
-- **Verdict:** **`NOT_SHOWN`** — no product integration claim.
-- On `flash`, all arms tied at the `32/35` ceiling (`+0` net majority, `p = 1.0`) because file-scoped `impact(files)` already retrieved `15/15` anchored update targets.
-- On `flash_lite`, showing low-confidence System-1 neighbors regressed mint precision (`-2.0`) and ungrouped preservation (`9.00 → 5.67/18`), while `4/6` apparent update wins came from repeated copies of one invariant (`INV-VGNZKV`) plus deterministic `difflib` word spans rather than neural recall.
-- Earlier `run005`–`run008` also suffered from missing token/tool telemetry under the old workflow runner — fixed permanently in `telemetry.py` v3 and `run009`.
+*CPU quantization catch:* Uncalibrated dynamic INT8 ONNX quantization collapsed single-seed single-order `val_live` F1 from 0.721 to 0.255 (`mean_abs_prob_diff` 0.2081) due to disentangled-attention activation outliers and is **not used**. ONNX FP32 preserves exact **logit parity** (0.000005 max diff vs PyTorch) at **~203 ms/pair on CPU** (8 threads in `src/export/export_v41_onnx_int8.py`; see [`v41_cpu_onnx_benchmark.json`](reports/benchmarks/v41_cpu_onnx_benchmark.json)).
 
-### 3. What *Did* Move the Needle: Isolated Telemetry & Fast-Path Gating (`run009`)
-In [`run009`](runs/20261202_run009_s1_isolated_telemetry_hydrogen/REPORT.md), we rebuilt the runner directly on `agy --output-format stream-json` with fail-closed wall time, tool-call, and token accounting (`0` nulls, `0` missing items across `210` calls on `Gemini 4 Hydrogen`, `35` DEV items × `3` repeats) and **removed the `knowledge_read` dump** to isolate System 1 cleanly against raw Base System 2:
+### 2. What Didn't Work: Pasting Hints Onto an LLM That Still Runs on 100% of Items
+In our first end-to-end hold-out runs (`run005`–`run008`), we tested attaching System-1 hints alongside a deterministic `knowledge_read` (`impact` + FTS5) dump while still invoking the LLM on **all 35 items**:
+- **Verdict: `NOT_SHOWN`** — no product integration claim.
+- **Harness bugs caught and preserved:** `run005` (`5/3` missing items, exit code 0) and `run006` (`21/24` missing items) exposed 258–386 KB multi-item prompt truncation; `run007`'s first attempt hit 227/315 HTTP 429 errors (saved in `telemetry.FAILED.json`) and resumed 95 cached calls; and `run005`–`run008` had null token and tool-call fields under the old workflow runner.
+- **No accuracy gain over file-scoped lookup:** On the repaired per-item runs, `flash` (`run008`) tied across all three arms at 32/35 (+0 net majority, p = 1.0) because file-scoped `impact` already found 15/15 anchored update targets. On `flash_lite` (`run007`), surfacing low-confidence System-1 neighbors regressed mint precision (-2.0) and ungrouped preservation (9.00 to 5.67/18). Forensic review ([`DM-029`](DECISION_LOG.md#L295-L313)) showed that 4 of 6 apparent `B2` update wins were repeated updates to one invariant (`INV-VGNZKV`), and 5 of 6 occurred where `A2` had already found the right ID and the comparison was confounded by layout changes and `difflib` word-diff spans; on clean AR items, `B2 - A2 = +0`.
 
-| Setup *(mean per repeat, 35 DEV items)* | Strict Action+Target | Existing Fam | Ungrouped | Wall Time *(incl. S1)* | Tool Calls | Uncached `In+Out` | Total Tokens *(incl. cache)* |
+### 3. Promising DEV Diagnostic — Isolated Telemetry & Fast-Path Gating (`run009`, Not Yet Tested Blind)
+To isolate System 1 cleanly and fix missing resource telemetry, [`run009`](runs/20261202_run009_s1_isolated_telemetry_hydrogen/REPORT.md) replaced the opaque workflow runner with direct CLI JSON-stream capture (`telemetry.py` v3 fail-closed: 0 null tokens, 0 null tool calls, 0 missing items across 210 calls, 3 repeats) and **removed the `knowledge_read` dump** to compare pure System 1 + System 2 against raw Base System 2.
+
+**Read this table with three caveats upfront:**
+1. **Reused items (not blind):** `run009` ran on the 35 reused v1 items (now burned from blind status; formal DEV-registry lock is Plan 001 Phase 2, and `run009/MANIFEST.json` still carries the pack script's legacy `BLIND` tag).
+2. **Measured vs post-hoc counterfactuals:** `A1_base_s2` and `B1_s1_plus_s2` are measured end-to-end runs. The two `FastPath_*` rows below are **post-hoc DEV counterfactuals** recomputed from those same runs' per-item telemetry (not yet run live).
+3. **Replay harness ≠ full Curator turn:** `run009` measures only the per-item collision/family decision step (and intentionally omitted `knowledge_read` `A2` for isolation). In production, a Curator also reads code diffs and writes/anchors records, so end-to-end product savings equal `(collision-decision share of a real turn) × (harness saving)`.
+
+| Setup *(mean/repeat, 35 reused v1 items)* | Strict Action+Target | Existing Fam | Ungrouped | Wall Time *(incl. GPU S1)* | Tool Calls | Uncached In+Out | Total Tokens *(incl. cache)* |
 | --- | :---: | :---: | :---: | ---: | ---: | ---: | ---: |
-| `S1_only` *(zero-LLM)* | `32/35` | `12/13` | `5/18` *(over-joins)* | `9.5s` | `0` | `0` | `0` |
-| `A1_base_s2` *(Base System 2)* | `32.33/35` | `13/13` | `8.33/18` | `1,206.2s` | `415.0` | `1.54M` | `8.07M` |
-| `B1_s1_plus_s2` *(Pure S1 + S2, all 35)* | `32.33/35` | `13/13` | `8.67/18` | `1,028.5s` **(-14.7%)** | `331.7` **(-20.1%)** | `1.43M` **(-6.9%)** | `6.11M` **(-24.4%)** |
-| *Counterfactual Fast-Path (`0.25 ≤ P < 0.80`, 6/35 to S2)* | `33.00/35` | `13/13` | — | `228.2s` **(-81.1%)** | `82.7` **(-80.1%)** | `0.30M` **(-80.8%)** | `1.47M` **(-81.7%)** |
+| `S1_only` *(zero-LLM, GPU preflight)* | 32/35 | 12/13 | 5/18 *(over-joins)* | 9.5s *(GPU)* | 0 | 0 | 0 |
+| `A1_base_s2` *(Base S2, measured)* | 32.33/35 | 13/13 | 8.33/18 | 1,206.2s | 415.0 | 1.54M | 8.07M |
+| `B1_s1_plus_s2` *(Pure S1+S2, measured)* | 32.33/35 | 13/13 | 8.67/18 | 1,028.5s (-14.7%) | 331.7 (-20.1%) | 1.43M (-6.9%) | 6.11M (-24.4%) |
+| *Post-hoc DEV counterfactual: Strict (0.15 ≤ P < 0.85, 14/35 to S2)* | 33.00/35 | 13/13 | — | 523.2s (-56.6%) | 177.7 (-57.2%) | 0.66M (-57.3%) | 3.21M (-60.2%) |
+| *Post-hoc DEV counterfactual: Moderate (0.25 ≤ P < 0.80, 6/35 to S2)* | 33.00/35 | 13/13 | — | 228.2s (-81.1%) | 82.7 (-80.1%) | 0.30M (-80.8%) | 1.47M (-81.7%) |
 
-**Two important caveats on `run009`:**
-1. **Replay harness ≠ full Curator turn:** `run009` ran 35 cold single-item collision-decision sessions on already-audited DEV items. In real production curation, the Curator also reads code diffs and writes/anchors records — so end-to-end savings equal `(collision-decision share of a real turn) × (harness saving)`, and leaf-batched sessions run ~2× faster per item than cold single-item calls.
-2. **Family router over-grouping:** Standalone `S1_only` over-joined standalone items (`5/18` ungrouped vs System 2's `8.67/18`). Fixing standalone family calibration — and routing uncertain family joins to System 2 — is an explicit priority before any fast-path integration.
+*Safety & remaining flaw:* `B1_s1_plus_s2` eliminated `A1`'s 1 hallucinated ID and 1 family-consistency violation (0 vs 1 each). However, standalone `S1_only` over-joined ungrouped rules (5/18 vs System 2's 8.33–8.67/18), which is why `Ungrouped` is omitted on the counterfactual rows until family calibration is fixed.
 
 ---
 
 ## Active Roadmap
 
-Every strategy and its revisions is tracked as a standalone document under [`tasks/`](tasks/README.md). Our current plan — [**Plan 001 (v1)**](tasks/001-plan-v1-fastpath-and-consolidator.md) — focuses on four steps:
+Every strategy and its revisions are tracked as standalone documents under [`tasks/`](tasks/README.md). Our current plan — [**Plan 001 (v1)**](tasks/001-plan-v1-fastpath-and-consolidator.md) — has four steps:
 
-1. **Measure real-world ceilings first *(zero LLM cost)*:** Measure how often deterministic `impact(files)` misses historical update targets across full repo history, and measure what fraction of a real Curator turn is spent on collision/family search vs reading code and writing records.
-2. **Tighten eval guardrails:** Register all 35 v1 items permanently as `DEV`, make `check_leakage_ancestry.py` fail closed on every flag, and lock future pre-registrations in Git before training or running.
-3. **Fix System 1's two concrete flaws:** Calibrate the family router to stop over-joining standalone rules, and separate unchanged `SKIP_DUPLICATE` / `NO_OP` items from meaningful `UPDATE_EXISTING` changes.
-4. **Validate System 1 in its two natural product roles:**
-   - **Whole-memory Consolidator batch:** Scan the full memory repository on CPU (`~200 ms/pair`) to propose cross-file duplicates and missing family groupings that file-scoped lookup cannot see.
-   - **Batched-transaction fast-path benchmark (fresh v2 blind hold-out):** Evaluate warm batched curation sessions mixing real changes with unchanged "do nothing" haystack items, measuring exact wall time, tool calls, tokens, and accuracy.
+1. **Measure real-world ceilings first (zero LLM cost):** Quantify how often `impact(files)` misses historical update targets across full repo history, and measure what fraction of a real Curator turn is spent on collision/family search vs reading code and writing records.
+2. **Tighten evaluation guardrails:** Register all 35 reused v1 items in `dev_inspected_registry.json`, make `check_leakage_ancestry.py` fail closed on every omitted flag or git error, and commit future pre-registrations in Git before running.
+3. **Fix System 1's two concrete flaws:** Calibrate the family router to stop over-joining standalone rules, and add a deterministic normalized-diff + neural gate to separate unchanged `SKIP_DUPLICATE` items from meaningful updates.
+4. **Validate System 1 in its two product roles:** Run a whole-memory CPU **Consolidator batch** to surface cross-file duplicates and missing family groupings, and run a **fresh v2 blind batched-transaction benchmark** comparing Base System 2, deterministic `A2 + diff`, and live S1-gated System 2 on mixed changed + unchanged items.
 
 ---
 
-## Quickstart
+## Maintainer Quickstart
 
-### Environment
-- **Tested hardware:** AMD Radeon RX 7900 XTX (`24 GB` VRAM, ROCm 6.4) for training & GPU preflight; standard x86 CPU for ONNX FP32 inference (`~203 ms/pair` on 8 threads).
-- **Python environment:** `.venv-rocm` (Python 3.12, `torch==2.9.1+rocm6.4`, `transformers`, `sentence-transformers`, `scikit-learn`, `onnxruntime`).
-- **Model weights:** Trained checkpoints (`models/`) and ONNX exports (`models_export/`) are gitignored; exact checkpoint SHA-256 digests are recorded in [`protocols/registry/s1_components_gate5.json`](protocols/registry/s1_components_gate5.json) and each run's `MANIFEST.json`.
-
-### Common Commands
+> **Prerequisites (not bundled in this repository):** Reproducing training or live benchmarks requires local checkouts of the two read-only memory repositories, the gitignored model checkpoints under `models/` (tracked by SHA-256 in [`s1_components_gate5.json`](protocols/registry/s1_components_gate5.json)), a Python 3.12 environment (tested on AMD RX 7900 XTX / ROCm 6.4 or x86 CPU ONNX), and the local LLM CLI harness (`agy` or `hermes`). Visitors on a fresh clone can inspect all datasets, frozen hold-outs, scored `results.json`, `telemetry.json`, reports, and cold audits directly.
 
 ```bash
 # 1. Verify deterministic scoring, McNemar stats, and fail-closed telemetry v3
 .venv-rocm/bin/python src/eval/verify_scorer_determinism.py
 
-# 2. Audit hold-outs for training, DEV-registry, git-ancestry, and near-copy leakage
+# 2. Audit a hold-out for training, DEV-registry, git-ancestry, and near-copy leakage
 .venv-rocm/bin/python src/eval/check_leakage_ancestry.py \
   --holdout datasets/holdouts/AR-BLIND-POST-EFC680322.json \
   --dataset datasets/dataset_v4.1/all_records.json \
   --dev-registry protocols/registry/dev_inspected_registry.json \
   --components protocols/registry/s1_components_gate5.json
 
-# 3. Run an isolated Base S2 vs Pure S1+S2 benchmark with full wall/tool/token telemetry
+# 3. Run a new isolated Base S2 vs Pure S1+S2 benchmark with full wall/tool/token telemetry
 .venv-rocm/bin/python src/eval/run_agy_isolated_eval.py \
-  --run-id 20261202_run009_s1_isolated_telemetry_hydrogen \
+  --run-id YYYYMMDD_runNNN_my_eval \
   --model "Gemini 4 Hydrogen (Medium)" \
   --repeats 3 --concurrency 6
 ```
@@ -125,25 +144,24 @@ Every strategy and its revisions is tracked as a standalone document under [`tas
 
 | Path | What lives here |
 | --- | --- |
-| [`tasks/`](tasks/) | Versioned strategy plans and roadmap revisions (`001-plan-v1-…`, etc.). |
+| [`tasks/`](tasks/) | Versioned strategy plans and roadmap revisions (`001-plan-v1-…`). |
 | [`src/preflight/`](src/preflight/) | System-1 inference engines (PyTorch GPU/CPU and ONNX Runtime CPU). |
-| [`src/training/`](src/training/) | Training scripts (`DeBERTa-v3-large` spec-relation & cutoff-clean family router) and history miners. |
+| [`src/training/`](src/training/) | Training scripts (`DeBERTa-v3-large`, `bge-reranker-base` family router) and history miners. |
 | [`src/export/`](src/export/) | FP16 / ONNX export scripts and CPU parity + latency benchmarks. |
-| [`src/eval/`](src/eval/) | Fail-closed evaluation suite: leakage checker, strict deterministic scorer, `telemetry.py` v3, and `agy` CLI runner. |
+| [`src/eval/`](src/eval/) | Fail-closed evaluation suite: leakage checker, strict deterministic scorer, `telemetry.py` v3, and CLI runner. |
 | [`datasets/`](datasets/) | Versioned datasets (`dataset_v3`, `dataset_v4`, `dataset_v4.1` + browser human spot-check UI) and SHA-256-locked `holdouts/`. |
 | [`protocols/`](protocols/) | Evaluation protocols, pre-registration docs, and component/DEV registries (`protocols/registry/`). |
-| [`runs/`](runs/) | Immutable timestamped benchmark runs (`run001`–`run009`), each with `MANIFEST.json`, `results.json`, `telemetry.json`, and auto-generated `REPORT.md`. |
-| [`reviews/`](reviews/) | Archived independent cold audits from peer Architects (`Opus`, `DeepSeek`, `Riemann`) and `Grok`. |
+| [`runs/`](runs/) | Immutable timestamped benchmark folders (`run001`–`run009`, including failed or invalidated attempts, which are marked). |
+| [`reviews/`](reviews/) | Archived cold audits from peer AI Architects (`Opus`, `DeepSeek`, `Riemann`) and `Grok`. |
 | [`reports/`](reports/) | Generated training ablation tables (`reports/training/`) and CPU/ONNX hardware benchmarks (`reports/benchmarks/`). |
 | [`DECISION_LOG.md`](DECISION_LOG.md) | Append-only chronological lab log (`DM-001` onward) documenting every pivot and audit result. |
-| [`AGENTS.md`](AGENTS.md) | Non-negotiable experiment discipline (read-only memory repos, zero hand-edited tables, fail-closed telemetry, DEV/BLIND wall). |
-| [`archive/`](archive/) | Preserved early Phase A/B/C exploratory harnesses and notes (never mixed with active runs). |
+| [`AGENTS.md`](AGENTS.md) | Standing experiment discipline (read-only memory repos, zero hand-edited tables, fail-closed telemetry, DEV/BLIND wall). |
 
 ---
 
 ## Engineering & Evaluation Discipline
 
-All experiments in this repository follow [`AGENTS.md`](AGENTS.md):
-- Memory repositories (`ar-agents-remember`, `ar-rh-proof-skeleton`) are **100% read-only** — every run exports isolated `git archive` snapshots.
-- Every run folder under `runs/` is **immutable** once completed, and every `REPORT.md` is generated directly by code from `results.json` and fail-closed `telemetry.json`.
-- **No silent regressions or missing numbers:** every run reports accuracy, family precision, ungrouped preservation, safety violations, wall time (including preflight), tool calls, and uncached + cached token usage side-by-side.
+All work in this repository follows [`AGENTS.md`](AGENTS.md):
+- Memory repositories are **100% read-only** — every run exports isolated `git archive` snapshots.
+- Every run folder under `runs/` is **immutable** once created (including failed attempts), and every `REPORT.md` is generated directly by code from `results.json` and `telemetry.json`.
+- **Mandatory resource telemetry (`run009` onward):** `telemetry.py` v3 fails closed unless every LLM call records wall time (including preflight), tool calls, uncached + cached token usage, and zero missing items. Earlier runs (`run005`–`run008`) are preserved immutable with their missing telemetry fields and truncation/429 failures documented openly.
