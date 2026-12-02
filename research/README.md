@@ -1,6 +1,6 @@
 # System-1 Research Index (`agents-remember-system1`)
 
-> **Purpose:** Literature survey, architecture comparison, calibration math, and local serving playbook grounding [**Plan 001 (v1) — Real-World Ceiling, Fast-Path Gating & Whole-Memory Consolidator**](../tasks/001-plan-v1-fastpath-and-consolidator.md) for our local hardware (**AMD RX 7900 XTX 24 GB / ROCm 6.4** and **x86 CPU ONNX / GGUF**).
+> **Purpose:** Literature survey, architecture comparison, calibration math, empirical audits, and local serving playbook grounding [**Plan 001 (v3 — DRAFT)**](../tasks/001-plan-v3-fastpath-and-consolidator.md) for our local hardware (**AMD RX 7900 XTX 24 GB / ROCm 6.4** and **x86 CPU ONNX / GGUF**).
 
 ---
 
@@ -10,7 +10,7 @@
 | :--- | :--- | :--- |
 | [**`01-system1-models-and-architectures.md`**](01-system1-models-and-architectures.md) | 2025–2026 dual-process routing & abstention survey; modern RoPE encoders (`ModernBERT`, `Ettin`, `NeoBERT`, `EuroBERT`), neural rerankers (`Qwen3-Reranker`, `mxbai-rerank-v2`, `gte-multilingual-reranker-base`, `jina-reranker-v3`), bi-encoders & late interaction (`GTE-ModernColBERT-v1` / `PyLate`, `Qwen3-Embedding` MRL), small decoders (`Qwen3`, `Gemma 3`, `SmolLM3`); hardware comparison matrix & top-3 falsifiable upgrade candidates. | Phase 3 (Backbone & `NO_OP` / Family Upgrades) & Phase 4 (Track A & B) |
 | [**`02-training-calibration-and-tooling.md`**](02-training-calibration-and-tooling.md) | Small-data training (`500–5,000` pairs): positive-aware hard negatives, soft-margin LLM distillation (`MSELoss`/`MarginMSELoss`), counterfactual minimal pairs (`SALAD`), `cleanlab` noise audits, asymmetric loss & hierarchical `p_same` + `p_noop\|same` heads; Platt/Beta calibration + **Conformal Risk Control (CRC)** + 3-seed/symmetry/Mahalanobis OOD gating; DeBERTa-v3 INT8 collapse & 2025–2026 local serving/hybrid-sweep tooling. | Phase 3.1 (Family Calibration), Phase 3.2 (`NO_OP` Separation), Phase 4 Track A & B |
-| [**`03-phase1-and-track-a-empirical-findings.md`**](03-phase1-and-track-a-empirical-findings.md) | Verified empirical synthesis of Phase 1 (`505`-event recall ceiling, `186`-launch Curator turn share) and Track A Whole-Memory Consolidator sweep & strict precision audit (`100%` same-file P@5, `90%` P@10, `80%` cross-file P@5 above `0.92`, `100%` RH specificity, `80%` missing-family P@5) plus the 4 concrete FP archetypes driving Plan 001 (v3). | Plan 001 v3 (Phase 3 & Track A/B refinements) |
+| [**`03-phase1-and-track-a-empirical-findings.md`**](03-phase1-and-track-a-empirical-findings.md) | Verified empirical synthesis of Phase 1 (`505`-event recall ceiling, `186`-launch Curator turn share) and Track A Whole-Memory Consolidator sweep & precision audit (re-surfacing `13/13` previously labeled unconsolidated duplicates, `0/8` on unseen audited pairs, Stage-3 `67%` cap, `10/12` grouped FP archetypes, and missing-family precision) driving Plan 001 (v3). | Plan 001 v3 (Phase 3 & Track A/B refinements) |
 
 ---
 
@@ -32,7 +32,7 @@ Phase 1's two zero-LLM empirical audits sharpen exactly where System 1 can—and
 ### 2. Phase 3.2 — Separate `SKIP_DUPLICATE` (`NO_OP`) from `UPDATE_EXISTING`
 - **Root cause:** Binary `DeBERTa-v3-large` scores unchanged haystack items and real updates alike at `P ≈ 0.95+`; meanwhile low-cosine OOD pairs (`cos < 0.67`) caused both standalone mint FPs in `run009`.
 - **Actionable fix:**
-  1. **Tier 0 (`< 0.1 ms`):** Deterministic canonical normalization + `RapidFuzz` + critical-token diff (numbers, negations, identifiers, paths) to filter exact/cosmetic `NO_OP`s at zero neural cost.
+  1. **Tier 0 *(unmeasured target `< 0.1 ms` once `RapidFuzz` is installed; Track A v1 ran stdlib `difflib` at `1.95 ms/pair` with `0` exact/cosmetic hits)*:** Canonical normalization + `RapidFuzz` + critical-token diff (numbers, negations, identifiers, paths) to filter exact/cosmetic `NO_OP`s at zero neural cost.
   2. **Tier 1 (Hierarchical Neural Head / Instruction Reranker):** Decompose into `P(same_guarantee)` + conditional `P(noop | same)` (or benchmark instruction-steered `Qwen3-Reranker-0.6B/4B` & constrained `/no_think` logprob scoring on `Qwen3-1.7B` for low-label semantic-delta detection).
   3. **Safety Gate (Asymmetric Risk):** Combine **CRC bounds** ($\alpha_{\text{FN}} = 0.02$ on cluster-exchangeable calibration positives) with **3-seed disagreement ($\sigma_{\text{seed}}$)**, **order-symmetry gap ($\Delta_{\text{sym}}$)**, **cosine-floor guard (`cos < 0.68`)**, and **penultimate `[CLS]` Mahalanobis OOD distance**. System 1 never directly mutates memory; every real update and uncertain/OOD item escalates to System 2.
 

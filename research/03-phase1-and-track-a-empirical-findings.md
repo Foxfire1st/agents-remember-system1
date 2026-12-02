@@ -1,12 +1,13 @@
 # Phase 1 & Track A Empirical Findings (`03-phase1-and-track-a-empirical-findings.md`)
 
 - **Date:** `2026-12-02`
-- **Status:** Verified empirical synthesis (zero-LLM measurements & strict precision audit)
+- **Status:** Verified empirical synthesis (zero-LLM measurements & precision audit, updated with Round 1 Architect review findings from Opus `13432227`, DeepSeek, and Riemann)
 - **Primary Artifacts:**
   - Phase 1.1 Recall Ceiling: [`reports/phase1/impact_recall_ceiling.md`](../reports/phase1/impact_recall_ceiling.md)
   - Phase 1.2 Curator Turn Share: [`reports/phase1/curator_turn_share.md`](../reports/phase1/curator_turn_share.md)
   - Track A Consolidator Sweeps: [`reports/consolidator/ar_memory_consolidator_sweep.md`](../reports/consolidator/ar_memory_consolidator_sweep.md), [`rh_memory_consolidator_sweep.md`](../reports/consolidator/rh_memory_consolidator_sweep.md)
-  - Track A Strict Precision Audit: [`reports/consolidator/precision_audit.md`](../reports/consolidator/precision_audit.md)
+  - Track A Precision Audit: [`reports/consolidator/precision_audit.md`](../reports/consolidator/precision_audit.md)
+  - Peer Architect Audits of Plan 001 v3: [`reviews/plans/plan001_v3/{opus,deepseek,riemann}.md`](../reviews/plans/plan001_v3/)
 
 ---
 
@@ -40,24 +41,30 @@ Scanning all `505` cross-commit historical target events (`444` AR pre-cutoff, `
 
 ---
 
-## 3. Track A — Whole-Memory Consolidator Proven on Live Memory (`$0` LLM Cost)
+## 3. Track A — Whole-Memory Consolidator Sweep & Honest Scope Boundaries
 
-Running the 4-stage hybrid funnel (`src/consolidator/scan_whole_memory.py` with 3-model bidirectional v4.1 DeBERTa-v3-large ensemble + `bge-reranker-base` family router) across live `ar-agents-remember` (`1,547` live invs, `119` fams; `221s` GPU / `~30.5 min` projected CPU ONNX FP32 vs `404.6 hr` brute-force, `797×` reduction) and `ar-rh-proof-skeleton` (`31` live invs, `4` fams; `6.7s` GPU) yielded our first high-precision live product signal:
+We ran `src/consolidator/scan_whole_memory.py` (3-model bidirectional v4.1 DeBERTa-v3-large ensemble + `bge-reranker-base` family router; Stage 0 ran stdlib `difflib` at `1.95 ms/pair` = `42.4s` with `has_rapidfuzz: false` and `0` exact/cosmetic hits) across live `ar-agents-remember @ d1c038ea4` (`1,547` live invs, `119` fams) and `ar-rh-proof-skeleton @ 23d47f0` (`31` live invs, `4` fams).
 
-| Audited Proposal Bucket | N | True Catches | FP | P@5 | P@10 | P@15 |
-| :--- | ---: | ---: | ---: | :---: | :---: | :---: |
-| AR Same-File Duplicates (`shared_files > 0`) | 10 | **9** (6 dup + 3 subs) | 1 | **100.0%** | **90.0%** | — |
-| AR Cross-File Duplicates (`shared_files == 0`) | 15 | **4** (3 dup + 1 subs) | 11 | **80.0%** | 40.0% | 26.7% |
-| AR Combined Top-15 (`p_ens`-sorted) | 15 | **13** (9 dup + 4 subs) | 2 | 80.0% | **90.0%** | **86.7%** |
-| RH Duplicates (`p_ens >= 0.50`) | 10 *(sub-thr)* | 0 proposed (0 FPs) | 0 | **100% specificity** | — | — |
-| AR Missing-Family (`p >= 0.85, margin >= 0.25`) | 15 *(of 122)* | **10** strict (+3 borderline) | 2 | **80.0%** | **70.0%** | **66.7%** (86.7% incl.) |
+> [!WARNING]
+> **Critical Discovery vs Re-Surfacing & Coverage Caveats (Opus `13432227` N1/N3/N6 & DeepSeek F1–F3):**
+> 1. **Known-debt re-surfacing, NOT discovery precision:** All **13/13** actionable AR catches in the 25-pair stratified sample were **already labeled positives in `dataset_v4.1`** (`11` in `val_live`, `2` in `train`), and one ensemble member (`ar-spec-relation-v4.1-winner`) was selected by `val_live` F1. On the **8 audited pairs absent from `dataset_v4.1`** (`X08`–`X15`, all `p_ens < 0.92`), precision was **`0/8`**. Track A therefore proves that **adjudicated live duplicate debt still sits unconsolidated in memory** — discovery precision on unseen pairs remains unmeasured until a sealed, blind, double-graded slice is audited!
+> 2. **Stage-3 cap dropped 67% of eligible pairs (`3,095 / 4,595`):** Because `scan_whole_memory.py` capped Stage 3 at `1,500` pairs in descending cosine order (`min_cos = 0.7128`), Consolidator **recall is unknown** (and the full uncapped 4,595-pair CPU ONNX FP32 baseline projects to **`~93 min`**, vs `30.45 min` for the capped 1,500 pairs).
+> 3. **Single score-aware grader:** `precision_audit.md` was graded by one auditor (`phase2a-verifier`) with `p_ens` and guard flags visible; future audits require two blind graders + Cohen's $\kappa$.
 
-### Four Direct Design Implications for Plan 001 (v3)
-1. **Four repeatable cross-file FP archetypes (`9/12` of all duplicate FPs):**
-   - *Cross-layer same feature* (`3`: UI vs backend MCP),
-   - *Different lifecycle phase* (`3`: retirement write vs post-retirement guard; cache key vs read check),
-   - *Code vs docs parity* (`2`: runtime rule vs `docs/*.md`),
-   - *Different actor / runtime vs static test* (`2`: Manager vs Architect; pytest runtime vs AST scan).
-2. **Sharp Cross-File vs Same-File calibration split:** Cross-file precision is **80% above `p_ens >= 0.921`** and drops abruptly to **0/10 below `0.920`**, whereas same-file is **90% at P@10**. Cross-file and same-file pairs must be calibrated separately (with layer/boundary metadata).
-3. **Top-1 vs Top-2 `margin` transforms family-router precision:** Pairing `p_top1 >= 0.85` with `margin >= 0.25` achieved `80%` strict P@5 (`66.7%` P@15) on AR and cleanly rejected `3/3` standalone RH invariants (`p <= 0.015`). Only 2 AR family FPs occurred (orthogonal layering/security rules pulled in via shared test/subsystem names).
-4. **CPU speed + proven OOD guards:** Full 3-model bidirectional `DeBERTa-v3-large` CPU FP32 takes ~30.5 min on AR; a **2-stage neural cascade** (1 fast quantized model drops `p < 0.50` pairs → full 3-model bidirectional rerank on top ~10% survivors) plus a quantization-clean backbone (`ModernBERT`/`Ettin`/`Qwen3-Reranker` GGUF) brings CPU sweep time down to ~3–5 min. Meanwhile, our **`cos < 0.68` + `delta_sym` OOD guards** already proved themselves live by auto-demoting the sole RH false alarm (`INV-4QG397`↔`INV-QDCDJD`, `cos = 0.6636`, `delta_sym = 0.3703`).
+### Audited Stratified Sample Summary (`10` Same-File + `15` Cross-File; Actionable = `DUP + SUBS`, Strict `DUP`-only in parentheses)
+
+| Audited Bucket *(stratified sample — NOT global top-K)* | N | Actionable (`DUP` / `SUBS`) | FP | Actionable P@5 *(Strict DUP)* | Actionable P@10 *(Strict DUP)* | Actionable P@15 *(Strict DUP)* |
+| :--- | ---: | :---: | ---: | :---: | :---: | :---: |
+| AR Same-File (`shared_files > 0`) | 10 | 9 (`6` / `3`) | 1 | **100.0%** *(80.0%)* | **90.0%** *(60.0%)* | — |
+| AR Cross-File (`shared_files == 0`) | 15 | 4 (`3` / `1`) | 11 | **80.0%** *(60.0%)* | **40.0%** *(30.0%)* | **26.7%** *(20.0%)* |
+| AR Combined Stratified (`p_ens`-sorted within 25-pair sample) | 25 | 13 (`9` / `4`) | 12 | 80.0% *(60.0%)* | 90.0% *(70.0%)* | 86.7% *(60.0%)* |
+| *Subset absent from `dataset_v4.1` (`X08`–`X15`, all `p < 0.92`)* | 8 | **0** | 8 | — | — | — |
+| RH Duplicates *(0 proposed at `p >= 0.50`; 10/10 sub-threshold pairs distinct; no RH recall evidence)* | 10 *(sub-thr)* | 0 | 10 *(sub-thr)* | — | — | — |
+| AR Missing-Family (`p >= 0.85, margin >= 0.25`, top 15 of 122) | 15 | **10** strict *(`+3` borderline)* | 2 | **80.0%** | **70.0%** | **66.7%** *(86.7% incl.)* |
+| RH Missing-Family (all 4 ungrouped) | 4 | 0 strict *(`1` borderline `RH-FAM-01`)* | 3 *(all 3 rejected below thr)* | — | — | — |
+
+### Four Concrete Lessons Driving Plan 001 (v3)
+1. **Four grouped FP archetypes account for `10/12` duplicate FPs** (plus 2 singletons: `packaging_pin_vs_runtime_selector`, `shared_exclusion_vocabulary`), AND two of those FPs (`AR-DUP-X01`, `AR-DUP-X06`) are currently **`train label=1`** in `dataset_v4.1`! The label rubric must be reconciled *before* mining hard negatives so `dataset_v5` does not contradict itself.
+2. **Sharp Cross-File vs Same-File split:** Cross-file actionable catches sit strictly above `p_ens >= 0.921` (`4/5`), dropping to `0/10` below `0.920`. Cross-file and same-file pairs need separate 2-bucket calibration (with reachable finite-sample CRC $\alpha$ on a fresh, disjoint calibration split).
+3. **Top-1 vs Top-2 `margin` helps the family router, but stays separate from pair calibration:** Pairing `p_top1 >= 0.85` with `margin >= 0.25` achieved `80%` strict P@5 (`66.7%` P@15) on AR and rejected `3/4` RH ungrouped items (`1` borderline `RH-FAM-01`), with only 2 AR family FPs (orthogonal layering/security rules).
+4. **Uncapping Stage 3 + proven OOD guards:** The 2-stage neural cascade's real job is **removing the 1,500-pair cap** (screening all `4,595+` eligible pairs, where full 3-model FP32 baseline is `~93 min` on CPU) using a quantization-clean RoPE encoder (`ModernBERT-large`, fallback `Ettin-encoder-400m`). Meanwhile, our **`cos < 0.68` + `delta_sym` OOD guards** already proved themselves live by demoting the sole RH false alarm (`INV-4QG397`↔`INV-QDCDJD`, `cos = 0.6636`, `delta_sym = 0.3703`).
