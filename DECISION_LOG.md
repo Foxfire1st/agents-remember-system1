@@ -373,3 +373,18 @@ Timestamps use local `CET` (`UTC+1`), grounded in artifact creation times and re
 - **System-1 SOTA Research (`research/{README,01-system1-models-and-architectures,02-training-calibration-and-tooling}.md`):**
   - Surveyed 2025–2026 models (`ModernBERT`/`Ettin`, `gte-multilingual-reranker-base`, `Qwen3-Reranker` GGUF, `GTE-ModernColBERT-v1` / `PyLate`, `Qwen3-Embedding` MRL), small-data distillation/hard-negative/counterfactual methods, Platt/Beta + **Split Conformal Risk Control (CRC)** + OOD gating (`cos < 0.68` + 3-seed/symmetry/Mahalanobis), and hybrid CPU Consolidator sweep funnels.
 - **Reviews Hygiene:** Moved `reviews/feedback/readme_v1/` → `reviews/documentation/round1/` and renamed `reviews/feedback/` → `reviews/code/`; updated `AGENTS.md` and `README.md`.
+
+
+### `DM-036` — `2026-12-02 10:54 CET` — Plan 001 v2 Phase 2 Guardrails Locked & Track A Whole-Memory Consolidator Proven on Live Memory
+- **Status:** Executed & Independently Verified (`verify_scorer_determinism.py` 100% PASS, `0` local home paths, both memory repos clean read-only)
+- **Phase 2 Guardrails (`protocols/registry/dev_inspected_registry.json` v3, `src/eval/{check_leakage_ancestry,verify_scorer_determinism}.py`):**
+  - Permanently locked all `35/35` reused v1 items (`24` AR + `4` RH + `7` RH from `run005`–`run009`) in `dev_inspected_registry.json` `v3` (`68` AR + `32` RH items total, including `inv_id`-level exclusion on both AR and RH).
+  - Hardened `check_leakage_ancestry.py` to fail closed on omitted `--components`, omitted `--dev-registry`, `--no-cos --allow-skip-cos`, bad repo / git `rc != 0`, RH `inv_id` DEV overlap, and RH cutoff-memory near-copy; added automated regression tests in `verify_scorer_determinism.py` verifying all 3 burned v1 hold-outs are now rejected.
+- **Track A Whole-Memory Consolidator (`src/consolidator/scan_whole_memory.py`, `reports/consolidator/{ar,rh}_memory_consolidator_sweep.{json,md}`, `reports/consolidator/precision_audit.{json,md}`):**
+  - Zero-LLM 4-stage sweep across live `ar-agents-remember @ d1c038ea4` (`1,547` live invs, `119` fams; `221s` GPU / `30.5 min` projected CPU ONNX FP32 vs `404.6 hr` brute force, `797×` reduction) and `ar-rh-proof-skeleton @ 23d47f0` (`31` live invs, `4` fams; `6.7s` GPU).
+  - **Strict Precision Audit (`phase2a-verifier`):**
+    - **AR Same-File Duplicates (`shared_files > 0`, N=10):** **P@5 = `100.0%` (`5/5`)**, **P@10 = `90.0%` (`9/10`)** (`6 TRUE_DUPLICATE` + `3 TRUE_SUBSUMPTION_OR_OVERLAP` + `1` FP).
+    - **AR Cross-File Duplicates (`shared_files == 0`, invisible to `impact(files)`, N=15):** **P@5 = `80.0%` (`4/5`)** above `p_ens >= 0.9211` (3-way duplicate clique `{INV-MVYAQ0, INV-Y0S1BZ, INV-ZJTNZY}`, clone `INV-1B87DB`↔`INV-E20AY2`, duplicated SLA `INV-6NJ5ZH`↔`INV-E27J2R`), dropping sharply to **`0/10`** below `p_ens ≈ 0.92` (establishing `p_ens >= 0.92` as the clean cross-file operational cutoff).
+    - **AR Combined Top-15 (`p_ens`-sorted):** **P@10 = `90.0%` (`9/10`)**, **P@15 = `86.7%` (`13/15`)**.
+    - **RH Specificity:** **`0` in-distribution FPs at `p_ens >= 0.50` (`100%` specificity)**; the `1` low-cosine OOD pair (`cos=0.6636`, `delta_sym=0.3703`) was automatically caught and demoted by the OOD guards.
+    - **AR Missing-Family Proposals (Top 15 of 122 high-conf `p >= 0.85, margin >= 0.25`):** Strict `TRUE_FAMILY_FIT` **P@5 = `80.0%` (`4/5`)**, **P@10 = `70.0%` (`7/10`)**, **P@15 = `66.7%` (`10/15`)** (`86.7%` incl. `3` borderline; `3` verbatim-clause + `3` zero-shared-file catches; RH rejected `3/3` standalone invariants cleanly).

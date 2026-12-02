@@ -1,0 +1,1728 @@
+{
+  "schema": "ar-consolidator-precision-audit/v1",
+  "audited_at_utc": "2026-12-02T09:52:31.557854+00:00",
+  "auditor": "phase2a-verifier",
+  "source_reports": {
+    "ar_sweep_json": "reports/consolidator/ar_memory_consolidator_sweep.json",
+    "rh_sweep_json": "reports/consolidator/rh_memory_consolidator_sweep.json",
+    "ar_head_sha": "d1c038ea486dd1c7e9f45611d71ae8122315c0d3",
+    "ar_head_short": "d1c038ea4",
+    "rh_head_sha": "23d47f061f93b16feae467c911bac6351c015fde",
+    "rh_head_short": "23d47f0"
+  },
+  "verification_checks": {
+    "phase2_guardrails": {
+      "verify_scorer_determinism_exit_code": 0,
+      "dev_registry_schema": "ar-dev-inspected-registry/v3",
+      "burned_v1_holdouts_verified": {
+        "AR-BLIND-POST-EFC680322": "24/24 items with statement_sha256 + inv_id in ar_excluded_inv_ids",
+        "RH-BLIND-POST-R18": "4/4 items with statement_sha256 + inv_id in rh_excluded_inv_ids",
+        "RH-ZERO-SHOT-PRE-R18-UNSEEN": "7/7 items with statement_sha256 + inv_id in rh_excluded_inv_ids"
+      },
+      "fail_closed_checks_passed": [
+        "positive_control=PASS",
+        "missing_components=FAIL",
+        "missing_dev_registry=FAIL",
+        "allow_skip_cos=FAIL",
+        "bad_repo_and_sha=FAIL",
+        "rh_inv_id_and_cutoff_near_copy=FAIL",
+        "burned_v1_holdouts=3/3_BLOCKED"
+      ],
+      "local_home_paths_check": "PASS (0 local user home paths)"
+    },
+    "consolidator_scanner": {
+      "memory_repos_git_status": "CLEAN (100% read-only on ar-agents-remember and ar-rh-proof-skeleton)",
+      "py_compile_scan_whole_memory": "PASS",
+      "score_math_and_onnx_projection_verified": "PASS (0 math mismatches across directional/ensemble/margin/ONNX formulas)",
+      "json_md_consistency_verified": "PASS (AR and RH)",
+      "local_home_paths_check": "PASS (0 local user home paths)"
+    }
+  },
+  "grading_rubric": {
+    "duplicate_proposals": {
+      "TRUE_DUPLICATE": "Essentially the same guarantee; one invariant should be retired or merged.",
+      "TRUE_SUBSUMPTION_OR_OVERLAP": "Real overlapping or strictly subsumed guarantee worth consolidating to prevent drift.",
+      "DISTINCT_COEXISTS_FP": "Distinct config key, actor, phase, layer, or artifact boundary that should coexist (false positive)."
+    },
+    "missing_family_proposals": {
+      "TRUE_FAMILY_FIT": "Proposed family's stated guarantee genuinely covers this invariant.",
+      "BORDERLINE": "Thematically adjacent or shares files/subsystem, but family guarantee is narrower or invariant is cross-cutting.",
+      "SHOULD_STAY_UNGROUPED_FP": "Over-eager grouping; invariant belongs outside the proposed family's stated guarantee."
+    }
+  },
+  "summary_metrics": {
+    "ar_cross_file_duplicates": {
+      "n_audited": 15,
+      "counts": {
+        "TRUE_DUPLICATE": 3,
+        "TRUE_SUBSUMPTION_OR_OVERLAP": 1,
+        "DISTINCT_COEXISTS_FP": 11,
+        "total_actionable_true_catches": 4
+      },
+      "precision_actionable": {
+        "P@5": {
+          "hits": 4,
+          "k": 5,
+          "precision": 0.8,
+          "pct": "80.0%"
+        },
+        "P@10": {
+          "hits": 4,
+          "k": 10,
+          "precision": 0.4,
+          "pct": "40.0%"
+        },
+        "P@15": {
+          "hits": 4,
+          "k": 15,
+          "precision": 0.2667,
+          "pct": "26.7%"
+        },
+        "P@25": null
+      },
+      "precision_strict_duplicate_only": {
+        "P@5": {
+          "hits": 3,
+          "k": 5,
+          "precision": 0.6,
+          "pct": "60.0%"
+        },
+        "P@10": {
+          "hits": 3,
+          "k": 10,
+          "precision": 0.3,
+          "pct": "30.0%"
+        },
+        "P@15": {
+          "hits": 3,
+          "k": 15,
+          "precision": 0.2,
+          "pct": "20.0%"
+        },
+        "P@25": null
+      }
+    },
+    "ar_same_file_duplicates": {
+      "n_audited": 10,
+      "counts": {
+        "TRUE_DUPLICATE": 6,
+        "TRUE_SUBSUMPTION_OR_OVERLAP": 3,
+        "DISTINCT_COEXISTS_FP": 1,
+        "total_actionable_true_catches": 9
+      },
+      "precision_actionable": {
+        "P@5": {
+          "hits": 5,
+          "k": 5,
+          "precision": 1.0,
+          "pct": "100.0%"
+        },
+        "P@10": {
+          "hits": 9,
+          "k": 10,
+          "precision": 0.9,
+          "pct": "90.0%"
+        },
+        "P@15": null,
+        "P@25": null
+      },
+      "precision_strict_duplicate_only": {
+        "P@5": {
+          "hits": 4,
+          "k": 5,
+          "precision": 0.8,
+          "pct": "80.0%"
+        },
+        "P@10": {
+          "hits": 6,
+          "k": 10,
+          "precision": 0.6,
+          "pct": "60.0%"
+        },
+        "P@15": null,
+        "P@25": null
+      }
+    },
+    "ar_combined_25_sorted_by_p_ens": {
+      "n_audited": 25,
+      "counts": {
+        "TRUE_DUPLICATE": 9,
+        "TRUE_SUBSUMPTION_OR_OVERLAP": 4,
+        "DISTINCT_COEXISTS_FP": 12,
+        "total_actionable_true_catches": 13
+      },
+      "precision_actionable": {
+        "P@5": {
+          "hits": 4,
+          "k": 5,
+          "precision": 0.8,
+          "pct": "80.0%"
+        },
+        "P@10": {
+          "hits": 9,
+          "k": 10,
+          "precision": 0.9,
+          "pct": "90.0%"
+        },
+        "P@15": {
+          "hits": 13,
+          "k": 15,
+          "precision": 0.8667,
+          "pct": "86.7%"
+        },
+        "P@25": {
+          "hits": 13,
+          "k": 25,
+          "precision": 0.52,
+          "pct": "52.0%"
+        }
+      },
+      "precision_strict_duplicate_only": {
+        "P@5": {
+          "hits": 3,
+          "k": 5,
+          "precision": 0.6,
+          "pct": "60.0%"
+        },
+        "P@10": {
+          "hits": 7,
+          "k": 10,
+          "precision": 0.7,
+          "pct": "70.0%"
+        },
+        "P@15": {
+          "hits": 9,
+          "k": 15,
+          "precision": 0.6,
+          "pct": "60.0%"
+        },
+        "P@25": {
+          "hits": 9,
+          "k": 25,
+          "precision": 0.36,
+          "pct": "36.0%"
+        }
+      }
+    },
+    "rh_duplicates_top10_subthreshold": {
+      "n_audited": 10,
+      "counts": {
+        "TRUE_DUPLICATE": 0,
+        "TRUE_SUBSUMPTION_OR_OVERLAP": 0,
+        "DISTINCT_COEXISTS_FP": 10,
+        "total_actionable_true_catches": 0
+      },
+      "precision_actionable": {
+        "P@5": {
+          "hits": 0,
+          "k": 5,
+          "precision": 0.0,
+          "pct": "0.0%"
+        },
+        "P@10": {
+          "hits": 0,
+          "k": 10,
+          "precision": 0.0,
+          "pct": "0.0%"
+        },
+        "P@15": null,
+        "P@25": null
+      },
+      "precision_strict_duplicate_only": {
+        "P@5": {
+          "hits": 0,
+          "k": 5,
+          "precision": 0.0,
+          "pct": "0.0%"
+        },
+        "P@10": {
+          "hits": 0,
+          "k": 10,
+          "precision": 0.0,
+          "pct": "0.0%"
+        },
+        "P@15": null,
+        "P@25": null
+      },
+      "thresholded_in_dist_p_ge_0_50_proposals": 0,
+      "thresholded_in_dist_false_positives": 0,
+      "ood_guarded_p_ge_0_50_demoted_count": 1,
+      "ood_guarded_true_fp_blocked": true
+    },
+    "ar_missing_family_proposals": {
+      "n_audited": 15,
+      "n_high_confidence_proposed": 15,
+      "counts": {
+        "TRUE_FAMILY_FIT": 10,
+        "BORDERLINE": 3,
+        "SHOULD_STAY_UNGROUPED_FP": 2
+      },
+      "precision_strict_true_fit": {
+        "P@5": {
+          "hits": 4,
+          "k": 5,
+          "precision": 0.8,
+          "pct": "80.0%"
+        },
+        "P@10": {
+          "hits": 7,
+          "k": 10,
+          "precision": 0.7,
+          "pct": "70.0%"
+        },
+        "P@15": {
+          "hits": 10,
+          "k": 15,
+          "precision": 0.6667,
+          "pct": "66.7%"
+        },
+        "P@25": null
+      },
+      "precision_inclusive_fit_plus_borderline": {
+        "P@5": {
+          "hits": 4,
+          "k": 5,
+          "precision": 0.8,
+          "pct": "80.0%"
+        },
+        "P@10": {
+          "hits": 8,
+          "k": 10,
+          "precision": 0.8,
+          "pct": "80.0%"
+        },
+        "P@15": {
+          "hits": 13,
+          "k": 15,
+          "precision": 0.8667,
+          "pct": "86.7%"
+        },
+        "P@25": null
+      }
+    },
+    "rh_missing_family_all_ungrouped": {
+      "n_audited": 4,
+      "n_high_confidence_proposed": 1,
+      "counts": {
+        "TRUE_FAMILY_FIT": 0,
+        "BORDERLINE": 1,
+        "SHOULD_STAY_UNGROUPED_FP": 3
+      },
+      "precision_strict_true_fit": {
+        "P@1": {
+          "hits": 0,
+          "k": 1,
+          "precision": 0.0,
+          "pct": "0.0%"
+        },
+        "P@4": {
+          "hits": 0,
+          "k": 4,
+          "precision": 0.0,
+          "pct": "0.0%"
+        }
+      },
+      "precision_inclusive_fit_plus_borderline": {
+        "P@1": {
+          "hits": 1,
+          "k": 1,
+          "precision": 1.0,
+          "pct": "100.0%"
+        },
+        "P@4": {
+          "hits": 1,
+          "k": 4,
+          "precision": 0.25,
+          "pct": "25.0%"
+        }
+      },
+      "high_conf_proposed_grades": {
+        "TRUE_FAMILY_FIT": 0,
+        "BORDERLINE": 1,
+        "SHOULD_STAY_UNGROUPED_FP": 0
+      },
+      "below_threshold_correctly_rejected_standalone": 3
+    }
+  },
+  "failure_mode_breakdown": {
+    "ar_duplicate_false_positives_by_mode": {
+      "cross_layer_same_feature": [
+        "AR-DUP-X01",
+        "AR-DUP-X12",
+        "AR-DUP-X15"
+      ],
+      "code_vs_docs_parity": [
+        "AR-DUP-X06",
+        "AR-DUP-X09"
+      ],
+      "shared_exclusion_vocabulary": [
+        "AR-DUP-X07"
+      ],
+      "different_lifecycle_phase": [
+        "AR-DUP-X08",
+        "AR-DUP-X13",
+        "AR-DUP-X14"
+      ],
+      "runtime_guard_vs_static_test": [
+        "AR-DUP-X10"
+      ],
+      "packaging_pin_vs_runtime_selector": [
+        "AR-DUP-X11"
+      ],
+      "different_actor_role": [
+        "AR-DUP-S09"
+      ]
+    },
+    "ar_missing_family_non_strict_by_mode": {
+      "SHOULD_STAY_UNGROUPED_FP:layering_rule_into_feature_family": [
+        "AR-FAM-03"
+      ],
+      "BORDERLINE:family_narrower_than_invariant": [
+        "AR-FAM-07",
+        "AR-FAM-12",
+        "AR-FAM-13"
+      ],
+      "SHOULD_STAY_UNGROUPED_FP:security_infra_into_editorial_family": [
+        "AR-FAM-10"
+      ]
+    }
+  },
+  "top_true_catches": {
+    "cross_file_duplicate_clique": {
+      "invariants": [
+        "INV-MVYAQ0",
+        "INV-Y0S1BZ",
+        "INV-ZJTNZY"
+      ],
+      "audit_ids": [
+        "AR-DUP-X02",
+        "AR-DUP-X04",
+        "AR-DUP-S03"
+      ],
+      "summary": "Three separate ungrouped invariants across tasks/document.py and tasks/master_sync.py restate the identical rule that a retired master seat document remains readable while task_doc writes touching its retired row refuse with 'the master is retired'."
+    },
+    "cross_file_abandoned_row_clone": {
+      "invariants": [
+        "INV-1B87DB",
+        "INV-E20AY2"
+      ],
+      "audit_ids": [
+        "AR-DUP-X03",
+        "AR-FAM-11"
+      ],
+      "summary": "Ungrouped INV-1B87DB (abandoned_row_landing.py) is a near-verbatim cross-file duplicate of FAM-E5BHSB member INV-E20AY2 (finalize_task_documents.py) \u2014 invisible to file-scoped impact(files) and caught by BOTH the duplicate scanner and the missing-family router."
+    },
+    "cross_file_sla_overlap": {
+      "invariants": [
+        "INV-6NJ5ZH",
+        "INV-E27J2R"
+      ],
+      "audit_ids": [
+        "AR-DUP-X05"
+      ],
+      "summary": "Two disjoint-file invariants inside FAM-Y44NA4 duplicate the exact post-reset throughput SLA (<=30s for <=300 due recipients, ~11 recipients/sec above that), creating maintenance drift."
+    },
+    "same_file_near_verbatim_clones": [
+      {
+        "audit_id": "AR-DUP-S01",
+        "pair": [
+          "INV-8MKBTB",
+          "INV-GYCF1R"
+        ],
+        "file": "worktrees/task_retirement.py",
+        "cos": 0.9393
+      },
+      {
+        "audit_id": "AR-DUP-S02",
+        "pair": [
+          "INV-Q157G2",
+          "INV-T1ZJXG"
+        ],
+        "file": "worktrees/modules/finalize_task_documents.py",
+        "cos": 0.8799
+      },
+      {
+        "audit_id": "AR-DUP-S05",
+        "pair": [
+          "INV-2MWAYK",
+          "INV-RW4566"
+        ],
+        "file": "tests/test_paseo_install_contract.py",
+        "cos": 0.8286
+      },
+      {
+        "audit_id": "AR-DUP-S06",
+        "pair": [
+          "INV-DZB7MC",
+          "INV-ZCRMS7"
+        ],
+        "file": "6 identical anchor files",
+        "cos": 0.887
+      },
+      {
+        "audit_id": "AR-DUP-S08",
+        "pair": [
+          "INV-5ZMMN3",
+          "INV-6AM3V9"
+        ],
+        "file": "kernel/atomic_write.py",
+        "cos": 0.7892
+      },
+      {
+        "audit_id": "AR-DUP-S10",
+        "pair": [
+          "INV-6S505X",
+          "INV-CD2A7H"
+        ],
+        "file": "tasks/sprint_rows.py (strict subsumption)",
+        "cos": 0.7367
+      }
+    ],
+    "verbatim_clause_missing_families": [
+      {
+        "audit_id": "AR-FAM-06",
+        "inv": "INV-2ANNY5",
+        "fam": "FAM-14NZRC",
+        "shared_files": 2
+      },
+      {
+        "audit_id": "AR-FAM-09",
+        "inv": "INV-JZD1F5",
+        "fam": "FAM-61DY2V",
+        "shared_files": 2
+      },
+      {
+        "audit_id": "AR-FAM-14",
+        "inv": "INV-R8BBQC",
+        "fam": "FAM-57TZPE",
+        "shared_files": 1
+      },
+      {
+        "audit_id": "AR-FAM-02",
+        "inv": "INV-Q1GFQS",
+        "fam": "FAM-MEH3SB",
+        "shared_files": 0
+      },
+      {
+        "audit_id": "AR-FAM-08",
+        "inv": "INV-TYY2XF",
+        "fam": "FAM-8DPMB4",
+        "shared_files": 0
+      },
+      {
+        "audit_id": "AR-FAM-11",
+        "inv": "INV-1B87DB",
+        "fam": "FAM-E5BHSB",
+        "shared_files": 0
+      }
+    ]
+  },
+  "graded_items": {
+    "ar_cross_file_duplicates": [
+      {
+        "rank_in_bucket": 1,
+        "audit_id": "AR-DUP-X01",
+        "inv_a_id": "INV-97T18K",
+        "inv_b_id": "INV-HVXZ6N",
+        "p_ens": 0.9363,
+        "sigma_ens": 0.0217,
+        "delta_sym": 0.0061,
+        "cosine": 0.7574,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": true,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "cross_layer_same_feature",
+        "justification": "INV-97T18K governs the role-launch route omitting a sprint reference, whereas INV-HVXZ6N governs the post-launch persisted agent binding and MCP tool-server acceptance; both appropriately coexist inside FAM-MEH3SB."
+      },
+      {
+        "rank_in_bucket": 2,
+        "audit_id": "AR-DUP-X02",
+        "inv_a_id": "INV-MVYAQ0",
+        "inv_b_id": "INV-Y0S1BZ",
+        "p_ens": 0.9362,
+        "sigma_ens": 0.0201,
+        "delta_sym": 0.0107,
+        "cosine": 0.8705,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "TRUE_DUPLICATE",
+        "is_true_catch": true,
+        "fp_mode": null,
+        "justification": "Both ungrouped invariants state the exact same rule across disjoint anchor files (document.py vs master_sync.py): a retired master seat document whose file cell was retained remains readable while task_doc writes syncing its retired row are refused."
+      },
+      {
+        "rank_in_bucket": 3,
+        "audit_id": "AR-DUP-X03",
+        "inv_a_id": "INV-1B87DB",
+        "inv_b_id": "INV-E20AY2",
+        "p_ens": 0.9345,
+        "sigma_ens": 0.017,
+        "delta_sym": 0.005,
+        "cosine": 0.8124,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "TRUE_DUPLICATE",
+        "is_true_catch": true,
+        "fp_mode": null,
+        "justification": "INV-1B87DB (ungrouped, abandoned_row_landing.py) is a near-verbatim paraphrase of INV-E20AY2 (FAM-E5BHSB, finalize_task_documents.py), stating the identical rule that master finalization refuses an abandoned-but-landed row by name for both master natures."
+      },
+      {
+        "rank_in_bucket": 4,
+        "audit_id": "AR-DUP-X04",
+        "inv_a_id": "INV-MVYAQ0",
+        "inv_b_id": "INV-ZJTNZY",
+        "p_ens": 0.9324,
+        "sigma_ens": 0.0182,
+        "delta_sym": 0.0015,
+        "cosine": 0.8645,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "TRUE_DUPLICATE",
+        "is_true_catch": true,
+        "fp_mode": null,
+        "justification": "Forms a 3-way duplicate clique with AR-DUP-X02 and AR-DUP-S03: INV-MVYAQ0 and INV-ZJTNZY share the exact same applicability string word-for-word and state the identical retired-row read-allowed / task_doc write-refused rule across document.py and master_sync.py."
+      },
+      {
+        "rank_in_bucket": 5,
+        "audit_id": "AR-DUP-X05",
+        "inv_a_id": "INV-6NJ5ZH",
+        "inv_b_id": "INV-E27J2R",
+        "p_ens": 0.9211,
+        "sigma_ens": 0.0155,
+        "delta_sym": 0.0104,
+        "cosine": 0.7374,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": true,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "TRUE_SUBSUMPTION_OR_OVERLAP",
+        "is_true_catch": true,
+        "fp_mode": null,
+        "justification": "Although INV-E27J2R adds initial hold-until-reset semantics, both invariants duplicate the exact same quantitative post-reset delivery SLA (in-order delivery within ~30s for <=300 recipients and ~11 recipients/sec above that) across disjoint anchor files, creating drift risk."
+      },
+      {
+        "rank_in_bucket": 6,
+        "audit_id": "AR-DUP-X06",
+        "inv_a_id": "INV-AJ0X9B",
+        "inv_b_id": "INV-Q1GFQS",
+        "p_ens": 0.9204,
+        "sigma_ens": 0.0204,
+        "delta_sym": 0.0252,
+        "cosine": 0.8168,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "code_vs_docs_parity",
+        "justification": "INV-AJ0X9B specifies dashboard React launcher UI behavior ('No sprint' field choice and standalone master list), whereas INV-Q1GFQS enforces documentation parity across docs/dashboard.md and tool-details.md (including coherence caller docs)."
+      },
+      {
+        "rank_in_bucket": 7,
+        "audit_id": "AR-DUP-X07",
+        "inv_a_id": "INV-P0YZDCS9",
+        "inv_b_id": "INV-SGG6XQ",
+        "p_ens": 0.9175,
+        "sigma_ens": 0.0081,
+        "delta_sym": 0.0134,
+        "cosine": 0.793,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "shared_exclusion_vocabulary",
+        "justification": "Despite shared exclusion phrasing (0_archive, enclosures, symlinks), INV-P0YZDCS9 governs serving snapshot enumeration of *.json via _iter_task_json whereas INV-SGG6XQ governs sprint census reading direct task.json files excluding the master's own document with caller-owned unreadable-file policies."
+      },
+      {
+        "rank_in_bucket": 8,
+        "audit_id": "AR-DUP-X08",
+        "inv_a_id": "INV-K79KP8",
+        "inv_b_id": "INV-MVYAQ0",
+        "p_ens": 0.9138,
+        "sigma_ens": 0.0546,
+        "delta_sym": 0.0439,
+        "cosine": 0.7145,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "different_lifecycle_phase",
+        "justification": "INV-K79KP8 governs what happens during retirement (retaining the legacy seat row's file cell and linkage attribution), whereas INV-MVYAQ0 governs post-retirement task_doc read/write protection on that retained seat document."
+      },
+      {
+        "rank_in_bucket": 9,
+        "audit_id": "AR-DUP-X09",
+        "inv_a_id": "INV-HVXZ6N",
+        "inv_b_id": "INV-Q1GFQS",
+        "p_ens": 0.9003,
+        "sigma_ens": 0.0255,
+        "delta_sym": 0.0553,
+        "cosine": 0.7469,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "code_vs_docs_parity",
+        "justification": "INV-HVXZ6N governs runtime agent-binding structure and MCP tool-server acceptance for standalone masters, whereas INV-Q1GFQS governs Markdown documentation coverage in docs/dashboard.md and tool-details.md."
+      },
+      {
+        "rank_in_bucket": 10,
+        "audit_id": "AR-DUP-X10",
+        "inv_a_id": "INV-9E86TC",
+        "inv_b_id": "INV-R4DZS7",
+        "p_ens": 0.8934,
+        "sigma_ens": 0.0294,
+        "delta_sym": 0.0366,
+        "cosine": 0.84,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": true,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "runtime_guard_vs_static_test",
+        "justification": "INV-9E86TC specifies the runtime pytest settings-path guard behavior (refusing real account writes under cleared env, stopped patches, and child processes), whereas INV-R4DZS7 specifies the static repository source scan over mcp/tests failing on direct writes."
+      },
+      {
+        "rank_in_bucket": 11,
+        "audit_id": "AR-DUP-X11",
+        "inv_a_id": "INV-2MWAYK",
+        "inv_b_id": "INV-JS6GJ7",
+        "p_ens": 0.8904,
+        "sigma_ens": 0.0239,
+        "delta_sym": 0.0246,
+        "cosine": 0.769,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "packaging_pin_vs_runtime_selector",
+        "justification": "INV-JS6GJ7 pins the concrete packaged release artifacts (@getpaseo/cli 0.17.4, plugin SDK pin, and plugin manifest >=0.15.0), whereas INV-2MWAYK governs runtime readers ignoring retired settings-selected versions (and is instead a duplicate of INV-RW4566 in AR-DUP-S05)."
+      },
+      {
+        "rank_in_bucket": 12,
+        "audit_id": "AR-DUP-X12",
+        "inv_a_id": "INV-AJ0X9B",
+        "inv_b_id": "INV-HVXZ6N",
+        "p_ens": 0.8893,
+        "sigma_ens": 0.0219,
+        "delta_sym": 0.0232,
+        "cosine": 0.7445,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "cross_layer_same_feature",
+        "justification": "INV-AJ0X9B governs frontend Dashboard launcher UI controls for standalone masters, whereas INV-HVXZ6N governs backend agent-binding serialization and MCP tool-server acceptance."
+      },
+      {
+        "rank_in_bucket": 13,
+        "audit_id": "AR-DUP-X13",
+        "inv_a_id": "INV-CV043K",
+        "inv_b_id": "INV-YV48D0",
+        "p_ens": 0.838,
+        "sigma_ens": 0.0463,
+        "delta_sym": 0.0688,
+        "cosine": 0.7252,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "different_lifecycle_phase",
+        "justification": "INV-CV043K states a memoization/cache-reuse key equality rule (same recorded base commit and comparison trees), whereas INV-YV48D0 states a read-time validity precondition (recorded base must be readable and an ancestor of the judged commit or live HEAD)."
+      },
+      {
+        "rank_in_bucket": 14,
+        "audit_id": "AR-DUP-X14",
+        "inv_a_id": "INV-K79KP8",
+        "inv_b_id": "INV-Y0S1BZ",
+        "p_ens": 0.8243,
+        "sigma_ens": 0.1023,
+        "delta_sym": 0.1581,
+        "cosine": 0.7398,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": true,
+          "clean_high_conf": false
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "different_lifecycle_phase",
+        "justification": "Same lifecycle split as AR-DUP-X08: INV-K79KP8 governs retirement-time file-cell retention and linkage reporting while INV-Y0S1BZ governs post-retirement task_doc write refusal (and was already flagged HIGH_SYM_GAP delta_sym=0.1581)."
+      },
+      {
+        "rank_in_bucket": 15,
+        "audit_id": "AR-DUP-X15",
+        "inv_a_id": "INV-2JVAWJ",
+        "inv_b_id": "INV-ANN2YJ",
+        "p_ens": 0.8241,
+        "sigma_ens": 0.0465,
+        "delta_sym": 0.0326,
+        "cosine": 0.7324,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "cross_layer_same_feature",
+        "justification": "INV-2JVAWJ governs task-issue text authoring (consolidating requirement amendments without adding or altering substance), whereas INV-ANN2YJ governs Dashboard UI page layout deduplication in TaskNotes.tsx and docHead.tsx."
+      }
+    ],
+    "ar_same_file_duplicates": [
+      {
+        "rank_in_bucket": 1,
+        "audit_id": "AR-DUP-S01",
+        "inv_a_id": "INV-8MKBTB",
+        "inv_b_id": "INV-GYCF1R",
+        "p_ens": 0.9443,
+        "sigma_ens": 0.0212,
+        "delta_sym": 0.0014,
+        "cosine": 0.9393,
+        "shared_files_count": 1,
+        "is_cross_file": false,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "TRUE_DUPLICATE",
+        "is_true_catch": true,
+        "fp_mode": null,
+        "justification": "Near-verbatim clone (cos=0.9393) anchored to task_retirement.py: both ungrouped invariants state the exact same three-part retirement readiness rule (refuse open leaf work, refuse unfinished/unreadable own-enclosure operations, preserve older-layout reports as facts with status and phase)."
+      },
+      {
+        "rank_in_bucket": 2,
+        "audit_id": "AR-DUP-S02",
+        "inv_a_id": "INV-Q157G2",
+        "inv_b_id": "INV-T1ZJXG",
+        "p_ens": 0.9404,
+        "sigma_ens": 0.0216,
+        "delta_sym": 0.0023,
+        "cosine": 0.8799,
+        "shared_files_count": 1,
+        "is_cross_file": false,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "TRUE_DUPLICATE",
+        "is_true_catch": true,
+        "fp_mode": null,
+        "justification": "Both ungrouped invariants share the identical applicability string and anchor file (finalize_task_documents.py) and state the exact same two-part guarantee: report unreadable admitted canonical siblings without dropping membership and refuse unbound titles/IDs with named unresolved identity."
+      },
+      {
+        "rank_in_bucket": 3,
+        "audit_id": "AR-DUP-S03",
+        "inv_a_id": "INV-Y0S1BZ",
+        "inv_b_id": "INV-ZJTNZY",
+        "p_ens": 0.9398,
+        "sigma_ens": 0.019,
+        "delta_sym": 0.0022,
+        "cosine": 0.8339,
+        "shared_files_count": 1,
+        "is_cross_file": false,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "TRUE_DUPLICATE",
+        "is_true_catch": true,
+        "fp_mode": null,
+        "justification": "Same-file edge of the 3-way duplicate clique {INV-MVYAQ0, INV-Y0S1BZ, INV-ZJTNZY} anchored to master_sync.py: both state that a retired master seat document stays readable while task_doc writes touching its retired row refuse with 'the master is retired'."
+      },
+      {
+        "rank_in_bucket": 4,
+        "audit_id": "AR-DUP-S04",
+        "inv_a_id": "INV-0EASG7",
+        "inv_b_id": "INV-BS7TH8",
+        "p_ens": 0.9369,
+        "sigma_ens": 0.0167,
+        "delta_sym": 0.003,
+        "cosine": 0.8717,
+        "shared_files_count": 3,
+        "is_cross_file": false,
+        "same_family": true,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "TRUE_SUBSUMPTION_OR_OVERLAP",
+        "is_true_catch": true,
+        "fp_mode": null,
+        "justification": "Both invariants live in FAM-3NG1K9 sharing three backend files and directly duplicate the core completed-Investigator selection-slot acquisition rule (while INV-0EASG7 adds steering/replay slot reuse and INV-BS7TH8 adds UI request-ID preservation), warranting clean boundary consolidation."
+      },
+      {
+        "rank_in_bucket": 5,
+        "audit_id": "AR-DUP-S05",
+        "inv_a_id": "INV-2MWAYK",
+        "inv_b_id": "INV-RW4566",
+        "p_ens": 0.936,
+        "sigma_ens": 0.019,
+        "delta_sym": 0.0087,
+        "cosine": 0.8286,
+        "shared_files_count": 1,
+        "is_cross_file": false,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "TRUE_DUPLICATE",
+        "is_true_catch": true,
+        "fp_mode": null,
+        "justification": "INV-2MWAYK (ungrouped) duplicates INV-RW4566 (FAM-QDY93G) across nearly identical applicability and shared test_paseo_install_contract.py, stating the exact same rule that the packaged contract and whole npm lock fix the host release and retired settings selectors never change it."
+      },
+      {
+        "rank_in_bucket": 6,
+        "audit_id": "AR-DUP-S06",
+        "inv_a_id": "INV-DZB7MC",
+        "inv_b_id": "INV-ZCRMS7",
+        "p_ens": 0.9358,
+        "sigma_ens": 0.0168,
+        "delta_sym": 0.0115,
+        "cosine": 0.887,
+        "shared_files_count": 6,
+        "is_cross_file": false,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "TRUE_DUPLICATE",
+        "is_true_catch": true,
+        "fp_mode": null,
+        "justification": "Identical 6/6 anchor files and word-for-word identical applicability: both ungrouped invariants state the exact same rollback guarantee that a validation exception against the private staging index leaves the real index untouched, restores owned ignore-file state, and propagates the named error."
+      },
+      {
+        "rank_in_bucket": 7,
+        "audit_id": "AR-DUP-S07",
+        "inv_a_id": "INV-6ZZXV3",
+        "inv_b_id": "INV-VEGPXX",
+        "p_ens": 0.9351,
+        "sigma_ens": 0.0314,
+        "delta_sym": 0.0032,
+        "cosine": 0.7612,
+        "shared_files_count": 2,
+        "is_cross_file": false,
+        "same_family": true,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "TRUE_SUBSUMPTION_OR_OVERLAP",
+        "is_true_catch": true,
+        "fp_mode": null,
+        "justification": "Both doc-parity invariants in FAM-FD58VB share docs/reference/mcp-tools.md and docs/reference/runtime-layout.md and overlap heavily on provider-limit-suppressions.json, window-scoped automatic/operator suppressions, and release semantics, making them clear consolidation candidates."
+      },
+      {
+        "rank_in_bucket": 8,
+        "audit_id": "AR-DUP-S08",
+        "inv_a_id": "INV-5ZMMN3",
+        "inv_b_id": "INV-6AM3V9",
+        "p_ens": 0.9325,
+        "sigma_ens": 0.0158,
+        "delta_sym": 0.005,
+        "cosine": 0.7892,
+        "shared_files_count": 1,
+        "is_cross_file": false,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "TRUE_DUPLICATE",
+        "is_true_catch": true,
+        "fp_mode": null,
+        "justification": "Both ungrouped invariants anchored to atomic_write.py state the exact same cleanup guarantee: a sibling temp file carrying an impossible OS PID is not treated as a dead leftover and cannot fail an already-published atomic write."
+      },
+      {
+        "rank_in_bucket": 9,
+        "audit_id": "AR-DUP-S09",
+        "inv_a_id": "INV-25E23P",
+        "inv_b_id": "INV-A6TJRJ",
+        "p_ens": 0.9267,
+        "sigma_ens": 0.0121,
+        "delta_sym": 0.0043,
+        "cosine": 0.8565,
+        "shared_files_count": 1,
+        "is_cross_file": false,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "different_actor_role",
+        "justification": "Classic different-actor coexistence pair: INV-25E23P governs the Manager role's claim/close issue lifecycle (manager.md) whereas INV-A6TJRJ governs the Architect role's leaf-registration issue creation (architect.md), sharing only the gating policy filename and policy test file."
+      },
+      {
+        "rank_in_bucket": 10,
+        "audit_id": "AR-DUP-S10",
+        "inv_a_id": "INV-6S505X",
+        "inv_b_id": "INV-CD2A7H",
+        "p_ens": 0.9251,
+        "sigma_ens": 0.0203,
+        "delta_sym": 0.0094,
+        "cosine": 0.7367,
+        "shared_files_count": 1,
+        "is_cross_file": false,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": true
+        },
+        "grade": "TRUE_SUBSUMPTION_OR_OVERLAP",
+        "is_true_catch": true,
+        "fp_mode": null,
+        "justification": "Strict subsumption anchored to sprint_rows.py: INV-CD2A7H completely subsumes INV-6S505X's brief statement that the retire route's fail-closed rule covers every direct task document outside 0_archive and enclosures, adding exact request modes, decode/parse failure triggers, and named-file refusal."
+      }
+    ],
+    "rh_duplicates_top10_subthreshold": [
+      {
+        "rank_in_bucket": 1,
+        "audit_id": "RH-DUP-01",
+        "inv_a_id": "INV-CDQEJK",
+        "inv_b_id": "INV-T2XTNN",
+        "p_ens": 0.376,
+        "sigma_ens": 0.2072,
+        "delta_sym": 0.1829,
+        "cosine": 0.7702,
+        "shared_files_count": 6,
+        "is_cross_file": false,
+        "same_family": true,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": true,
+          "high_delta_sym": true,
+          "clean_high_conf": false
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "distinct_gate_same_module",
+        "justification": "Sub-threshold (p_ens=0.3760, HIGH_SIGMA, HIGH_SYM_GAP): INV-CDQEJK enforces plain-text LaTeX rejection on Concept Card attributes and display overrides, whereas INV-T2XTNN enforces shared concept_variants normalization and cross-card collision failure."
+      },
+      {
+        "rank_in_bucket": 2,
+        "audit_id": "RH-DUP-02",
+        "inv_a_id": "INV-BEGWB0",
+        "inv_b_id": "INV-VAZE4Y",
+        "p_ens": 0.2615,
+        "sigma_ens": 0.1059,
+        "delta_sym": 0.0377,
+        "cosine": 0.8372,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": false
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "shared_structural_vocabulary",
+        "justification": "Sub-threshold (p_ens=0.2615): INV-BEGWB0 governs Phase 1 Lean/DAG frozen dataclasses (dag.py, lean.py) whereas INV-VAZE4Y governs Phase 0 audit frozen dataclasses (audit.py); parallel design pattern across distinct pipeline phases."
+      },
+      {
+        "rank_in_bucket": 3,
+        "audit_id": "RH-DUP-03",
+        "inv_a_id": "INV-BEGWB0",
+        "inv_b_id": "INV-EWYG1N",
+        "p_ens": 0.2243,
+        "sigma_ens": 0.0934,
+        "delta_sym": 0.0736,
+        "cosine": 0.6878,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": false
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "cross_layer_same_feature",
+        "justification": "Sub-threshold (p_ens=0.2243): INV-BEGWB0 defines Phase 1 Lean/DAG dataclass schemas whereas INV-EWYG1N defines validate_repo_artifacts cross-artifact schema and upstream_commit consistency checking."
+      },
+      {
+        "rank_in_bucket": 4,
+        "audit_id": "RH-DUP-04",
+        "inv_a_id": "INV-CDQEJK",
+        "inv_b_id": "INV-HK005W",
+        "p_ens": 0.1714,
+        "sigma_ens": 0.0637,
+        "delta_sym": 0.0696,
+        "cosine": 0.751,
+        "shared_files_count": 1,
+        "is_cross_file": false,
+        "same_family": false,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": false
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "different_lifecycle_phase",
+        "justification": "Sub-threshold (p_ens=0.1714): INV-CDQEJK validates plain-text LaTeX hygiene in Concept Card attributes whereas INV-HK005W compiles {{concept:...}}/{{term:...}} Markdown directives into Vue components in markdown_transforms.py."
+      },
+      {
+        "rank_in_bucket": 5,
+        "audit_id": "RH-DUP-05",
+        "inv_a_id": "INV-GXDXCT",
+        "inv_b_id": "INV-V207JN",
+        "p_ens": 0.1625,
+        "sigma_ens": 0.027,
+        "delta_sym": 0.0403,
+        "cosine": 0.737,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": true,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": false
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "cross_layer_same_feature",
+        "justification": "Sub-threshold (p_ens=0.1625): INV-GXDXCT governs CI quality.yml checks, .gitignore, and dual-repo GitHub Pages deployment ownership whereas INV-V207JN governs in-memory atomic compile_site static-site compilation."
+      },
+      {
+        "rank_in_bucket": 6,
+        "audit_id": "RH-DUP-06",
+        "inv_a_id": "INV-D1FB14",
+        "inv_b_id": "INV-H9CTX9",
+        "p_ens": 0.1416,
+        "sigma_ens": 0.0286,
+        "delta_sym": 0.0244,
+        "cosine": 0.6899,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": true,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": false
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "cross_layer_same_feature",
+        "justification": "Sub-threshold (p_ens=0.1416): INV-D1FB14 defines ValidationFinding formatting and pure zero-I/O YAML frontmatter parsing whereas INV-H9CTX9 defines rh-validate CLI registration, PyYAML packaging, and check-quality.sh wiring."
+      },
+      {
+        "rank_in_bucket": 7,
+        "audit_id": "RH-DUP-07",
+        "inv_a_id": "INV-GXDXCT",
+        "inv_b_id": "INV-VGNZKV",
+        "p_ens": 0.1383,
+        "sigma_ens": 0.0186,
+        "delta_sym": 0.0481,
+        "cosine": 0.735,
+        "shared_files_count": 0,
+        "is_cross_file": true,
+        "same_family": true,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": false
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "cross_layer_same_feature",
+        "justification": "Sub-threshold (p_ens=0.1383): INV-GXDXCT governs CI workflow and dual-repo Pages deployment split whereas INV-VGNZKV governs VitePress frontend shell configuration, MathJax 3 math, sidebars, tokens, and Vue components."
+      },
+      {
+        "rank_in_bucket": 8,
+        "audit_id": "RH-DUP-08",
+        "inv_a_id": "INV-9NDAGK",
+        "inv_b_id": "INV-CDQEJK",
+        "p_ens": 0.1339,
+        "sigma_ens": 0.0299,
+        "delta_sym": 0.0506,
+        "cosine": 0.7075,
+        "shared_files_count": 2,
+        "is_cross_file": false,
+        "same_family": true,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": false
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "distinct_gate_same_module",
+        "justification": "Sub-threshold (p_ens=0.1339): INV-9NDAGK enforces Level-1 jargon-before-reveal ordering across explainer docs whereas INV-CDQEJK enforces plain-text LaTeX rejection in card attributes and term display overrides."
+      },
+      {
+        "rank_in_bucket": 9,
+        "audit_id": "RH-DUP-09",
+        "inv_a_id": "INV-VAZE4Y",
+        "inv_b_id": "INV-ZSMC71",
+        "p_ens": 0.1103,
+        "sigma_ens": 0.0239,
+        "delta_sym": 0.0152,
+        "cosine": 0.7045,
+        "shared_files_count": 1,
+        "is_cross_file": false,
+        "same_family": true,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": false
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "cross_layer_same_feature",
+        "justification": "Sub-threshold (p_ens=0.1103): INV-VAZE4Y defines Phase 0 audit dataclasses and canonical JSON serialization whereas INV-ZSMC71 defines VerificationStatus assembly and atomic two-file disk replacement."
+      },
+      {
+        "rank_in_bucket": 10,
+        "audit_id": "RH-DUP-10",
+        "inv_a_id": "INV-D1FB14",
+        "inv_b_id": "INV-ZN8F2W",
+        "p_ens": 0.1081,
+        "sigma_ens": 0.0188,
+        "delta_sym": 0.0094,
+        "cosine": 0.6978,
+        "shared_files_count": 1,
+        "is_cross_file": false,
+        "same_family": true,
+        "ood_low_cos": false,
+        "uncertainty_flags": {
+          "ood_low_cos": false,
+          "high_sigma_ens": false,
+          "high_delta_sym": false,
+          "clean_high_conf": false
+        },
+        "grade": "DISTINCT_COEXISTS_FP",
+        "is_true_catch": false,
+        "fp_mode": "cross_layer_same_feature",
+        "justification": "Sub-threshold (p_ens=0.1081): INV-D1FB14 defines pure zero-I/O single-card YAML parsing whereas INV-ZN8F2W defines corpus-level sourcing, child-graph cycle checks, Lean-anchor resolution, and visual_ref existence validation."
+      }
+    ],
+    "rh_ood_guarded_pair": {
+      "inv_a_id": "INV-4QG397",
+      "inv_b_id": "INV-QDCDJD",
+      "p_ens": 0.5259,
+      "cosine": 0.6636,
+      "sigma_ens": 0.12,
+      "delta_sym": 0.3703,
+      "shared_files_count": 1,
+      "ood_low_cos": true,
+      "high_delta_sym": true,
+      "grade": "DISTINCT_COEXISTS_FP",
+      "guard_outcome": "CAUGHT_AND_DEMOTED_BY_OOD_AND_SYM_GUARDS",
+      "justification": "INV-4QG397 governs inline SVG stage-minimap rendering in renderers.py whereas INV-QDCDJD governs XML validation of docs/assets/**/*.svg; both the cosine<0.68 floor (0.6636) and symmetry-gap guard (delta_sym=0.3703) rightly demoted this false positive."
+    },
+    "ar_missing_family_proposals": [
+      {
+        "rank_in_bucket": 1,
+        "audit_id": "AR-FAM-01",
+        "inv_id": "INV-R1R0Q8",
+        "proposed_family_id": "FAM-04M3Z0",
+        "proposed_family_title": "Source-written Lean declarations keep their identity through symbol anchoring",
+        "p_top1": 0.9955,
+        "p_top2": 0.1749,
+        "margin": 0.8206,
+        "cosine": 0.6798,
+        "shared_files_count": 2,
+        "high_confidence": true,
+        "grade": "TRUE_FAMILY_FIT",
+        "is_strict_true_fit": true,
+        "is_inclusive_fit": true,
+        "fp_mode": null,
+        "justification": "INV-R1R0Q8 specifies how the live Lean citation scanner binds source-written alias names (sharing lean_declarations.py and test_lean_symbol_anchors.py), directly covered by FAM-04M3Z0's live-citation source-declaration identity guarantee."
+      },
+      {
+        "rank_in_bucket": 2,
+        "audit_id": "AR-FAM-02",
+        "inv_id": "INV-Q1GFQS",
+        "proposed_family_id": "FAM-MEH3SB",
+        "proposed_family_title": "A role can be started and can work on a master that no sprint commands",
+        "p_top1": 0.9951,
+        "p_top2": 0.6175,
+        "margin": 0.3776,
+        "cosine": 0.6899,
+        "shared_files_count": 0,
+        "high_confidence": true,
+        "grade": "TRUE_FAMILY_FIT",
+        "is_strict_true_fit": true,
+        "is_inclusive_fit": true,
+        "fp_mode": null,
+        "justification": "INV-Q1GFQS enforces launcher and coherence-caller documentation for standalone masters, directly covering the documentation side of FAM-MEH3SB (a zero-shared-file cross-file missing-family catch)."
+      },
+      {
+        "rank_in_bucket": 3,
+        "audit_id": "AR-FAM-03",
+        "inv_id": "INV-310NFF",
+        "proposed_family_id": "FAM-FD58VB",
+        "proposed_family_title": "Early limit resets and window-scoped suppressions reach seats reliably",
+        "p_top1": 0.9948,
+        "p_top2": 0.429,
+        "margin": 0.5658,
+        "cosine": 0.5753,
+        "shared_files_count": 2,
+        "high_confidence": true,
+        "grade": "SHOULD_STAY_UNGROUPED_FP",
+        "is_strict_true_fit": false,
+        "is_inclusive_fit": false,
+        "fp_mode": "layering_rule_into_feature_family",
+        "justification": "INV-310NFF is a hexagonal/dependency-injection layering rule (injected host port, no bridge import) rather than early-reset or window-suppression behavior; FAM-FD58VB's guarantee does not cover module layering despite shared test/lifespan files."
+      },
+      {
+        "rank_in_bucket": 4,
+        "audit_id": "AR-FAM-04",
+        "inv_id": "INV-4T6KSE",
+        "proposed_family_id": "FAM-FD58VB",
+        "proposed_family_title": "Early limit resets and window-scoped suppressions reach seats reliably",
+        "p_top1": 0.9944,
+        "p_top2": 0.0121,
+        "margin": 0.9823,
+        "cosine": 0.6948,
+        "shared_files_count": 3,
+        "high_confidence": true,
+        "grade": "TRUE_FAMILY_FIT",
+        "is_strict_true_fit": true,
+        "is_inclusive_fit": true,
+        "fp_mode": null,
+        "justification": "INV-4T6KSE directly states the single-place host usage reader and unsuppressed-window v1 projection rule explicitly guaranteed by FAM-FD58VB (3 shared anchor files)."
+      },
+      {
+        "rank_in_bucket": 5,
+        "audit_id": "AR-FAM-05",
+        "inv_id": "INV-X1ADJP",
+        "proposed_family_id": "FAM-KYDGK6",
+        "proposed_family_title": "The knowledge document reads in one place",
+        "p_top1": 0.9934,
+        "p_top2": 0.063,
+        "margin": 0.9304,
+        "cosine": 0.651,
+        "shared_files_count": 2,
+        "high_confidence": true,
+        "grade": "TRUE_FAMILY_FIT",
+        "is_strict_true_fit": true,
+        "is_inclusive_fit": true,
+        "fp_mode": null,
+        "justification": "INV-X1ADJP enforces one shared tree, Markdown renderer, and code primitive for Knowledge (sharing Markdown.tsx and FilePane.tsx), directly matching FAM-KYDGK6's shared-renderer and side-by-side cited-code guarantee."
+      },
+      {
+        "rank_in_bucket": 6,
+        "audit_id": "AR-FAM-06",
+        "inv_id": "INV-2ANNY5",
+        "proposed_family_id": "FAM-14NZRC",
+        "proposed_family_title": "One host-driven native task entry",
+        "p_top1": 0.9934,
+        "p_top2": 0.1181,
+        "margin": 0.8753,
+        "cosine": 0.6206,
+        "shared_files_count": 2,
+        "high_confidence": true,
+        "grade": "TRUE_FAMILY_FIT",
+        "is_strict_true_fit": true,
+        "is_inclusive_fit": true,
+        "fp_mode": null,
+        "justification": "INV-2ANNY5's running-provider-subagent activity and age rule is literally stated verbatim inside FAM-14NZRC's guarantee and shares both host_activity.ts and subagents.test.ts."
+      },
+      {
+        "rank_in_bucket": 7,
+        "audit_id": "AR-FAM-07",
+        "inv_id": "INV-Y212FN",
+        "proposed_family_id": "FAM-WDBEQS",
+        "proposed_family_title": "Bare and file-list Pyrefly runs keep excludes disjoint from tracked Python",
+        "p_top1": 0.9934,
+        "p_top2": 0.3962,
+        "margin": 0.5972,
+        "cosine": 0.8056,
+        "shared_files_count": 2,
+        "high_confidence": true,
+        "grade": "BORDERLINE",
+        "is_strict_true_fit": false,
+        "is_inclusive_fit": true,
+        "fp_mode": "family_narrower_than_invariant",
+        "justification": "INV-Y212FN shares root [tool.pyrefly] and test_code_quality_check_scope.py with FAM-WDBEQS, but governs Pyright replacement and type-checking flags whereas FAM-WDBEQS's stated guarantee is narrower (bare vs file-list exclude disjointness)."
+      },
+      {
+        "rank_in_bucket": 8,
+        "audit_id": "AR-FAM-08",
+        "inv_id": "INV-TYY2XF",
+        "proposed_family_id": "FAM-8DPMB4",
+        "proposed_family_title": "Delivered l-01 pointers resolve, and each action has one",
+        "p_top1": 0.9925,
+        "p_top2": 0.0937,
+        "margin": 0.8988,
+        "cosine": 0.6351,
+        "shared_files_count": 0,
+        "high_confidence": true,
+        "grade": "TRUE_FAMILY_FIT",
+        "is_strict_true_fit": true,
+        "is_inclusive_fit": true,
+        "fp_mode": null,
+        "justification": "INV-TYY2XF's skill section-link resolution and l-01 curator-handoff-ingestion.md pointer rule is directly covered by the opening clause of FAM-8DPMB4 (a zero-shared-file cross-file catch)."
+      },
+      {
+        "rank_in_bucket": 9,
+        "audit_id": "AR-FAM-09",
+        "inv_id": "INV-JZD1F5",
+        "proposed_family_id": "FAM-61DY2V",
+        "proposed_family_title": "Gated leaf publication",
+        "p_top1": 0.9922,
+        "p_top2": 0.1418,
+        "margin": 0.8504,
+        "cosine": 0.7063,
+        "shared_files_count": 2,
+        "high_confidence": true,
+        "grade": "TRUE_FAMILY_FIT",
+        "is_strict_true_fit": true,
+        "is_inclusive_fit": true,
+        "fp_mode": null,
+        "justification": "INV-JZD1F5's partial-publication failed-takeback and post-return proof-failure restoration rule is literally stated verbatim inside FAM-61DY2V's guarantee (sharing closeout_external.py and git.py)."
+      },
+      {
+        "rank_in_bucket": 10,
+        "audit_id": "AR-FAM-10",
+        "inv_id": "INV-GWMA1V",
+        "proposed_family_id": "FAM-MS7NC5",
+        "proposed_family_title": "Comparison-scoped explainer authoring",
+        "p_top1": 0.9909,
+        "p_top2": 0.0052,
+        "margin": 0.9857,
+        "cosine": 0.7264,
+        "shared_files_count": 2,
+        "high_confidence": true,
+        "grade": "SHOULD_STAY_UNGROUPED_FP",
+        "is_strict_true_fit": false,
+        "is_inclusive_fit": false,
+        "fp_mode": "security_infra_into_editorial_family",
+        "justification": "INV-GWMA1V governs explainer workspace filesystem isolation, symlink/path-escape admission, and frame-store prospective-revision readiness, whereas FAM-MS7NC5's guarantee is purely about evidence-bearing essays, reader-driven figures, and still markup."
+      },
+      {
+        "rank_in_bucket": 11,
+        "audit_id": "AR-FAM-11",
+        "inv_id": "INV-1B87DB",
+        "proposed_family_id": "FAM-E5BHSB",
+        "proposed_family_title": "Abandoned-row truth at master completion",
+        "p_top1": 0.9902,
+        "p_top2": 0.6078,
+        "margin": 0.3824,
+        "cosine": 0.6407,
+        "shared_files_count": 0,
+        "high_confidence": true,
+        "grade": "TRUE_FAMILY_FIT",
+        "is_strict_true_fit": true,
+        "is_inclusive_fit": true,
+        "fp_mode": null,
+        "justification": "INV-1B87DB's master-finalization abandoned-but-landed refusal is explicitly covered by FAM-E5BHSB (and is a cross-file duplicate of existing FAM-E5BHSB member INV-E20AY2; zero shared files)."
+      },
+      {
+        "rank_in_bucket": 12,
+        "audit_id": "AR-FAM-12",
+        "inv_id": "INV-G2A0YM",
+        "proposed_family_id": "FAM-26BYAY",
+        "proposed_family_title": "Bounded state and executable addressed recovery",
+        "p_top1": 0.9894,
+        "p_top2": 0.0535,
+        "margin": 0.9359,
+        "cosine": 0.6145,
+        "shared_files_count": 1,
+        "high_confidence": true,
+        "grade": "BORDERLINE",
+        "is_strict_true_fit": false,
+        "is_inclusive_fit": true,
+        "fp_mode": "family_narrower_than_invariant",
+        "justification": "INV-G2A0YM comes from the same L111 bounded-answer test suite (test_task_doc_ordinary_l111.py) as FAM-26BYAY, but governs set_field/set_status/set_step update-phrase formatting whereas FAM-26BYAY's stated guarantee centers on blockers and executable addressed recovery."
+      },
+      {
+        "rank_in_bucket": 13,
+        "audit_id": "AR-FAM-13",
+        "inv_id": "INV-CB2QY3",
+        "proposed_family_id": "FAM-8GST1A",
+        "proposed_family_title": "Native chat navigation and scoped review-seat selection",
+        "p_top1": 0.9892,
+        "p_top2": 0.2059,
+        "margin": 0.7833,
+        "cosine": 0.6559,
+        "shared_files_count": 3,
+        "high_confidence": true,
+        "grade": "BORDERLINE",
+        "is_strict_true_fit": false,
+        "is_inclusive_fit": true,
+        "fp_mode": "family_narrower_than_invariant",
+        "justification": "INV-CB2QY3 shares all three retained-frame files (PaseoChatFrame.tsx, paseoFrameControl.ts, bridge.ts) with FAM-8GST1A, but governs selection-switch non-blanking and click-locking UX not explicitly stated in FAM-8GST1A's navigation/sidebar/menu guarantee."
+      },
+      {
+        "rank_in_bucket": 14,
+        "audit_id": "AR-FAM-14",
+        "inv_id": "INV-R8BBQC",
+        "proposed_family_id": "FAM-57TZPE",
+        "proposed_family_title": "Operations presents attention without losing task truth or reach",
+        "p_top1": 0.9888,
+        "p_top2": 0.4304,
+        "margin": 0.5584,
+        "cosine": 0.7939,
+        "shared_files_count": 1,
+        "high_confidence": true,
+        "grade": "TRUE_FAMILY_FIT",
+        "is_strict_true_fit": true,
+        "is_inclusive_fit": true,
+        "fp_mode": null,
+        "justification": "INV-R8BBQC's Operations attention-queue ordering, action/notice tagging, once-per-occurrence acknowledgment, and exact-subject opening are stated almost verbatim inside FAM-57TZPE's guarantee."
+      },
+      {
+        "rank_in_bucket": 15,
+        "audit_id": "AR-FAM-15",
+        "inv_id": "INV-BCXFH9",
+        "proposed_family_id": "FAM-FD58VB",
+        "proposed_family_title": "Early limit resets and window-scoped suppressions reach seats reliably",
+        "p_top1": 0.9886,
+        "p_top2": 0.0151,
+        "margin": 0.9735,
+        "cosine": 0.6595,
+        "shared_files_count": 2,
+        "high_confidence": true,
+        "grade": "TRUE_FAMILY_FIT",
+        "is_strict_true_fit": true,
+        "is_inclusive_fit": true,
+        "fp_mode": null,
+        "justification": "INV-BCXFH9 directly states the sole-limit-creator and locked provider-limits.json / provider-limit-suppressions.json file-pair rule explicitly guaranteed by FAM-FD58VB."
+      }
+    ],
+    "rh_missing_family_all_ungrouped": [
+      {
+        "rank_in_bucket": 1,
+        "audit_id": "RH-FAM-01",
+        "inv_id": "INV-PGRGZP",
+        "proposed_family_id": "FAM-S1B3TM",
+        "proposed_family_title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+        "p_top1": 0.9896,
+        "p_top2": 0.0897,
+        "margin": 0.8999,
+        "cosine": 0.6431,
+        "shared_files_count": 1,
+        "high_confidence": true,
+        "grade": "BORDERLINE",
+        "is_strict_true_fit": false,
+        "is_inclusive_fit": true,
+        "fp_mode": "cross_cutting_multi_family_invariant",
+        "justification": "High-confidence proposal (p_top1=0.9896): INV-PGRGZP's first clause (full memory validation via cli/validate.py) matches FAM-S1B3TM, but its Stage 05-07 ledger and VitePress sidebar clauses span content and site-compilation families outside FAM-S1B3TM."
+      },
+      {
+        "rank_in_bucket": 2,
+        "audit_id": "RH-FAM-02",
+        "inv_id": "INV-N55EQ7",
+        "proposed_family_id": "FAM-AWJSBW",
+        "proposed_family_title": "Phase 0 deterministic upstream audit and freshness-triage pipeline",
+        "p_top1": 0.0146,
+        "p_top2": 0.01,
+        "margin": 0.0046,
+        "cosine": 0.5993,
+        "shared_files_count": 0,
+        "high_confidence": false,
+        "grade": "SHOULD_STAY_UNGROUPED_FP",
+        "is_strict_true_fit": false,
+        "is_inclusive_fit": false,
+        "fp_mode": "correctly_rejected_below_threshold",
+        "justification": "Sub-threshold (p_top1=0.0146, NOT proposed): package-wide single-responsibility ownership rule rightly stays ungrouped; family router cleanly rejected FAM-AWJSBW."
+      },
+      {
+        "rank_in_bucket": 3,
+        "audit_id": "RH-FAM-03",
+        "inv_id": "INV-SVRW7Z",
+        "proposed_family_id": "FAM-S1B3TM",
+        "proposed_family_title": "Deterministic explainer, Concept Card and artifact schema validator suite",
+        "p_top1": 0.0042,
+        "p_top2": 0.002,
+        "margin": 0.0022,
+        "cosine": 0.5515,
+        "shared_files_count": 0,
+        "high_confidence": false,
+        "grade": "SHOULD_STAY_UNGROUPED_FP",
+        "is_strict_true_fit": false,
+        "is_inclusive_fit": false,
+        "fp_mode": "correctly_rejected_below_threshold",
+        "justification": "Sub-threshold (p_top1=0.0042, NOT proposed): Python five-band file-size gate rightly stays ungrouped; family router cleanly rejected FAM-S1B3TM."
+      },
+      {
+        "rank_in_bucket": 4,
+        "audit_id": "RH-FAM-04",
+        "inv_id": "INV-6RS2X5",
+        "proposed_family_id": "FAM-ZD4QRG",
+        "proposed_family_title": "Phase 1 deterministic Lean 4 extractor, 8-stage map and nearest-landmark DAG pipeline",
+        "p_top1": 0.002,
+        "p_top2": 0.002,
+        "margin": 0.0,
+        "cosine": 0.6934,
+        "shared_files_count": 0,
+        "high_confidence": false,
+        "grade": "SHOULD_STAY_UNGROUPED_FP",
+        "is_strict_true_fit": false,
+        "is_inclusive_fit": false,
+        "fp_mode": "correctly_rejected_below_threshold",
+        "justification": "Sub-threshold (p_top1=0.0020, NOT proposed): shared neutral markdown_mask primitive below both validate and site rightly stays ungrouped; family router cleanly rejected FAM-ZD4QRG."
+      }
+    ]
+  }
+}

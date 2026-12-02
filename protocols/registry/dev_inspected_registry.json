@@ -1,6 +1,6 @@
 {
-  "schema": "ar-dev-inspected-registry/v2",
-  "purpose": "Machine-readable registry of every commit/suite previously evaluated or inspected in DEV runs (`run001`..`run004`, `cross_repo_rh`, `clean_blind_eval`). `check_leakage_ancestry.py` FAILS CLOSED if any blind hold-out manifest includes any commit listed here.",
+  "schema": "ar-dev-inspected-registry/v3",
+  "purpose": "Machine-readable registry of every commit, suite, item, statement SHA-256, and target/minted inv_id previously evaluated or inspected in DEV runs (`run001`..`run009`, `cross_repo_rh`, `clean_blind_eval`), including all 35 permanently burned v1 hold-out items (`AR-BLIND-POST-EFC680322` [24], `RH-BLIND-POST-R18` [4], `RH-ZERO-SHOT-PRE-R18-UNSEEN` [7]). `check_leakage_ancestry.py` FAILS CLOSED on commit, statement SHA-256, item_id, and inv_id overlap (for both MINT_NEW and UPDATE_EXISTING targets) on BOTH `ar` and `rh`.",
   "ar": [
     {
       "suite": "TEMPORAL-12 / BLIND-POST-10",
@@ -26,6 +26,48 @@
       "suite": "BLIND-BUG-L78",
       "commit_sha": "934debc1a95f91928a2cc9575e6aba2f8161d37c",
       "reason": "Evaluated in run003; demoted to DEV."
+    },
+    {
+      "suite": "AR-HO-DEP-L20",
+      "suite_key": "AR-HO-DEP-L20",
+      "commit_sha": "a92ab19adcfc5aa6c23653cced3aff83759d85c3",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "reason": "Evaluated in run005..run009 (AR-BLIND-POST-EFC680322 v1 hold-out); permanently demoted to DEV."
+    },
+    {
+      "suite": "AR-HO-LRL-BUDGET",
+      "suite_key": "AR-HO-LRL-BUDGET",
+      "commit_sha": "d6893bba1be79cb436358d388dc1693ea3cc73ae",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "reason": "Evaluated in run005..run009 (AR-BLIND-POST-EFC680322 v1 hold-out); permanently demoted to DEV."
+    },
+    {
+      "suite": "AR-HO-BUG-L74",
+      "suite_key": "AR-HO-BUG-L74",
+      "commit_sha": "9ee80041a98346e4d25764d972308a33310b2a26",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "reason": "Evaluated in run005..run009 (AR-BLIND-POST-EFC680322 v1 hold-out); permanently demoted to DEV."
+    },
+    {
+      "suite": "AR-HO-DASH-START",
+      "suite_key": "AR-HO-DASH-START",
+      "commit_sha": "fce85ac439c1e7000fdaaaaeaae619dedd31a95d",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "reason": "Evaluated in run005..run009 (AR-BLIND-POST-EFC680322 v1 hold-out); permanently demoted to DEV."
+    },
+    {
+      "suite": "AR-HO-DEP-L25",
+      "suite_key": "AR-HO-DEP-L25",
+      "commit_sha": "03f25e1ce4d2f7eae597cebad3df89c67b997195",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "reason": "Evaluated in run005..run009 (AR-BLIND-POST-EFC680322 v1 hold-out); permanently demoted to DEV."
+    },
+    {
+      "suite": "AR-HO-KNO-COMPACT",
+      "suite_key": "AR-HO-KNO-COMPACT",
+      "commit_sha": "3c2a5ebb9881a2e844e858a4ede8ab85b3df3b63",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "reason": "Evaluated in run005..run009 (AR-BLIND-POST-EFC680322 v1 hold-out); permanently demoted to DEV."
     }
   ],
   "rh": [
@@ -48,7 +90,154 @@
       "suite": "RH-R20a (Leaf 14a)",
       "commit_sha": "f998b228c0f6f49987821f627916be42a1b17c8a",
       "reason": "Evaluated in run004 (`RH-R20a`, 6 items); demoted to DEV."
+    },
+    {
+      "suite": "RH-HO-L13a",
+      "suite_key": "RH-HO-L13a",
+      "commit_sha": "2aab65695b8110803499de9d491480f919859019",
+      "holdout": "RH-BLIND-POST-R18",
+      "reason": "Evaluated in run005..run009 (RH-BLIND-POST-R18 v1 hold-out); permanently demoted to DEV."
+    },
+    {
+      "suite": "RH-HO-L13b",
+      "suite_key": "RH-HO-L13b",
+      "commit_sha": "345b2d0f8d938e9636c7c6fbdd331a7d3c812553",
+      "holdout": "RH-BLIND-POST-R18",
+      "reason": "Evaluated in run005..run009 (RH-BLIND-POST-R18 v1 hold-out); permanently demoted to DEV."
+    },
+    {
+      "suite": "RH-HO-L14b1",
+      "suite_key": "RH-HO-L14b1",
+      "commit_sha": "48e365a874ed0df119d97874166dc217055c5f0a",
+      "holdout": "RH-BLIND-POST-R18",
+      "reason": "Evaluated in run005..run009 (RH-BLIND-POST-R18 v1 hold-out); permanently demoted to DEV."
+    },
+    {
+      "suite": "RH-HO-L14b2",
+      "suite_key": "RH-HO-L14b2",
+      "commit_sha": "981a07f7d89513f9d34cf1eb05172f899dddafb9",
+      "holdout": "RH-BLIND-POST-R18",
+      "reason": "Evaluated in run005..run009 (RH-BLIND-POST-R18 v1 hold-out); permanently demoted to DEV."
+    },
+    {
+      "suite": "RH-HO-R05",
+      "suite_key": "RH-HO-R05",
+      "commit_sha": "186db0e884cf2eb32d111334f1854c1182811e30",
+      "holdout": "RH-ZERO-SHOT-PRE-R18-UNSEEN",
+      "reason": "Evaluated in run005..run009 (RH-ZERO-SHOT-PRE-R18-UNSEEN v1 hold-out); permanently demoted to DEV."
+    },
+    {
+      "suite": "RH-HO-README",
+      "suite_key": "RH-HO-README",
+      "commit_sha": "703c749f22f2c1cf6277a812be2bd2da40be5a1b",
+      "holdout": "RH-ZERO-SHOT-PRE-R18-UNSEEN",
+      "reason": "Evaluated in run005..run009 (RH-ZERO-SHOT-PRE-R18-UNSEEN v1 hold-out); permanently demoted to DEV."
+    },
+    {
+      "suite": "RH-HO-FIRSTPRIN",
+      "suite_key": "RH-HO-FIRSTPRIN",
+      "commit_sha": "295b094c462a16defe04803544d24939ddd2b050",
+      "holdout": "RH-ZERO-SHOT-PRE-R18-UNSEEN",
+      "reason": "Evaluated in run005..run009 (RH-ZERO-SHOT-PRE-R18-UNSEEN v1 hold-out); permanently demoted to DEV."
+    },
+    {
+      "suite": "RH-HO-STAGE07",
+      "suite_key": "RH-HO-STAGE07",
+      "commit_sha": "d593c5d12686051c76c75d1fc1fbe1fbd0b37b88",
+      "holdout": "RH-ZERO-SHOT-PRE-R18-UNSEEN",
+      "reason": "Evaluated in run005..run009 (RH-ZERO-SHOT-PRE-R18-UNSEEN v1 hold-out); permanently demoted to DEV."
     }
+  ],
+  "ar_excluded_inv_ids": [
+    "INV-0GPNBS",
+    "INV-0SSZQM",
+    "INV-1R7N0A",
+    "INV-1ZKP4R",
+    "INV-2FMHMB",
+    "INV-310NFF",
+    "INV-32YB23",
+    "INV-3SZ4RV",
+    "INV-41H1CS",
+    "INV-45HR10",
+    "INV-4BJMGY",
+    "INV-6NJ5ZH",
+    "INV-70577K",
+    "INV-7509VZ",
+    "INV-7VSV2E",
+    "INV-7W8HBG",
+    "INV-7WZB6F",
+    "INV-7XXFM7",
+    "INV-83SQ72",
+    "INV-85VB61",
+    "INV-86H6NP",
+    "INV-8B9XTK",
+    "INV-8QBF57",
+    "INV-8SQBRK",
+    "INV-8YZEEZ",
+    "INV-A5SQPQ",
+    "INV-AADV7Q",
+    "INV-AFVK1G",
+    "INV-AG086Z",
+    "INV-B2S3J6",
+    "INV-C9JJFK",
+    "INV-CAAWDR",
+    "INV-E27J2R",
+    "INV-EE0CH3",
+    "INV-EMEW6K",
+    "INV-EQMWCB",
+    "INV-ES76S7",
+    "INV-FM7P08",
+    "INV-FRMTDQ",
+    "INV-G4CKZ7",
+    "INV-GNEXD9",
+    "INV-GV3950",
+    "INV-HFREW1",
+    "INV-JFXH4G",
+    "INV-JS6GJ7",
+    "INV-K5MG2M",
+    "INV-KTGZFV",
+    "INV-MJD5ND",
+    "INV-Q3KBXN",
+    "INV-QJTQ98",
+    "INV-QN22D9",
+    "INV-QQ8TQ7",
+    "INV-R3NNHK",
+    "INV-R5SYZY",
+    "INV-TPVGD9",
+    "INV-VGWQF7",
+    "INV-W48HES",
+    "INV-WQF7HK",
+    "INV-X3PCSC",
+    "INV-XBFEEQ",
+    "INV-XHJ6ZG",
+    "INV-XY3SMD",
+    "INV-Y212FN",
+    "INV-Y9RR2B",
+    "INV-YSQJ5K",
+    "INV-Z1KBDN",
+    "INV-ZZ9R1B"
+  ],
+  "rh_excluded_inv_ids": [
+    "INV-0SYK8A",
+    "INV-4QG397",
+    "INV-6RS2X5",
+    "INV-AWJRQ7",
+    "INV-AXWQKZ",
+    "INV-CDQEJK",
+    "INV-GXDXCT",
+    "INV-HK005W",
+    "INV-MFT343",
+    "INV-MVJ01Q",
+    "INV-MVT85F",
+    "INV-PGRGZP",
+    "INV-QDCDJD",
+    "INV-T2XTNN",
+    "INV-V207JN",
+    "INV-VAZE4Y",
+    "INV-VGNZKV",
+    "INV-Y5X0FK",
+    "INV-YAHFY5",
+    "INV-ZSMC71"
   ],
   "ar_items": [
     {
@@ -402,6 +591,462 @@
       "first_seen_run": "20261201_run003_ar_flash-lite-blind-verification",
       "first_seen_suite": "BLIND-BUG-L78",
       "first_seen_item_id": "BLIND-BUG-L78-1"
+    },
+    {
+      "inv_id": "INV-FRMTDQ",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "894bd17eeca9cd855f876208730ec7c78740f588f15e542aaf8d6794399aac9c",
+      "suite_key": "AR-HO-DEP-L20",
+      "commit_sha": "a92ab19adcfc5aa6c23653cced3aff83759d85c3",
+      "item_id": "AR-HO-DEP-L20-1",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-DEP-L20",
+      "first_seen_item_id": "AR-HO-DEP-L20-1",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-3SZ4RV",
+      "action": "MINT_NEW",
+      "statement_sha256": "7c751ca7cdd0b0d35376a9ffd7d36a1372e66cea07e0cd078ff8327686b454a8",
+      "suite_key": "AR-HO-LRL-BUDGET",
+      "commit_sha": "d6893bba1be79cb436358d388dc1693ea3cc73ae",
+      "item_id": "AR-HO-LRL-BUDGET-1",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-LRL-BUDGET",
+      "first_seen_item_id": "AR-HO-LRL-BUDGET-1",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-86H6NP",
+      "action": "MINT_NEW",
+      "statement_sha256": "0607f54f614039f8db01f60b5dcad69c2f6ed6cfb3f669bfdd2b29a23d653ab9",
+      "suite_key": "AR-HO-LRL-BUDGET",
+      "commit_sha": "d6893bba1be79cb436358d388dc1693ea3cc73ae",
+      "item_id": "AR-HO-LRL-BUDGET-2",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-LRL-BUDGET",
+      "first_seen_item_id": "AR-HO-LRL-BUDGET-2",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-8YZEEZ",
+      "action": "MINT_NEW",
+      "statement_sha256": "c090a5c7a11670627e20a43def6f679ac12ba7e8f87251d982fa208e2eeaf473",
+      "suite_key": "AR-HO-LRL-BUDGET",
+      "commit_sha": "d6893bba1be79cb436358d388dc1693ea3cc73ae",
+      "item_id": "AR-HO-LRL-BUDGET-3",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-LRL-BUDGET",
+      "first_seen_item_id": "AR-HO-LRL-BUDGET-3",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-AG086Z",
+      "action": "MINT_NEW",
+      "statement_sha256": "073d442060610546f44d429aed0a88ce15e44e390b724f2ecc331614b27aee49",
+      "suite_key": "AR-HO-LRL-BUDGET",
+      "commit_sha": "d6893bba1be79cb436358d388dc1693ea3cc73ae",
+      "item_id": "AR-HO-LRL-BUDGET-4",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-LRL-BUDGET",
+      "first_seen_item_id": "AR-HO-LRL-BUDGET-4",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-EE0CH3",
+      "action": "MINT_NEW",
+      "statement_sha256": "2ddb4b1a289a27b011969f7a1caf9e9f9b7fb4945a65bbf954b006e028c97b7c",
+      "suite_key": "AR-HO-LRL-BUDGET",
+      "commit_sha": "d6893bba1be79cb436358d388dc1693ea3cc73ae",
+      "item_id": "AR-HO-LRL-BUDGET-5",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-LRL-BUDGET",
+      "first_seen_item_id": "AR-HO-LRL-BUDGET-5",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-TPVGD9",
+      "action": "MINT_NEW",
+      "statement_sha256": "f9a0c773172347c6ed77b288f5a20895440990b6c4eeb387a6286c19c170dcc7",
+      "suite_key": "AR-HO-LRL-BUDGET",
+      "commit_sha": "d6893bba1be79cb436358d388dc1693ea3cc73ae",
+      "item_id": "AR-HO-LRL-BUDGET-6",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-LRL-BUDGET",
+      "first_seen_item_id": "AR-HO-LRL-BUDGET-6",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-WQF7HK",
+      "action": "MINT_NEW",
+      "statement_sha256": "0ddd95086dee48f3dd751474b8b581c1fad0ca215bdf3316f0f23031acb644e3",
+      "suite_key": "AR-HO-LRL-BUDGET",
+      "commit_sha": "d6893bba1be79cb436358d388dc1693ea3cc73ae",
+      "item_id": "AR-HO-LRL-BUDGET-7",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-LRL-BUDGET",
+      "first_seen_item_id": "AR-HO-LRL-BUDGET-7",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-B2S3J6",
+      "action": "MINT_NEW",
+      "statement_sha256": "e349dea517c4c25854e9f69be08494e9dfa5e5b94998fa9a1b9486a5169e27c6",
+      "suite_key": "AR-HO-BUG-L74",
+      "commit_sha": "9ee80041a98346e4d25764d972308a33310b2a26",
+      "item_id": "AR-HO-BUG-L74-1",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-BUG-L74",
+      "first_seen_item_id": "AR-HO-BUG-L74-1",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-ES76S7",
+      "action": "MINT_NEW",
+      "statement_sha256": "878d5f23693b2cf2020a7010f330426ac77b8f4bafa411df2b75c00b1e570745",
+      "suite_key": "AR-HO-BUG-L74",
+      "commit_sha": "9ee80041a98346e4d25764d972308a33310b2a26",
+      "item_id": "AR-HO-BUG-L74-2",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-BUG-L74",
+      "first_seen_item_id": "AR-HO-BUG-L74-2",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-0GPNBS",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "f029a4c3af1010a0ca208c4a161e39e495a17ed7c5082ddf1f131056b12f2583",
+      "suite_key": "AR-HO-DASH-START",
+      "commit_sha": "fce85ac439c1e7000fdaaaaeaae619dedd31a95d",
+      "item_id": "AR-HO-DASH-START-1",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-DASH-START",
+      "first_seen_item_id": "AR-HO-DASH-START-1",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-85VB61",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "0a85ee427ad9cd864514405805627c3f97e0c99f9fcc1e7fe2f8bd75134bc013",
+      "suite_key": "AR-HO-DASH-START",
+      "commit_sha": "fce85ac439c1e7000fdaaaaeaae619dedd31a95d",
+      "item_id": "AR-HO-DASH-START-2",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-DASH-START",
+      "first_seen_item_id": "AR-HO-DASH-START-2",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-EMEW6K",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "82cf65f94226fdbead71f0310376d80adf51e7a4fe45b366a223fd571ed01066",
+      "suite_key": "AR-HO-DASH-START",
+      "commit_sha": "fce85ac439c1e7000fdaaaaeaae619dedd31a95d",
+      "item_id": "AR-HO-DASH-START-3",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-DASH-START",
+      "first_seen_item_id": "AR-HO-DASH-START-3",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-HFREW1",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "4e1b57e2f99f7aac038841d06f96092269e6ca6d4bd879b4126a4e90716db209",
+      "suite_key": "AR-HO-DASH-START",
+      "commit_sha": "fce85ac439c1e7000fdaaaaeaae619dedd31a95d",
+      "item_id": "AR-HO-DASH-START-4",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-DASH-START",
+      "first_seen_item_id": "AR-HO-DASH-START-4",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-XY3SMD",
+      "action": "MINT_NEW",
+      "statement_sha256": "88a657421d511a41b1af501dcaf321d35eb24b538b833be53b37015c77da0de2",
+      "suite_key": "AR-HO-DASH-START",
+      "commit_sha": "fce85ac439c1e7000fdaaaaeaae619dedd31a95d",
+      "item_id": "AR-HO-DASH-START-5",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-DASH-START",
+      "first_seen_item_id": "AR-HO-DASH-START-5",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-Y9RR2B",
+      "action": "MINT_NEW",
+      "statement_sha256": "548c9c3981100227304cb7bb2380501a5d460c0a4213cc306224494ba20455ff",
+      "suite_key": "AR-HO-DASH-START",
+      "commit_sha": "fce85ac439c1e7000fdaaaaeaae619dedd31a95d",
+      "item_id": "AR-HO-DASH-START-6",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-DASH-START",
+      "first_seen_item_id": "AR-HO-DASH-START-6",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-310NFF",
+      "action": "MINT_NEW",
+      "statement_sha256": "ea42a229ed8e8827bb23c9d4eb96884241bc9b79eb6a5c02fceefbe5aae5927f",
+      "suite_key": "AR-HO-DEP-L25",
+      "commit_sha": "03f25e1ce4d2f7eae597cebad3df89c67b997195",
+      "item_id": "AR-HO-DEP-L25-1",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-DEP-L25",
+      "first_seen_item_id": "AR-HO-DEP-L25-1",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-32YB23",
+      "action": "MINT_NEW",
+      "statement_sha256": "e39a15fa9beca5da9d77dba451141167899ddfd9a32c3fd4eb3579bc3eede2d6",
+      "suite_key": "AR-HO-KNO-COMPACT",
+      "commit_sha": "3c2a5ebb9881a2e844e858a4ede8ab85b3df3b63",
+      "item_id": "AR-HO-KNO-COMPACT-1",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-KNO-COMPACT",
+      "first_seen_item_id": "AR-HO-KNO-COMPACT-1",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-4BJMGY",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "9ed9fbcde72f5e3af4583c84eb7dabb164d9b4c0d385d445cda1e62cd087d2b0",
+      "suite_key": "AR-HO-KNO-COMPACT",
+      "commit_sha": "3c2a5ebb9881a2e844e858a4ede8ab85b3df3b63",
+      "item_id": "AR-HO-KNO-COMPACT-2",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-KNO-COMPACT",
+      "first_seen_item_id": "AR-HO-KNO-COMPACT-2",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-7VSV2E",
+      "action": "MINT_NEW",
+      "statement_sha256": "adc95ad0c40359cc182b4998e11ffd1e332121dd1b641132d2224ab2dae735d6",
+      "suite_key": "AR-HO-KNO-COMPACT",
+      "commit_sha": "3c2a5ebb9881a2e844e858a4ede8ab85b3df3b63",
+      "item_id": "AR-HO-KNO-COMPACT-3",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-KNO-COMPACT",
+      "first_seen_item_id": "AR-HO-KNO-COMPACT-3",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-FM7P08",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "cf58960f89cd61ac35a7037e37a9812eebdbab2defff3f7a3ba65fff56029a2d",
+      "suite_key": "AR-HO-KNO-COMPACT",
+      "commit_sha": "3c2a5ebb9881a2e844e858a4ede8ab85b3df3b63",
+      "item_id": "AR-HO-KNO-COMPACT-4",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-KNO-COMPACT",
+      "first_seen_item_id": "AR-HO-KNO-COMPACT-4",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-KTGZFV",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "33984e983ad9caacd79279b91d334860398b8a0aff3bf6db124f2d479b5b672a",
+      "suite_key": "AR-HO-KNO-COMPACT",
+      "commit_sha": "3c2a5ebb9881a2e844e858a4ede8ab85b3df3b63",
+      "item_id": "AR-HO-KNO-COMPACT-5",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-KNO-COMPACT",
+      "first_seen_item_id": "AR-HO-KNO-COMPACT-5",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-XBFEEQ",
+      "action": "MINT_NEW",
+      "statement_sha256": "4445a1a7741dc344ac27f2c843ed3e354708ca2d324b7eafa526b34117aff2d5",
+      "suite_key": "AR-HO-KNO-COMPACT",
+      "commit_sha": "3c2a5ebb9881a2e844e858a4ede8ab85b3df3b63",
+      "item_id": "AR-HO-KNO-COMPACT-6",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-KNO-COMPACT",
+      "first_seen_item_id": "AR-HO-KNO-COMPACT-6",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-YSQJ5K",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "f8b94179623500ca803354c974b0fa841a56188007bbfb3be21ac654ffbbf3e7",
+      "suite_key": "AR-HO-KNO-COMPACT",
+      "commit_sha": "3c2a5ebb9881a2e844e858a4ede8ab85b3df3b63",
+      "item_id": "AR-HO-KNO-COMPACT-7",
+      "holdout": "AR-BLIND-POST-EFC680322",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "AR-HO-KNO-COMPACT",
+      "first_seen_item_id": "AR-HO-KNO-COMPACT-7",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
     }
   ],
   "rh_items": [
@@ -572,6 +1217,215 @@
       "first_seen_run": "20261201_run004_rh_flash-lite-crossrepo-clean-surface",
       "first_seen_suite": "RH-R06-Stage00",
       "first_seen_item_id": "RH-R06-Stage00-4"
+    },
+    {
+      "inv_id": "INV-VGNZKV",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "34f0b948199800e1827ec08161d9438914d5259629470077b05bb675962732ff",
+      "suite_key": "RH-HO-L13a",
+      "commit_sha": "2aab65695b8110803499de9d491480f919859019",
+      "item_id": "RH-HO-L13a-1",
+      "holdout": "RH-BLIND-POST-R18",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "RH-HO-L13a",
+      "first_seen_item_id": "RH-HO-L13a-1",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-PGRGZP",
+      "action": "MINT_NEW",
+      "statement_sha256": "8d9fa8f79a285119fe16323032715a6e5bfacb7b9f2fd5561be774ed9533f7d9",
+      "suite_key": "RH-HO-L13b",
+      "commit_sha": "345b2d0f8d938e9636c7c6fbdd331a7d3c812553",
+      "item_id": "RH-HO-L13b-1",
+      "holdout": "RH-BLIND-POST-R18",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "RH-HO-L13b",
+      "first_seen_item_id": "RH-HO-L13b-1",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-QDCDJD",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "8c5384005464715b7f74f31be9c69d6fdd4376a729be3979362cfe3c4478db32",
+      "suite_key": "RH-HO-L14b1",
+      "commit_sha": "48e365a874ed0df119d97874166dc217055c5f0a",
+      "item_id": "RH-HO-L14b1-1",
+      "holdout": "RH-BLIND-POST-R18",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "RH-HO-L14b1",
+      "first_seen_item_id": "RH-HO-L14b1-1",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-QDCDJD",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "c122cccd55b6c4575349bc8ca9f5d46975c7849d010a64e861899c3ae24d6187",
+      "suite_key": "RH-HO-L14b2",
+      "commit_sha": "981a07f7d89513f9d34cf1eb05172f899dddafb9",
+      "item_id": "RH-HO-L14b2-1",
+      "holdout": "RH-BLIND-POST-R18",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "RH-HO-L14b2",
+      "first_seen_item_id": "RH-HO-L14b2-1",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-GXDXCT",
+      "action": "MINT_NEW",
+      "statement_sha256": "89b0cfdbc60a923cf6d12186392baf7d7be17ab02d5d8fb80cf5c9d3bd2d7b96",
+      "suite_key": "RH-HO-R05",
+      "commit_sha": "186db0e884cf2eb32d111334f1854c1182811e30",
+      "item_id": "RH-HO-R05-1",
+      "holdout": "RH-ZERO-SHOT-PRE-R18-UNSEEN",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "RH-HO-R05",
+      "first_seen_item_id": "RH-HO-R05-1",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-HK005W",
+      "action": "MINT_NEW",
+      "statement_sha256": "e665b1a0cbce6f78d1023838575bb4ec7431bb21ea234e2129b5ece17e9898c4",
+      "suite_key": "RH-HO-R05",
+      "commit_sha": "186db0e884cf2eb32d111334f1854c1182811e30",
+      "item_id": "RH-HO-R05-2",
+      "holdout": "RH-ZERO-SHOT-PRE-R18-UNSEEN",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "RH-HO-R05",
+      "first_seen_item_id": "RH-HO-R05-2",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-V207JN",
+      "action": "MINT_NEW",
+      "statement_sha256": "38e190b9bb50f72ee8a9675426fb5bd569027868b0c16d362ccb5f054b432428",
+      "suite_key": "RH-HO-R05",
+      "commit_sha": "186db0e884cf2eb32d111334f1854c1182811e30",
+      "item_id": "RH-HO-R05-3",
+      "holdout": "RH-ZERO-SHOT-PRE-R18-UNSEEN",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "RH-HO-R05",
+      "first_seen_item_id": "RH-HO-R05-3",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-VGNZKV",
+      "action": "MINT_NEW",
+      "statement_sha256": "a27a799c5f71a60250b7ae6717cd5b9398fb7608b4b33b8a49101d4956bb6c16",
+      "suite_key": "RH-HO-R05",
+      "commit_sha": "186db0e884cf2eb32d111334f1854c1182811e30",
+      "item_id": "RH-HO-R05-4",
+      "holdout": "RH-ZERO-SHOT-PRE-R18-UNSEEN",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "RH-HO-R05",
+      "first_seen_item_id": "RH-HO-R05-4",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-VGNZKV",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "b5c64b77bbba8357a50f193aacc7aa3ed07a950f0cebca028d129eb838c26dd2",
+      "suite_key": "RH-HO-README",
+      "commit_sha": "703c749f22f2c1cf6277a812be2bd2da40be5a1b",
+      "item_id": "RH-HO-README-1",
+      "holdout": "RH-ZERO-SHOT-PRE-R18-UNSEEN",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "RH-HO-README",
+      "first_seen_item_id": "RH-HO-README-1",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-VGNZKV",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "e43c4a4dac48d946423f93273cd416317865a0a592d6b5424d5b9d60f1c37dde",
+      "suite_key": "RH-HO-FIRSTPRIN",
+      "commit_sha": "295b094c462a16defe04803544d24939ddd2b050",
+      "item_id": "RH-HO-FIRSTPRIN-1",
+      "holdout": "RH-ZERO-SHOT-PRE-R18-UNSEEN",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "RH-HO-FIRSTPRIN",
+      "first_seen_item_id": "RH-HO-FIRSTPRIN-1",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
+    },
+    {
+      "inv_id": "INV-VGNZKV",
+      "action": "UPDATE_EXISTING",
+      "statement_sha256": "039a9fef91763ee7530730148053ebe0ba9241d0b4f832e4d262c72b4254f803",
+      "suite_key": "RH-HO-STAGE07",
+      "commit_sha": "d593c5d12686051c76c75d1fc1fbe1fbd0b37b88",
+      "item_id": "RH-HO-STAGE07-1",
+      "holdout": "RH-ZERO-SHOT-PRE-R18-UNSEEN",
+      "first_seen_run": "20261202_run005_gate5_stage2_flash_lite",
+      "first_seen_suite": "RH-HO-STAGE07",
+      "first_seen_item_id": "RH-HO-STAGE07-1",
+      "evaluated_in_runs": [
+        "run005",
+        "run006",
+        "run007",
+        "run008",
+        "run009"
+      ]
     }
   ]
 }
