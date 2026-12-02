@@ -145,6 +145,7 @@ Every strategy and its revisions are tracked as standalone documents under [`tas
 | Path | What lives here |
 | --- | --- |
 | [`tasks/`](tasks/) | Versioned strategy plans and roadmap revisions (`001-plan-v1-…`). |
+| [`research/`](research/) | Cited 2025–2026 System-1 models, training/calibration, conformal gating, and local serving research. |
 | [`src/preflight/`](src/preflight/) | System-1 inference engines (PyTorch GPU/CPU and ONNX Runtime CPU). |
 | [`src/training/`](src/training/) | Training scripts (`DeBERTa-v3-large`, `bge-reranker-base` family router) and history miners. |
 | [`src/export/`](src/export/) | FP16 / ONNX export scripts and CPU parity + latency benchmarks. |

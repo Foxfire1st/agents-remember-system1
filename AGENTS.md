@@ -75,7 +75,8 @@ An independent cold review + a clean blind re-run exposed **10 concrete failures
 6. **Archive Reviews in `reviews/`:**
    - Keep all external and peer-Architect reviews organized under `reviews/`:
      - `reviews/runs/roundN/<reviewer>.md` (e.g., `grok.md`)
-     - `reviews/feedback/roundN/<seat>.md` (e.g., `opus.md`, `deepseek.md`, `riemann.md`, `neon.md`)
+     - `reviews/code/roundN/<seat>.md` (e.g., `opus.md`, `deepseek.md`, `riemann.md`, `neon.md`)
+     - `reviews/documentation/roundN/<seat>.md` (documentation / README review rounds)
      - `reviews/datasets/dataset_v4/roundN/<seat>.md` (dataset relabeling audit rounds until all seats are `SATISFIED`).
 7. **No Local Home Paths in Tracked Files (Prefer Repo- & Sibling-Relative Paths):**
    - Never commit hardcoded local user home paths (`/home/<user>/` or `/Users/<user>/`) in code, configs, manifests, logs, or docs.
@@ -89,6 +90,7 @@ An independent cold review + a clean blind re-run exposed **10 concrete failures
 Every file inside `~/projects/agents-remember-system1/` belongs in one clear home:
 
 - `tasks/` — versioned strategy plans & revisions (`NNN-plan-vM-<slug>.md`)
+- `research/` — cited System-1 literature surveys, model matrices, calibration & tooling playbooks
 - `src/preflight/` — active System-1 inference engines (`curator_preflight_v41.py`, `curator_preflight_v2.py`, `curator_preflight_onnx.py`)
 - `src/training/` — active model training & data-mining code
 - `src/export/` — model export (`fp16`, ONNX) & CPU/GPU hardware benchmarks
@@ -96,7 +98,7 @@ Every file inside `~/projects/agents-remember-system1/` belongs in one clear hom
 - `protocols/` — repeatable Markdown evaluation protocols (`protocol_ar.md`, `protocol_rh.md`)
 - `datasets/` — versioned immutable datasets (`dataset_v3/`, `dataset_v4/`, `holdouts/`)
 - `runs/` — isolated immutable A/B experiment folders (`YYYYMMDD_runNNN_<repo>_<slug>/`)
-- `reviews/` — external & peer-Architect reviews (`runs/roundN/`, `feedback/roundN/`, `datasets/<ver>/roundN/`)
+- `reviews/` — external & peer-Architect reviews (`runs/roundN/`, `code/roundN/`, `documentation/roundN/`, `datasets/<ver>/`)
 - `reports/` — standalone model training (`reports/training/`) & hardware benchmark (`reports/benchmarks/`) reports
 - `models/`, `models_export/`, `cache/` — heavy weights, exports, & `.npz` caches (gitignored)
 - `archive/` — superseded early Phase A/B/C harnesses, old scripts, & early scratchpads (never mixed with active runs)

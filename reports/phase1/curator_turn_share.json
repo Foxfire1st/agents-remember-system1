@@ -1,0 +1,1510 @@
+{
+  "schema": "ar-curator-turn-share/v1",
+  "generated_at_utc": "2026-12-02T09:13:18Z",
+  "generator": "src/eval/measure_curator_turn_share.py",
+  "read_only_sources": {
+    "coordination_mcp_logs": "../ar-coordination/logs/mcp",
+    "surviving_worktree_mcp_logs": "../ar-coordination/worktrees",
+    "memory_repos": [
+      "../ar-coordination/memory-repos/ar-agents-remember",
+      "../ar-coordination/memory-repos/ar-rh-proof-skeleton"
+    ],
+    "run009": "runs/20261202_run009_s1_isolated_telemetry_hydrogen",
+    "clean_blind_eval": "archive/clean_blind_eval"
+  },
+  "observability_audit": [
+    {
+      "dimension": "Production Curator seat count, harnesses/models, and active->retire wall duration",
+      "status": "DIRECTLY_OBSERVED",
+      "evidence": "../ar-coordination/logs/mcp/ar-tools-2026-11-18..12-02.jsonl (186 launches, 101 active->retire)"
+    },
+    {
+      "dimension": "Production Curator exact active->handover duration (excluding post-handover idle wait)",
+      "status": "DIRECTLY_OBSERVED",
+      "evidence": "Cross-join of role_start/role_start_set requestId to knowledge/history/*.json review.handedOverBy (n=94 leaves)"
+    },
+    {
+      "dimension": "Per-leaf curated claims (invariants minted/updated, families, dependents, onboarding files)",
+      "status": "DIRECTLY_OBSERVED",
+      "evidence": "git log --no-merges across ar-agents-remember & ar-rh-proof-skeleton (166 MCP-window commits; 1,430 all-time)"
+    },
+    {
+      "dimension": "Per-leaf Curator decision-row mix (collision/family vs code hunks, onboarding, anchors)",
+      "status": "DIRECTLY_OBSERVED",
+      "evidence": "knowledge/history/*.json across 359 normal leaves (41,620 Curator decision rows)"
+    },
+    {
+      "dimension": "Production Curator per-leaf MCP tool counts, execution wall time, and answer tokens",
+      "status": "PARTIAL_SAMPLE (n=2)",
+      "evidence": "Only 2 active/uncleaned worktrees retain logs/ar-tools-*.jsonl (120 calls); ~184 other worktree logs deleted on cleanup"
+    },
+    {
+      "dimension": "Decision-only harness tool breakdown, tokens, and cold-start vs leaf-batched amortization",
+      "status": "DIRECTLY_OBSERVED",
+      "evidence": "run009 (210 raw_streams) + archive/clean_blind_eval (8 DeepSeek streams + 20 Gemini runs)"
+    },
+    {
+      "dimension": "Production Curator native harness tool traces (read_file, grep, git diff, file edits)",
+      "status": "UNOBSERVABLE_IN_PRODUCTION_LOGS",
+      "evidence": "Not persisted in ../ar-coordination/; lives only in ephemeral Codex/AGY/Hermes/Claude runtime sessions"
+    },
+    {
+      "dimension": "Production Curator true LLM token split (collision search vs code diff vs onboarding drafting)",
+      "status": "UNOBSERVABLE_IN_PRODUCTION_LOGS (EMPIRICALLY_BOUNDED)",
+      "evidence": "No production Curator LLM token logs exist; bounded at 10% / 20% / 35% from 4 converging observed signals"
+    }
+  ],
+  "coordination_mcp_and_handovers": {
+    "log_window": {
+      "first_file": "ar-tools-2026-11-18.jsonl",
+      "last_file": "ar-tools-2026-12-02.jsonl",
+      "n_daily_files": 15,
+      "total_mcp_records": 20964,
+      "caller_roles": {
+        "manager": 13338,
+        "architect": 4298,
+        "investigator": 3290,
+        "None": 38
+      },
+      "curator_caller_calls_in_coordination_mcp": 0
+    },
+    "curator_seats": {
+      "total_launched_ok": 186,
+      "from_role_start_ok": 122,
+      "from_role_start_attempts": 147,
+      "from_role_start_set_ok": 64,
+      "retire_child_curator_attempts": 115,
+      "retire_child_curator_ok": 111,
+      "matched_start_to_retire": 109,
+      "retired_held_without_activation": 8,
+      "role_messages_targeting_curators": 1106,
+      "by_repo": {
+        "agents-remember": 161,
+        "rh-proof-skeleton": 25
+      },
+      "by_harness": {
+        "unspecified": 64,
+        "codex": 41,
+        "antigravity-acp": 36,
+        "hermes": 35,
+        "claude": 10
+      },
+      "by_model": {
+        "unspecified": 84,
+        "gpt-6.2-sol": 40,
+        "gemini-4-neon-high": 36,
+        "opencode-go:deepseek-v4.1-flash": 17,
+        "deepseek:deepseek-flash": 5,
+        "claude-opus-5-5": 4
+      },
+      "by_effort": {
+        "unspecified": 99,
+        "high": 86,
+        "xhigh": 1
+      }
+    },
+    "durations_active_to_retire_min": {
+      "all_active_seats": {
+        "n": 101,
+        "min": 13.01,
+        "p10": 30.53,
+        "p25": 63.48,
+        "median": 128.91,
+        "mean": 329.53,
+        "p75": 315.03,
+        "p90": 757.17,
+        "max": 7622.8
+      },
+      "role_start_direct": {
+        "n": 62,
+        "min": 13.01,
+        "p10": 20.94,
+        "p25": 55.0,
+        "median": 99.17,
+        "mean": 228.6,
+        "p75": 237.75,
+        "p90": 619.6,
+        "max": 1725.61
+      },
+      "role_start_set_active_from_first_msg": {
+        "n": 39,
+        "min": 17.08,
+        "p10": 52.3,
+        "p25": 89.48,
+        "median": 208.47,
+        "mean": 489.99,
+        "p75": 436.52,
+        "p90": 773.03,
+        "max": 7622.8
+      },
+      "role_start_set_incl_held_wait": {
+        "n": 47,
+        "min": 1.77,
+        "p10": 71.97,
+        "p25": 130.16,
+        "median": 272.24,
+        "mean": 534.33,
+        "p75": 533.42,
+        "p90": 891.17,
+        "max": 7695.61
+      },
+      "single_pass_le_1_followup": {
+        "n": 36,
+        "min": 13.01,
+        "p10": 18.31,
+        "p25": 34.68,
+        "median": 60.37,
+        "mean": 290.56,
+        "p75": 91.55,
+        "p90": 128.91,
+        "max": 7622.8
+      },
+      "multi_round_ge_2_followups": {
+        "n": 65,
+        "min": 18.42,
+        "p10": 79.5,
+        "p25": 123.39,
+        "median": 230.56,
+        "mean": 351.12,
+        "p75": 451.63,
+        "p90": 826.91,
+        "max": 1725.61
+      },
+      "followup_msgs_per_active_retired_seat": {
+        "n": 101,
+        "min": 0.0,
+        "p10": 0.0,
+        "p25": 1.0,
+        "median": 4.0,
+        "mean": 4.83,
+        "p75": 7.0,
+        "p90": 13.0,
+        "max": 24.0
+      }
+    },
+    "durations_active_to_handover_min": {
+      "total_stamped_history_leaves": 100,
+      "matched_positive_leaves": 94,
+      "all_leaves": {
+        "n": 94,
+        "min": 10.14,
+        "p10": 28.16,
+        "p25": 58.3,
+        "median": 102.19,
+        "mean": 205.65,
+        "p75": 249.81,
+        "p90": 465.77,
+        "max": 1633.35
+      },
+      "ar_agents_remember": {
+        "n": 81,
+        "min": 14.06,
+        "p10": 48.75,
+        "p25": 75.0,
+        "median": 141.68,
+        "mean": 233.59,
+        "p75": 294.47,
+        "p90": 467.33,
+        "max": 1633.35
+      },
+      "ar_rh_proof_skeleton": {
+        "n": 13,
+        "min": 10.14,
+        "p10": 13.12,
+        "p25": 17.66,
+        "median": 28.74,
+        "mean": 31.58,
+        "p75": 44.43,
+        "p90": 58.3,
+        "max": 65.08
+      },
+      "pure_single_pass_0_followups": {
+        "n": 16,
+        "min": 15.95,
+        "p10": 17.66,
+        "p25": 30.12,
+        "median": 60.34,
+        "mean": 58.21,
+        "p75": 76.31,
+        "p90": 94.33,
+        "max": 129.38
+      },
+      "multi_round_ge_1_followup": {
+        "n": 78,
+        "min": 10.14,
+        "p10": 28.87,
+        "p25": 65.08,
+        "median": 153.59,
+        "mean": 235.89,
+        "p75": 300.67,
+        "p90": 507.93,
+        "max": 1633.35
+      },
+      "handover_to_retire_ratio": {
+        "n": 68,
+        "min": 0.13,
+        "p10": 0.532,
+        "p25": 0.767,
+        "median": 0.851,
+        "mean": 0.798,
+        "p75": 0.925,
+        "p90": 0.958,
+        "max": 0.98
+      }
+    }
+  },
+  "surviving_worktree_mcp_traces": {
+    "survivorship_caveat": "Per-leaf Curator MCP logs live inside each leaf worktree and are deleted on worktree cleanup. Only 2 active/uncleaned worktrees retain Curator MCP logs (120 calls total). Native harness tool calls (file reads/edits, grep, git diff) and LLM token usage are not recorded in ar-tools logs.",
+    "surviving_worktree_log_files": [
+      "../ar-coordination/worktrees/agents-remember/01_a-package-map-that-gives-every-module-fb549b4020-ar/logs/ar-tools-2026-11-20.jsonl",
+      "../ar-coordination/worktrees/agents-remember/01_a-package-map-that-gives-every-module-fb549b4020-ar/logs/ar-tools-2026-11-21.jsonl",
+      "../ar-coordination/worktrees/agents-remember/30_tests-that-fail-by-timing-or-by-setting-are-made-reliable-ar/logs/ar-tools-2026-11-23.jsonl",
+      "../ar-coordination/worktrees/agents-remember/30_tests-that-fail-by-timing-or-by-setting-are-made-reliable-ar/logs/ar-tools-2026-11-24.jsonl",
+      "../ar-coordination/worktrees/agents-remember/30_tests-that-fail-by-timing-or-by-setting-are-made-reliable-ar/logs/ar-tools-2026-11-25.jsonl",
+      "../ar-coordination/worktrees/agents-remember/30_tests-that-fail-by-timing-or-by-setting-are-made-reliable-ar/logs/ar-tools-2026-11-27.jsonl",
+      "../ar-coordination/worktrees/agents-remember/30_tests-that-fail-by-timing-or-by-setting-are-made-reliable-ar/logs/ar-tools-2026-11-28.jsonl",
+      "../ar-coordination/worktrees/agents-remember/45_the-settings-reference-tells-each-ha-l45-ar/logs/ar-tools-2026-11-25.jsonl"
+    ],
+    "total_worktree_mcp_records_all_roles": 1099,
+    "worktree_mcp_roles": {
+      "worker": 875,
+      "curator": 120,
+      "reviewer": 104
+    },
+    "n_curator_sessions": 2,
+    "sessions": [
+      {
+        "worktree": "30_tests-that-fail-by-timing-or-by-setting-are-made-reliable-ar",
+        "agent_id_prefix": "bd35f0fe",
+        "first_call_utc": "2026-11-28T10:54:15.942803+00:00",
+        "last_call_utc": "2026-11-28T13:06:18.328219+00:00",
+        "span_sec": 7922.4,
+        "span_min": 132.04,
+        "total_mcp_calls": 90,
+        "total_mcp_exec_sec": 1950.9,
+        "total_mcp_exec_pct_of_span": 24.62,
+        "unlogged_native_and_wait_sec": 5971.5,
+        "unlogged_native_and_wait_pct_of_span": 75.38,
+        "total_mcp_answer_tokens": 41397,
+        "knowledge_read_views": {},
+        "category_summary": {
+          "collision_and_kb_lookup": {
+            "calls": 0,
+            "pct_of_mcp_calls": 0.0,
+            "exec_sec": 0,
+            "pct_of_span": 0.0,
+            "answer_tokens": 0,
+            "pct_of_mcp_answer_tokens": 0.0
+          },
+          "verification_anchoring_and_writes": {
+            "calls": 68,
+            "pct_of_mcp_calls": 75.56,
+            "exec_sec": 1933.87,
+            "pct_of_span": 24.41,
+            "answer_tokens": 34338,
+            "pct_of_mcp_answer_tokens": 82.95
+          },
+          "session_setup_and_messaging": {
+            "calls": 22,
+            "pct_of_mcp_calls": 24.44,
+            "exec_sec": 16.99,
+            "pct_of_span": 0.21,
+            "answer_tokens": 7059,
+            "pct_of_mcp_answer_tokens": 17.05
+          }
+        },
+        "tools": {
+          "memory_quality_check": {
+            "calls": 14,
+            "ok": 6,
+            "exec_sec": 1284.2,
+            "answer_tokens": 10149,
+            "category": "verification_anchoring_and_writes",
+            "pct_of_span": 16.21
+          },
+          "knowledge_write": {
+            "calls": 15,
+            "ok": 11,
+            "exec_sec": 511.1,
+            "answer_tokens": 11175,
+            "category": "verification_anchoring_and_writes",
+            "pct_of_span": 6.45
+          },
+          "citation_fix": {
+            "calls": 17,
+            "ok": 17,
+            "exec_sec": 127.48,
+            "answer_tokens": 1831,
+            "category": "verification_anchoring_and_writes",
+            "pct_of_span": 1.61
+          },
+          "role_message": {
+            "calls": 18,
+            "ok": 13,
+            "exec_sec": 14.95,
+            "answer_tokens": 5500,
+            "category": "session_setup_and_messaging",
+            "pct_of_span": 0.19
+          },
+          "curator_coherence": {
+            "calls": 18,
+            "ok": 16,
+            "exec_sec": 6.75,
+            "answer_tokens": 10499,
+            "category": "verification_anchoring_and_writes",
+            "pct_of_span": 0.09
+          },
+          "route_index_refresh": {
+            "calls": 4,
+            "ok": 4,
+            "exec_sec": 4.33,
+            "answer_tokens": 684,
+            "category": "verification_anchoring_and_writes",
+            "pct_of_span": 0.05
+          },
+          "server_info": {
+            "calls": 1,
+            "ok": 1,
+            "exec_sec": 1.18,
+            "answer_tokens": 337,
+            "category": "session_setup_and_messaging",
+            "pct_of_span": 0.01
+          },
+          "read_ar_files": {
+            "calls": 1,
+            "ok": 1,
+            "exec_sec": 0.8,
+            "answer_tokens": 937,
+            "category": "session_setup_and_messaging",
+            "pct_of_span": 0.01
+          },
+          "worktree_status": {
+            "calls": 2,
+            "ok": 1,
+            "exec_sec": 0.07,
+            "answer_tokens": 285,
+            "category": "session_setup_and_messaging",
+            "pct_of_span": 0.0
+          }
+        }
+      },
+      {
+        "worktree": "45_the-settings-reference-tells-each-ha-l45-ar",
+        "agent_id_prefix": "b39e12e5",
+        "first_call_utc": "2026-11-25T10:37:58.982099+00:00",
+        "last_call_utc": "2026-11-25T10:55:15.450478+00:00",
+        "span_sec": 1036.5,
+        "span_min": 17.27,
+        "total_mcp_calls": 30,
+        "total_mcp_exec_sec": 425.2,
+        "total_mcp_exec_pct_of_span": 41.02,
+        "unlogged_native_and_wait_sec": 611.3,
+        "unlogged_native_and_wait_pct_of_span": 58.98,
+        "total_mcp_answer_tokens": 21492,
+        "knowledge_read_views": {
+          "dependent": 4,
+          "source_context": 3,
+          "record": 2
+        },
+        "category_summary": {
+          "collision_and_kb_lookup": {
+            "calls": 9,
+            "pct_of_mcp_calls": 30.0,
+            "exec_sec": 11.95,
+            "pct_of_span": 1.15,
+            "answer_tokens": 13673,
+            "pct_of_mcp_answer_tokens": 63.62
+          },
+          "verification_anchoring_and_writes": {
+            "calls": 13,
+            "pct_of_mcp_calls": 43.33,
+            "exec_sec": 408.79,
+            "pct_of_span": 39.44,
+            "answer_tokens": 5328,
+            "pct_of_mcp_answer_tokens": 24.79
+          },
+          "session_setup_and_messaging": {
+            "calls": 8,
+            "pct_of_mcp_calls": 26.67,
+            "exec_sec": 4.42,
+            "pct_of_span": 0.43,
+            "answer_tokens": 2491,
+            "pct_of_mcp_answer_tokens": 11.59
+          }
+        },
+        "tools": {
+          "memory_quality_check": {
+            "calls": 3,
+            "ok": 1,
+            "exec_sec": 227.11,
+            "answer_tokens": 1691,
+            "category": "verification_anchoring_and_writes",
+            "pct_of_span": 21.91
+          },
+          "knowledge_integrity_check": {
+            "calls": 3,
+            "ok": 3,
+            "exec_sec": 117.66,
+            "answer_tokens": 975,
+            "category": "verification_anchoring_and_writes",
+            "pct_of_span": 11.35
+          },
+          "knowledge_write": {
+            "calls": 2,
+            "ok": 2,
+            "exec_sec": 62.03,
+            "answer_tokens": 722,
+            "category": "verification_anchoring_and_writes",
+            "pct_of_span": 5.98
+          },
+          "knowledge_read": {
+            "calls": 9,
+            "ok": 9,
+            "exec_sec": 11.95,
+            "answer_tokens": 13673,
+            "category": "collision_and_kb_lookup",
+            "pct_of_span": 1.15
+          },
+          "role_message": {
+            "calls": 2,
+            "ok": 2,
+            "exec_sec": 1.98,
+            "answer_tokens": 612,
+            "category": "session_setup_and_messaging",
+            "pct_of_span": 0.19
+          },
+          "server_info": {
+            "calls": 1,
+            "ok": 1,
+            "exec_sec": 1.97,
+            "answer_tokens": 381,
+            "category": "session_setup_and_messaging",
+            "pct_of_span": 0.19
+          },
+          "citation_fix": {
+            "calls": 2,
+            "ok": 2,
+            "exec_sec": 1.07,
+            "answer_tokens": 205,
+            "category": "verification_anchoring_and_writes",
+            "pct_of_span": 0.1
+          },
+          "curator_coherence": {
+            "calls": 3,
+            "ok": 3,
+            "exec_sec": 0.91,
+            "answer_tokens": 1735,
+            "category": "verification_anchoring_and_writes",
+            "pct_of_span": 0.09
+          },
+          "worktree_status": {
+            "calls": 2,
+            "ok": 2,
+            "exec_sec": 0.16,
+            "answer_tokens": 495,
+            "category": "session_setup_and_messaging",
+            "pct_of_span": 0.02
+          },
+          "context_packet": {
+            "calls": 1,
+            "ok": 1,
+            "exec_sec": 0.12,
+            "answer_tokens": 318,
+            "category": "session_setup_and_messaging",
+            "pct_of_span": 0.01
+          },
+          "read_ar_files": {
+            "calls": 1,
+            "ok": 1,
+            "exec_sec": 0.12,
+            "answer_tokens": 246,
+            "category": "session_setup_and_messaging",
+            "pct_of_span": 0.01
+          },
+          "knowledge_diff": {
+            "calls": 1,
+            "ok": 1,
+            "exec_sec": 0.07,
+            "answer_tokens": 439,
+            "category": "session_setup_and_messaging",
+            "pct_of_span": 0.01
+          }
+        }
+      }
+    ],
+    "archived_paseo_curator_messages": {
+      "source_dir": "../ar-coordination/notes/reports/paseo-native-executions/curator/messages",
+      "n_messages": 51,
+      "date_range": [
+        "20261017",
+        "20261128"
+      ],
+      "keyword_presence_count": {
+        "stale": 22,
+        "mqc": 15,
+        "records": 14,
+        "coherence": 10,
+        "onboarding": 8,
+        "impact": 7,
+        "dependents": 7,
+        "kic": 7,
+        "families": 6,
+        "citation": 5,
+        "knowledge_write": 5,
+        "search": 5,
+        "invariants": 4,
+        "re-anchor": 2
+      }
+    }
+  },
+  "memory_git_and_history": {
+    "ar-agents-remember": {
+      "total_non_merge_commits": 2437,
+      "bulk_commits_excluded": [
+        {
+          "sha": "ca6af91c1",
+          "date": "2026-11-26",
+          "inv_added": 1,
+          "inv_modified": 1356,
+          "subject": "memory: convert existing memory to product states and writer stamps (261112-KNO-L6)"
+        },
+        {
+          "sha": "709e8e95b",
+          "date": "2026-11-10",
+          "inv_added": 29,
+          "inv_modified": 97,
+          "subject": "260928-MIK-L84: curate onboarding, knowledge and leaf history for installed copies"
+        }
+      ],
+      "git_commits_all_time": {
+        "n_commits": 1408,
+        "n_commits_with_invariants": 250,
+        "n_commits_zero_invariants": 1158,
+        "zero_invariant_commit_pct": 82.2,
+        "invariants_total": 2370,
+        "invariants_added_mint": 1627,
+        "invariants_modified_update": 739,
+        "invariants_deleted": 4,
+        "mint_share_pct": 68.6,
+        "update_share_pct": 31.2,
+        "invariants_per_curation_commit": {
+          "n": 1408,
+          "min": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "mean": 1.68,
+          "p75": 0.0,
+          "p90": 5.0,
+          "max": 95.0
+        },
+        "invariants_per_inv_touching_commit": {
+          "n": 250,
+          "min": 1.0,
+          "p10": 1.0,
+          "p25": 3.0,
+          "median": 6.0,
+          "mean": 9.48,
+          "p75": 11.0,
+          "p90": 21.0,
+          "max": 95.0
+        },
+        "families_per_commit_mean": 0.22,
+        "dependents_per_commit_mean": 0.89,
+        "onboarding_md_per_commit": {
+          "n": 1408,
+          "min": 0.0,
+          "p10": 2.0,
+          "p25": 6.0,
+          "median": 19.0,
+          "mean": 52.47,
+          "p75": 46.0,
+          "p90": 115.0,
+          "max": 2809.0
+        },
+        "onboarding_json_per_commit": {
+          "n": 1408,
+          "min": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "median": 3.0,
+          "mean": 28.64,
+          "p75": 10.0,
+          "p90": 71.0,
+          "max": 2724.0
+        }
+      },
+      "git_commits_mcp_window": {
+        "n_commits": 144,
+        "n_commits_with_invariants": 107,
+        "n_commits_zero_invariants": 37,
+        "zero_invariant_commit_pct": 25.7,
+        "invariants_total": 635,
+        "invariants_added_mint": 395,
+        "invariants_modified_update": 240,
+        "invariants_deleted": 0,
+        "mint_share_pct": 62.2,
+        "update_share_pct": 37.8,
+        "invariants_per_curation_commit": {
+          "n": 144,
+          "min": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "median": 3.0,
+          "mean": 4.41,
+          "p75": 6.0,
+          "p90": 9.0,
+          "max": 40.0
+        },
+        "invariants_per_inv_touching_commit": {
+          "n": 107,
+          "min": 1.0,
+          "p10": 1.0,
+          "p25": 2.0,
+          "median": 5.0,
+          "mean": 5.93,
+          "p75": 8.0,
+          "p90": 10.0,
+          "max": 40.0
+        },
+        "families_per_commit_mean": 0.53,
+        "dependents_per_commit_mean": 7.44,
+        "onboarding_md_per_commit": {
+          "n": 144,
+          "min": 0.0,
+          "p10": 0.0,
+          "p25": 4.0,
+          "median": 16.0,
+          "mean": 37.08,
+          "p75": 41.0,
+          "p90": 85.0,
+          "max": 390.0
+        },
+        "onboarding_json_per_commit": {
+          "n": 144,
+          "min": 0.0,
+          "p10": 2.0,
+          "p25": 15.0,
+          "median": 96.0,
+          "mean": 99.64,
+          "p75": 136.0,
+          "p90": 203.0,
+          "max": 673.0
+        }
+      },
+      "history_files_excluded": [
+        {
+          "file": "260928-MIK-L84.json",
+          "inv_rows": 222,
+          "total_rows": 1175
+        },
+        {
+          "file": "261112-KNO-L6.json",
+          "inv_rows": 1357,
+          "total_rows": 1799
+        }
+      ],
+      "history_rows_all_time": {
+        "n_leaves": 337,
+        "total_rows": 41167,
+        "rows_per_leaf_mean": 122.2,
+        "collision_and_family_rows_strict": 6336,
+        "collision_and_family_share_strict_pct": 15.39,
+        "collision_and_family_plus_moved_rows": 8649,
+        "collision_and_family_plus_moved_pct": 21.01,
+        "non_collision_rows": 34831,
+        "non_collision_share_pct": 84.61,
+        "by_bucket": {
+          "onboarding": {
+            "count": 16382,
+            "pct": 39.79
+          },
+          "code_hunk_evaluated": {
+            "count": 14295,
+            "pct": 34.72
+          },
+          "inv_no_impact": {
+            "count": 2842,
+            "pct": 6.9
+          },
+          "inv_moved_anchor": {
+            "count": 2313,
+            "pct": 5.62
+          },
+          "fam_checked_unchanged": {
+            "count": 1873,
+            "pct": 4.55
+          },
+          "inv_mutated": {
+            "count": 1371,
+            "pct": 3.33
+          },
+          "dependent": {
+            "count": 1313,
+            "pct": 3.19
+          },
+          "weakness_or_other": {
+            "count": 377,
+            "pct": 0.92
+          },
+          "fam_mutated": {
+            "count": 250,
+            "pct": 0.61
+          },
+          "decision": {
+            "count": 151,
+            "pct": 0.37
+          }
+        }
+      },
+      "history_rows_mcp_window_stamped": {
+        "n_leaves": 82,
+        "total_rows": 8824,
+        "rows_per_leaf_mean": 107.6,
+        "collision_and_family_rows_strict": 1126,
+        "collision_and_family_share_strict_pct": 12.76,
+        "collision_and_family_plus_moved_rows": 2563,
+        "collision_and_family_plus_moved_pct": 29.05,
+        "non_collision_rows": 7698,
+        "non_collision_share_pct": 87.24,
+        "by_bucket": {
+          "onboarding": {
+            "count": 2974,
+            "pct": 33.7
+          },
+          "code_hunk_evaluated": {
+            "count": 2422,
+            "pct": 27.45
+          },
+          "inv_moved_anchor": {
+            "count": 1437,
+            "pct": 16.29
+          },
+          "dependent": {
+            "count": 716,
+            "pct": 8.11
+          },
+          "fam_checked_unchanged": {
+            "count": 561,
+            "pct": 6.36
+          },
+          "inv_no_impact": {
+            "count": 326,
+            "pct": 3.69
+          },
+          "inv_mutated": {
+            "count": 202,
+            "pct": 2.29
+          },
+          "weakness_or_other": {
+            "count": 95,
+            "pct": 1.08
+          },
+          "decision": {
+            "count": 54,
+            "pct": 0.61
+          },
+          "fam_mutated": {
+            "count": 37,
+            "pct": 0.42
+          }
+        }
+      }
+    },
+    "ar-rh-proof-skeleton": {
+      "total_non_merge_commits": 24,
+      "bulk_commits_excluded": [],
+      "git_commits_all_time": {
+        "n_commits": 22,
+        "n_commits_with_invariants": 16,
+        "n_commits_zero_invariants": 6,
+        "zero_invariant_commit_pct": 27.3,
+        "invariants_total": 58,
+        "invariants_added_mint": 31,
+        "invariants_modified_update": 27,
+        "invariants_deleted": 0,
+        "mint_share_pct": 53.4,
+        "update_share_pct": 46.6,
+        "invariants_per_curation_commit": {
+          "n": 22,
+          "min": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "median": 1.0,
+          "mean": 2.64,
+          "p75": 5.0,
+          "p90": 6.0,
+          "max": 11.0
+        },
+        "invariants_per_inv_touching_commit": {
+          "n": 16,
+          "min": 1.0,
+          "p10": 1.0,
+          "p25": 1.0,
+          "median": 3.0,
+          "mean": 3.62,
+          "p75": 5.0,
+          "p90": 8.0,
+          "max": 11.0
+        },
+        "families_per_commit_mean": 0.64,
+        "dependents_per_commit_mean": 0.14,
+        "onboarding_md_per_commit": {
+          "n": 22,
+          "min": 1.0,
+          "p10": 1.0,
+          "p25": 2.0,
+          "median": 2.0,
+          "mean": 10.0,
+          "p75": 17.0,
+          "p90": 19.0,
+          "max": 58.0
+        },
+        "onboarding_json_per_commit": {
+          "n": 22,
+          "min": 1.0,
+          "p10": 1.0,
+          "p25": 2.0,
+          "median": 3.5,
+          "mean": 10.18,
+          "p75": 16.0,
+          "p90": 20.0,
+          "max": 53.0
+        }
+      },
+      "git_commits_mcp_window": {
+        "n_commits": 22,
+        "n_commits_with_invariants": 16,
+        "n_commits_zero_invariants": 6,
+        "zero_invariant_commit_pct": 27.3,
+        "invariants_total": 58,
+        "invariants_added_mint": 31,
+        "invariants_modified_update": 27,
+        "invariants_deleted": 0,
+        "mint_share_pct": 53.4,
+        "update_share_pct": 46.6,
+        "invariants_per_curation_commit": {
+          "n": 22,
+          "min": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "median": 1.0,
+          "mean": 2.64,
+          "p75": 5.0,
+          "p90": 6.0,
+          "max": 11.0
+        },
+        "invariants_per_inv_touching_commit": {
+          "n": 16,
+          "min": 1.0,
+          "p10": 1.0,
+          "p25": 1.0,
+          "median": 3.0,
+          "mean": 3.62,
+          "p75": 5.0,
+          "p90": 8.0,
+          "max": 11.0
+        },
+        "families_per_commit_mean": 0.64,
+        "dependents_per_commit_mean": 0.14,
+        "onboarding_md_per_commit": {
+          "n": 22,
+          "min": 1.0,
+          "p10": 1.0,
+          "p25": 2.0,
+          "median": 2.0,
+          "mean": 10.0,
+          "p75": 17.0,
+          "p90": 19.0,
+          "max": 58.0
+        },
+        "onboarding_json_per_commit": {
+          "n": 22,
+          "min": 1.0,
+          "p10": 1.0,
+          "p25": 2.0,
+          "median": 3.5,
+          "mean": 10.18,
+          "p75": 16.0,
+          "p90": 20.0,
+          "max": 53.0
+        }
+      },
+      "history_files_excluded": [],
+      "history_rows_all_time": {
+        "n_leaves": 22,
+        "total_rows": 453,
+        "rows_per_leaf_mean": 20.6,
+        "collision_and_family_rows_strict": 67,
+        "collision_and_family_share_strict_pct": 14.79,
+        "collision_and_family_plus_moved_rows": 92,
+        "collision_and_family_plus_moved_pct": 20.31,
+        "non_collision_rows": 386,
+        "non_collision_share_pct": 85.21,
+        "by_bucket": {
+          "onboarding": {
+            "count": 240,
+            "pct": 52.98
+          },
+          "code_hunk_evaluated": {
+            "count": 94,
+            "pct": 20.75
+          },
+          "inv_mutated": {
+            "count": 30,
+            "pct": 6.62
+          },
+          "fam_checked_unchanged": {
+            "count": 27,
+            "pct": 5.96
+          },
+          "decision": {
+            "count": 25,
+            "pct": 5.52
+          },
+          "inv_moved_anchor": {
+            "count": 25,
+            "pct": 5.52
+          },
+          "fam_mutated": {
+            "count": 10,
+            "pct": 2.21
+          },
+          "dependent": {
+            "count": 2,
+            "pct": 0.44
+          }
+        }
+      },
+      "history_rows_mcp_window_stamped": {
+        "n_leaves": 17,
+        "total_rows": 415,
+        "rows_per_leaf_mean": 24.4,
+        "collision_and_family_rows_strict": 59,
+        "collision_and_family_share_strict_pct": 14.22,
+        "collision_and_family_plus_moved_rows": 78,
+        "collision_and_family_plus_moved_pct": 18.8,
+        "non_collision_rows": 356,
+        "non_collision_share_pct": 85.78,
+        "by_bucket": {
+          "onboarding": {
+            "count": 222,
+            "pct": 53.49
+          },
+          "code_hunk_evaluated": {
+            "count": 94,
+            "pct": 22.65
+          },
+          "inv_mutated": {
+            "count": 29,
+            "pct": 6.99
+          },
+          "fam_checked_unchanged": {
+            "count": 21,
+            "pct": 5.06
+          },
+          "decision": {
+            "count": 19,
+            "pct": 4.58
+          },
+          "inv_moved_anchor": {
+            "count": 19,
+            "pct": 4.58
+          },
+          "fam_mutated": {
+            "count": 9,
+            "pct": 2.17
+          },
+          "dependent": {
+            "count": 2,
+            "pct": 0.48
+          }
+        }
+      }
+    },
+    "combined_mcp_window": {
+      "n_commits": 166,
+      "n_commits_with_invariants": 123,
+      "n_commits_zero_invariants": 43,
+      "zero_invariant_commit_pct": 25.9,
+      "invariants_total": 693,
+      "invariants_per_curation_commit_mean": 4.17,
+      "invariants_per_inv_touching_commit_mean": 5.63
+    }
+  },
+  "decision_harnesses": {
+    "run009_single_item_cold_start": {
+      "source": "runs/20261202_run009_s1_isolated_telemetry_hydrogen",
+      "model": "Gemini 4 Hydrogen (Medium)",
+      "arms": {
+        "A1_base_s2": {
+          "n_item_streams": 105,
+          "n_items": 35,
+          "repeats": 3,
+          "total_wall_sec_mean": 1206.2,
+          "preflight_sec_mean": 0.0,
+          "tool_calls_mean": 415.0,
+          "uncached_in_plus_out_mean": 1536741.3,
+          "total_tokens_incl_cache_mean": 8072146.3,
+          "per_item_wall_sec": 34.46,
+          "per_item_tool_calls": 11.86,
+          "per_item_uncached_tokens": 43906.9,
+          "per_item_total_tokens": 230632.8,
+          "collision_and_family_tool_share_pct": 99.84,
+          "onboarding_tool_share_pct": 0.16,
+          "tool_categories_3reps": {
+            "collision_read_invariant": 399,
+            "collision_and_family_search": 360,
+            "collision_kb_search": 204,
+            "family_read_family": 190,
+            "family_search": 81,
+            "kb_read_other": 6,
+            "kb_read_dependent": 3,
+            "onboarding_read": 2
+          }
+        },
+        "B1_s1_plus_s2": {
+          "n_item_streams": 105,
+          "n_items": 35,
+          "repeats": 3,
+          "total_wall_sec_mean": 1028.46,
+          "preflight_sec_mean": 9.5,
+          "tool_calls_mean": 331.67,
+          "uncached_in_plus_out_mean": 1430718.7,
+          "total_tokens_incl_cache_mean": 6106029.0,
+          "per_item_wall_sec": 29.38,
+          "per_item_tool_calls": 9.48,
+          "per_item_uncached_tokens": 40877.7,
+          "per_item_total_tokens": 174458.0,
+          "collision_and_family_tool_share_pct": 100.0,
+          "onboarding_tool_share_pct": 0.0,
+          "tool_categories_3reps": {
+            "collision_read_invariant": 335,
+            "collision_and_family_search": 233,
+            "collision_kb_search": 195,
+            "family_read_family": 163,
+            "family_search": 64,
+            "kb_read_other": 5
+          }
+        }
+      }
+    },
+    "clean_blind_eval_leaf_batched": {
+      "source": "archive/clean_blind_eval",
+      "deepseek_v41_flash": {
+        "control": {
+          "n_items": 18,
+          "n_repeats": 2,
+          "wall_sec_mean": 464.4,
+          "tool_calls_mean": 77.0,
+          "uncached_in_out_mean": 261225.0,
+          "total_tokens_mean": 4146921.0,
+          "per_item_wall_sec": 25.8,
+          "per_item_tool_calls": 4.28,
+          "dep_l8_6items_wall_sec_mean": 155.7,
+          "temporal_12_12items_wall_sec_mean": 308.7,
+          "stream_tool_calls_2reps": 154,
+          "collision_and_family_tool_share_pct": 96.75,
+          "onboarding_tool_share_pct": 3.25,
+          "tool_categories_2reps": {
+            "invariant_lookup": 72,
+            "kb_search_mixed": 49,
+            "family_lookup": 28,
+            "onboarding_read": 5
+          }
+        },
+        "system1": {
+          "n_items": 18,
+          "n_repeats": 2,
+          "wall_sec_mean": 465.0,
+          "tool_calls_mean": 56.5,
+          "uncached_in_out_mean": 237086.0,
+          "total_tokens_mean": 2669086.0,
+          "per_item_wall_sec": 25.83,
+          "per_item_tool_calls": 3.14,
+          "dep_l8_6items_wall_sec_mean": 194.6,
+          "temporal_12_12items_wall_sec_mean": 270.4,
+          "stream_tool_calls_2reps": 113,
+          "collision_and_family_tool_share_pct": 85.84,
+          "onboarding_tool_share_pct": 14.16,
+          "tool_categories_2reps": {
+            "invariant_lookup": 46,
+            "kb_search_mixed": 33,
+            "family_lookup": 18,
+            "onboarding_read": 16
+          }
+        }
+      },
+      "gemini_flash": {
+        "control": {
+          "n_items": 18,
+          "n_repeats": 2,
+          "wall_sec_mean": 543.2,
+          "per_item_wall_sec": 30.18,
+          "dep_l8_6items_wall_sec_mean": 219.2
+        },
+        "system1": {
+          "n_items": 18,
+          "n_repeats": 2,
+          "wall_sec_mean": 481.7,
+          "per_item_wall_sec": 26.76,
+          "dep_l8_6items_wall_sec_mean": 176.5
+        }
+      }
+    },
+    "cold_start_vs_batched_comparison": {
+      "run009_a1_tools_per_item": 11.86,
+      "clean_blind_deepseek_control_tools_per_item": 4.28,
+      "batched_vs_cold_start_tools_per_item_delta_pct": -63.9,
+      "run009_a1_wall_sec_per_item": 34.46,
+      "clean_blind_deepseek_control_wall_sec_per_item": 25.8,
+      "clean_blind_gemini_flash_control_wall_sec_per_item": 30.18
+    },
+    "harness_policies": [
+      {
+        "id": "run009_B1_vs_A1",
+        "label": "run009 B1 vs A1 (Hint-only, 35/35 to S2)",
+        "regime": "single_item_cold_start",
+        "s2_items": 35,
+        "total_items": 35,
+        "wall_delta_pct": -14.7,
+        "tools_delta_pct": -20.1,
+        "uncached_in_out_delta_pct": -6.9,
+        "total_tokens_delta_pct": -24.4
+      },
+      {
+        "id": "run009_FastPath_Strict",
+        "label": "run009 FastPath_Strict (S2 only if 0.15 <= P < 0.85)",
+        "regime": "single_item_cold_start_counterfactual",
+        "s2_items": 14,
+        "total_items": 35,
+        "wall_delta_pct": -56.6,
+        "tools_delta_pct": -57.2,
+        "uncached_in_out_delta_pct": -57.3,
+        "total_tokens_delta_pct": -60.2
+      },
+      {
+        "id": "run009_FastPath_Moderate",
+        "label": "run009 FastPath_Moderate (S2 only if 0.25 <= P < 0.80)",
+        "regime": "single_item_cold_start_counterfactual",
+        "s2_items": 6,
+        "total_items": 35,
+        "wall_delta_pct": -81.1,
+        "tools_delta_pct": -80.1,
+        "uncached_in_out_delta_pct": -80.8,
+        "total_tokens_delta_pct": -81.7
+      },
+      {
+        "id": "run009_FastPath_ActionOnly",
+        "label": "run009 FastPath_ActionOnly (S2 only if P >= 0.20, skip confident mints)",
+        "regime": "single_item_cold_start_counterfactual",
+        "s2_items": 22,
+        "total_items": 35,
+        "wall_delta_pct": -48.9,
+        "tools_delta_pct": -54.9,
+        "uncached_in_out_delta_pct": -42.7,
+        "total_tokens_delta_pct": -57.1
+      },
+      {
+        "id": "clean_blind_deepseek_batched",
+        "label": "clean_blind_eval DeepSeek v4.1-flash (Leaf-batched, Hint-only)",
+        "regime": "leaf_batched_hint_only",
+        "s2_items": 18,
+        "total_items": 18,
+        "wall_delta_pct": 0.1,
+        "tools_delta_pct": -26.6,
+        "uncached_in_out_delta_pct": -9.2,
+        "total_tokens_delta_pct": -35.6
+      },
+      {
+        "id": "clean_blind_gemini_flash_batched",
+        "label": "clean_blind_eval Gemini flash (Leaf-batched, Hint-only)",
+        "regime": "leaf_batched_hint_only",
+        "s2_items": 18,
+        "total_items": 18,
+        "wall_delta_pct": -11.3,
+        "tools_delta_pct": null,
+        "uncached_in_out_delta_pct": null,
+        "total_tokens_delta_pct": null
+      }
+    ]
+  },
+  "expected_product_savings": {
+    "formula": "product_saving = decision_share * harness_saving",
+    "decision_share_bounds": [
+      {
+        "tier": "conservative",
+        "label": "Conservative (10%)",
+        "share": 0.1,
+        "rationale": "Typical full ar-agents-remember leaf dominated by onboarding cards/sidecars, MQC/KIC/knowledge_write gates (24%-39% of wall span alone in surviving worktree traces), code-diff hunk auditing, dependents, and multi-round re-anchoring; matches AR recent collision+family row share (12.8%) x invariant-bearing leaf rate (74.3%) = 9.5% and batched 6-item search (2.6-3.7m) / 30-60m single-pass handover."
+      },
+      {
+        "tier": "central",
+        "label": "Central (20%)",
+        "share": 0.2,
+        "rationale": "Clean single-pass invariant-bearing leaf with light re-anchoring or lighter onboarding (e.g., ar-rh-proof-skeleton median 28.7m handover or fast AR leaves); aligns with all-INV+FAM history share including moved anchors (20%-29%) and 3-6m of collision/family deliberation within a 20-30m active Curator pass."
+      },
+      {
+        "tier": "optimistic",
+        "label": "Optimistic (35%)",
+        "share": 0.35,
+        "rationale": "Upper bound for a pure knowledge-dense leaf with minimal onboarding/MQC churn and heavy invariant/family lookup; envelopes the 30.0% knowledge_read MCP call share observed in surviving single-pass leaf L45 plus associated LLM collision reasoning."
+      }
+    ],
+    "implied_wall_share_crosscheck": {
+      "deepseek_dep_l8_6items_min": 2.59,
+      "gemini_flash_dep_l8_6items_min": 3.65,
+      "run009_a1_5items_cold_start_min": 2.87,
+      "vs_production_benchmarks": {
+        "ar_median_handover_min": {
+          "production_min": 141.68,
+          "deepseek_6item_batched_share_pct": 1.8,
+          "gemini_flash_6item_batched_share_pct": 2.6,
+          "run009_5item_cold_start_share_pct": 2.0
+        },
+        "all_median_handover_min": {
+          "production_min": 102.19,
+          "deepseek_6item_batched_share_pct": 2.5,
+          "gemini_flash_6item_batched_share_pct": 3.6,
+          "run009_5item_cold_start_share_pct": 2.8
+        },
+        "single_pass_median_handover_min": {
+          "production_min": 60.34,
+          "deepseek_6item_batched_share_pct": 4.3,
+          "gemini_flash_6item_batched_share_pct": 6.1,
+          "run009_5item_cold_start_share_pct": 4.8
+        },
+        "rh_median_handover_min": {
+          "production_min": 28.74,
+          "deepseek_6item_batched_share_pct": 9.0,
+          "gemini_flash_6item_batched_share_pct": 12.7,
+          "run009_5item_cold_start_share_pct": 10.0
+        },
+        "surviving_l45_span_min": {
+          "production_min": 17.27,
+          "deepseek_6item_batched_share_pct": 15.0,
+          "gemini_flash_6item_batched_share_pct": 21.2,
+          "run009_5item_cold_start_share_pct": 16.6
+        }
+      }
+    },
+    "savings_matrix": [
+      {
+        "policy_id": "run009_B1_vs_A1",
+        "policy_label": "run009 B1 vs A1 (Hint-only, 35/35 to S2)",
+        "regime": "single_item_cold_start",
+        "s2_items": 35,
+        "total_items": 35,
+        "harness_deltas_pct": {
+          "wall": -14.7,
+          "tools": -20.1,
+          "uncached_in_out": -6.9,
+          "total_tokens": -24.4
+        },
+        "expected_product_deltas_pct": {
+          "conservative": {
+            "decision_share": 0.1,
+            "wall": -1.47,
+            "tools": -2.01,
+            "uncached_in_out": -0.69,
+            "total_tokens": -2.44
+          },
+          "central": {
+            "decision_share": 0.2,
+            "wall": -2.94,
+            "tools": -4.02,
+            "uncached_in_out": -1.38,
+            "total_tokens": -4.88
+          },
+          "optimistic": {
+            "decision_share": 0.35,
+            "wall": -5.14,
+            "tools": -7.04,
+            "uncached_in_out": -2.42,
+            "total_tokens": -8.54
+          }
+        }
+      },
+      {
+        "policy_id": "run009_FastPath_Strict",
+        "policy_label": "run009 FastPath_Strict (S2 only if 0.15 <= P < 0.85)",
+        "regime": "single_item_cold_start_counterfactual",
+        "s2_items": 14,
+        "total_items": 35,
+        "harness_deltas_pct": {
+          "wall": -56.6,
+          "tools": -57.2,
+          "uncached_in_out": -57.3,
+          "total_tokens": -60.2
+        },
+        "expected_product_deltas_pct": {
+          "conservative": {
+            "decision_share": 0.1,
+            "wall": -5.66,
+            "tools": -5.72,
+            "uncached_in_out": -5.73,
+            "total_tokens": -6.02
+          },
+          "central": {
+            "decision_share": 0.2,
+            "wall": -11.32,
+            "tools": -11.44,
+            "uncached_in_out": -11.46,
+            "total_tokens": -12.04
+          },
+          "optimistic": {
+            "decision_share": 0.35,
+            "wall": -19.81,
+            "tools": -20.02,
+            "uncached_in_out": -20.05,
+            "total_tokens": -21.07
+          }
+        }
+      },
+      {
+        "policy_id": "run009_FastPath_Moderate",
+        "policy_label": "run009 FastPath_Moderate (S2 only if 0.25 <= P < 0.80)",
+        "regime": "single_item_cold_start_counterfactual",
+        "s2_items": 6,
+        "total_items": 35,
+        "harness_deltas_pct": {
+          "wall": -81.1,
+          "tools": -80.1,
+          "uncached_in_out": -80.8,
+          "total_tokens": -81.7
+        },
+        "expected_product_deltas_pct": {
+          "conservative": {
+            "decision_share": 0.1,
+            "wall": -8.11,
+            "tools": -8.01,
+            "uncached_in_out": -8.08,
+            "total_tokens": -8.17
+          },
+          "central": {
+            "decision_share": 0.2,
+            "wall": -16.22,
+            "tools": -16.02,
+            "uncached_in_out": -16.16,
+            "total_tokens": -16.34
+          },
+          "optimistic": {
+            "decision_share": 0.35,
+            "wall": -28.38,
+            "tools": -28.03,
+            "uncached_in_out": -28.28,
+            "total_tokens": -28.59
+          }
+        }
+      },
+      {
+        "policy_id": "run009_FastPath_ActionOnly",
+        "policy_label": "run009 FastPath_ActionOnly (S2 only if P >= 0.20, skip confident mints)",
+        "regime": "single_item_cold_start_counterfactual",
+        "s2_items": 22,
+        "total_items": 35,
+        "harness_deltas_pct": {
+          "wall": -48.9,
+          "tools": -54.9,
+          "uncached_in_out": -42.7,
+          "total_tokens": -57.1
+        },
+        "expected_product_deltas_pct": {
+          "conservative": {
+            "decision_share": 0.1,
+            "wall": -4.89,
+            "tools": -5.49,
+            "uncached_in_out": -4.27,
+            "total_tokens": -5.71
+          },
+          "central": {
+            "decision_share": 0.2,
+            "wall": -9.78,
+            "tools": -10.98,
+            "uncached_in_out": -8.54,
+            "total_tokens": -11.42
+          },
+          "optimistic": {
+            "decision_share": 0.35,
+            "wall": -17.11,
+            "tools": -19.21,
+            "uncached_in_out": -14.95,
+            "total_tokens": -19.98
+          }
+        }
+      },
+      {
+        "policy_id": "clean_blind_deepseek_batched",
+        "policy_label": "clean_blind_eval DeepSeek v4.1-flash (Leaf-batched, Hint-only)",
+        "regime": "leaf_batched_hint_only",
+        "s2_items": 18,
+        "total_items": 18,
+        "harness_deltas_pct": {
+          "wall": 0.1,
+          "tools": -26.6,
+          "uncached_in_out": -9.2,
+          "total_tokens": -35.6
+        },
+        "expected_product_deltas_pct": {
+          "conservative": {
+            "decision_share": 0.1,
+            "wall": 0.01,
+            "tools": -2.66,
+            "uncached_in_out": -0.92,
+            "total_tokens": -3.56
+          },
+          "central": {
+            "decision_share": 0.2,
+            "wall": 0.02,
+            "tools": -5.32,
+            "uncached_in_out": -1.84,
+            "total_tokens": -7.12
+          },
+          "optimistic": {
+            "decision_share": 0.35,
+            "wall": 0.03,
+            "tools": -9.31,
+            "uncached_in_out": -3.22,
+            "total_tokens": -12.46
+          }
+        }
+      },
+      {
+        "policy_id": "clean_blind_gemini_flash_batched",
+        "policy_label": "clean_blind_eval Gemini flash (Leaf-batched, Hint-only)",
+        "regime": "leaf_batched_hint_only",
+        "s2_items": 18,
+        "total_items": 18,
+        "harness_deltas_pct": {
+          "wall": -11.3,
+          "tools": null,
+          "uncached_in_out": null,
+          "total_tokens": null
+        },
+        "expected_product_deltas_pct": {
+          "conservative": {
+            "decision_share": 0.1,
+            "wall": -1.13,
+            "tools": null,
+            "uncached_in_out": null,
+            "total_tokens": null
+          },
+          "central": {
+            "decision_share": 0.2,
+            "wall": -2.26,
+            "tools": null,
+            "uncached_in_out": null,
+            "total_tokens": null
+          },
+          "optimistic": {
+            "decision_share": 0.35,
+            "wall": -3.96,
+            "tools": null,
+            "uncached_in_out": null,
+            "total_tokens": null
+          }
+        }
+      }
+    ]
+  }
+}
