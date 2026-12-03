@@ -53,7 +53,7 @@ DEFAULT_AR_PYTHON = DEFAULT_CODE_REPO / "mcp" / ".venv" / "bin" / "python"
 DEFAULT_RUNS_DIR = PROJECT_ROOT / "runs"
 DEFAULT_REPORT_DIR = PROJECT_ROOT / "reports" / "phase0_1a"
 
-HARNESS_VERSION = "run_phase0_1a_write_eval/v1.1"
+HARNESS_VERSION = "run_phase0_1a_write_eval/v1.2"
 DEFAULT_MODEL = "gemini-4-neon-high"
 DEFAULT_EFFORT = "high"
 ARM_NAME = "A2_fea_r05_full"
@@ -137,11 +137,12 @@ def classify_write_eval_tool(
     last_shell_class: str = "triage",
 ) -> tuple[str, bool, str]:
     """
-    Return `(phase_class, is_mutating_milestone, sublabel)` for one tool invocation.
+    Return `(phase_class, is_mutating_milestone, sublabel)` for one tool invocation (`v1.2`).
 
-    Uses exact `tool_info["parameters"]["CommandLine"]` (never `json.dumps(tool_info)`),
-    inherits `manage_task` from the most recently launched shell command's phase,
-    and treats `update_steps` as non-mutating bookkeeping.
+    Fixes all 3 Riemann cold-audit bugs from `v1.1`:
+    1. Checks AR gate/commit subcommands BEFORE `--help` (avoids chained `--help` stealing 40s validate calls).
+    2. Detects AR subcommands inside Python `subprocess.run(["agents-remember", "knowledge-validate", ...])`.
+    3. Detects 500-char truncated (`…`) mutating heredocs / validation scripts via CommandLine + tool output.
     """
     tn = (tool_name or "").lower()
     if tn == "update_steps":
@@ -153,47 +154,65 @@ def classify_write_eval_tool(
     if tn in AUTHORING_TOOLS or any(k in tn for k in ("write_file", "edit_file", "replace_file", "knowledge_write")):
         return "authoring", True, tn
     if tn in TRIAGE_TOOLS or any(k in tn for k in ("read", "grep", "find", "list", "search", "view", "glob")):
+        params = extract_tool_params(tool_info)
+        pstr = str(params.get("Path") or params.get("AbsolutePath") or "").lower()
+        if "curator_docs/" in pstr:
+            return "triage", False, "read_curator_docs"
         return "triage", False, tn
 
     cmd = extract_cmd_str(tool_info)
     cmd_l = cmd.lower()
+    out_s = str((tool_info or {}).get("output") or "")
+    out_l = out_s.lower()
+    is_truncated_cmd = cmd.rstrip().endswith("…") or cmd.rstrip().endswith("...")
 
-    # Explicit AR CLI commands (must be actual command invocations, not strings inside read-only python inspection!)
-    is_ar_cli = bool(re.search(r"(^|[\s;&|/])agents-remember\s+", cmd_l))
-    if is_ar_cli:
-        if " --help" in cmd_l or cmd_l.rstrip().endswith("--help"):
-            return "triage", False, "ar_help"
-        if "knowledge-ingest" in cmd_l:
+    # 1. Check AR gate/commit invocations ANYWHERE in command (direct CLI OR python subprocess list!) BEFORE --help!
+    has_ar_bin = "agents-remember" in cmd_l
+    if has_ar_bin:
+        # Only treat as pure --help if NO actual AR subcommand is invoked with operational flags
+        if "knowledge-ingest" in cmd_l and "--help" not in cmd_l.split("knowledge-ingest", 1)[1][:30]:
             if "--commit" in cmd_l:
                 return "authoring", True, "ar_knowledge_ingest_commit"
             return "gates", True, "ar_knowledge_ingest_dryrun"
-        if "knowledge-validate" in cmd_l:
+        if "knowledge-validate" in cmd_l and "--help" not in cmd_l.split("knowledge-validate", 1)[1][:30]:
             return "gates", False, "ar_knowledge_validate"
-        if "knowledge-worklist" in cmd_l:
+        if "knowledge-worklist" in cmd_l and "--help" not in cmd_l.split("knowledge-worklist", 1)[1][:30]:
             return "gates", False, "ar_knowledge_worklist"
-        if "knowledge-format" in cmd_l:
+        if "knowledge-format" in cmd_l and "--help" not in cmd_l.split("knowledge-format", 1)[1][:30]:
             if "--check" in cmd_l:
                 return "gates", False, "ar_knowledge_format_check"
             return "authoring", True, "ar_knowledge_format_write"
-        if "memory-citations" in cmd_l:
+        if "memory-citations" in cmd_l and "--help" not in cmd_l.split("memory-citations", 1)[1][:30]:
             if "--fix" in cmd_l:
                 return "authoring", True, "ar_memory_citations_fix"
             return "gates", False, "ar_memory_citations_check"
-        if "knowledge-routes" in cmd_l:
+        if "knowledge-routes" in cmd_l and "--help" not in cmd_l.split("knowledge-routes", 1)[1][:30]:
             return "gates", False, "ar_knowledge_routes"
-        if "memory-briefs" in cmd_l:
+        if "memory-briefs" in cmd_l and "--help" not in cmd_l.split("memory-briefs", 1)[1][:30]:
             return "authoring", True, "ar_memory_briefs"
+        if "--help" in cmd_l:
+            return "triage", False, "ar_help"
 
     if "pytest" in cmd_l:
         return "gates", False, "pytest"
 
-    # Mutating shell/python scripts (e.g. writing handoff.json or refreshing R198.1 reference anchors)
+    # 2. Explicit mutating shell/python commands
     if _WRITE_SHELL_RE.search(cmd):
         if "reference" in cmd_l or "anchor" in cmd_l or "citation" in cmd_l or "sidecar" in cmd_l:
             return "authoring", True, "script_citation_fix"
         if "handoff" in cmd_l:
             return "authoring", True, "script_write_handoff"
         return "authoring", True, "script_write_other"
+
+    # 3. Handle 500-char truncated heredocs (`…`) by inspecting strict gate/mutator signatures
+    if is_truncated_cmd and ("python" in cmd_l or "<<" in cmd_l):
+        if any(tok in out_l for tok in ('"refusalcount"', '"violationcount"', "openitemcount")):
+            return "gates", False, "script_gate_check_trunc"
+        if (
+            re.search(r"(?m)^\s*(wrote|written|patched|refreshed|fixed)\s+(\d+|handoff|\./|memory_repo)", out_l)
+            or any(tok in cmd_l for tok in ("handoff = {", "handoff={", "fix_ref", "rewrite_sidecar", "patch_sidecar", "refresh_anchor"))
+        ):
+            return "authoring", True, "script_write_trunc"
 
     if "evaluate_leaf_gate" in cmd_l or "validate_tree" in cmd_l:
         return "gates", False, "script_gate_check"
@@ -365,11 +384,18 @@ def analyze_write_stream(
                 tname = su.get("tool_name") or (su.get("tool_info") or {}).get("name") or "unknown"
                 tinfo = su.get("tool_info")
                 tool_breakdown[tname] += 1
+                # Always re-classify on DONE because tool_info.output is only populated on DONE (fixes truncated heredocs!)
+                tcls_done, is_mut_done, sublbl_done = classify_write_eval_tool(tname, tinfo, last_shell_class)
                 if sidx is not None and int(sidx) in active_tool_start:
-                    t_start, tcls, is_mut, sublbl = active_tool_start.pop(int(sidx))
+                    t_start, tcls_act, is_mut_act, sublbl_act = active_tool_start.pop(int(sidx))
+                    tcls, is_mut, sublbl = (
+                        (tcls_done, is_mut_done, sublbl_done)
+                        if tcls_done != "triage" or tcls_act == "triage"
+                        else (tcls_act, is_mut_act, sublbl_act)
+                    )
                     tdur = float(su.get("duration_seconds")) if su.get("duration_seconds") is not None else max(0.0, rx_ts - t_start)
                 else:
-                    tcls, is_mut, sublbl = classify_write_eval_tool(tname, tinfo, last_shell_class)
+                    tcls, is_mut, sublbl = tcls_done, is_mut_done, sublbl_done
                     tdur = float(su.get("duration_seconds")) if su.get("duration_seconds") is not None else max(0.0, rx_ts - prev_ts)
                 if tname == "run_command" and tcls in ("triage", "authoring", "gates"):
                     last_shell_class = tcls
@@ -720,7 +746,7 @@ def build_run_payload(
     }
 
 
-def rescore_saved_run(job: dict[str, Any]) -> dict[str, Any] | None:
+def rescore_saved_run(job: dict[str, Any], reuse_verification: bool = False) -> dict[str, Any] | None:
     leaf = job["leaf"]
     lid = leaf["leaf_id"]
     rep = job["rep"]
@@ -742,7 +768,10 @@ def rescore_saved_run(job: dict[str, Any]) -> dict[str, Any] | None:
     parsed = analyze_write_stream(events, float(old.get("llm_wall_sec", 0.0)), run_dir)
     if not parsed.get("ok"):
         return None
-    verif = verify_and_score_written_memory(run_dir, leaf, job["ar_python"])
+    if reuse_verification and isinstance(old.get("verification"), dict) and old["verification"].get("gate_state") in ("pass", "refused"):
+        verif = old["verification"]
+    else:
+        verif = verify_and_score_written_memory(run_dir, leaf, job["ar_python"])
     payload = build_run_payload(
         leaf, rep, job["model"], job["effort"], parsed, verif,
         retry_count=int(old.get("retry_count", 0)), cached_resume=True
@@ -1067,6 +1096,7 @@ def main() -> None:
     ap.add_argument("--report-dir", type=Path, default=DEFAULT_REPORT_DIR)
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--rescore-only", action="store_true")
+    ap.add_argument("--reuse-verification", action="store_true", help="With --rescore-only, reuse saved evaluate_leaf_gate verification")
     ap.add_argument("--leaves", nargs="*", default=None)
     args = ap.parse_args()
 
@@ -1105,7 +1135,7 @@ def main() -> None:
     if args.rescore_only:
         results = []
         for j in jobs:
-            r = rescore_saved_run(j)
+            r = rescore_saved_run(j, reuse_verification=args.reuse_verification)
             if r is not None:
                 results.append(r)
                 v = r["verification"]
