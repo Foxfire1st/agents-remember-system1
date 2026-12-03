@@ -1,7 +1,8 @@
 {
-  "schema": "plan002-phase2-consolidated/v1",
-  "generated_at": "2026-12-03T08:08:31.720506+00:00",
+  "schema": "plan002-phase2-consolidated/v2",
+  "generated_at": "2026-12-03T09:00:29.212140+00:00",
   "dataset_manifest_sha256": "7467ea9713d99c5cb89410145924635c3c39a90f46dac39e56452e7e39689106",
+  "council_verdict": "AGREE_METHODOLOGY / STRICT_PHASE2_STOP_LIVE_CURATOR_ML",
   "t0_baselines": {
     "schema": "plan002-phase2-t0-baseline/v1",
     "generated_at": "2026-12-03T01:53:25.295718+00:00",
@@ -2083,6 +2084,578 @@
       }
     }
   },
+  "t0_t2_non_file_companions": {
+    "T0-Struct-HGB (A2+T0)": {
+      "crc": {
+        "alpha_fn": 0.05,
+        "k_pos_leaves_cal": 48,
+        "lambda_star": 0.247199,
+        "cal_crc_upper_bound": 0.0457,
+        "cal_empirical_leaf_fnr": 0.0258,
+        "zero_miss_bound": 0.0204,
+        "one_miss_bound": 0.0408
+      },
+      "tau_action": 0.2862,
+      "evals": {
+        "val": {
+          "n": 799,
+          "n_pos": 289,
+          "n_neg": 510,
+          "n_non_del_neg": 510,
+          "k_pos_leaves": 18,
+          "pr_auc": 0.4739,
+          "roc_auc": 0.6118,
+          "ece": 0.11,
+          "forced_escalated_n": 0,
+          "forced_escalated_pct": 0.0,
+          "bucket_counts": {
+            "ACTION_REQUIRED": 705,
+            "UNCERTAIN_VERIFY": 37,
+            "LOW_RISK_APPENDIX": 57
+          },
+          "micro_fn_n": 5,
+          "micro_fnr": 0.0173,
+          "micro_fnr_cp95": [
+            0.0056,
+            0.0399
+          ],
+          "micro_recall": 0.9827,
+          "macro_leaf_fnr": 0.0179,
+          "leaves_with_any_miss": 4,
+          "leaf_any_miss_rate": 0.2222,
+          "leaf_any_miss_cp95": [
+            0.0641,
+            0.4764
+          ],
+          "non_del_noise_compression": 0.102,
+          "non_del_noise_demoted_n": 52,
+          "all_neg_compression": 0.102,
+          "total_items_demoted_pct": 7.13,
+          "pos_recall_by_source": {
+            "attach": {
+              "n": 37,
+              "retained": 36,
+              "missed": 1,
+              "recall": 0.973
+            },
+            "author": {
+              "n": 252,
+              "retained": 248,
+              "missed": 4,
+              "recall": 0.9841
+            }
+          },
+          "non_file_locator_pos": {
+            "n": 261,
+            "retained": 256,
+            "missed": 5,
+            "fnr": 0.0192,
+            "fnr_cp95": [
+              0.0062,
+              0.0441
+            ]
+          }
+        },
+        "post_cutoff_blind": {
+          "n": 101,
+          "n_pos": 30,
+          "n_neg": 71,
+          "n_non_del_neg": 71,
+          "k_pos_leaves": 2,
+          "pr_auc": 0.6331,
+          "roc_auc": 0.7808,
+          "ece": 0.1726,
+          "forced_escalated_n": 0,
+          "forced_escalated_pct": 0.0,
+          "bucket_counts": {
+            "ACTION_REQUIRED": 89,
+            "UNCERTAIN_VERIFY": 6,
+            "LOW_RISK_APPENDIX": 6
+          },
+          "micro_fn_n": 0,
+          "micro_fnr": 0.0,
+          "micro_fnr_cp95": [
+            0.0,
+            0.1157
+          ],
+          "micro_recall": 1.0,
+          "macro_leaf_fnr": 0.0,
+          "leaves_with_any_miss": 0,
+          "leaf_any_miss_rate": 0.0,
+          "leaf_any_miss_cp95": [
+            0.0,
+            0.8419
+          ],
+          "non_del_noise_compression": 0.0845,
+          "non_del_noise_demoted_n": 6,
+          "all_neg_compression": 0.0845,
+          "total_items_demoted_pct": 5.94,
+          "pos_recall_by_source": {
+            "author": {
+              "n": 30,
+              "retained": 30,
+              "missed": 0,
+              "recall": 1.0
+            }
+          },
+          "non_file_locator_pos": {
+            "n": 30,
+            "retained": 30,
+            "missed": 0,
+            "fnr": 0.0,
+            "fnr_cp95": [
+              0.0,
+              0.1157
+            ]
+          }
+        },
+        "post_cutoff_blind_item_clean": {
+          "n": 101,
+          "n_pos": 30,
+          "n_neg": 71,
+          "n_non_del_neg": 71,
+          "k_pos_leaves": 2,
+          "pr_auc": 0.6331,
+          "roc_auc": 0.7808,
+          "ece": 0.1726,
+          "forced_escalated_n": 0,
+          "forced_escalated_pct": 0.0,
+          "bucket_counts": {
+            "ACTION_REQUIRED": 89,
+            "UNCERTAIN_VERIFY": 6,
+            "LOW_RISK_APPENDIX": 6
+          },
+          "micro_fn_n": 0,
+          "micro_fnr": 0.0,
+          "micro_fnr_cp95": [
+            0.0,
+            0.1157
+          ],
+          "micro_recall": 1.0,
+          "macro_leaf_fnr": 0.0,
+          "leaves_with_any_miss": 0,
+          "leaf_any_miss_rate": 0.0,
+          "leaf_any_miss_cp95": [
+            0.0,
+            0.8419
+          ],
+          "non_del_noise_compression": 0.0845,
+          "non_del_noise_demoted_n": 6,
+          "all_neg_compression": 0.0845,
+          "total_items_demoted_pct": 5.94,
+          "pos_recall_by_source": {
+            "author": {
+              "n": 30,
+              "retained": 30,
+              "missed": 0,
+              "recall": 1.0
+            }
+          },
+          "non_file_locator_pos": {
+            "n": 30,
+            "retained": 30,
+            "missed": 0,
+            "fnr": 0.0,
+            "fnr_cp95": [
+              0.0,
+              0.1157
+            ]
+          }
+        },
+        "rh_ood": {
+          "n": 93,
+          "n_pos": 19,
+          "n_neg": 74,
+          "n_non_del_neg": 74,
+          "k_pos_leaves": 4,
+          "pr_auc": 0.2934,
+          "roc_auc": 0.5437,
+          "ece": 0.3444,
+          "forced_escalated_n": 0,
+          "forced_escalated_pct": 0.0,
+          "bucket_counts": {
+            "ACTION_REQUIRED": 89,
+            "UNCERTAIN_VERIFY": 1,
+            "LOW_RISK_APPENDIX": 3
+          },
+          "micro_fn_n": 2,
+          "micro_fnr": 0.1053,
+          "micro_fnr_cp95": [
+            0.013,
+            0.3314
+          ],
+          "micro_recall": 0.8947,
+          "macro_leaf_fnr": 0.1667,
+          "leaves_with_any_miss": 1,
+          "leaf_any_miss_rate": 0.25,
+          "leaf_any_miss_cp95": [
+            0.0063,
+            0.8059
+          ],
+          "non_del_noise_compression": 0.0135,
+          "non_del_noise_demoted_n": 1,
+          "all_neg_compression": 0.0135,
+          "total_items_demoted_pct": 3.23,
+          "pos_recall_by_source": {
+            "author": {
+              "n": 19,
+              "retained": 17,
+              "missed": 2,
+              "recall": 0.8947
+            }
+          },
+          "non_file_locator_pos": {
+            "n": 19,
+            "retained": 17,
+            "missed": 2,
+            "fnr": 0.1053,
+            "fnr_cp95": [
+              0.013,
+              0.3314
+            ]
+          }
+        },
+        "rh_ood_item_clean": {
+          "n": 3,
+          "n_pos": 3,
+          "n_neg": 0,
+          "n_non_del_neg": 0,
+          "k_pos_leaves": 1,
+          "pr_auc": null,
+          "roc_auc": null,
+          "ece": 0.7775,
+          "forced_escalated_n": 0,
+          "forced_escalated_pct": 0.0,
+          "bucket_counts": {
+            "ACTION_REQUIRED": 1,
+            "UNCERTAIN_VERIFY": 0,
+            "LOW_RISK_APPENDIX": 2
+          },
+          "micro_fn_n": 2,
+          "micro_fnr": 0.6667,
+          "micro_fnr_cp95": [
+            0.0943,
+            0.9916
+          ],
+          "micro_recall": 0.3333,
+          "macro_leaf_fnr": 0.6667,
+          "leaves_with_any_miss": 1,
+          "leaf_any_miss_rate": 1.0,
+          "leaf_any_miss_cp95": [
+            0.025,
+            1.0
+          ],
+          "non_del_noise_compression": 0.0,
+          "non_del_noise_demoted_n": 0,
+          "all_neg_compression": 0.0,
+          "total_items_demoted_pct": 66.67,
+          "pos_recall_by_source": {
+            "author": {
+              "n": 3,
+              "retained": 1,
+              "missed": 2,
+              "recall": 0.3333
+            }
+          },
+          "non_file_locator_pos": {
+            "n": 3,
+            "retained": 1,
+            "missed": 2,
+            "fnr": 0.6667,
+            "fnr_cp95": [
+              0.0943,
+              0.9916
+            ]
+          }
+        }
+      }
+    },
+    "T0-TFIDF-LR (A2+T0)": {
+      "crc": {
+        "alpha_fn": 0.05,
+        "k_pos_leaves_cal": 48,
+        "lambda_star": 0.228409,
+        "cal_crc_upper_bound": 0.0455,
+        "cal_empirical_leaf_fnr": 0.0256,
+        "zero_miss_bound": 0.0204,
+        "one_miss_bound": 0.0408
+      },
+      "tau_action": 0.3487,
+      "evals": {
+        "val": {
+          "n": 799,
+          "n_pos": 289,
+          "n_neg": 510,
+          "n_non_del_neg": 510,
+          "k_pos_leaves": 18,
+          "pr_auc": 0.5114,
+          "roc_auc": 0.6924,
+          "ece": 0.0814,
+          "forced_escalated_n": 0,
+          "forced_escalated_pct": 0.0,
+          "bucket_counts": {
+            "ACTION_REQUIRED": 523,
+            "UNCERTAIN_VERIFY": 158,
+            "LOW_RISK_APPENDIX": 118
+          },
+          "micro_fn_n": 5,
+          "micro_fnr": 0.0173,
+          "micro_fnr_cp95": [
+            0.0056,
+            0.0399
+          ],
+          "micro_recall": 0.9827,
+          "macro_leaf_fnr": 0.0188,
+          "leaves_with_any_miss": 4,
+          "leaf_any_miss_rate": 0.2222,
+          "leaf_any_miss_cp95": [
+            0.0641,
+            0.4764
+          ],
+          "non_del_noise_compression": 0.2216,
+          "non_del_noise_demoted_n": 113,
+          "all_neg_compression": 0.2216,
+          "total_items_demoted_pct": 14.77,
+          "pos_recall_by_source": {
+            "attach": {
+              "n": 37,
+              "retained": 36,
+              "missed": 1,
+              "recall": 0.973
+            },
+            "author": {
+              "n": 252,
+              "retained": 248,
+              "missed": 4,
+              "recall": 0.9841
+            }
+          },
+          "non_file_locator_pos": {
+            "n": 261,
+            "retained": 257,
+            "missed": 4,
+            "fnr": 0.0153,
+            "fnr_cp95": [
+              0.0042,
+              0.0388
+            ]
+          }
+        },
+        "post_cutoff_blind": {
+          "n": 101,
+          "n_pos": 30,
+          "n_neg": 71,
+          "n_non_del_neg": 71,
+          "k_pos_leaves": 2,
+          "pr_auc": 0.7354,
+          "roc_auc": 0.8601,
+          "ece": 0.1491,
+          "forced_escalated_n": 0,
+          "forced_escalated_pct": 0.0,
+          "bucket_counts": {
+            "ACTION_REQUIRED": 58,
+            "UNCERTAIN_VERIFY": 18,
+            "LOW_RISK_APPENDIX": 25
+          },
+          "micro_fn_n": 1,
+          "micro_fnr": 0.0333,
+          "micro_fnr_cp95": [
+            0.0008,
+            0.1722
+          ],
+          "micro_recall": 0.9667,
+          "macro_leaf_fnr": 0.0185,
+          "leaves_with_any_miss": 1,
+          "leaf_any_miss_rate": 0.5,
+          "leaf_any_miss_cp95": [
+            0.0126,
+            0.9874
+          ],
+          "non_del_noise_compression": 0.338,
+          "non_del_noise_demoted_n": 24,
+          "all_neg_compression": 0.338,
+          "total_items_demoted_pct": 24.75,
+          "pos_recall_by_source": {
+            "author": {
+              "n": 30,
+              "retained": 29,
+              "missed": 1,
+              "recall": 0.9667
+            }
+          },
+          "non_file_locator_pos": {
+            "n": 30,
+            "retained": 29,
+            "missed": 1,
+            "fnr": 0.0333,
+            "fnr_cp95": [
+              0.0008,
+              0.1722
+            ]
+          }
+        },
+        "post_cutoff_blind_item_clean": {
+          "n": 101,
+          "n_pos": 30,
+          "n_neg": 71,
+          "n_non_del_neg": 71,
+          "k_pos_leaves": 2,
+          "pr_auc": 0.7354,
+          "roc_auc": 0.8601,
+          "ece": 0.1491,
+          "forced_escalated_n": 0,
+          "forced_escalated_pct": 0.0,
+          "bucket_counts": {
+            "ACTION_REQUIRED": 58,
+            "UNCERTAIN_VERIFY": 18,
+            "LOW_RISK_APPENDIX": 25
+          },
+          "micro_fn_n": 1,
+          "micro_fnr": 0.0333,
+          "micro_fnr_cp95": [
+            0.0008,
+            0.1722
+          ],
+          "micro_recall": 0.9667,
+          "macro_leaf_fnr": 0.0185,
+          "leaves_with_any_miss": 1,
+          "leaf_any_miss_rate": 0.5,
+          "leaf_any_miss_cp95": [
+            0.0126,
+            0.9874
+          ],
+          "non_del_noise_compression": 0.338,
+          "non_del_noise_demoted_n": 24,
+          "all_neg_compression": 0.338,
+          "total_items_demoted_pct": 24.75,
+          "pos_recall_by_source": {
+            "author": {
+              "n": 30,
+              "retained": 29,
+              "missed": 1,
+              "recall": 0.9667
+            }
+          },
+          "non_file_locator_pos": {
+            "n": 30,
+            "retained": 29,
+            "missed": 1,
+            "fnr": 0.0333,
+            "fnr_cp95": [
+              0.0008,
+              0.1722
+            ]
+          }
+        },
+        "rh_ood": {
+          "n": 93,
+          "n_pos": 19,
+          "n_neg": 74,
+          "n_non_del_neg": 74,
+          "k_pos_leaves": 4,
+          "pr_auc": 0.3125,
+          "roc_auc": 0.6031,
+          "ece": 0.3287,
+          "forced_escalated_n": 0,
+          "forced_escalated_pct": 0.0,
+          "bucket_counts": {
+            "ACTION_REQUIRED": 76,
+            "UNCERTAIN_VERIFY": 6,
+            "LOW_RISK_APPENDIX": 11
+          },
+          "micro_fn_n": 3,
+          "micro_fnr": 0.1579,
+          "micro_fnr_cp95": [
+            0.0338,
+            0.3958
+          ],
+          "micro_recall": 0.8421,
+          "macro_leaf_fnr": 0.25,
+          "leaves_with_any_miss": 1,
+          "leaf_any_miss_rate": 0.25,
+          "leaf_any_miss_cp95": [
+            0.0063,
+            0.8059
+          ],
+          "non_del_noise_compression": 0.1081,
+          "non_del_noise_demoted_n": 8,
+          "all_neg_compression": 0.1081,
+          "total_items_demoted_pct": 11.83,
+          "pos_recall_by_source": {
+            "author": {
+              "n": 19,
+              "retained": 16,
+              "missed": 3,
+              "recall": 0.8421
+            }
+          },
+          "non_file_locator_pos": {
+            "n": 19,
+            "retained": 16,
+            "missed": 3,
+            "fnr": 0.1579,
+            "fnr_cp95": [
+              0.0338,
+              0.3958
+            ]
+          }
+        },
+        "rh_ood_item_clean": {
+          "n": 3,
+          "n_pos": 3,
+          "n_neg": 0,
+          "n_non_del_neg": 0,
+          "k_pos_leaves": 1,
+          "pr_auc": null,
+          "roc_auc": null,
+          "ece": 0.8788,
+          "forced_escalated_n": 0,
+          "forced_escalated_pct": 0.0,
+          "bucket_counts": {
+            "ACTION_REQUIRED": 0,
+            "UNCERTAIN_VERIFY": 0,
+            "LOW_RISK_APPENDIX": 3
+          },
+          "micro_fn_n": 3,
+          "micro_fnr": 1.0,
+          "micro_fnr_cp95": [
+            0.2924,
+            1.0
+          ],
+          "micro_recall": 0.0,
+          "macro_leaf_fnr": 1.0,
+          "leaves_with_any_miss": 1,
+          "leaf_any_miss_rate": 1.0,
+          "leaf_any_miss_cp95": [
+            0.025,
+            1.0
+          ],
+          "non_del_noise_compression": 0.0,
+          "non_del_noise_demoted_n": 0,
+          "all_neg_compression": 0.0,
+          "total_items_demoted_pct": 100.0,
+          "pos_recall_by_source": {
+            "author": {
+              "n": 3,
+              "retained": 0,
+              "missed": 3,
+              "recall": 0.0
+            }
+          },
+          "non_file_locator_pos": {
+            "n": 3,
+            "retained": 0,
+            "missed": 3,
+            "fnr": 1.0,
+            "fnr_cp95": [
+              0.2924,
+              1.0
+            ]
+          }
+        }
+      }
+    }
+  },
   "neural_runs": {
     "t1": {
       "plan002_modernbert_large_t1": {
@@ -3847,6 +4420,897 @@
             }
           }
         }
+      },
+      "plan002_qwen3_06b_t2": {
+        "schema": "plan002-phase2-neural-run/v1",
+        "generated_at": "2026-12-03T08:58:39.216783+00:00",
+        "task": "t2",
+        "model_id": "Qwen/Qwen3-Reranker-0.6B",
+        "out_tag": "plan002_qwen3_06b_t2",
+        "config": {
+          "seeds": [
+            42,
+            137,
+            2026
+          ],
+          "train_max_len": 2048,
+          "eval_max_len": 4096,
+          "epochs": 3,
+          "lr": 2e-05,
+          "grad_accum": 4,
+          "pos_weight_cap": 4.0,
+          "tau_seed": 0.2
+        },
+        "seed_runs": [
+          {
+            "seed": 42,
+            "zero_shot_val_pr_auc": 0.3409,
+            "zero_shot_val_roc_auc": 0.4475,
+            "best_epoch": 2,
+            "best_val_pr_auc": 0.5125,
+            "temperature_val": 1.6818,
+            "pos_weight": 4.0,
+            "wall_s": 1035.0,
+            "epoch_logs": [
+              {
+                "epoch": 1,
+                "train_loss": 1.0075,
+                "val_pr_auc": 0.5064,
+                "val_roc_auc": 0.7052,
+                "elapsed_s": 336.4
+              },
+              {
+                "epoch": 2,
+                "train_loss": 0.7452,
+                "val_pr_auc": 0.5125,
+                "val_roc_auc": 0.7188,
+                "elapsed_s": 662.7
+              },
+              {
+                "epoch": 3,
+                "train_loss": 0.6298,
+                "val_pr_auc": 0.5104,
+                "val_roc_auc": 0.714,
+                "elapsed_s": 984.8
+              }
+            ]
+          },
+          {
+            "seed": 137,
+            "zero_shot_val_pr_auc": null,
+            "zero_shot_val_roc_auc": null,
+            "best_epoch": 2,
+            "best_val_pr_auc": 0.5473,
+            "temperature_val": 1.7411,
+            "pos_weight": 4.0,
+            "wall_s": 1018.4,
+            "epoch_logs": [
+              {
+                "epoch": 1,
+                "train_loss": 0.999,
+                "val_pr_auc": 0.4928,
+                "val_roc_auc": 0.6879,
+                "elapsed_s": 321.2
+              },
+              {
+                "epoch": 2,
+                "train_loss": 0.7276,
+                "val_pr_auc": 0.5473,
+                "val_roc_auc": 0.7343,
+                "elapsed_s": 645.1
+              },
+              {
+                "epoch": 3,
+                "train_loss": 0.5795,
+                "val_pr_auc": 0.5422,
+                "val_roc_auc": 0.7292,
+                "elapsed_s": 968.0
+              }
+            ]
+          },
+          {
+            "seed": 2026,
+            "zero_shot_val_pr_auc": null,
+            "zero_shot_val_roc_auc": null,
+            "best_epoch": 1,
+            "best_val_pr_auc": 0.5192,
+            "temperature_val": 1.4641,
+            "pos_weight": 4.0,
+            "wall_s": 1017.2,
+            "epoch_logs": [
+              {
+                "epoch": 1,
+                "train_loss": 0.9996,
+                "val_pr_auc": 0.5192,
+                "val_roc_auc": 0.715,
+                "elapsed_s": 322.0
+              },
+              {
+                "epoch": 2,
+                "train_loss": 0.7173,
+                "val_pr_auc": 0.5139,
+                "val_roc_auc": 0.7097,
+                "elapsed_s": 644.8
+              },
+              {
+                "epoch": 3,
+                "train_loss": 0.5909,
+                "val_pr_auc": 0.5125,
+                "val_roc_auc": 0.7048,
+                "elapsed_s": 966.9
+              }
+            ]
+          }
+        ],
+        "crc": {
+          "alpha_fn": 0.05,
+          "k_pos_leaves_cal": 51,
+          "lambda_star": 0.206862,
+          "cal_crc_upper_bound": 0.0499,
+          "cal_empirical_leaf_fnr": 0.0312,
+          "zero_miss_bound": 0.0192,
+          "one_miss_bound": 0.0385
+        },
+        "tau_action": 0.3472,
+        "evals": {
+          "val": {
+            "n": 799,
+            "n_pos": 289,
+            "n_neg": 510,
+            "n_non_del_neg": 510,
+            "k_pos_leaves": 18,
+            "pr_auc": 0.5361,
+            "roc_auc": 0.7328,
+            "ece": 0.0686,
+            "forced_escalated_n": 0,
+            "forced_escalated_pct": 0.0,
+            "bucket_counts": {
+              "ACTION_REQUIRED": 512,
+              "UNCERTAIN_VERIFY": 127,
+              "LOW_RISK_APPENDIX": 160
+            },
+            "micro_fn_n": 10,
+            "micro_fnr": 0.0346,
+            "micro_fnr_cp95": [
+              0.0167,
+              0.0627
+            ],
+            "micro_recall": 0.9654,
+            "macro_leaf_fnr": 0.0329,
+            "leaves_with_any_miss": 5,
+            "leaf_any_miss_rate": 0.2778,
+            "leaf_any_miss_cp95": [
+              0.0969,
+              0.5348
+            ],
+            "non_del_noise_compression": 0.2941,
+            "non_del_noise_demoted_n": 150,
+            "all_neg_compression": 0.2941,
+            "total_items_demoted_pct": 20.03,
+            "pos_recall_by_source": {
+              "attach": {
+                "n": 37,
+                "retained": 36,
+                "missed": 1,
+                "recall": 0.973
+              },
+              "author": {
+                "n": 252,
+                "retained": 243,
+                "missed": 9,
+                "recall": 0.9643
+              }
+            },
+            "non_file_locator_pos": {
+              "n": 261,
+              "retained": 257,
+              "missed": 4,
+              "fnr": 0.0153,
+              "fnr_cp95": [
+                0.0042,
+                0.0388
+              ]
+            },
+            "overflow_escalated_n": 0,
+            "ood_std_escalated_n": 0
+          },
+          "cal": {
+            "n": 3007,
+            "n_pos": 617,
+            "n_neg": 2390,
+            "n_non_del_neg": 2390,
+            "k_pos_leaves": 51,
+            "pr_auc": 0.2837,
+            "roc_auc": 0.6437,
+            "ece": 0.1893,
+            "forced_escalated_n": 15,
+            "forced_escalated_pct": 0.5,
+            "bucket_counts": {
+              "ACTION_REQUIRED": 1678,
+              "UNCERTAIN_VERIFY": 499,
+              "LOW_RISK_APPENDIX": 830
+            },
+            "micro_fn_n": 32,
+            "micro_fnr": 0.0519,
+            "micro_fnr_cp95": [
+              0.0357,
+              0.0724
+            ],
+            "micro_recall": 0.9481,
+            "macro_leaf_fnr": 0.0312,
+            "leaves_with_any_miss": 10,
+            "leaf_any_miss_rate": 0.1961,
+            "leaf_any_miss_cp95": [
+              0.0982,
+              0.3312
+            ],
+            "non_del_noise_compression": 0.3339,
+            "non_del_noise_demoted_n": 798,
+            "all_neg_compression": 0.3339,
+            "total_items_demoted_pct": 27.6,
+            "pos_recall_by_source": {
+              "attach": {
+                "n": 21,
+                "retained": 21,
+                "missed": 0,
+                "recall": 1.0
+              },
+              "author": {
+                "n": 596,
+                "retained": 564,
+                "missed": 32,
+                "recall": 0.9463
+              }
+            },
+            "non_file_locator_pos": {
+              "n": 353,
+              "retained": 346,
+              "missed": 7,
+              "fnr": 0.0198,
+              "fnr_cp95": [
+                0.008,
+                0.0404
+              ]
+            },
+            "overflow_escalated_n": 15,
+            "ood_std_escalated_n": 0
+          },
+          "post_cutoff_blind": {
+            "n": 101,
+            "n_pos": 30,
+            "n_neg": 71,
+            "n_non_del_neg": 71,
+            "k_pos_leaves": 2,
+            "pr_auc": 0.6841,
+            "roc_auc": 0.8394,
+            "ece": 0.1141,
+            "forced_escalated_n": 0,
+            "forced_escalated_pct": 0.0,
+            "bucket_counts": {
+              "ACTION_REQUIRED": 45,
+              "UNCERTAIN_VERIFY": 14,
+              "LOW_RISK_APPENDIX": 42
+            },
+            "micro_fn_n": 1,
+            "micro_fnr": 0.0333,
+            "micro_fnr_cp95": [
+              0.0008,
+              0.1722
+            ],
+            "micro_recall": 0.9667,
+            "macro_leaf_fnr": 0.0185,
+            "leaves_with_any_miss": 1,
+            "leaf_any_miss_rate": 0.5,
+            "leaf_any_miss_cp95": [
+              0.0126,
+              0.9874
+            ],
+            "non_del_noise_compression": 0.5775,
+            "non_del_noise_demoted_n": 41,
+            "all_neg_compression": 0.5775,
+            "total_items_demoted_pct": 41.58,
+            "pos_recall_by_source": {
+              "author": {
+                "n": 30,
+                "retained": 29,
+                "missed": 1,
+                "recall": 0.9667
+              }
+            },
+            "non_file_locator_pos": {
+              "n": 30,
+              "retained": 29,
+              "missed": 1,
+              "fnr": 0.0333,
+              "fnr_cp95": [
+                0.0008,
+                0.1722
+              ]
+            },
+            "overflow_escalated_n": 0,
+            "ood_std_escalated_n": 0
+          },
+          "post_cutoff_blind_item_clean": {
+            "n": 101,
+            "n_pos": 30,
+            "n_neg": 71,
+            "n_non_del_neg": 71,
+            "k_pos_leaves": 2,
+            "pr_auc": 0.6841,
+            "roc_auc": 0.8394,
+            "ece": 0.1141,
+            "forced_escalated_n": 0,
+            "forced_escalated_pct": 0.0,
+            "bucket_counts": {
+              "ACTION_REQUIRED": 45,
+              "UNCERTAIN_VERIFY": 14,
+              "LOW_RISK_APPENDIX": 42
+            },
+            "micro_fn_n": 1,
+            "micro_fnr": 0.0333,
+            "micro_fnr_cp95": [
+              0.0008,
+              0.1722
+            ],
+            "micro_recall": 0.9667,
+            "macro_leaf_fnr": 0.0185,
+            "leaves_with_any_miss": 1,
+            "leaf_any_miss_rate": 0.5,
+            "leaf_any_miss_cp95": [
+              0.0126,
+              0.9874
+            ],
+            "non_del_noise_compression": 0.5775,
+            "non_del_noise_demoted_n": 41,
+            "all_neg_compression": 0.5775,
+            "total_items_demoted_pct": 41.58,
+            "pos_recall_by_source": {
+              "author": {
+                "n": 30,
+                "retained": 29,
+                "missed": 1,
+                "recall": 0.9667
+              }
+            },
+            "non_file_locator_pos": {
+              "n": 30,
+              "retained": 29,
+              "missed": 1,
+              "fnr": 0.0333,
+              "fnr_cp95": [
+                0.0008,
+                0.1722
+              ]
+            },
+            "overflow_escalated_n": 0,
+            "ood_std_escalated_n": 0
+          },
+          "rh_ood": {
+            "n": 93,
+            "n_pos": 19,
+            "n_neg": 74,
+            "n_non_del_neg": 74,
+            "k_pos_leaves": 4,
+            "pr_auc": 0.4318,
+            "roc_auc": 0.6913,
+            "ece": 0.273,
+            "forced_escalated_n": 0,
+            "forced_escalated_pct": 0.0,
+            "bucket_counts": {
+              "ACTION_REQUIRED": 70,
+              "UNCERTAIN_VERIFY": 12,
+              "LOW_RISK_APPENDIX": 11
+            },
+            "micro_fn_n": 0,
+            "micro_fnr": 0.0,
+            "micro_fnr_cp95": [
+              0.0,
+              0.1765
+            ],
+            "micro_recall": 1.0,
+            "macro_leaf_fnr": 0.0,
+            "leaves_with_any_miss": 0,
+            "leaf_any_miss_rate": 0.0,
+            "leaf_any_miss_cp95": [
+              0.0,
+              0.6024
+            ],
+            "non_del_noise_compression": 0.1486,
+            "non_del_noise_demoted_n": 11,
+            "all_neg_compression": 0.1486,
+            "total_items_demoted_pct": 11.83,
+            "pos_recall_by_source": {
+              "author": {
+                "n": 19,
+                "retained": 19,
+                "missed": 0,
+                "recall": 1.0
+              }
+            },
+            "non_file_locator_pos": {
+              "n": 19,
+              "retained": 19,
+              "missed": 0,
+              "fnr": 0.0,
+              "fnr_cp95": [
+                0.0,
+                0.1765
+              ]
+            },
+            "overflow_escalated_n": 0,
+            "ood_std_escalated_n": 0
+          },
+          "rh_ood_item_clean": {
+            "n": 3,
+            "n_pos": 3,
+            "n_neg": 0,
+            "n_non_del_neg": 0,
+            "k_pos_leaves": 1,
+            "pr_auc": null,
+            "roc_auc": null,
+            "ece": 0.6028,
+            "forced_escalated_n": 0,
+            "forced_escalated_pct": 0.0,
+            "bucket_counts": {
+              "ACTION_REQUIRED": 3,
+              "UNCERTAIN_VERIFY": 0,
+              "LOW_RISK_APPENDIX": 0
+            },
+            "micro_fn_n": 0,
+            "micro_fnr": 0.0,
+            "micro_fnr_cp95": [
+              0.0,
+              0.7076
+            ],
+            "micro_recall": 1.0,
+            "macro_leaf_fnr": 0.0,
+            "leaves_with_any_miss": 0,
+            "leaf_any_miss_rate": 0.0,
+            "leaf_any_miss_cp95": [
+              0.0,
+              0.975
+            ],
+            "non_del_noise_compression": 0.0,
+            "non_del_noise_demoted_n": 0,
+            "all_neg_compression": 0.0,
+            "total_items_demoted_pct": 0.0,
+            "pos_recall_by_source": {
+              "author": {
+                "n": 3,
+                "retained": 3,
+                "missed": 0,
+                "recall": 1.0
+              }
+            },
+            "non_file_locator_pos": {
+              "n": 3,
+              "retained": 3,
+              "missed": 0,
+              "fnr": 0.0,
+              "fnr_cp95": [
+                0.0,
+                0.7076
+              ]
+            },
+            "overflow_escalated_n": 0,
+            "ood_std_escalated_n": 0
+          }
+        },
+        "non_file_companion": {
+          "crc": {
+            "alpha_fn": 0.05,
+            "k_pos_leaves_cal": 48,
+            "lambda_star": 0.242324,
+            "cal_crc_upper_bound": 0.0438,
+            "cal_empirical_leaf_fnr": 0.0239,
+            "zero_miss_bound": 0.0204,
+            "one_miss_bound": 0.0408
+          },
+          "tau_action": 0.3445,
+          "evals": {
+            "val": {
+              "n": 799,
+              "n_pos": 289,
+              "n_neg": 510,
+              "n_non_del_neg": 510,
+              "k_pos_leaves": 18,
+              "pr_auc": 0.5361,
+              "roc_auc": 0.7328,
+              "ece": 0.0686,
+              "forced_escalated_n": 0,
+              "forced_escalated_pct": 0.0,
+              "bucket_counts": {
+                "ACTION_REQUIRED": 514,
+                "UNCERTAIN_VERIFY": 90,
+                "LOW_RISK_APPENDIX": 195
+              },
+              "micro_fn_n": 17,
+              "micro_fnr": 0.0588,
+              "micro_fnr_cp95": [
+                0.0346,
+                0.0925
+              ],
+              "micro_recall": 0.9412,
+              "macro_leaf_fnr": 0.0506,
+              "leaves_with_any_miss": 6,
+              "leaf_any_miss_rate": 0.3333,
+              "leaf_any_miss_cp95": [
+                0.1334,
+                0.5901
+              ],
+              "non_del_noise_compression": 0.349,
+              "non_del_noise_demoted_n": 178,
+              "all_neg_compression": 0.349,
+              "total_items_demoted_pct": 24.41,
+              "pos_recall_by_source": {
+                "attach": {
+                  "n": 37,
+                  "retained": 34,
+                  "missed": 3,
+                  "recall": 0.9189
+                },
+                "author": {
+                  "n": 252,
+                  "retained": 238,
+                  "missed": 14,
+                  "recall": 0.9444
+                }
+              },
+              "non_file_locator_pos": {
+                "n": 261,
+                "retained": 251,
+                "missed": 10,
+                "fnr": 0.0383,
+                "fnr_cp95": [
+                  0.0185,
+                  0.0693
+                ]
+              }
+            },
+            "post_cutoff_blind": {
+              "n": 101,
+              "n_pos": 30,
+              "n_neg": 71,
+              "n_non_del_neg": 71,
+              "k_pos_leaves": 2,
+              "pr_auc": 0.6841,
+              "roc_auc": 0.8394,
+              "ece": 0.1141,
+              "forced_escalated_n": 0,
+              "forced_escalated_pct": 0.0,
+              "bucket_counts": {
+                "ACTION_REQUIRED": 45,
+                "UNCERTAIN_VERIFY": 12,
+                "LOW_RISK_APPENDIX": 44
+              },
+              "micro_fn_n": 1,
+              "micro_fnr": 0.0333,
+              "micro_fnr_cp95": [
+                0.0008,
+                0.1722
+              ],
+              "micro_recall": 0.9667,
+              "macro_leaf_fnr": 0.0185,
+              "leaves_with_any_miss": 1,
+              "leaf_any_miss_rate": 0.5,
+              "leaf_any_miss_cp95": [
+                0.0126,
+                0.9874
+              ],
+              "non_del_noise_compression": 0.6056,
+              "non_del_noise_demoted_n": 43,
+              "all_neg_compression": 0.6056,
+              "total_items_demoted_pct": 43.56,
+              "pos_recall_by_source": {
+                "author": {
+                  "n": 30,
+                  "retained": 29,
+                  "missed": 1,
+                  "recall": 0.9667
+                }
+              },
+              "non_file_locator_pos": {
+                "n": 30,
+                "retained": 29,
+                "missed": 1,
+                "fnr": 0.0333,
+                "fnr_cp95": [
+                  0.0008,
+                  0.1722
+                ]
+              }
+            },
+            "post_cutoff_blind_item_clean": {
+              "n": 101,
+              "n_pos": 30,
+              "n_neg": 71,
+              "n_non_del_neg": 71,
+              "k_pos_leaves": 2,
+              "pr_auc": 0.6841,
+              "roc_auc": 0.8394,
+              "ece": 0.1141,
+              "forced_escalated_n": 0,
+              "forced_escalated_pct": 0.0,
+              "bucket_counts": {
+                "ACTION_REQUIRED": 45,
+                "UNCERTAIN_VERIFY": 12,
+                "LOW_RISK_APPENDIX": 44
+              },
+              "micro_fn_n": 1,
+              "micro_fnr": 0.0333,
+              "micro_fnr_cp95": [
+                0.0008,
+                0.1722
+              ],
+              "micro_recall": 0.9667,
+              "macro_leaf_fnr": 0.0185,
+              "leaves_with_any_miss": 1,
+              "leaf_any_miss_rate": 0.5,
+              "leaf_any_miss_cp95": [
+                0.0126,
+                0.9874
+              ],
+              "non_del_noise_compression": 0.6056,
+              "non_del_noise_demoted_n": 43,
+              "all_neg_compression": 0.6056,
+              "total_items_demoted_pct": 43.56,
+              "pos_recall_by_source": {
+                "author": {
+                  "n": 30,
+                  "retained": 29,
+                  "missed": 1,
+                  "recall": 0.9667
+                }
+              },
+              "non_file_locator_pos": {
+                "n": 30,
+                "retained": 29,
+                "missed": 1,
+                "fnr": 0.0333,
+                "fnr_cp95": [
+                  0.0008,
+                  0.1722
+                ]
+              }
+            },
+            "rh_ood": {
+              "n": 93,
+              "n_pos": 19,
+              "n_neg": 74,
+              "n_non_del_neg": 74,
+              "k_pos_leaves": 4,
+              "pr_auc": 0.4318,
+              "roc_auc": 0.6913,
+              "ece": 0.273,
+              "forced_escalated_n": 0,
+              "forced_escalated_pct": 0.0,
+              "bucket_counts": {
+                "ACTION_REQUIRED": 70,
+                "UNCERTAIN_VERIFY": 8,
+                "LOW_RISK_APPENDIX": 15
+              },
+              "micro_fn_n": 0,
+              "micro_fnr": 0.0,
+              "micro_fnr_cp95": [
+                0.0,
+                0.1765
+              ],
+              "micro_recall": 1.0,
+              "macro_leaf_fnr": 0.0,
+              "leaves_with_any_miss": 0,
+              "leaf_any_miss_rate": 0.0,
+              "leaf_any_miss_cp95": [
+                0.0,
+                0.6024
+              ],
+              "non_del_noise_compression": 0.2027,
+              "non_del_noise_demoted_n": 15,
+              "all_neg_compression": 0.2027,
+              "total_items_demoted_pct": 16.13,
+              "pos_recall_by_source": {
+                "author": {
+                  "n": 19,
+                  "retained": 19,
+                  "missed": 0,
+                  "recall": 1.0
+                }
+              },
+              "non_file_locator_pos": {
+                "n": 19,
+                "retained": 19,
+                "missed": 0,
+                "fnr": 0.0,
+                "fnr_cp95": [
+                  0.0,
+                  0.1765
+                ]
+              }
+            },
+            "rh_ood_item_clean": {
+              "n": 3,
+              "n_pos": 3,
+              "n_neg": 0,
+              "n_non_del_neg": 0,
+              "k_pos_leaves": 1,
+              "pr_auc": null,
+              "roc_auc": null,
+              "ece": 0.6028,
+              "forced_escalated_n": 0,
+              "forced_escalated_pct": 0.0,
+              "bucket_counts": {
+                "ACTION_REQUIRED": 3,
+                "UNCERTAIN_VERIFY": 0,
+                "LOW_RISK_APPENDIX": 0
+              },
+              "micro_fn_n": 0,
+              "micro_fnr": 0.0,
+              "micro_fnr_cp95": [
+                0.0,
+                0.7076
+              ],
+              "micro_recall": 1.0,
+              "macro_leaf_fnr": 0.0,
+              "leaves_with_any_miss": 0,
+              "leaf_any_miss_rate": 0.0,
+              "leaf_any_miss_cp95": [
+                0.0,
+                0.975
+              ],
+              "non_del_noise_compression": 0.0,
+              "non_del_noise_demoted_n": 0,
+              "all_neg_compression": 0.0,
+              "total_items_demoted_pct": 0.0,
+              "pos_recall_by_source": {
+                "author": {
+                  "n": 3,
+                  "retained": 3,
+                  "missed": 0,
+                  "recall": 1.0
+                }
+              },
+              "non_file_locator_pos": {
+                "n": 3,
+                "retained": 3,
+                "missed": 0,
+                "fnr": 0.0,
+                "fnr_cp95": [
+                  0.0,
+                  0.7076
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "leaf_bootstrap_auc_cis": {
+    "plan002_modernbert_base_t2": {
+      "val": {
+        "roc_ci95": [
+          0.674,
+          0.829
+        ],
+        "pr_ci95": [
+          0.359,
+          0.768
+        ]
+      },
+      "post_cutoff_blind": {
+        "roc_ci95": [
+          0.813,
+          0.941
+        ],
+        "pr_ci95": [
+          0.321,
+          0.727
+        ]
+      },
+      "rh_ood": {
+        "roc_ci95": [
+          0.325,
+          0.82
+        ],
+        "pr_ci95": [
+          0.068,
+          0.684
+        ]
+      }
+    },
+    "plan002_modernbert_large_t1": {
+      "val": {
+        "roc_ci95": [
+          0.641,
+          0.843
+        ],
+        "pr_ci95": [
+          0.223,
+          0.439
+        ]
+      },
+      "post_cutoff_blind": {
+        "roc_ci95": [
+          0.715,
+          0.88
+        ],
+        "pr_ci95": [
+          0.148,
+          0.466
+        ]
+      },
+      "rh_ood": {
+        "roc_ci95": [
+          0.55,
+          0.946
+        ],
+        "pr_ci95": [
+          0.615,
+          0.953
+        ]
+      }
+    },
+    "plan002_qwen3_06b_t1": {
+      "val": {
+        "roc_ci95": [
+          0.784,
+          0.854
+        ],
+        "pr_ci95": [
+          0.339,
+          0.584
+        ]
+      },
+      "post_cutoff_blind": {
+        "roc_ci95": [
+          0.839,
+          0.989
+        ],
+        "pr_ci95": [
+          0.197,
+          0.899
+        ]
+      },
+      "rh_ood": {
+        "roc_ci95": [
+          0.692,
+          0.952
+        ],
+        "pr_ci95": [
+          0.72,
+          0.963
+        ]
+      }
+    },
+    "plan002_qwen3_06b_t2": {
+      "val": {
+        "roc_ci95": [
+          0.668,
+          0.81
+        ],
+        "pr_ci95": [
+          0.354,
+          0.722
+        ]
+      },
+      "post_cutoff_blind": {
+        "roc_ci95": [
+          0.793,
+          0.98
+        ],
+        "pr_ci95": [
+          0.633,
+          0.806
+        ]
+      },
+      "rh_ood": {
+        "roc_ci95": [
+          0.454,
+          0.896
+        ],
+        "pr_ci95": [
+          0.17,
+          0.8
+        ]
       }
     }
   },
@@ -4042,5 +5506,47 @@
         "mean_ms": 2788.9
       }
     ]
-  }
+  },
+  "leaf_latency_projections": [
+    {
+      "stack": "Qwen3-Reranker-0.6B (T1) + Qwen3-Reranker-0.6B (T2)",
+      "device": "cuda",
+      "p50_1seed_s": 1.91,
+      "p90_1seed_s": 9.75,
+      "p50_3seed_s": 5.72,
+      "p90_3seed_s": 29.25
+    },
+    {
+      "stack": "Qwen3-Reranker-0.6B (T1) + ModernBERT-base (T2)",
+      "device": "cuda",
+      "p50_1seed_s": 1.82,
+      "p90_1seed_s": 9.08,
+      "p50_3seed_s": 5.45,
+      "p90_3seed_s": 27.25
+    },
+    {
+      "stack": "ModernBERT-large (T1) + ModernBERT-base (T2)",
+      "device": "cuda",
+      "p50_1seed_s": 0.93,
+      "p90_1seed_s": 4.99,
+      "p50_3seed_s": 2.78,
+      "p90_3seed_s": 14.98
+    },
+    {
+      "stack": "Qwen3-Reranker-0.6B (T1) + ModernBERT-base (T2)",
+      "device": "cpu",
+      "p50_1seed_s": 21.6,
+      "p90_1seed_s": 111.12,
+      "p50_3seed_s": 64.79,
+      "p90_3seed_s": 333.36
+    },
+    {
+      "stack": "ModernBERT-large (T1) + ModernBERT-base (T2)",
+      "device": "cpu",
+      "p50_1seed_s": 40.28,
+      "p90_1seed_s": 196.74,
+      "p50_3seed_s": 120.84,
+      "p90_3seed_s": 590.23
+    }
+  ]
 }
