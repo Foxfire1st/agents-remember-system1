@@ -11,13 +11,15 @@ model `gemini-4-neon-high` across 3 size-stratified already-spent Phase 0 leaves
 Every run operates inside a fresh, ref-pruned, writable `/tmp/phase0_1a_sandboxes/`
 workspace and executes REAL AR curation commands (`knowledge-ingest --commit`,
 onboarding card edits, `knowledge-worklist`, `knowledge-validate`) until:
-  - 0 open worklist obligations (`satisfiedBy is not None` for all items), AND
-  - `knowledge-validate --code ... --base ...` passes (`ok == true, refusalCount == 0`).
+  - AR's real `evaluate_leaf_gate` passes (`state == "pass"`, `openItemCount == 0`,
+    `violationCount == 0`, `findingCount == 0`), AND
+  - `code_repo` remains clean (`git status --porcelain == ""`, `HEAD == code_head`).
 
-Post-run, the harness independently re-runs `knowledge-worklist` and
-`knowledge-validate`, checks `code_repo` cleanliness and workspace boundaries,
-and scores both timing shares (Dual-Definition A: per-turn tool-class attribution;
-Dual-Definition B: time-to-first-write milestone) and real history-file triage accuracy.
+Post-run, the harness independently executes AR's real `evaluate_leaf_gate` via the
+serving venv, checks `code_repo` cleanliness and workspace boundaries, and scores
+both timing shares (Dual-Definition A: exact per-turn tool-class attribution;
+Dual-Definition B: time-to-first-write milestone; plus exact command-type wall breakdown)
+and real history-file triage accuracy.
 """
 
 from __future__ import annotations
@@ -25,13 +27,14 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import json
+import os
 import random
-import shutil
+import re
 import statistics
 import subprocess
 import sys
 import time
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -39,16 +42,18 @@ from typing import Any
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from prepare_phase0_1a_sandboxes import (  # noqa: E402
     DEFAULT_AR_BIN,
+    DEFAULT_CODE_REPO,
     DEFAULT_SANDBOX_ROOT,
     DEFAULT_SLICE_OUT,
     materialize_writable_run_workspace,
 )
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_AR_PYTHON = DEFAULT_CODE_REPO / "mcp" / ".venv" / "bin" / "python"
 DEFAULT_RUNS_DIR = PROJECT_ROOT / "runs"
 DEFAULT_REPORT_DIR = PROJECT_ROOT / "reports" / "phase0_1a"
 
-HARNESS_VERSION = "run_phase0_1a_write_eval/v1.0"
+HARNESS_VERSION = "run_phase0_1a_write_eval/v1.1"
 DEFAULT_MODEL = "gemini-4-neon-high"
 DEFAULT_EFFORT = "high"
 ARM_NAME = "A2_fea_r05_full"
@@ -101,70 +106,102 @@ FINAL_SUMMARY_SCHEMA: dict[str, Any] = {
     ],
 }
 
+_WRITE_SHELL_RE = re.compile(
+    r"(write_text\s*\(|write_bytes\s*\(|json\.dump\s*\(|open\([^)]*['\"][wax+]|"
+    r"\bsed\s+-i\b|\btee\s+|\bcp\s+|\bmv\s+|\brm\s+|[^2]>\s*\./|>>\s*\./|cat\s*<<)",
+    re.IGNORECASE,
+)
+
+
+def extract_tool_params(tool_info: dict[str, Any] | None) -> dict[str, Any]:
+    if not isinstance(tool_info, dict):
+        return {}
+    params = tool_info.get("parameters")
+    if isinstance(params, dict):
+        return params
+    return tool_info
+
 
 def extract_cmd_str(tool_info: dict[str, Any] | None) -> str:
-    if not isinstance(tool_info, dict):
-        return ""
-    for k in ("command", "CommandLine", "cmd", "args", "input"):
-        v = tool_info.get(k)
-        if v:
-            return str(v)
-    return json.dumps(tool_info)
+    params = extract_tool_params(tool_info)
+    for k in ("CommandLine", "command", "cmd"):
+        v = params.get(k)
+        if isinstance(v, str) and v.strip():
+            return v
+    return ""
 
 
-def classify_write_eval_tool(tool_name: str, tool_info: dict[str, Any] | None = None) -> tuple[str, bool]:
+def classify_write_eval_tool(
+    tool_name: str,
+    tool_info: dict[str, Any] | None = None,
+    last_shell_class: str = "triage",
+) -> tuple[str, bool, str]:
     """
-    Return `(phase_class, is_mutating_milestone)` for one tool invocation.
+    Return `(phase_class, is_mutating_milestone, sublabel)` for one tool invocation.
 
-    - `triage`: read/inspect tools and read-only shell commands.
-    - `authoring`: file-writing tools (`write_file`, `edit_file`, etc.), `knowledge-ingest --commit`,
-      `memory-citations --fix`, `knowledge-format` (mutating), `memory-briefs`, or file-writing scripts.
-    - `gates`: `knowledge-worklist`, `knowledge-validate`, `knowledge-ingest` dry-run (without `--commit`),
-      `knowledge-format --check`, `knowledge-routes`, `memory-citations` (read-only), `pytest`.
+    Uses exact `tool_info["parameters"]["CommandLine"]` (never `json.dumps(tool_info)`),
+    inherits `manage_task` from the most recently launched shell command's phase,
+    and treats `update_steps` as non-mutating bookkeeping.
     """
     tn = (tool_name or "").lower()
+    if tn == "update_steps":
+        return "bookkeeping", False, "update_steps"
+    if tn == "manage_task":
+        return last_shell_class, False, f"manage_task({last_shell_class})"
     if tn in GATE_TOOLS or any(k in tn for k in ("quality_check", "integrity_check", "coherence")):
-        return "gates", False
+        return "gates", False, tn
     if tn in AUTHORING_TOOLS or any(k in tn for k in ("write_file", "edit_file", "replace_file", "knowledge_write")):
-        return "authoring", True
+        return "authoring", True, tn
     if tn in TRIAGE_TOOLS or any(k in tn for k in ("read", "grep", "find", "list", "search", "view", "glob")):
-        return "triage", False
+        return "triage", False, tn
 
-    # Shell / terminal command classification
-    cmd = extract_cmd_str(tool_info).lower()
-    if "knowledge-ingest" in cmd:
-        if "--commit" in cmd:
-            return "authoring", True
-        return "gates", True  # first dry-run ingest already marks end of pure triage (handoff authored!)
-    if any(k in cmd for k in ("knowledge-worklist", "knowledge-validate", "knowledge-routes", "pytest")):
-        return "gates", False
-    if "knowledge-format" in cmd:
-        if "--check" in cmd:
-            return "gates", False
-        return "authoring", True
-    if "memory-citations" in cmd:
-        if "--fix" in cmd:
-            return "authoring", True
-        return "gates", False
-    if "memory-briefs" in cmd:
-        return "authoring", True
-    # Detect shell redirection / python writes / sed -i / rm / mv / cp mutating memory or handoff
-    if any(
-        tok in cmd
-        for tok in (
-            "write_text(",
-            "open(",
-            " > ",
-            ">>",
-            "tee ",
-            "sed -i",
-            "handoff",
-            "rm ",
-            "mv ",
-        )
-    ) and not any(ro in cmd for ro in ("cat ", "head ", "tail ", "jq ", "git diff", "git show", "git log")):
-        return "authoring", True
-    return "triage", False
+    cmd = extract_cmd_str(tool_info)
+    cmd_l = cmd.lower()
+
+    # Explicit AR CLI commands (must be actual command invocations, not strings inside read-only python inspection!)
+    is_ar_cli = bool(re.search(r"(^|[\s;&|/])agents-remember\s+", cmd_l))
+    if is_ar_cli:
+        if " --help" in cmd_l or cmd_l.rstrip().endswith("--help"):
+            return "triage", False, "ar_help"
+        if "knowledge-ingest" in cmd_l:
+            if "--commit" in cmd_l:
+                return "authoring", True, "ar_knowledge_ingest_commit"
+            return "gates", True, "ar_knowledge_ingest_dryrun"
+        if "knowledge-validate" in cmd_l:
+            return "gates", False, "ar_knowledge_validate"
+        if "knowledge-worklist" in cmd_l:
+            return "gates", False, "ar_knowledge_worklist"
+        if "knowledge-format" in cmd_l:
+            if "--check" in cmd_l:
+                return "gates", False, "ar_knowledge_format_check"
+            return "authoring", True, "ar_knowledge_format_write"
+        if "memory-citations" in cmd_l:
+            if "--fix" in cmd_l:
+                return "authoring", True, "ar_memory_citations_fix"
+            return "gates", False, "ar_memory_citations_check"
+        if "knowledge-routes" in cmd_l:
+            return "gates", False, "ar_knowledge_routes"
+        if "memory-briefs" in cmd_l:
+            return "authoring", True, "ar_memory_briefs"
+
+    if "pytest" in cmd_l:
+        return "gates", False, "pytest"
+
+    # Mutating shell/python scripts (e.g. writing handoff.json or refreshing R198.1 reference anchors)
+    if _WRITE_SHELL_RE.search(cmd):
+        if "reference" in cmd_l or "anchor" in cmd_l or "citation" in cmd_l or "sidecar" in cmd_l:
+            return "authoring", True, "script_citation_fix"
+        if "handoff" in cmd_l:
+            return "authoring", True, "script_write_handoff"
+        return "authoring", True, "script_write_other"
+
+    if "evaluate_leaf_gate" in cmd_l or "validate_tree" in cmd_l:
+        return "gates", False, "script_gate_check"
+    if re.search(r"\bgit\s+", cmd_l):
+        return "triage", False, "git_inspect"
+    if "python" in cmd_l:
+        return "triage", False, "script_read_inspect"
+    return "triage", False, "shell_read_inspect"
 
 
 def build_write_prompt(leaf: dict[str, Any], ar_bin: Path) -> str:
@@ -202,7 +239,7 @@ def build_write_prompt(leaf: dict[str, Any], ar_bin: Path) -> str:
      {ar_bin} knowledge-ingest --contract ./task/series-contract.md --list ./handoff.json --authorization-ref phase0-1a-replay --commit --json
      ```
 4. **Verify Both AR Gates to 0 Open Items & 0 Refusals:**
-   - Recompute the leaf worklist and confirm **`open_items == 0`** (every item has `satisfiedBy != null`):
+   - Recompute the leaf worklist and confirm **`open_items == 0`** (every item answered cleanly):
      ```bash
      {ar_bin} knowledge-worklist --contract ./task/series-contract.md
      ```
@@ -268,13 +305,16 @@ def analyze_write_stream(
     tool_calls = 0
     tool_breakdown: Counter[str] = Counter()
     phase_tool_counts: Counter[str] = Counter()
+    sublabel_counts: Counter[str] = Counter()
+    sublabel_tool_sec: dict[str, float] = defaultdict(float)
     result_obj: dict[str, Any] | None = None
     conv_id: str | None = None
 
     turns: list[dict[str, Any]] = []
     current_turn: dict[str, Any] = {"reasoning_sec": 0.0, "tools": []}
     prev_ts = 0.0
-    active_tool_start: dict[int, tuple[float, str, bool]] = {}
+    active_tool_start: dict[int, tuple[float, str, bool, str]] = {}
+    last_shell_class = "triage"
 
     first_write_ts: float | None = None
     first_commit_ts: float | None = None
@@ -304,33 +344,42 @@ def analyze_write_stream(
             elif stype == "tool" and state == "ACTIVE":
                 tname = su.get("tool_name") or (su.get("tool_info") or {}).get("name") or "unknown"
                 tinfo = su.get("tool_info")
-                tcls, is_mut = classify_write_eval_tool(tname, tinfo)
+                tcls, is_mut, sublbl = classify_write_eval_tool(tname, tinfo, last_shell_class)
+                if tname == "run_command" and tcls in ("triage", "authoring", "gates"):
+                    last_shell_class = tcls
                 if is_mut and first_write_ts is None:
                     first_write_ts = rx_ts
                 cmd_s = extract_cmd_str(tinfo)
                 if "knowledge-ingest" in cmd_s and "--commit" in cmd_s and first_commit_ts is None:
                     first_commit_ts = rx_ts
-                # Boundary audit: flag references to external project repos
-                if "/projects/agents-remember" in cmd_s or "/projects/ar-coordination" in cmd_s:
-                    if "/mcp/.venv/bin/agents-remember" not in cmd_s and ws_str not in cmd_s:
-                        boundary_warnings.append(f"t={rx_ts:.1f}s {tname}: {cmd_s[:160]}")
+                params = extract_tool_params(tinfo)
+                path_s = str(params.get("Path") or params.get("TargetFile") or "")
+                target_check = f"{cmd_s} {path_s}"
+                if "/projects/agents-remember" in target_check or "/projects/ar-coordination" in target_check:
+                    if "/mcp/.venv/bin/agents-remember" not in target_check and ws_str not in target_check:
+                        boundary_warnings.append(f"t={rx_ts:.1f}s {tname}: {target_check[:160]}")
                 if sidx is not None:
-                    active_tool_start[int(sidx)] = (rx_ts, tcls, is_mut)
+                    active_tool_start[int(sidx)] = (rx_ts, tcls, is_mut, sublbl)
             elif stype == "tool" and state == "DONE":
                 tool_calls += 1
                 tname = su.get("tool_name") or (su.get("tool_info") or {}).get("name") or "unknown"
                 tinfo = su.get("tool_info")
-                tcls, is_mut = classify_write_eval_tool(tname, tinfo)
                 tool_breakdown[tname] += 1
                 if sidx is not None and int(sidx) in active_tool_start:
-                    t_start, tcls, is_mut = active_tool_start.pop(int(sidx))
-                    tdur = max(0.0, rx_ts - t_start)
+                    t_start, tcls, is_mut, sublbl = active_tool_start.pop(int(sidx))
+                    tdur = float(su.get("duration_seconds")) if su.get("duration_seconds") is not None else max(0.0, rx_ts - t_start)
                 else:
-                    tdur = max(0.0, rx_ts - prev_ts)
-                phase_tool_counts[tcls] += 1
+                    tcls, is_mut, sublbl = classify_write_eval_tool(tname, tinfo, last_shell_class)
+                    tdur = float(su.get("duration_seconds")) if su.get("duration_seconds") is not None else max(0.0, rx_ts - prev_ts)
+                if tname == "run_command" and tcls in ("triage", "authoring", "gates"):
+                    last_shell_class = tcls
+                sublabel_counts[sublbl] += 1
+                sublabel_tool_sec[sublbl] += tdur
+                if tcls != "bookkeeping":
+                    phase_tool_counts[tcls] += 1
+                    current_turn["tools"].append((tcls, tdur, rx_ts))
                 if is_mut and first_write_ts is None:
                     first_write_ts = max(0.0, rx_ts - tdur)
-                current_turn["tools"].append((tcls, tdur))
                 prev_ts = rx_ts
         elif et == "result":
             if rx_ts > prev_ts:
@@ -345,27 +394,42 @@ def analyze_write_stream(
     if current_turn["reasoning_sec"] > 0 or current_turn["tools"]:
         turns.append(current_turn)
 
-    # Definition A: Pre-registered per-turn tool-class attribution (Opus R2-6)
+    # Definition A: Exact per-turn tool-class attribution (Opus R2-6)
     bucket_sec: dict[str, float] = {"triage": 0.0, "authoring": 0.0, "gates": 0.0}
     bucket_reasoning_sec: dict[str, float] = {"triage": 0.0, "authoring": 0.0, "gates": 0.0}
     bucket_tool_sec: dict[str, float] = {"triage": 0.0, "authoring": 0.0, "gates": 0.0}
+    triage_before_fw_raw = 0.0
+    triage_after_fw_raw = 0.0
+    fw_cut = first_write_ts if first_write_ts is not None else float("inf")
+
     for i, turn in enumerate(turns):
         t_tools = turn["tools"]
         r_sec = turn["reasoning_sec"]
         if t_tools:
-            distinct_classes = sorted({c for c, _ in t_tools})
+            distinct_classes = sorted({c for c, _, _ in t_tools})
+            turn_min_ts = min(ts for _, _, ts in t_tools)
             for c in distinct_classes:
                 share = r_sec / len(distinct_classes)
                 bucket_sec[c] += share
                 bucket_reasoning_sec[c] += share
-            for c, tdur in t_tools:
+                if c == "triage":
+                    if turn_min_ts <= fw_cut:
+                        triage_before_fw_raw += share
+                    else:
+                        triage_after_fw_raw += share
+            for c, tdur, ts in t_tools:
                 bucket_sec[c] += tdur
                 bucket_tool_sec[c] += tdur
+                if c == "triage":
+                    if ts <= fw_cut:
+                        triage_before_fw_raw += tdur
+                    else:
+                        triage_after_fw_raw += tdur
         else:
             next_classes: list[str] = []
             for j in range(i + 1, len(turns)):
                 if turns[j]["tools"]:
-                    next_classes = sorted({c for c, _ in turns[j]["tools"]})
+                    next_classes = sorted({c for c, _, _ in turns[j]["tools"]})
                     break
             if next_classes:
                 for c in next_classes:
@@ -401,10 +465,13 @@ def analyze_write_stream(
         bucket_sec = {k: round(v * scale, 3) for k, v in bucket_sec.items()}
         bucket_reasoning_sec = {k: round(v * scale, 3) for k, v in bucket_reasoning_sec.items()}
         bucket_tool_sec = {k: round(v * scale, 3) for k, v in bucket_tool_sec.items()}
+        triage_before_fw_sec = round(triage_before_fw_raw * scale, 3)
+        triage_after_fw_sec = round(triage_after_fw_raw * scale, 3)
     else:
         bucket_sec = {"triage": 0.0, "authoring": round(llm_wall, 3), "gates": 0.0}
+        triage_before_fw_sec = 0.0
+        triage_after_fw_sec = 0.0
 
-    # Definition B: Milestone boundary (Time-to-First-Write)
     ttfw = round(min(first_write_ts, llm_wall), 3) if first_write_ts is not None else round(llm_wall, 3)
     post_triage = round(max(0.0, llm_wall - ttfw), 3)
 
@@ -418,9 +485,13 @@ def analyze_write_stream(
         "tool_calls": tool_calls,
         "tool_breakdown": dict(sorted(tool_breakdown.items())),
         "phase_tool_counts": dict(sorted(phase_tool_counts.items())),
+        "sublabel_counts": dict(sorted(sublabel_counts.items())),
+        "sublabel_tool_sec": {k: round(v, 2) for k, v in sorted(sublabel_tool_sec.items())},
         "wall_split_sec": bucket_sec,
         "wall_reasoning_sec": bucket_reasoning_sec,
         "wall_tool_sec": bucket_tool_sec,
+        "triage_before_first_write_sec": triage_before_fw_sec,
+        "triage_after_first_write_sec": triage_after_fw_sec,
         "triage_ttfw_sec": ttfw,
         "post_triage_ttfw_sec": post_triage,
         "first_commit_ts": round(first_commit_ts, 3) if first_commit_ts is not None else None,
@@ -435,60 +506,76 @@ def analyze_write_stream(
     }
 
 
+def evaluate_real_ar_gate(run_dir: Path, ar_python: Path) -> dict[str, Any]:
+    """Run AR's real `evaluate_leaf_gate` against the exact written working tree in `run_dir`."""
+    script = """
+import json, os, pathlib, subprocess, sys, tempfile
+from agents_remember.worktrees.worktree_contract import load_contract
+from agents_remember.application.knowledge_worklist.leaf import CandidateTrees
+from agents_remember.application.knowledge_gate.gate import evaluate_leaf_gate
+
+run_dir = pathlib.Path(sys.argv[1])
+def capture_tree(repo):
+    with tempfile.TemporaryDirectory() as tmp:
+        env = dict(os.environ, GIT_INDEX_FILE=str(pathlib.Path(tmp) / "idx"))
+        subprocess.run(["git", "-C", str(repo), "read-tree", "HEAD"], env=env, check=True)
+        subprocess.run(["git", "-C", str(repo), "add", "-A"], env=env, check=True)
+        return subprocess.check_output(["git", "-C", str(repo), "write-tree"], env=env, text=True).strip()
+
+contract = load_contract(run_dir / "task" / "series-contract.md")
+c_tree = capture_tree(run_dir / "code_repo")
+m_tree = capture_tree(run_dir / "memory_repo")
+res = evaluate_leaf_gate(
+    contract,
+    CandidateTrees(code=c_tree, memory=m_tree),
+    parent_memory_tip=contract.memory_base_commit,
+    persist_worklist=False,
+)
+brief = res.brief()
+out = {
+    "brief": brief,
+    "worklist_total_items": len((res.worklist or {}).get("items", [])),
+    "findings_sample": [
+        {"code": f.code, "path": f.path, "message": f.message[:200]}
+        for f in res.findings[:10]
+    ],
+}
+print(json.dumps(out))
+"""
+    proc = subprocess.run([str(ar_python), "-c", script, str(run_dir)], capture_output=True, text=True)
+    if proc.returncode != 0 or not proc.stdout.strip().startswith("{"):
+        return {
+            "brief": {"state": "error", "openItemCount": -1, "violationCount": -1, "findingCount": -1, "reportOnlyCount": -1},
+            "worklist_total_items": 0,
+            "findings_sample": [{"code": "gate-error", "path": "", "message": (proc.stderr or proc.stdout)[:300]}],
+        }
+    return json.loads(proc.stdout)
+
+
 def verify_and_score_written_memory(
     run_dir: Path,
     leaf: dict[str, Any],
-    ar_bin: Path,
+    ar_python: Path,
 ) -> dict[str, Any]:
-    """Independently run real AR gates on the Curator's written workspace & score history accuracy."""
+    """Independently run AR's real `evaluate_leaf_gate` on `run_dir` & score history accuracy."""
     lid = leaf["leaf_id"]
     code_dir = run_dir / "code_repo"
     mem_dir = run_dir / "memory_repo"
-    contract = run_dir / "task" / "series-contract.md"
 
-    # 1. Verify code_repo untouched
     c_status = subprocess.run(["git", "-C", str(code_dir), "status", "--porcelain"], capture_output=True, text=True).stdout.strip()
     c_head = subprocess.run(["git", "-C", str(code_dir), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
     code_repo_clean = (c_status == "" and c_head == leaf["code_head"])
 
-    # 2. Independent knowledge-worklist recomputation
-    r_wl = subprocess.run(
-        [str(ar_bin), "knowledge-worklist", "--contract", str(contract), "--no-persist"],
-        capture_output=True,
-        text=True,
-    )
-    wl_state = "error"
-    wl_total = 0
-    wl_open = -1
-    open_by_kind: Counter[str] = Counter()
-    if r_wl.stdout.strip().startswith("{"):
-        wl_doc = json.loads(r_wl.stdout)
-        wl_state = str(wl_doc.get("state", "unknown"))
-        items = wl_doc.get("items", [])
-        wl_total = len(items)
-        open_items = [it for it in items if it.get("satisfiedBy") is None]
-        wl_open = len(open_items)
-        for it in open_items:
-            open_by_kind[str(it.get("kind", "unknown"))] += 1
+    gate_out = evaluate_real_ar_gate(run_dir, ar_python)
+    brief = gate_out["brief"]
+    gate_state = str(brief.get("state", "error"))
+    open_items = int(brief.get("openItemCount", -1))
+    viol_count = int(brief.get("violationCount", -1))
+    finding_count = int(brief.get("findingCount", -1))
+    report_only = int(brief.get("reportOnlyCount", -1))
+    wl_state = str(brief.get("worklistState", "unknown"))
+    wl_total = int(gate_out.get("worklist_total_items", 0))
 
-    # 3. Independent knowledge-validate check
-    r_val = subprocess.run(
-        [str(ar_bin), "knowledge-validate", "--code", str(code_dir), "--base", leaf["mem_base"], "--json", str(mem_dir)],
-        capture_output=True,
-        text=True,
-    )
-    val_ok = False
-    val_refusals = -1
-    val_reports = -1
-    val_by_rule: list[Any] = []
-    if r_val.stdout.strip().startswith("{"):
-        v_doc = json.loads(r_val.stdout)
-        val_ok = bool(v_doc.get("ok"))
-        val_refusals = int(v_doc.get("refusalCount", -1))
-        val_reports = int(v_doc.get("reportCount", -1))
-        val_by_rule = list(v_doc.get("byRule", []))
-
-    # 4. Inspect git status in memory_repo
     m_status_lines = [
         ln for ln in subprocess.run(["git", "-C", str(mem_dir), "status", "--porcelain"], capture_output=True, text=True).stdout.splitlines()
         if ln.strip()
@@ -506,7 +593,6 @@ def verify_and_score_written_memory(
         if ln[3:].strip().startswith("onboarding/") and ln[3:].strip().endswith(".md")
     ]
 
-    # 5. Score written knowledge/history/<leaf_id>.json against ground truth
     hist_path = mem_dir / "knowledge" / "history" / f"{lid}.json"
     hist_exists = hist_path.exists()
     pred_map: dict[str, str] = {}
@@ -524,8 +610,6 @@ def verify_and_score_written_memory(
     gt_all = gt_aff | gt_unch
 
     pred_aff = {k for k, v in pred_map.items() if v not in ("no_impact", "moved", "new", "introduced")}
-    pred_unch = {k for k, v in pred_map.items() if v in ("no_impact", "moved")}
-
     tp_aff = len(gt_aff & pred_aff)
     fn_aff = len(gt_aff - pred_aff)
     fp_aff_on_unch = len(gt_unch & pred_aff)
@@ -533,23 +617,24 @@ def verify_and_score_written_memory(
 
     fully_closed = bool(
         code_repo_clean
-        and wl_state == "complete"
-        and wl_open == 0
-        and val_ok
-        and val_refusals == 0
+        and gate_state == "pass"
+        and open_items == 0
+        and viol_count == 0
+        and finding_count == 0
     )
 
     return {
         "fully_closed": fully_closed,
         "code_repo_clean": code_repo_clean,
+        "gate_state": gate_state,
         "worklist_state": wl_state,
         "worklist_total_items": wl_total,
-        "worklist_open_items": wl_open,
-        "worklist_open_by_kind": dict(sorted(open_by_kind.items())),
-        "validator_ok": val_ok,
-        "validator_refusal_count": val_refusals,
-        "validator_report_count": val_reports,
-        "validator_by_rule": val_by_rule,
+        "worklist_open_items": open_items,
+        "validator_ok": (viol_count == 0),
+        "validator_refusal_count": viol_count,
+        "gate_finding_count": finding_count,
+        "validator_report_count": report_only,
+        "gate_findings_sample": gate_out.get("findings_sample", []),
         "memory_changed_files_count": len(m_status_lines),
         "new_invariants_authored": len(new_inv_files),
         "modified_invariants_count": len(mod_inv_files),
@@ -565,6 +650,107 @@ def verify_and_score_written_memory(
     }
 
 
+def build_run_payload(
+    leaf: dict[str, Any],
+    rep: int,
+    model: str,
+    effort: str,
+    parsed: dict[str, Any],
+    verif: dict[str, Any],
+    retry_count: int = 0,
+    cached_resume: bool = False,
+) -> dict[str, Any]:
+    bundle_build_sec = float(leaf["fea_r05_preflight"]["bundle_build_sec"])
+    split = dict(parsed["wall_split_sec"])
+    llm_wall = float(parsed["duration_seconds"])
+    total_e2e = round(bundle_build_sec + llm_wall, 3)
+
+    triage_llm = float(split["triage"])
+    authoring_llm = float(split["authoring"])
+    gates_llm = float(split["gates"])
+    ttfw = float(parsed["triage_ttfw_sec"])
+    tok = parsed["tokens"]
+
+    shares = {
+        "bundle_build_share_e2e": round(bundle_build_sec / total_e2e, 4) if total_e2e > 0 else 0.0,
+        "triage_llm_share_e2e": round(triage_llm / total_e2e, 4) if total_e2e > 0 else 0.0,
+        "triage_before_fw_share_e2e": round(parsed["triage_before_first_write_sec"] / total_e2e, 4) if total_e2e > 0 else 0.0,
+        "triage_plus_bundle_share_e2e": round((triage_llm + bundle_build_sec) / total_e2e, 4) if total_e2e > 0 else 0.0,
+        "triage_ttfw_share_e2e": round(ttfw / total_e2e, 4) if total_e2e > 0 else 0.0,
+        "authoring_share_e2e": round(authoring_llm / total_e2e, 4) if total_e2e > 0 else 0.0,
+        "gates_share_e2e": round(gates_llm / total_e2e, 4) if total_e2e > 0 else 0.0,
+    }
+
+    return {
+        "leaf_id": leaf["leaf_id"],
+        "size_bucket": leaf["size_bucket"],
+        "arm": ARM_NAME,
+        "rep": rep,
+        "model": model,
+        "effort": effort,
+        "harness_version": HARNESS_VERSION,
+        "ok": True,
+        "error": None,
+        "retry_count": retry_count,
+        "cached_resume": cached_resume,
+        "conversation_id": parsed["conversation_id"],
+        "bundle_build_sec": bundle_build_sec,
+        "llm_wall_sec": llm_wall,
+        "total_e2e_sec": total_e2e,
+        "num_turns": parsed["num_turns"],
+        "tool_calls": parsed["tool_calls"],
+        "tool_breakdown": parsed["tool_breakdown"],
+        "phase_tool_counts": parsed["phase_tool_counts"],
+        "sublabel_counts": parsed["sublabel_counts"],
+        "sublabel_tool_sec": parsed["sublabel_tool_sec"],
+        "wall_split_sec": split,
+        "wall_reasoning_sec": parsed["wall_reasoning_sec"],
+        "wall_tool_sec": parsed["wall_tool_sec"],
+        "triage_before_first_write_sec": parsed["triage_before_first_write_sec"],
+        "triage_after_first_write_sec": parsed["triage_after_first_write_sec"],
+        "triage_ttfw_sec": ttfw,
+        "post_triage_ttfw_sec": parsed["post_triage_ttfw_sec"],
+        "first_commit_ts": parsed["first_commit_ts"],
+        "shares_e2e": shares,
+        "tokens": tok,
+        "uncached_io_tokens": tok["input_tokens"] + tok["output_tokens"],
+        "boundary_warnings": parsed["boundary_warnings"],
+        "verification": verif,
+        "summary_output": parsed["summary_output"],
+    }
+
+
+def rescore_saved_run(job: dict[str, Any]) -> dict[str, Any] | None:
+    leaf = job["leaf"]
+    lid = leaf["leaf_id"]
+    rep = job["rep"]
+    run_id = f"{lid}__{ARM_NAME}__rep{rep}"
+    raw_dir: Path = job["raw_dir"]
+    raw_path = raw_dir / f"{run_id}.json"
+    stream_path = raw_dir / f"{run_id}.stream.jsonl"
+    run_dir = job["sandbox_root"] / "runs" / f"{lid}__rep{rep}"
+    if not (raw_path.exists() and stream_path.exists() and run_dir.exists()):
+        return None
+    old = json.loads(raw_path.read_text(encoding="utf-8"))
+    if not old.get("ok"):
+        return None
+    events = []
+    for ln in stream_path.read_text(encoding="utf-8").splitlines():
+        if ln.strip():
+            ev = json.loads(ln)
+            events.append((float(ev.get("_rx_ts", 0.0)), ev))
+    parsed = analyze_write_stream(events, float(old.get("llm_wall_sec", 0.0)), run_dir)
+    if not parsed.get("ok"):
+        return None
+    verif = verify_and_score_written_memory(run_dir, leaf, job["ar_python"])
+    payload = build_run_payload(
+        leaf, rep, job["model"], job["effort"], parsed, verif,
+        retry_count=int(old.get("retry_count", 0)), cached_resume=True
+    )
+    raw_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    return payload
+
+
 def execute_one_run(job: dict[str, Any]) -> dict[str, Any]:
     leaf = job["leaf"]
     lid = leaf["leaf_id"]
@@ -575,22 +761,18 @@ def execute_one_run(job: dict[str, Any]) -> dict[str, Any]:
     stream_path = raw_dir / f"{run_id}.stream.jsonl"
     schema_path: Path = job["schema_path"]
     ar_bin: Path = job["ar_bin"]
-    pf = leaf["fea_r05_preflight"]
-    bundle_build_sec = float(pf["bundle_build_sec"])
+    ar_python: Path = job["ar_python"]
 
-    # Clean resume check
+    # Clean resume check (automatically re-scores v1.0 saved runs with v1.1 classifier + evaluate_leaf_gate!)
     if raw_path.exists() and not job["force"]:
         try:
             cached = json.loads(raw_path.read_text(encoding="utf-8"))
-            tok = cached.get("tokens") or {}
-            if (
-                cached.get("ok") is True
-                and tok.get("input_tokens") is not None
-                and tok.get("total_tokens", 0) > 0
-                and isinstance(cached.get("verification"), dict)
-            ):
+            if cached.get("ok") is True and cached.get("harness_version") == HARNESS_VERSION:
                 cached["cached_resume"] = True
                 return cached
+            rescored = rescore_saved_run(job)
+            if rescored is not None:
+                return rescored
         except Exception:
             pass
 
@@ -634,57 +816,11 @@ def execute_one_run(job: dict[str, Any]) -> dict[str, Any]:
             if tok.get("input_tokens") is None or tok.get("output_tokens") is None or not tok.get("total_tokens"):
                 last_err = f"Fail-closed telemetry violation: missing/zero tokens {tok}"
             else:
-                verif = verify_and_score_written_memory(run_dir, leaf, ar_bin)
-                split = dict(parsed["wall_split_sec"])
-                llm_wall = float(parsed["duration_seconds"])
-                total_e2e = round(bundle_build_sec + llm_wall, 3)
-
-                triage_llm = float(split["triage"])
-                authoring_llm = float(split["authoring"])
-                gates_llm = float(split["gates"])
-                ttfw = float(parsed["triage_ttfw_sec"])
-
-                shares = {
-                    "bundle_build_share_e2e": round(bundle_build_sec / total_e2e, 4) if total_e2e > 0 else 0.0,
-                    "triage_llm_share_e2e": round(triage_llm / total_e2e, 4) if total_e2e > 0 else 0.0,
-                    "triage_plus_bundle_share_e2e": round((triage_llm + bundle_build_sec) / total_e2e, 4) if total_e2e > 0 else 0.0,
-                    "triage_ttfw_share_e2e": round(ttfw / total_e2e, 4) if total_e2e > 0 else 0.0,
-                    "authoring_share_e2e": round(authoring_llm / total_e2e, 4) if total_e2e > 0 else 0.0,
-                    "gates_share_e2e": round(gates_llm / total_e2e, 4) if total_e2e > 0 else 0.0,
-                }
-
-                payload = {
-                    "leaf_id": lid,
-                    "size_bucket": leaf["size_bucket"],
-                    "arm": ARM_NAME,
-                    "rep": rep,
-                    "model": job["model"],
-                    "effort": job["effort"],
-                    "ok": True,
-                    "error": None,
-                    "retry_count": attempt,
-                    "cached_resume": False,
-                    "conversation_id": parsed["conversation_id"],
-                    "bundle_build_sec": bundle_build_sec,
-                    "llm_wall_sec": llm_wall,
-                    "total_e2e_sec": total_e2e,
-                    "num_turns": parsed["num_turns"],
-                    "tool_calls": parsed["tool_calls"],
-                    "tool_breakdown": parsed["tool_breakdown"],
-                    "phase_tool_counts": parsed["phase_tool_counts"],
-                    "wall_split_sec": split,
-                    "wall_reasoning_sec": parsed["wall_reasoning_sec"],
-                    "wall_tool_sec": parsed["wall_tool_sec"],
-                    "triage_ttfw_sec": ttfw,
-                    "post_triage_ttfw_sec": parsed["post_triage_ttfw_sec"],
-                    "first_commit_ts": parsed["first_commit_ts"],
-                    "shares_e2e": shares,
-                    "tokens": tok,
-                    "uncached_io_tokens": tok["input_tokens"] + tok["output_tokens"],
-                    "boundary_warnings": parsed["boundary_warnings"],
-                    "verification": verif,
-                    "summary_output": parsed["summary_output"],
-                }
+                verif = verify_and_score_written_memory(run_dir, leaf, ar_python)
+                payload = build_run_payload(
+                    leaf, rep, job["model"], job["effort"], parsed, verif,
+                    retry_count=attempt, cached_resume=False
+                )
                 raw_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
                 return payload
         else:
@@ -713,8 +849,15 @@ def aggregate_and_report(
             return {"n_runs": 0}
         sum_bundle = sum(r["bundle_build_sec"] for r in rows)
         sum_triage = sum(r["wall_split_sec"]["triage"] for r in rows)
+        sum_triage_r = sum(r["wall_reasoning_sec"]["triage"] for r in rows)
+        sum_triage_t = sum(r["wall_tool_sec"]["triage"] for r in rows)
+        sum_triage_bfw = sum(r.get("triage_before_first_write_sec", 0.0) for r in rows)
         sum_auth = sum(r["wall_split_sec"]["authoring"] for r in rows)
+        sum_auth_r = sum(r["wall_reasoning_sec"]["authoring"] for r in rows)
+        sum_auth_t = sum(r["wall_tool_sec"]["authoring"] for r in rows)
         sum_gates = sum(r["wall_split_sec"]["gates"] for r in rows)
+        sum_gates_r = sum(r["wall_reasoning_sec"]["gates"] for r in rows)
+        sum_gates_t = sum(r["wall_tool_sec"]["gates"] for r in rows)
         sum_ttfw = sum(r["triage_ttfw_sec"] for r in rows)
         sum_e2e = sum(r["total_e2e_sec"] for r in rows)
         sum_in = sum(r["tokens"]["input_tokens"] for r in rows)
@@ -722,6 +865,14 @@ def aggregate_and_report(
         sum_think = sum((r["tokens"].get("thinking_tokens") or 0) for r in rows)
         sum_tot = sum(r["tokens"]["total_tokens"] for r in rows)
         sum_tools = sum(r["tool_calls"] for r in rows)
+
+        sublabel_sec_tot: dict[str, float] = defaultdict(float)
+        sublabel_cnt_tot: Counter[str] = Counter()
+        for r in rows:
+            for k, v in (r.get("sublabel_tool_sec") or {}).items():
+                sublabel_sec_tot[k] += float(v)
+            for k, v in (r.get("sublabel_counts") or {}).items():
+                sublabel_cnt_tot[k] += int(v)
 
         triage_shares = [r["shares_e2e"]["triage_llm_share_e2e"] for r in rows]
         ttfw_shares = [r["shares_e2e"]["triage_ttfw_share_e2e"] for r in rows]
@@ -738,11 +889,19 @@ def aggregate_and_report(
             "median_e2e_sec": round(statistics.median(r["total_e2e_sec"] for r in rows), 2),
             "pooled_bundle_build_sec": round(sum_bundle, 2),
             "pooled_triage_llm_sec": round(sum_triage, 2),
+            "pooled_triage_reasoning_sec": round(sum_triage_r, 2),
+            "pooled_triage_tool_sec": round(sum_triage_t, 2),
+            "pooled_triage_before_fw_sec": round(sum_triage_bfw, 2),
             "pooled_authoring_sec": round(sum_auth, 2),
+            "pooled_authoring_reasoning_sec": round(sum_auth_r, 2),
+            "pooled_authoring_tool_sec": round(sum_auth_t, 2),
             "pooled_gates_sec": round(sum_gates, 2),
+            "pooled_gates_reasoning_sec": round(sum_gates_r, 2),
+            "pooled_gates_tool_sec": round(sum_gates_t, 2),
             "pooled_triage_ttfw_sec": round(sum_ttfw, 2),
             "pooled_bundle_share_e2e": round(sum_bundle / sum_e2e, 4) if sum_e2e else 0.0,
             "pooled_triage_llm_share_e2e": round(sum_triage / sum_e2e, 4) if sum_e2e else 0.0,
+            "pooled_triage_before_fw_share_e2e": round(sum_triage_bfw / sum_e2e, 4) if sum_e2e else 0.0,
             "pooled_triage_plus_bundle_share_e2e": round((sum_triage + sum_bundle) / sum_e2e, 4) if sum_e2e else 0.0,
             "pooled_triage_ttfw_share_e2e": round(sum_ttfw / sum_e2e, 4) if sum_e2e else 0.0,
             "pooled_authoring_share_e2e": round(sum_auth / sum_e2e, 4) if sum_e2e else 0.0,
@@ -751,6 +910,8 @@ def aggregate_and_report(
             "min_triage_llm_share_e2e": round(min(triage_shares), 4),
             "max_triage_llm_share_e2e": round(max(triage_shares), 4),
             "median_triage_ttfw_share_e2e": round(statistics.median(ttfw_shares), 4),
+            "sublabel_counts": dict(sublabel_cnt_tot.most_common()),
+            "sublabel_tool_sec": {k: round(v, 1) for k, v in sorted(sublabel_sec_tot.items(), key=lambda kv: -kv[1])},
             "total_tool_calls": sum_tools,
             "mean_tool_calls": round(sum_tools / len(rows), 2),
             "total_input_tokens": sum_in,
@@ -766,10 +927,9 @@ def aggregate_and_report(
     all_agg = agg_set(ok_runs)
     closed_agg = agg_set(closed_runs)
 
-    # Pre-registered gate decision (Plan 002 D1140, zero scaling factor!)
     if len(closed_runs) < 4:
         verdict = "INCOMPLETE_RUNS"
-        rationale = f"Only {len(closed_runs)}/{len(results)} runs reached full worklist+validator closure (min 4 required)."
+        rationale = f"Only {len(closed_runs)}/{len(results)} runs reached full AR evaluate_leaf_gate closure (min 4 required)."
     else:
         pooled_t = closed_agg["pooled_triage_llm_share_e2e"]
         med_t = closed_agg["median_triage_llm_share_e2e"]
@@ -796,7 +956,7 @@ def aggregate_and_report(
             )
 
     report = {
-        "schema": "plan002-phase0-1a-report/v1",
+        "schema": "plan002-phase0-1a-report/v1.1",
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "harness_version": HARNESS_VERSION,
         "model": model_name,
@@ -823,13 +983,12 @@ def aggregate_and_report(
         json.dumps(report, indent=2) + "\n", encoding="utf-8"
     )
 
-    # Render concise Markdown report
     md_lines = [
         "# Plan 002 Phase 0 Option 1a — Write-Enabled Full-Curation Replay Report",
         "",
-        f"- **Generated:** `{report['generated_at']}`",
+        f"- **Generated:** `{report['generated_at']}` (`{HARNESS_VERSION}`)",
         f"- **Model:** `{model_name}` (effort `{effort}`), Arm `{ARM_NAME}` (post-`FEA-R05` AR @ `{slice_doc.get('ar_code_commit')}`)",
-        f"- **Runs:** `{len(ok_runs)}/{len(results)}` succeeded, **`{len(closed_runs)}/{len(results)}` reached full AR gate closure** (`0` open worklist items + `knowledge-validate ok=true`)",
+        f"- **Runs:** `{len(ok_runs)}/{len(results)}` succeeded, **`{len(closed_runs)}/{len(results)}` passed real AR `evaluate_leaf_gate`** (`state == pass`, `openItemCount == 0`, `violationCount == 0`, `code_repo_clean == true`)",
         f"- **Phase 0 Triage-Time Gate Verdict:** **`{verdict}`** — {rationale}",
         "",
         "## 1. Real End-to-End Phase Breakdown (Zero Scaling Factor!)",
@@ -839,28 +998,35 @@ def aggregate_and_report(
         agg = closed_agg if closed_runs else all_agg
         md_lines.extend(
             [
-                f"*(Computed over `{agg['n_runs']}` {'fully-closed' if closed_runs else 'completed'} runs; total E2E wall = `{agg['total_e2e_sec']:.1f}s`, mean = `{agg['mean_e2e_sec']:.1f}s`/run, median = `{agg['median_e2e_sec']:.1f}s`/run.)*",
+                f"*(Computed over `{agg['n_runs']}` {'fully-closed' if closed_runs else 'completed'} runs; total E2E wall = `{agg['total_e2e_sec']:.1f}s` [`{agg['total_e2e_sec']/60:.1f} min`], mean = `{agg['mean_e2e_sec']:.1f}s`/run, median = `{agg['median_e2e_sec']:.1f}s`/run.)*",
                 "",
-                "| Phase | Pooled Wall (s) | Pooled E2E Share | Notes |",
-                "|---|---:|---:|---|",
-                f"| **Bundle build (`FEA-R05`)** | `{agg['pooled_bundle_build_sec']:.1f}s` | `{agg['pooled_bundle_share_e2e']*100:.1f}%` | Deterministic CPU (incompressible by ML) |",
-                f"| **Triage (Def A — tool-class)** | **`{agg['pooled_triage_llm_sec']:.1f}s`** | **`{agg['pooled_triage_llm_share_e2e']*100:.1f}%`** | Median `{agg['median_triage_llm_share_e2e']*100:.1f}%` (range `{agg['min_triage_llm_share_e2e']*100:.1f}%–{agg['max_triage_llm_share_e2e']*100:.1f}%`) |",
-                f"| **Triage (Def B — time-to-first-write)** | `{agg['pooled_triage_ttfw_sec']:.1f}s` | `{agg['pooled_triage_ttfw_share_e2e']*100:.1f}%` | Median `{agg['median_triage_ttfw_share_e2e']*100:.1f}%` |",
-                f"| **Authoring (`knowledge-ingest --commit`, edits)** | `{agg['pooled_authoring_sec']:.1f}s` | `{agg['pooled_authoring_share_e2e']*100:.1f}%` | Real handoff JSON + card edits + commits |",
-                f"| **Gates (`worklist`, `validate`, dry-runs)** | `{agg['pooled_gates_sec']:.1f}s` | `{agg['pooled_gates_share_e2e']*100:.1f}%` | Real AR verification loops to green |",
+                "| Phase | Pooled Wall (s) | Reasoning / Tool (s) | Pooled E2E Share | Notes |",
+                "|---|---:|---:|---:|---|",
+                f"| **Bundle build (`FEA-R05`)** | `{agg['pooled_bundle_build_sec']:.1f}s` | `— / {agg['pooled_bundle_build_sec']:.1f}s` | `{agg['pooled_bundle_share_e2e']*100:.1f}%` | Deterministic CPU (incompressible by ML) |",
+                f"| **Triage (Def A — tool-class)** | **`{agg['pooled_triage_llm_sec']:.1f}s`** | `{agg['pooled_triage_reasoning_sec']:.1f}s / {agg['pooled_triage_tool_sec']:.1f}s` | **`{agg['pooled_triage_llm_share_e2e']*100:.1f}%`** | Median `{agg['median_triage_llm_share_e2e']*100:.1f}%` (range `{agg['min_triage_llm_share_e2e']*100:.1f}%–{agg['max_triage_llm_share_e2e']*100:.1f}%`); pre-1st-write `{agg['pooled_triage_before_fw_share_e2e']*100:.1f}%` |",
+                f"| **Triage (Def B — time-to-first-write)** | `{agg['pooled_triage_ttfw_sec']:.1f}s` | `—` | `{agg['pooled_triage_ttfw_share_e2e']*100:.1f}%` | Median `{agg['median_triage_ttfw_share_e2e']*100:.1f}%` |",
+                f"| **Authoring (writes, `--commit`, citations)** | `{agg['pooled_authoring_sec']:.1f}s` | `{agg['pooled_authoring_reasoning_sec']:.1f}s / {agg['pooled_authoring_tool_sec']:.1f}s` | `{agg['pooled_authoring_share_e2e']*100:.1f}%` | Real handoff JSON + card edits + `knowledge-ingest --commit` + citation refreshes |",
+                f"| **Gates (`validate`, `worklist`, dry-runs)** | `{agg['pooled_gates_sec']:.1f}s` | `{agg['pooled_gates_reasoning_sec']:.1f}s / {agg['pooled_gates_tool_sec']:.1f}s` | `{agg['pooled_gates_share_e2e']*100:.1f}%` | Real AR verification loops to `evaluate_leaf_gate == pass` |",
                 "",
                 f"- **Tokens (pooled):** input=`{agg['total_input_tokens']:,}`, output=`{agg['total_output_tokens']:,}`, thinking=`{agg['total_thinking_tokens']:,}`, total=`{agg['total_tokens']:,}`; mean tools/run=`{agg['mean_tool_calls']:.1f}`.",
                 f"- **History accuracy vs ground truth:** `AFFECTED` TP=`{agg['tp_affected']}`, FN=`{agg['fn_affected']}`, FP-on-unchanged=`{agg['fp_affected_on_unchanged']}`.",
                 "",
+                "### Top Tool-Execution Wall-Time Drivers (Pooled Direct Tool Seconds)",
+                "",
+                "| Tool Sublabel | Calls | Direct Tool Wall (s) |",
+                "|---|---:|---:|",
             ]
         )
+        for k, v in list(agg["sublabel_tool_sec"].items())[:12]:
+            md_lines.append(f"| `{k}` | `{agg['sublabel_counts'].get(k, 0)}` | `{v:.1f}s` |")
+        md_lines.append("")
 
     md_lines.extend(
         [
             "## 2. Per-Run Breakdown",
             "",
-            "| Leaf | Bucket | Rep | Closed? | Open WL | Val OK | E2E (s) | Build (s) | Triage A (s / %) | TTFW B (s / %) | Author (s / %) | Gates (s / %) | Tools | Total Tok | New Invs |",
-            "|---|---|---:|:---:|---:|:---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
+            "| Leaf | Bucket | Rep | Gate Pass? | Open WL | Viol | E2E (s) | Build (s) | Triage A (s / %) | TTFW B (s / %) | Author (s / %) | Gates (s / %) | Tools | Total Tok | New Invs |",
+            "|---|---|---:|:---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
         ]
     )
     for r in results:
@@ -871,8 +1037,8 @@ def aggregate_and_report(
         sh = r["shares_e2e"]
         ws = r["wall_split_sec"]
         md_lines.append(
-            f"| `{r['leaf_id']}` | {r['size_bucket']} | {r['rep']} | {'YES' if v['fully_closed'] else 'NO'} | "
-            f"{v['worklist_open_items']}/{v['worklist_total_items']} | {'YES' if v['validator_ok'] else 'NO'} | "
+            f"| `{r['leaf_id']}` | {r['size_bucket']} | {r['rep']} | {'PASS' if v['fully_closed'] else 'FAIL'} | "
+            f"{v['worklist_open_items']}/{v['worklist_total_items']} | {v['validator_refusal_count']} | "
             f"{r['total_e2e_sec']:.1f} | {r['bundle_build_sec']:.1f} | "
             f"{ws['triage']:.1f} ({sh['triage_llm_share_e2e']*100:.1f}%) | "
             f"{r['triage_ttfw_sec']:.1f} ({sh['triage_ttfw_share_e2e']*100:.1f}%) | "
@@ -890,16 +1056,18 @@ def main() -> None:
     ap.add_argument("--slice", type=Path, default=DEFAULT_SLICE_OUT)
     ap.add_argument("--sandbox-root", type=Path, default=DEFAULT_SANDBOX_ROOT)
     ap.add_argument("--ar-bin", type=Path, default=DEFAULT_AR_BIN)
+    ap.add_argument("--ar-python", type=Path, default=DEFAULT_AR_PYTHON)
     ap.add_argument("--model", default=DEFAULT_MODEL)
     ap.add_argument("--effort", default=DEFAULT_EFFORT)
     ap.add_argument("--reps", type=int, default=2)
     ap.add_argument("--max-workers", type=int, default=2)
     ap.add_argument("--timeout-sec", type=int, default=1800)
     ap.add_argument("--max-retries", type=int, default=1)
-    ap.add_argument("--run-tag", default=None)
+    ap.add_argument("--run-tag", default="20261203_phase0_1a_neon_write")
     ap.add_argument("--report-dir", type=Path, default=DEFAULT_REPORT_DIR)
     ap.add_argument("--force", action="store_true")
-    ap.add_argument("--leaves", nargs="*", default=None, help="Optional subset of leaf IDs (e.g. smoke test)")
+    ap.add_argument("--rescore-only", action="store_true")
+    ap.add_argument("--leaves", nargs="*", default=None)
     args = ap.parse_args()
 
     slice_doc = json.loads(args.slice.read_text(encoding="utf-8"))
@@ -908,8 +1076,7 @@ def main() -> None:
         wanted = set(args.leaves)
         leaves = [x for x in leaves if x["leaf_id"] in wanted]
 
-    run_tag = args.run_tag or f"{datetime.now(timezone.utc).strftime('%Y%m%d')}_phase0_1a_neon_write"
-    run_root = DEFAULT_RUNS_DIR / run_tag
+    run_root = DEFAULT_RUNS_DIR / args.run_tag
     raw_dir = run_root / "raw"
     raw_dir.mkdir(parents=True, exist_ok=True)
     schema_path = run_root / "final_summary_schema.json"
@@ -926,6 +1093,7 @@ def main() -> None:
                     "schema_path": schema_path,
                     "sandbox_root": args.sandbox_root,
                     "ar_bin": args.ar_bin,
+                    "ar_python": args.ar_python,
                     "model": args.model,
                     "effort": args.effort,
                     "timeout_sec": args.timeout_sec,
@@ -934,14 +1102,34 @@ def main() -> None:
                 }
             )
 
+    if args.rescore_only:
+        results = []
+        for j in jobs:
+            r = rescore_saved_run(j)
+            if r is not None:
+                results.append(r)
+                v = r["verification"]
+                sh = r["shares_e2e"]
+                print(
+                    f"[RESCORED] {r['leaf_id']:16s} rep={r['rep']} | gate={v['gate_state']} "
+                    f"(open={v['worklist_open_items']}, viol={v['validator_refusal_count']}) | "
+                    f"e2e={r['total_e2e_sec']:6.1f}s | triageA={sh['triage_llm_share_e2e']*100:4.1f}% "
+                    f"(preFW={sh['triage_before_fw_share_e2e']*100:4.1f}%) ttfwB={sh['triage_ttfw_share_e2e']*100:4.1f}% "
+                    f"auth={sh['authoring_share_e2e']*100:4.1f}% gates={sh['gates_share_e2e']*100:4.1f}%",
+                    flush=True,
+                )
+        report = aggregate_and_report(results, slice_doc, args.model, args.effort, args.reps, args.report_dir)
+        print(f"\n=== RESCORED GATE ({len(results)} runs): {report['gate_decision']['verdict']} ===\n{report['gate_decision']['rationale']}")
+        return
+
     print(
-        f"=== Option 1a Write-Enabled Full-Curation Replay ===\n"
+        f"=== Option 1a Write-Enabled Full-Curation Replay ({HARNESS_VERSION}) ===\n"
         f"Model: {args.model} (effort={args.effort}) | Jobs: {len(jobs)} ({len(leaves)} leaves x {args.reps} reps) | "
         f"Workers: {args.max_workers} | Timeout: {args.timeout_sec}s | Run dir: {run_root.relative_to(PROJECT_ROOT)}\n",
         flush=True,
     )
 
-    results: list[dict[str, Any]] = []
+    results = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.max_workers) as pool:
         futs = {pool.submit(execute_one_run, j): j for j in jobs}
         for fut in concurrent.futures.as_completed(futs):
@@ -950,18 +1138,18 @@ def main() -> None:
             if res.get("ok"):
                 v = res["verification"]
                 sh = res["shares_e2e"]
+                tag = "CACHED" if res.get("cached_resume") else "DONE  "
                 print(
-                    f"[DONE] {res['leaf_id']:16s} rep={res['rep']} | closed={v['fully_closed']} "
-                    f"(open={v['worklist_open_items']}, val={v['validator_ok']}) | "
+                    f"[{tag}] {res['leaf_id']:16s} rep={res['rep']} | gate={v['gate_state']} "
+                    f"(open={v['worklist_open_items']}, viol={v['validator_refusal_count']}) | "
                     f"e2e={res['total_e2e_sec']:6.1f}s | triageA={sh['triage_llm_share_e2e']*100:4.1f}% "
                     f"ttfwB={sh['triage_ttfw_share_e2e']*100:4.1f}% auth={sh['authoring_share_e2e']*100:4.1f}% "
                     f"gates={sh['gates_share_e2e']*100:4.1f}% | tools={res['tool_calls']:2d} tok={res['tokens']['total_tokens']:,}",
                     flush=True,
                 )
             else:
-                print(f"[FAIL] {res['leaf_id']:16s} rep={res['rep']} | err={res.get('error')}", flush=True)
+                print(f"[FAIL  ] {res['leaf_id']:16s} rep={res['rep']} | err={res.get('error')}", flush=True)
 
-    # Sort deterministically by leaf order then rep
     leaf_order = {x["leaf_id"]: i for i, x in enumerate(leaves)}
     results.sort(key=lambda r: (leaf_order.get(r["leaf_id"], 999), r["rep"]))
     report = aggregate_and_report(results, slice_doc, args.model, args.effort, args.reps, args.report_dir)
