@@ -1,0 +1,193 @@
+{
+  "schema": "plan002-phase2-latency-benchmark/v1",
+  "generated_at": "2026-12-03T01:47:40.254976+00:00",
+  "hardware": {
+    "cpu_model": "12th Gen Intel(R) Core(TM) i7-12700K",
+    "logical_cpus": 20,
+    "torch_num_threads": 10,
+    "gpu_name": "AMD Radeon RX 7900 XTX",
+    "torch_version": "2.9.1+rocm6.4"
+  },
+  "measurements": [
+    {
+      "model": "ModernBERT-base",
+      "device": "cuda",
+      "bucket": "le_512",
+      "seq_len": 384,
+      "n_iters": 10,
+      "p50_ms": 15.73,
+      "p95_ms": 17.93,
+      "mean_ms": 15.88
+    },
+    {
+      "model": "ModernBERT-base",
+      "device": "cuda",
+      "bucket": "513_2048",
+      "seq_len": 1280,
+      "n_iters": 10,
+      "p50_ms": 17.03,
+      "p95_ms": 17.73,
+      "mean_ms": 17.2
+    },
+    {
+      "model": "ModernBERT-base",
+      "device": "cuda",
+      "bucket": "2049_8192",
+      "seq_len": 4096,
+      "n_iters": 10,
+      "p50_ms": 76.36,
+      "p95_ms": 77.56,
+      "mean_ms": 76.06
+    },
+    {
+      "model": "ModernBERT-base",
+      "device": "cpu",
+      "bucket": "le_512",
+      "seq_len": 384,
+      "n_iters": 5,
+      "p50_ms": 202.57,
+      "p95_ms": 214.8,
+      "mean_ms": 205.73
+    },
+    {
+      "model": "ModernBERT-base",
+      "device": "cpu",
+      "bucket": "513_2048",
+      "seq_len": 1280,
+      "n_iters": 5,
+      "p50_ms": 759.11,
+      "p95_ms": 780.99,
+      "mean_ms": 762.8
+    },
+    {
+      "model": "ModernBERT-base",
+      "device": "cpu",
+      "bucket": "2049_8192",
+      "seq_len": 4096,
+      "n_iters": 3,
+      "p50_ms": 4455.34,
+      "p95_ms": 4495.43,
+      "mean_ms": 4431.46
+    },
+    {
+      "model": "ModernBERT-large",
+      "device": "cuda",
+      "bucket": "le_512",
+      "seq_len": 384,
+      "n_iters": 10,
+      "p50_ms": 16.39,
+      "p95_ms": 23.55,
+      "mean_ms": 17.67
+    },
+    {
+      "model": "ModernBERT-large",
+      "device": "cuda",
+      "bucket": "513_2048",
+      "seq_len": 1280,
+      "n_iters": 10,
+      "p50_ms": 39.54,
+      "p95_ms": 41.31,
+      "mean_ms": 39.46
+    },
+    {
+      "model": "ModernBERT-large",
+      "device": "cuda",
+      "bucket": "2049_8192",
+      "seq_len": 4096,
+      "n_iters": 10,
+      "p50_ms": 158.8,
+      "p95_ms": 161.27,
+      "mean_ms": 158.47
+    },
+    {
+      "model": "ModernBERT-large",
+      "device": "cpu",
+      "bucket": "le_512",
+      "seq_len": 384,
+      "n_iters": 5,
+      "p50_ms": 534.11,
+      "p95_ms": 544.26,
+      "mean_ms": 532.71
+    },
+    {
+      "model": "ModernBERT-large",
+      "device": "cpu",
+      "bucket": "513_2048",
+      "seq_len": 1280,
+      "n_iters": 5,
+      "p50_ms": 1984.76,
+      "p95_ms": 2020.54,
+      "mean_ms": 1972.12
+    },
+    {
+      "model": "ModernBERT-large",
+      "device": "cpu",
+      "bucket": "2049_8192",
+      "seq_len": 4096,
+      "n_iters": 3,
+      "p50_ms": 9349.35,
+      "p95_ms": 10213.41,
+      "mean_ms": 9666.83
+    },
+    {
+      "model": "Qwen3-Reranker-0.6B",
+      "device": "cuda",
+      "bucket": "le_512",
+      "seq_len": 384,
+      "n_iters": 10,
+      "p50_ms": 18.34,
+      "p95_ms": 19.39,
+      "mean_ms": 18.55
+    },
+    {
+      "model": "Qwen3-Reranker-0.6B",
+      "device": "cuda",
+      "bucket": "513_2048",
+      "seq_len": 1280,
+      "n_iters": 10,
+      "p50_ms": 55.42,
+      "p95_ms": 56.56,
+      "mean_ms": 55.64
+    },
+    {
+      "model": "Qwen3-Reranker-0.6B",
+      "device": "cuda",
+      "bucket": "2049_8192",
+      "seq_len": 4096,
+      "n_iters": 10,
+      "p50_ms": 204.82,
+      "p95_ms": 206.43,
+      "mean_ms": 204.31
+    },
+    {
+      "model": "Qwen3-Reranker-0.6B",
+      "device": "cuda",
+      "bucket": "8193_16384",
+      "seq_len": 12288,
+      "n_iters": 10,
+      "p50_ms": 947.86,
+      "p95_ms": 951.32,
+      "mean_ms": 943.57
+    },
+    {
+      "model": "Qwen3-Reranker-0.6B",
+      "device": "cpu",
+      "bucket": "le_512",
+      "seq_len": 384,
+      "n_iters": 3,
+      "p50_ms": 677.67,
+      "p95_ms": 714.16,
+      "mean_ms": 689.9
+    },
+    {
+      "model": "Qwen3-Reranker-0.6B",
+      "device": "cpu",
+      "bucket": "513_2048",
+      "seq_len": 1280,
+      "n_iters": 3,
+      "p50_ms": 2790.53,
+      "p95_ms": 2859.98,
+      "mean_ms": 2788.9
+    }
+  ]
+}

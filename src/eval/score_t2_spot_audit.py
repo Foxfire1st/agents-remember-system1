@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-DS_DIR = REPO_ROOT / "datasets" / "upstream_hunk_v1"
+DS_DIR = REPO_ROOT / "datasets" / "upstream_hunk_v2"
 OUT_DIR = REPO_ROOT / "reports" / "phase1"
 
 
@@ -51,8 +51,8 @@ def binary_metrics(y_true: list[int], y_pred: list[int]) -> dict[str, Any]:
 def main() -> None:
     blind = {r["audit_idx"]: r for r in json.loads((DS_DIR / "t2_reconstruction_audit_50_blind.json").read_text())}
     key = {r["audit_idx"]: r for r in json.loads((DS_DIR / "t2_reconstruction_audit_50_key.json").read_text())}
-    ga = {r["audit_idx"]: r for r in json.loads((OUT_DIR / "t2_grader_a_blind.json").read_text())}
-    gb = {r["audit_idx"]: r for r in json.loads((OUT_DIR / "t2_grader_b_blind.json").read_text())}
+    ga = {r["audit_idx"]: r for r in json.loads((OUT_DIR / "t2_grader_a_blind_v2.json").read_text())}
+    gb = {r["audit_idx"]: r for r in json.loads((OUT_DIR / "t2_grader_b_blind_v2.json").read_text())}
 
     idxs = sorted(key.keys())
     assert len(idxs) == 50
@@ -68,10 +68,16 @@ def main() -> None:
     y_true_cons = [int(key[i]["label"]) for i in cons_idx]
     y_cons = [int(ga[i]["pred"]) for i in cons_idx]
 
-    # Breakdown by positive_source
+    # Breakdown by positive_source + file_locator stratum
     by_src: dict[str, dict[str, int]] = {}
     for i in idxs:
-        src = str(key[i]["positive_source"])
+        raw_src = str(key[i]["positive_source"])
+        if raw_src == "author" and key[i].get("only_file_locator"):
+            src = "author (file_locator_only)"
+        elif raw_src == "author":
+            src = "author (symbol/line)"
+        else:
+            src = raw_src
         d = by_src.setdefault(src, {"n": 0, "a_match": 0, "b_match": 0, "both_match": 0, "both_disagree_key": 0})
         t = int(key[i]["label"])
         a = int(ga[i]["pred"])
@@ -125,14 +131,16 @@ def main() -> None:
 
     src_counts_str = ", ".join(f"{d['n']} `{src}`" for src, d in sorted(by_src.items()))
     md = [
-        "# Plan 002 Phase 1 — Blind Double-Graded `N = 50` Task 2 Reconstruction Spot Audit",
+        "# Plan 002 Phase 1 (v2) — Strictly Blind Double-Graded `N = 50` Task 2 Reconstruction Spot Audit",
         "",
         f"- **Generated:** `{summary['generated_at']}`",
-        f"- **Sample:** `50` stratified pre-cutoff `T2` hunks (`25` `NEEDS_INVARIANT`, `25` `no_invariant`; breakdown: {src_counts_str}) graded completely blind by two independent subagents (**Grader A** `flash` & **Grader B** `inherit`), seeing only `{{audit_idx, path, diff_text}}`.",
+        f"- **Blindness Guarantee (`Opus B3`):** Input file `datasets/upstream_hunk_v2/t2_reconstruction_audit_50_blind.json` contains **ONLY `{{audit_idx, path, diff_text}}`** (0 IDs, 0 features, 0 metadata).",
+        f"- **Sample:** `50` symmetrically filtered (covered, non-`deleteOnly`) pre-cutoff `T2` hunks (`25` `NEEDS_INVARIANT` sampled proportionally across strata, `25` `no_invariant`; breakdown: {src_counts_str}) graded independently by **Grader A** (`flash`) and **Grader B** (`inherit`).",
         "",
-        "## 1. Summary Metrics",
+        "## 1. Headline Label-Fidelity & Inter-Rater Metrics (`Opus C10`)",
         "",
-        f"- **Inter-Rater Agreement (Grader A vs Grader B):** **`{ab_agree}/50` (`{100*ab_agree/50:.1f}%`)**, **Cohen's $\\kappa = {ab_kappa:.4f}$**",
+        f"- **Headline Label Fidelity (A=B Consensus vs Reconstructed Key, `n={len(cons_idx)}`):** **`{100*summary['consensus_ab_vs_reconstructed_key']['accuracy']:.1f}%` accuracy**, **Cohen's $\\kappa = {summary['consensus_ab_vs_reconstructed_key']['kappa']:.4f}$** (Grader A vs Key: `{100*summary['grader_a_vs_reconstructed_key']['accuracy']:.1f}%`, $\\kappa = {summary['grader_a_vs_reconstructed_key']['kappa']:.4f}$; Grader B vs Key: `{100*summary['grader_b_vs_reconstructed_key']['accuracy']:.1f}%`, $\\kappa = {summary['grader_b_vs_reconstructed_key']['kappa']:.4f}$).",
+        f"- **Inter-Rater Agreement (Grader A vs Grader B):** `{ab_agree}/50` (`{100*ab_agree/50:.1f}%`), Cohen's $\\kappa = {ab_kappa:.4f}$.",
         "",
         "| Comparison | N | TP | TN | FP | FN | Accuracy | Precision | Recall | F1 | Cohen's $\\kappa$ |",
         "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",

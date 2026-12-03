@@ -1,255 +1,320 @@
 {
   "schema": "plan002-t2-reconstruction-spot-audit/v1",
-  "generated_at": "2026-12-03T01:34:17.667954+00:00",
+  "generated_at": "2026-12-03T01:57:28.258199+00:00",
   "n": 50,
   "inter_rater": {
-    "agreement_n": 45,
-    "agreement_rate": 0.9,
-    "cohens_kappa": 0.8006,
-    "grader_a_pos": 26,
-    "grader_b_pos": 23,
+    "agreement_n": 49,
+    "agreement_rate": 0.98,
+    "cohens_kappa": 0.9533,
+    "grader_a_pos": 15,
+    "grader_b_pos": 16,
     "key_pos": 25
   },
   "grader_a_vs_reconstructed_key": {
     "n": 50,
-    "tp": 21,
-    "tn": 20,
-    "fp": 5,
-    "fn": 4,
-    "accuracy": 0.82,
-    "precision": 0.8077,
-    "recall": 0.84,
-    "f1": 0.8235,
-    "kappa": 0.64
+    "tp": 11,
+    "tn": 21,
+    "fp": 4,
+    "fn": 14,
+    "accuracy": 0.64,
+    "precision": 0.7333,
+    "recall": 0.44,
+    "f1": 0.55,
+    "kappa": 0.28
   },
   "grader_b_vs_reconstructed_key": {
     "n": 50,
-    "tp": 17,
-    "tn": 19,
-    "fp": 6,
-    "fn": 8,
-    "accuracy": 0.72,
-    "precision": 0.7391,
-    "recall": 0.68,
-    "f1": 0.7083,
-    "kappa": 0.44
+    "tp": 11,
+    "tn": 20,
+    "fp": 5,
+    "fn": 14,
+    "accuracy": 0.62,
+    "precision": 0.6875,
+    "recall": 0.44,
+    "f1": 0.5366,
+    "kappa": 0.24
   },
   "consensus_ab_vs_reconstructed_key": {
-    "n": 45,
-    "tp": 17,
-    "tn": 19,
-    "fp": 5,
-    "fn": 4,
-    "accuracy": 0.8,
-    "precision": 0.7727,
-    "recall": 0.8095,
-    "f1": 0.7907,
-    "kappa": 0.5994
+    "n": 49,
+    "tp": 11,
+    "tn": 20,
+    "fp": 4,
+    "fn": 14,
+    "accuracy": 0.6327,
+    "precision": 0.7333,
+    "recall": 0.44,
+    "f1": 0.55,
+    "kappa": 0.2711
   },
   "by_positive_source": {
-    "author": {
-      "n": 22,
-      "a_match": 18,
-      "b_match": 14,
-      "both_match": 14,
-      "both_disagree_key": 4
+    "author (symbol/line)": {
+      "n": 17,
+      "a_match": 10,
+      "b_match": 10,
+      "both_match": 10,
+      "both_disagree_key": 7
     },
     "none": {
       "n": 25,
-      "a_match": 20,
-      "b_match": 19,
-      "both_match": 19,
-      "both_disagree_key": 5
+      "a_match": 21,
+      "b_match": 20,
+      "both_match": 20,
+      "both_disagree_key": 4
     },
-    "attach": {
-      "n": 2,
-      "a_match": 2,
-      "b_match": 2,
-      "both_match": 2,
-      "both_disagree_key": 0
-    },
-    "attach+author": {
-      "n": 1,
+    "author (file_locator_only)": {
+      "n": 7,
       "a_match": 1,
       "b_match": 1,
       "both_match": 1,
-      "both_disagree_key": 0
+      "both_disagree_key": 6
+    },
+    "attach": {
+      "n": 1,
+      "a_match": 0,
+      "b_match": 0,
+      "both_match": 0,
+      "both_disagree_key": 1
     }
   },
-  "disagreements_count": 14,
+  "disagreements_count": 19,
   "disagreements": [
     {
       "audit_idx": 1,
-      "path": "mcp/src/agents_remember/worktrees/sync_transaction_git.py",
+      "path": "dashboard/src/data/reviewFamily.ts",
       "key_label": 1,
       "positive_source": "author",
       "linked_inv_ids": [
-        "INV-CMQTZF"
+        "INV-P1QKHK"
       ],
-      "grader_a": 1,
-      "grader_a_reason": "Defines merge_fault field and refusal invariant",
+      "grader_a": 0,
+      "grader_a_reason": "Routine optional display-version fields on review selection type",
       "grader_b": 0,
-      "grader_b_reason": "Docstring prose only, no code behavior"
+      "grader_b_reason": "Adds optional display version fields to TypeScript type."
     },
     {
       "audit_idx": 3,
-      "path": "mcp/src/agents_remember/worktrees/reopen_series.py",
-      "key_label": 0,
-      "positive_source": "none",
-      "linked_inv_ids": [],
-      "grader_a": 1,
-      "grader_a_reason": "Terminal-archived series reserves from published state",
-      "grader_b": 1,
-      "grader_b_reason": "Reserves terminal-archived reopen in published location"
+      "path": "mcp/src/agents_remember/kernel/_agentic_settings_sections.py",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-9DMNQS"
+      ],
+      "grader_a": 0,
+      "grader_a_reason": "Routine optional extraArgs config parsing with default",
+      "grader_b": 0,
+      "grader_b_reason": "Routine settings field plumbing delegating parsing to helper."
     },
     {
       "audit_idx": 5,
-      "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py",
+      "path": "mcp/src/agents_remember/application/role_capsules/shared_block.py",
+      "key_label": 0,
+      "positive_source": "none",
+      "linked_inv_ids": [],
+      "grader_a": 0,
+      "grader_a_reason": "Routine addition of role name to list",
+      "grader_b": 1,
+      "grader_b_reason": "Adds consolidator role to shared capsule block roster."
+    },
+    {
+      "audit_idx": 6,
+      "path": "scripts/bootstrap-mcp-venv.sh",
       "key_label": 1,
       "positive_source": "author",
       "linked_inv_ids": [
-        "INV-7V4K9G"
+        "INV-XWNDYE"
       ],
       "grader_a": 0,
-      "grader_a_reason": "Extracts _row_sources helper, pure refactor",
+      "grader_a_reason": "Comment-only update in bootstrap shell script",
       "grader_b": 0,
-      "grader_b_reason": "Extracts inline source lookup into helper"
+      "grader_b_reason": "Header comment wording tweak in bootstrap script."
+    },
+    {
+      "audit_idx": 9,
+      "path": "mcp/uv.lock",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-DY0898"
+      ],
+      "grader_a": 0,
+      "grader_a_reason": "Routine dependency version bump in lockfile",
+      "grader_b": 0,
+      "grader_b_reason": "Lockfile dependency version bump for opentelemetry-instrumentation."
     },
     {
       "audit_idx": 10,
-      "path": "skills/c-13-install-and-onboard/SKILL.md",
+      "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py",
       "key_label": 1,
-      "positive_source": "author",
+      "positive_source": "attach",
       "linked_inv_ids": [
-        "INV-09DXWE",
-        "INV-R1E181"
-      ],
-      "grader_a": 1,
-      "grader_a_reason": "Changes bootstrap workflow and Architect ownership",
-      "grader_b": 0,
-      "grader_b_reason": "Updates skill frontmatter summary description prose"
-    },
-    {
-      "audit_idx": 13,
-      "path": "skills/l-01-agent-lifecycles/roles/manager.md",
-      "key_label": 1,
-      "positive_source": "author",
-      "linked_inv_ids": [
-        "INV-7VZRZW",
         "INV-ZNJ14G"
       ],
       "grader_a": 0,
-      "grader_a_reason": "Cosmetic markdown heading rename only",
+      "grader_a_reason": "Test-support wording fixture extraction and updates",
       "grader_b": 0,
-      "grader_b_reason": "Cosmetic markdown section heading rename only"
+      "grader_b_reason": "Test-support wording fixture constants for instruction tests."
+    },
+    {
+      "audit_idx": 12,
+      "path": "mcp/uv.lock",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-DY0898"
+      ],
+      "grader_a": 0,
+      "grader_a_reason": "Routine pyright version bump in lockfile",
+      "grader_b": 0,
+      "grader_b_reason": "Lockfile dev dependency version bump for pyright."
     },
     {
       "audit_idx": 14,
-      "path": "mcp/src/agents_remember/kernel/coordination_context/paths.py",
-      "key_label": 0,
-      "positive_source": "none",
-      "linked_inv_ids": [],
-      "grader_a": 1,
-      "grader_a_reason": "Resolves user agentic settings under coordination_root",
-      "grader_b": 1,
-      "grader_b_reason": "Routes coordination-root settings through validated path"
+      "path": "docs/dashboard.md",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-1DBF74"
+      ],
+      "grader_a": 0,
+      "grader_a_reason": "Documentation update for dashboard launcher fallback",
+      "grader_b": 0,
+      "grader_b_reason": "Product documentation update describing launcher pending-options behavior."
     },
     {
       "audit_idx": 15,
-      "path": "skills/l-01-agent-lifecycles/composition-manifest.json",
-      "key_label": 1,
-      "positive_source": "author",
-      "linked_inv_ids": [
-        "INV-A6GAKX"
-      ],
-      "grader_a": 1,
-      "grader_a_reason": "Sets Architect Manager/Orchestrator delegation rule",
-      "grader_b": 0,
-      "grader_b_reason": "Updates planning operation purpose summary text"
-    },
-    {
-      "audit_idx": 22,
-      "path": "mcp/src/agents_remember/cli/paseo_role_tools.py",
-      "key_label": 0,
-      "positive_source": "none",
-      "linked_inv_ids": [],
-      "grader_a": 1,
-      "grader_a_reason": "Best-effort agent publication on running launch",
-      "grader_b": 1,
-      "grader_b_reason": "Best-effort plugin publish never blocks launch"
-    },
-    {
-      "audit_idx": 24,
-      "path": "mcp/src/agents_remember/kernel/memory_cache.py",
-      "key_label": 1,
-      "positive_source": "author",
-      "linked_inv_ids": [
-        "INV-DZB7MC",
-        "INV-ZCRMS7"
-      ],
-      "grader_a": 1,
-      "grader_a_reason": "Returns prepared ignore state from cache exclusion",
-      "grader_b": 0,
-      "grader_b_reason": "Returns prepared value from helper function"
-    },
-    {
-      "audit_idx": 26,
-      "path": ".claude/skills/c-12-closeout/SKILL.md",
-      "key_label": 0,
-      "positive_source": "none",
-      "linked_inv_ids": [],
-      "grader_a": 1,
-      "grader_a_reason": "Changes closeout relay parent/chat approval protocol",
-      "grader_b": 1,
-      "grader_b_reason": "Updates developer-gated closeout approval relay contract"
-    },
-    {
-      "audit_idx": 43,
       "path": "mcp/src/agents_remember/memory/baseline.py",
       "key_label": 0,
       "positive_source": "none",
       "linked_inv_ids": [],
-      "grader_a": 0,
-      "grader_a_reason": "Removes retired unconverted-memory branch, no new logic",
+      "grader_a": 1,
+      "grader_a_reason": "Unconverted memory root returns legacy-format without drift measurement",
       "grader_b": 1,
-      "grader_b_reason": "Requires staged-tree validation for all adoptions"
+      "grader_b_reason": "Returns legacy-format without measuring drift on unconverted memory."
     },
     {
-      "audit_idx": 44,
-      "path": "mcp/src/agents_remember/application/published_intent.py",
+      "audit_idx": 23,
+      "path": ".cursor/skills/c-13-install-and-onboard/SKILL.md",
       "key_label": 0,
       "positive_source": "none",
       "linked_inv_ids": [],
       "grader_a": 1,
-      "grader_a_reason": "Closes dirty-checkout capture in finally block",
+      "grader_a_reason": "Restricts curator seat creation to existing leaf tasks",
       "grader_b": 1,
-      "grader_b_reason": "Guarantees dirty-checkout capture cleanup via finally"
+      "grader_b_reason": "Changes contract: curator seat requires a leaf task document."
     },
     {
-      "audit_idx": 48,
+      "audit_idx": 27,
+      "path": "mcp/uv.lock",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-DY0898"
+      ],
+      "grader_a": 0,
+      "grader_a_reason": "Routine lockfile hash and version updates",
+      "grader_b": 0,
+      "grader_b_reason": "Lockfile sdist and wheel hash updates for pydantic_core."
+    },
+    {
+      "audit_idx": 31,
+      "path": "mcp/src/agents_remember/canvas/explainer_service.py",
+      "key_label": 0,
+      "positive_source": "none",
+      "linked_inv_ids": [],
+      "grader_a": 1,
+      "grader_a_reason": "Retries seat creation once on explainer-seat-held under same generation",
+      "grader_b": 1,
+      "grader_b_reason": "Retries seat creation once under same generation on seat-held."
+    },
+    {
+      "audit_idx": 33,
       "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py",
       "key_label": 1,
       "positive_source": "author",
       "linked_inv_ids": [
-        "INV-AZTTPZ"
+        "INV-Q2HENX"
       ],
       "grader_a": 0,
-      "grader_a_reason": "Single import line in test support",
+      "grader_a_reason": "Test-support wording constant additions",
       "grader_b": 0,
-      "grader_b_reason": "Adds import in test support module"
+      "grader_b_reason": "Test-support wording expectation constants only."
     },
     {
-      "audit_idx": 49,
-      "path": "mcp/src/agents_remember/application/skill_resources/capsule.py",
+      "audit_idx": 36,
+      "path": "mcp/src/agents_remember/application/review_outline.py",
       "key_label": 1,
       "positive_source": "author",
       "linked_inv_ids": [
-        "INV-990KQM"
+        "INV-76C676"
       ],
       "grader_a": 0,
-      "grader_a_reason": "Deferred import_module refactor avoiding import cycle",
+      "grader_a_reason": "Routine field assignment in outline builder",
       "grader_b": 0,
-      "grader_b_reason": "Refactors direct import to lazy import_module"
+      "grader_b_reason": "Routine field wiring into review outline entry constructor."
+    },
+    {
+      "audit_idx": 39,
+      "path": "mcp/src/agents_remember/worktrees/sync_transaction_git.py",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-0HTVY3",
+        "INV-CMQTZF"
+      ],
+      "grader_a": 0,
+      "grader_a_reason": "Routine private helper signature refactoring",
+      "grader_b": 0,
+      "grader_b_reason": "Private helper signature refactoring only."
+    },
+    {
+      "audit_idx": 41,
+      "path": "dashboard/src/cockpit/RoleChats.tsx",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-AE8ZGP"
+      ],
+      "grader_a": 0,
+      "grader_a_reason": "Import-only addition in React component",
+      "grader_b": 0,
+      "grader_b_reason": "React hook import addition only."
+    },
+    {
+      "audit_idx": 42,
+      "path": "mcp/src/agents_remember/memory/knowledge_index/build.py",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-X8FRT8"
+      ],
+      "grader_a": 0,
+      "grader_a_reason": "Routine helper extraction computing record standings",
+      "grader_b": 0,
+      "grader_b_reason": "Thin helper wrappers delegating standing derivation to StandingDeriver."
+    },
+    {
+      "audit_idx": 43,
+      "path": "mcp/src/agents_remember/cli/role_launch_archive.py",
+      "key_label": 0,
+      "positive_source": "none",
+      "linked_inv_ids": [],
+      "grader_a": 1,
+      "grader_a_reason": "Records retired target even for already-archived or gone seats",
+      "grader_b": 1,
+      "grader_b_reason": "Records retired targets even for already-archived or gone agents."
+    },
+    {
+      "audit_idx": 44,
+      "path": "mcp/src/agents_remember/application/knowledge_write_command.py",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-S18ZC5"
+      ],
+      "grader_a": 0,
+      "grader_a_reason": "Routine caller update dropping cwd argument",
+      "grader_b": 0,
+      "grader_b_reason": "Call-site update dropping cwd argument from discover call."
     }
   ]
 }

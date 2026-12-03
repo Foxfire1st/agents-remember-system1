@@ -25,7 +25,7 @@ from transformers import AutoTokenizer  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 PROJECTS_ROOT = REPO_ROOT.parent
-DEFAULT_DS_DIR = REPO_ROOT / "datasets" / "upstream_hunk_v1"
+DEFAULT_DS_DIR = REPO_ROOT / "datasets" / "upstream_hunk_v2"
 DEFAULT_OUT_DIR = REPO_ROOT / "reports" / "phase1"
 AR_MEM_DIR = PROJECTS_ROOT / "ar-coordination" / "memory-repos" / "ar-agents-remember"
 RH_MEM_DIR = PROJECTS_ROOT / "ar-coordination" / "memory-repos" / "ar-rh-proof-skeleton"
@@ -222,7 +222,7 @@ def main() -> None:
     report = {
         "schema": "plan002-native-tokenizer-audit/v1.1",
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "dataset": "datasets/upstream_hunk_v1",
+        "dataset": "datasets/upstream_hunk_v2",
         "results": results,
     }
     args.out_dir.mkdir(parents=True, exist_ok=True)
@@ -233,7 +233,7 @@ def main() -> None:
         "",
         f"- **Generated:** `{report['generated_at']}`",
         "- **Backbones:** `ModernBERT-large` (8k), `Qwen3-Reranker-0.6B` (32k), `DeBERTa-v3` (`ar-spec-relation-v4.1-winner`, 512), `bge-reranker-base` (`ar-family-router-v2-efc680322`, 512)",
-        "- **Inputs:** `datasets/upstream_hunk_v1/` (`T1`/`T2`), `datasets/dataset_v4.1/all_records.json` + live `ar-agents-remember` / `ar-rh-proof-skeleton` cards (`T3`/`T4`).",
+        "- **Inputs:** `datasets/upstream_hunk_v2/` (`T1`/`T2`), `datasets/dataset_v4.1/all_records.json` + live `ar-agents-remember` / `ar-rh-proof-skeleton` cards (`T3`/`T4`).",
         "",
         "| Tokenizer | Slice | N | p50 | p90 | p95 | p99 | max | `<= 512` | `<= 2048` | **`<= 8192`** | **`<= 32768`** |",
         "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",

@@ -1,0 +1,455 @@
+[
+  {
+    "audit_idx": 1,
+    "id": "ar:260928-MIK-L89.json:dashboard/src/data/reviewFamily.ts:184:3:b93dfd846621",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-P1QKHK"
+    ]
+  },
+  {
+    "audit_idx": 2,
+    "id": "ar:260928-MIK-L189.json:dashboard/src/tray/TrayDock.tsx:4:6:574fc75d1dd7",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 3,
+    "id": "ar:260928-MIK-L184.json:mcp/src/agents_remember/kernel/_agentic_settings_sections.py:263:3:d99c0f221e02",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": true,
+    "linked_inv_ids": [
+      "INV-9DMNQS"
+    ]
+  },
+  {
+    "audit_idx": 4,
+    "id": "ar:260928-MIK-L86.json:dashboard/src/panels/review/ReviewNavigation.tsx:94:29:1d43611b16e7",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 5,
+    "id": "ar:261112-KNO-L5.json:mcp/src/agents_remember/application/role_capsules/shared_block.py:25:1:dead672c17bc",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 6,
+    "id": "ar:261112-BUG-L33.json:scripts/bootstrap-mcp-venv.sh:2:1:f4a42542fa15",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": true,
+    "linked_inv_ids": [
+      "INV-XWNDYE"
+    ]
+  },
+  {
+    "audit_idx": 7,
+    "id": "ar:261112-BUG-L9.json:mcp/src/agents_remember/application/memory_quality/runs.py:136:2:23116ac26523",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-F1J9BH"
+    ]
+  },
+  {
+    "audit_idx": 8,
+    "id": "ar:260928-MIK-L95.json:dashboard/src/cockpit/Cockpit.tsx:358:1:a8885ec9b060",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 9,
+    "id": "ar:261125-DEP-L1.json:mcp/uv.lock:798:1:6005a9da269c",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": true,
+    "linked_inv_ids": [
+      "INV-DY0898"
+    ]
+  },
+  {
+    "audit_idx": 10,
+    "id": "ar:260928-MIK-L84.json:mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py:414:245:0a3364d73b78",
+    "label": 1,
+    "positive_source": "attach",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-ZNJ14G"
+    ]
+  },
+  {
+    "audit_idx": 11,
+    "id": "ar:260928-MIK-L183.json:mcp/src/agents_remember/tasks/document.py:1169:1:70b95ff3dfc7",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-7AJ0ZW"
+    ]
+  },
+  {
+    "audit_idx": 12,
+    "id": "ar:261125-DEP-L1.json:mcp/uv.lock:1064:1:041fe696e146",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": true,
+    "linked_inv_ids": [
+      "INV-DY0898"
+    ]
+  },
+  {
+    "audit_idx": 13,
+    "id": "ar:260928-MIK-L84.json:skills/c-03-repo-bootstrap/SKILL.md:126:1:78abe3eac48c",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 14,
+    "id": "ar:261112-BUG-L19.json:docs/dashboard.md:197:7:4f1c2ca34981",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-1DBF74"
+    ]
+  },
+  {
+    "audit_idx": 15,
+    "id": "ar:260928-MIK-L46.json:mcp/src/agents_remember/memory/baseline.py:740:4:8aaa7fed7f29",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 16,
+    "id": "ar:260928-MIK-L50.json:mcp/src/agents_remember/worktrees/modules/startup/start_memory.py:172:1:ac35dc8dd327",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-WKM7SS"
+    ]
+  },
+  {
+    "audit_idx": 17,
+    "id": "ar:260928-MIK-L112.json:mcp/tests/test_tool_entry_point_sweep.py:78:1:6167cfebe5ab",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 18,
+    "id": "ar:260928-MIK-L99.json:skills/l-01-agent-lifecycles/operations/curation.md:314:5:5b9703e5425f",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": true,
+    "linked_inv_ids": [
+      "INV-7E3JNX",
+      "INV-RKGNF8"
+    ]
+  },
+  {
+    "audit_idx": 19,
+    "id": "ar:260928-MIK-L201.json:dashboard/src/explainer/model.ts:306:1:878f9b565a07",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 20,
+    "id": "ar:260928-MIK-L198.json:mcp/tests/conftest.py:22:1:c82c3de6ea3e",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 21,
+    "id": "ar:260928-MIK-L205.json:skills/l-01-agent-lifecycles/operations/review.md:57:4:82712a278518",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-93DBZJ",
+      "INV-YGXGEC"
+    ]
+  },
+  {
+    "audit_idx": 22,
+    "id": "ar:260928-MIK-L96.json:mcp/tests/evidence-lifecycle.toml:1284:4:82075c15a513",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 23,
+    "id": "ar:260928-MIK-L113.json:.cursor/skills/c-13-install-and-onboard/SKILL.md:417:3:d806414ab2c3",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 24,
+    "id": "ar:260928-MIK-L181.json:mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts:8:11:b5508ef78b1d",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 25,
+    "id": "ar:261112-BUG-L13.json:mcp/src/agents_remember/worktrees/role_reports.py:213:72:9b08058a31db",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-29DEHG"
+    ]
+  },
+  {
+    "audit_idx": 26,
+    "id": "ar:260928-MIK-L113.json:mcp/tests/test_user_settings_guard.py:18:1:40c4b344aff4",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 27,
+    "id": "ar:261125-DEP-L1.json:mcp/uv.lock:980:33:582609730baa",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": true,
+    "linked_inv_ids": [
+      "INV-DY0898"
+    ]
+  },
+  {
+    "audit_idx": 28,
+    "id": "ar:261112-BUG-L23.json:mcp/src/agents_remember/memory/knowledge_index/cache.py:107:21:909d8c745486",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-8SMQAE"
+    ]
+  },
+  {
+    "audit_idx": 29,
+    "id": "ar:260928-MIK-L113.json:mcp/src/agents_remember/cli/paseo_launch.py:503:4:57ce764163c7",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-ZKV9B3"
+    ]
+  },
+  {
+    "audit_idx": 30,
+    "id": "ar:260928-MIK-L54.json:mcp/src/agents_remember/tasks/document.py:9:1:69cb4a6534e3",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 31,
+    "id": "ar:260928-MIK-L201.json:mcp/src/agents_remember/canvas/explainer_service.py:967:9:6ab30b70d513",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 32,
+    "id": "ar:260928-MIK-L84.json:mcp/src/agents_remember/mcp/server.py:47:1:f871f9e597a9",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 33,
+    "id": "ar:260928-MIK-L84.json:mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py:128:17:dbfab234e3a4",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-Q2HENX"
+    ]
+  },
+  {
+    "audit_idx": 34,
+    "id": "ar:260928-MIK-L201.json:dashboard/src/panels/review/changeSetOrder.ts:707:1:f3afeeb239b3",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 35,
+    "id": "ar:261112-BUG-L1.json:mcp/src/agents_remember/serving/explainer.py:743:38:538e53bff3b8",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-YMJFC9"
+    ]
+  },
+  {
+    "audit_idx": 36,
+    "id": "ar:260928-MIK-L43.json:mcp/src/agents_remember/application/review_outline.py:114:1:8fc6c1945f29",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-76C676"
+    ]
+  },
+  {
+    "audit_idx": 37,
+    "id": "ar:260928-MIK-L118.json:skills/l-01-agent-lifecycles/capsule-budgets.json:723:61:c8b58750f8fa",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 38,
+    "id": "ar:261112-KNO-L5.json:mcp/src/agents_remember/mcp/tools/knowledge.py:158:2:45eebc6309a6",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 39,
+    "id": "ar:260928-MIK-L163.json:mcp/src/agents_remember/worktrees/sync_transaction_git.py:540:1:8f6d69f1cf00",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-0HTVY3",
+      "INV-CMQTZF"
+    ]
+  },
+  {
+    "audit_idx": 40,
+    "id": "ar:260928-MIK-L168.json:mcp/src/agents_remember/worktrees/modules/abandon.py:55:1:c6c862ca94c3",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 41,
+    "id": "ar:260928-MIK-L190.json:dashboard/src/cockpit/RoleChats.tsx:1:1:0be799d4adc5",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": true,
+    "linked_inv_ids": [
+      "INV-AE8ZGP"
+    ]
+  },
+  {
+    "audit_idx": 42,
+    "id": "ar:261112-KNO-L3.json:mcp/src/agents_remember/memory/knowledge_index/build.py:243:19:5a772864cf5d",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-X8FRT8"
+    ]
+  },
+  {
+    "audit_idx": 43,
+    "id": "ar:261112-BUG-L44.json:mcp/src/agents_remember/cli/role_launch_archive.py:340:1:27b800261e47",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 44,
+    "id": "ar:260928-MIK-L84.json:mcp/src/agents_remember/application/knowledge_write_command.py:88:1:8aa7a734749c",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-S18ZC5"
+    ]
+  },
+  {
+    "audit_idx": 45,
+    "id": "ar:260928-MIK-L53.json:mcp/tests/test_task_reopen_series_extension.py:45:1:d8af6b344db9",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 46,
+    "id": "ar:261112-BUG-L52.json:mcp/src/agents_remember/application/knowledge_writer/writer.py:266:13:77524059c9b6",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 47,
+    "id": "ar:260928-MIK-L81.json:mcp/src/agents_remember/application/review_source_inventory.py:41:1:8ec2180fa339",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 48,
+    "id": "ar:260928-MIK-L171.json:mcp/src/agents_remember/cli/paseo_role_tools.py:1159:1:1c0b4d63de74",
+    "label": 0,
+    "positive_source": "none",
+    "only_file_locator": false,
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 49,
+    "id": "ar:260928-MIK-L60.json:mcp/src/agents_remember/worktrees/sync_transaction_authority.py:197:2:e75d4458a345",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-STH8F0"
+    ]
+  },
+  {
+    "audit_idx": 50,
+    "id": "ar:260928-MIK-L93.json:mcp/src/agents_remember/cli/paseo_role_tools.py:842:2:db7631027f70",
+    "label": 1,
+    "positive_source": "author",
+    "only_file_locator": false,
+    "linked_inv_ids": [
+      "INV-82ZTHK"
+    ]
+  }
+]

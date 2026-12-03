@@ -1,59 +1,57 @@
-# Plan 002 Phase 1 — Blind Double-Graded `N = 50` Task 2 Reconstruction Spot Audit
+# Plan 002 Phase 1 (v2) — Strictly Blind Double-Graded `N = 50` Task 2 Reconstruction Spot Audit
 
-- **Generated:** `2026-12-03T01:34:17.667954+00:00`
-- **Sample:** `50` stratified pre-cutoff `T2` hunks (`25` `NEEDS_INVARIANT`, `25` `no_invariant`; breakdown: 2 `attach`, 1 `attach+author`, 22 `author`, 25 `none`) graded completely blind by two independent subagents (**Grader A** `flash` & **Grader B** `inherit`), seeing only `{audit_idx, path, diff_text}`.
+- **Generated:** `2026-12-03T01:57:28.258199+00:00`
+- **Blindness Guarantee (`Opus B3`):** Input file `datasets/upstream_hunk_v2/t2_reconstruction_audit_50_blind.json` contains **ONLY `{audit_idx, path, diff_text}`** (0 IDs, 0 features, 0 metadata).
+- **Sample:** `50` symmetrically filtered (covered, non-`deleteOnly`) pre-cutoff `T2` hunks (`25` `NEEDS_INVARIANT` sampled proportionally across strata, `25` `no_invariant`; breakdown: 1 `attach`, 7 `author (file_locator_only)`, 17 `author (symbol/line)`, 25 `none`) graded independently by **Grader A** (`flash`) and **Grader B** (`inherit`).
 
-## 1. Summary Metrics
+## 1. Headline Label-Fidelity & Inter-Rater Metrics (`Opus C10`)
 
-- **Inter-Rater Agreement (Grader A vs Grader B):** **`45/50` (`90.0%`)**, **Cohen's $\kappa = 0.8006$**
+- **Headline Label Fidelity (A=B Consensus vs Reconstructed Key, `n=49`):** **`63.3%` accuracy**, **Cohen's $\kappa = 0.2711$** (Grader A vs Key: `64.0%`, $\kappa = 0.2800$; Grader B vs Key: `62.0%`, $\kappa = 0.2400$).
+- **Inter-Rater Agreement (Grader A vs Grader B):** `49/50` (`98.0%`), Cohen's $\kappa = 0.9533$.
 
 | Comparison | N | TP | TN | FP | FN | Accuracy | Precision | Recall | F1 | Cohen's $\kappa$ |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Grader A vs Reconstructed Key | 50 | 21 | 20 | 5 | 4 | **82.0%** | 80.8% | 84.0% | 0.8235 | **0.6400** |
-| Grader B vs Reconstructed Key | 50 | 17 | 19 | 6 | 8 | **72.0%** | 73.9% | 68.0% | 0.7083 | **0.4400** |
-| A=B Consensus vs Reconstructed Key | 45 | 17 | 19 | 5 | 4 | **80.0%** | 77.3% | 81.0% | 0.7907 | **0.5994** |
+| Grader A vs Reconstructed Key | 50 | 11 | 21 | 4 | 14 | **64.0%** | 73.3% | 44.0% | 0.5500 | **0.2800** |
+| Grader B vs Reconstructed Key | 50 | 11 | 20 | 5 | 14 | **62.0%** | 68.8% | 44.0% | 0.5366 | **0.2400** |
+| A=B Consensus vs Reconstructed Key | 49 | 11 | 20 | 4 | 14 | **63.3%** | 73.3% | 44.0% | 0.5500 | **0.2711** |
 
 ## 2. Fidelity by Reconstructed Source (`author` vs `attach` vs `none`)
 
 | `positive_source` | N | Grader A Match | Grader B Match | Both Match Key | Both Disagree With Key |
 |---|---:|---:|---:|---:|---:|
-| `attach` | 2 | 2/2 (100.0%) | 2/2 (100.0%) | **2/2 (100.0%)** | 0/2 |
-| `attach+author` | 1 | 1/1 (100.0%) | 1/1 (100.0%) | **1/1 (100.0%)** | 0/1 |
-| `author` | 22 | 18/22 (81.8%) | 14/22 (63.6%) | **14/22 (63.6%)** | 4/22 |
-| `none` | 25 | 20/25 (80.0%) | 19/25 (76.0%) | **19/25 (76.0%)** | 5/25 |
+| `attach` | 1 | 0/1 (0.0%) | 0/1 (0.0%) | **0/1 (0.0%)** | 1/1 |
+| `author (file_locator_only)` | 7 | 1/7 (14.3%) | 1/7 (14.3%) | **1/7 (14.3%)** | 6/7 |
+| `author (symbol/line)` | 17 | 10/17 (58.8%) | 10/17 (58.8%) | **10/17 (58.8%)** | 7/17 |
+| `none` | 25 | 21/25 (84.0%) | 20/25 (80.0%) | **20/25 (80.0%)** | 4/25 |
 
 ## 3. All Disagreements (A ≠ B or Either ≠ Reconstructed Key)
 
 | `#` | Path | Key (`source`) | A | B | Grader A Reason | Grader B Reason |
 |---:|---|---|---:|---:|---|---|
-| 1 | `mcp/src/agents_remember/worktrees/sync_transaction_git.py` | `1` (`author`) | 1 | 0 | Defines merge_fault field and refusal invariant | Docstring prose only, no code behavior |
-| 3 | `mcp/src/agents_remember/worktrees/reopen_series.py` | `0` (`none`) | 1 | 1 | Terminal-archived series reserves from published state | Reserves terminal-archived reopen in published location |
-| 5 | `mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py` | `1` (`author`) | 0 | 0 | Extracts _row_sources helper, pure refactor | Extracts inline source lookup into helper |
-| 10 | `skills/c-13-install-and-onboard/SKILL.md` | `1` (`author`) | 1 | 0 | Changes bootstrap workflow and Architect ownership | Updates skill frontmatter summary description prose |
-| 13 | `skills/l-01-agent-lifecycles/roles/manager.md` | `1` (`author`) | 0 | 0 | Cosmetic markdown heading rename only | Cosmetic markdown section heading rename only |
-| 14 | `mcp/src/agents_remember/kernel/coordination_context/paths.py` | `0` (`none`) | 1 | 1 | Resolves user agentic settings under coordination_root | Routes coordination-root settings through validated path |
-| 15 | `skills/l-01-agent-lifecycles/composition-manifest.json` | `1` (`author`) | 1 | 0 | Sets Architect Manager/Orchestrator delegation rule | Updates planning operation purpose summary text |
-| 22 | `mcp/src/agents_remember/cli/paseo_role_tools.py` | `0` (`none`) | 1 | 1 | Best-effort agent publication on running launch | Best-effort plugin publish never blocks launch |
-| 24 | `mcp/src/agents_remember/kernel/memory_cache.py` | `1` (`author`) | 1 | 0 | Returns prepared ignore state from cache exclusion | Returns prepared value from helper function |
-| 26 | `.claude/skills/c-12-closeout/SKILL.md` | `0` (`none`) | 1 | 1 | Changes closeout relay parent/chat approval protocol | Updates developer-gated closeout approval relay contract |
-| 43 | `mcp/src/agents_remember/memory/baseline.py` | `0` (`none`) | 0 | 1 | Removes retired unconverted-memory branch, no new logic | Requires staged-tree validation for all adoptions |
-| 44 | `mcp/src/agents_remember/application/published_intent.py` | `0` (`none`) | 1 | 1 | Closes dirty-checkout capture in finally block | Guarantees dirty-checkout capture cleanup via finally |
-| 48 | `mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py` | `1` (`author`) | 0 | 0 | Single import line in test support | Adds import in test support module |
-| 49 | `mcp/src/agents_remember/application/skill_resources/capsule.py` | `1` (`author`) | 0 | 0 | Deferred import_module refactor avoiding import cycle | Refactors direct import to lazy import_module |
+| 1 | `dashboard/src/data/reviewFamily.ts` | `1` (`author`) | 0 | 0 | Routine optional display-version fields on review selection type | Adds optional display version fields to TypeScript type. |
+| 3 | `mcp/src/agents_remember/kernel/_agentic_settings_sections.py` | `1` (`author`) | 0 | 0 | Routine optional extraArgs config parsing with default | Routine settings field plumbing delegating parsing to helper. |
+| 5 | `mcp/src/agents_remember/application/role_capsules/shared_block.py` | `0` (`none`) | 0 | 1 | Routine addition of role name to list | Adds consolidator role to shared capsule block roster. |
+| 6 | `scripts/bootstrap-mcp-venv.sh` | `1` (`author`) | 0 | 0 | Comment-only update in bootstrap shell script | Header comment wording tweak in bootstrap script. |
+| 9 | `mcp/uv.lock` | `1` (`author`) | 0 | 0 | Routine dependency version bump in lockfile | Lockfile dependency version bump for opentelemetry-instrumentation. |
+| 10 | `mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py` | `1` (`attach`) | 0 | 0 | Test-support wording fixture extraction and updates | Test-support wording fixture constants for instruction tests. |
+| 12 | `mcp/uv.lock` | `1` (`author`) | 0 | 0 | Routine pyright version bump in lockfile | Lockfile dev dependency version bump for pyright. |
+| 14 | `docs/dashboard.md` | `1` (`author`) | 0 | 0 | Documentation update for dashboard launcher fallback | Product documentation update describing launcher pending-options behavior. |
+| 15 | `mcp/src/agents_remember/memory/baseline.py` | `0` (`none`) | 1 | 1 | Unconverted memory root returns legacy-format without drift measurement | Returns legacy-format without measuring drift on unconverted memory. |
+| 23 | `.cursor/skills/c-13-install-and-onboard/SKILL.md` | `0` (`none`) | 1 | 1 | Restricts curator seat creation to existing leaf tasks | Changes contract: curator seat requires a leaf task document. |
+| 27 | `mcp/uv.lock` | `1` (`author`) | 0 | 0 | Routine lockfile hash and version updates | Lockfile sdist and wheel hash updates for pydantic_core. |
+| 31 | `mcp/src/agents_remember/canvas/explainer_service.py` | `0` (`none`) | 1 | 1 | Retries seat creation once on explainer-seat-held under same generation | Retries seat creation once under same generation on seat-held. |
+| 33 | `mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py` | `1` (`author`) | 0 | 0 | Test-support wording constant additions | Test-support wording expectation constants only. |
+| 36 | `mcp/src/agents_remember/application/review_outline.py` | `1` (`author`) | 0 | 0 | Routine field assignment in outline builder | Routine field wiring into review outline entry constructor. |
+| 39 | `mcp/src/agents_remember/worktrees/sync_transaction_git.py` | `1` (`author`) | 0 | 0 | Routine private helper signature refactoring | Private helper signature refactoring only. |
+| 41 | `dashboard/src/cockpit/RoleChats.tsx` | `1` (`author`) | 0 | 0 | Import-only addition in React component | React hook import addition only. |
+| 42 | `mcp/src/agents_remember/memory/knowledge_index/build.py` | `1` (`author`) | 0 | 0 | Routine helper extraction computing record standings | Thin helper wrappers delegating standing derivation to StandingDeriver. |
+| 43 | `mcp/src/agents_remember/cli/role_launch_archive.py` | `0` (`none`) | 1 | 1 | Records retired target even for already-archived or gone seats | Records retired targets even for already-archived or gone agents. |
+| 44 | `mcp/src/agents_remember/application/knowledge_write_command.py` | `1` (`author`) | 0 | 0 | Routine caller update dropping cwd argument | Call-site update dropping cwd argument from discover call. |
 
-## 4. Forensic Root-Cause Diagnosis of Consensus Disagreements (`9/45`)
+## 4. Scientific Diagnosis of Strictly-Blind v2 Audit Results
 
-Inspecting the actual committed onboarding sidecars (`onboarding/<path>.json`) at each leaf's `mem_head` resolves all `4` consensus FNs (`key = 1`, `A = B = 0`) and explains the `5` consensus FPs (`key = 0`, `A = B = 1`):
+Re-running with a **100% stripped blind pack** (`{audit_idx, path, diff_text}` only, `Opus B3`) yielded near-perfect inter-rater agreement (**`49/50 = 98.0%`, $\kappa = 0.9533$**) and surfaced a crucial label-noise finding for Task 2 (`Opus C2/C10`):
 
-1. **Exact Symbol-Anchored Positives (`#5`, `#49` — 2/4 consensus FNs):**
-   - `#5` (`authoring_rows.py`): `INV-7V4K9G` is anchored directly on `{"kind": "symbol", "name": "HistoryRowAuthoring._row_sources"}` — exact symbol match!
-   - `#49` (`capsule.py`): `INV-990KQM` is anchored directly on `{"kind": "symbol", "name": "_declared_repository_root"}` — exact symbol match!
-   - **Verdict:** 100% true reconstruction; isolated hunk-only blind graders simply lacked the leaf's broader invariant context.
-2. **Whole-File Locator Spillover (`#13`, `#48` — 2/4 consensus FNs = `8%` of sampled positives):**
-   - `#13` (`manager.md` heading edit -> `INV-7VZRZW`, `INV-ZNJ14G`) and `#48` (`leaf_instruction_wording.py` import line -> `INV-AZTTPZ`) were anchored by the historical Curator with **`{"kind": "file"}`**.
-   - **Verdict:** Under AR's exact `unexplained.py` hunk-cover semantics, a `file` locator satisfies every hunk in that file; thus the reconstruction faithfully mirrors AR's ground truth, with an empirical **`~8%` (`2/25`)** file-locator spillover rate on reconstructed positives (an honest ceiling on isolated single-hunk predictability!).
-3. **Historical `hunk:no_invariant` Negatives (`#3`, `#14`, `#22`, `#26`, `#44` — 5/25 negatives):**
-   - All `5` are exact, directly logged `hunk:sha256:...` `disposition: "no_invariant"` rows from committed AR leaf histories (not reconstructed!). E.g., `#26` (`.claude/skills/c-12-closeout/SKILL.md`) is a mirror copy whose canonical rule lives on `skills/c-12-closeout/SKILL.md`.
-   - **Verdict:** Reflects genuine single-Curator / multi-file boundary ambiguity (`0%` reconstruction error on negatives), reinforcing why Phase 2 relies on **Leaf-Clustered Split CRC ($\alpha_{\text{FN}} = 0.05$)** rather than hard binary thresholds and why Phase 3 blind-adjudicates disagreements with historical single-Curator labels!
-
-**Bottom Line:** **Inter-rater Cohen's $\kappa = 0.8006$ (`90.0%` agreement)**, **`3/3` (`100%`)** consensus match on reconstructed `attach` / `attach+author` positives, **`0` reconstruction bugs**, and an empirically bounded `~8%` whole-file locator spillover rate on `author` positives. **`datasets/upstream_hunk_v1/` passes Phase 1 reconstruction verification.**
+1. **`author (file_locator_only)` is `85.7%` (`6/7`) spillover noise:** Three of the seven sampled `only_file_locator` positives (`#9`, `#12`, `#27`) are literally `mcp/uv.lock` dependency hash bumps swept up by a whole-file `{"kind": "file"}` anchor; `#6` (`scripts/bootstrap-mcp-venv.sh` comment) and `#41` (`RoleChats.tsx` import) are likewise non-behavioral hunks inside file-anchored files. Crucially, `t2_post_cutoff_blind` (`0/30`) and `t2_rh_ood` (`0/19`) contain **zero** `only_file_locator` positives, whereas `t2_cal` contains `264/617` (`42.8%`).
+2. **`author (symbol/line)` (`10/17 = 58.8%`) & `none` (`20/25 = 80.0%`):** Remaining `symbol/line` disagreements (`#1`, `#3`, `#33`, `#36`, `#39`, `#42`, `#44`) are helper/type/plumbing hunks anchored inside a broader symbol span of a leaf's newly authored invariant (true AR `unexplained.py` coverage, though indistinguishable from routine plumbing without full-leaf context). The `4/25` `none` disagreements (`#15`, `#23`, `#31`, `#43`) are exact committed `hunk:no_invariant` rows (e.g., `#23` `.cursor/skills/...` mirror of `skills/...`).
+3. **Phase 2 Action Locked:** Keep `datasets/upstream_hunk_v2/` intact with `label_meta.only_file_locator` flagged (`K_pos_leaves_cal_t2 = 51`), and report Phase 2 `T2` calibration BOTH on all v2 positives (`K = 51`, 1-miss `2/52 = 0.0385`) AND as a pre-registered `T2-NonFile` companion calibration excluding `only_file_locator` spillover (`K = 48`, 1-miss `2/49 = 0.0408 <= 0.05`).
