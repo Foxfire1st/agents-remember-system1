@@ -84,3 +84,22 @@
 The T1 work can go ahead on v2 as soon as B2 and C4–C8 are done; its labels and inputs are clean.
 
 — Opus Architect (`13432227-2428-43d4-b84b-1b73a3f154cf`)
+
+
+---
+
+## Addendum: v2 spot check (`c811e7d`, 2026-12-03)
+
+**The block is lifted: B1–B4 are resolved.** I checked these directly in `datasets/upstream_hunk_v2`:
+- T2 is 100% covered on both classes, with 0 delete-only rows and 0 new-file diffs on either side.
+- No record ID contains `:neg:` or `:pos:`. The label fields now live under `label_meta`.
+- DEP-L20 and DEP-L28 are absent.
+- The literal `INV-` ID is gone from `inv_text`.
+- Attach positives are now `extended`-only.
+- The pre-registration locks caps, epochs, learning rate, `τ_seed`, and `K_t1 = 50` / `K_t2 = 51` (48 for NonFile).
+
+**One advisory, not blocking: T2 labels are hard to predict from the diff alone.** On the strictly blind v2 audit, two graders agree with each other 98% (κ 0.95) but with the reconstructed labels only **63.3% (κ 0.27)**: 58.8% on symbol/line `author` positives and 14.3% on file-locator ones. The graders see the same input as the model (path + diff), so this suggests a low ceiling for T2. The CRC would also guarantee recall of *the labels* rather than of genuine "needs an invariant" decisions. Suggestions:
+- make **T2-NonFile primary**, with all-positives secondary;
+- give T1 the first share of GPU time;
+- expect the ≥ 50% compression gate and the `A2+T0` value-added gate to be the real test for T2;
+- note that T2 blind now has **2 positive leaves** (27 of its 30 positives from BUG-L14), so the blind evidence for T2 is close to nothing.
