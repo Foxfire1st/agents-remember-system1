@@ -47,3 +47,30 @@
 | `261125-DEP-L21` | small | 2 | PASS | 0/26 | 0 | 631.7 | 11.1 | 331.4 (52.5%) | 362.9 (57.5%) | 87.6 (13.9%) | 201.6 (31.9%) | 86 | 331,241 | 0 |
 | `261128-LRL-L3` | large | 2 | PASS | 0/63 | 0 | 1192.3 | 11.6 | 303.9 (25.5%) | 493.8 (41.4%) | 362.0 (30.4%) | 514.8 (43.2%) | 122 | 508,852 | 1 |
 | `261112-BUG-L76` | large | 2 | PASS | 0/125 | 0 | 1708.3 | 12.7 | 921.5 (53.9%) | 529.1 (31.0%) | 566.1 (33.1%) | 208.0 (12.2%) | 141 | 566,986 | 2 |
+
+---
+
+## 3. Council Audit Disclosures & Sensitivity Analysis (Opus C1–C4 & Riemann Conditions)
+
+### 3.1 Pre-Registration Deviations & Scope Disclosures (Opus C1, C2, C3)
+1. **Instrument-fix timing (`v1.0` → `v1.1` → `v1.2`, Opus C1):** Pre-registration (`6eb7eb6`) shipped `v1.0`, whose `extract_cmd_str` looked for top-level `command`/`CommandLine` instead of `agy`'s nested `tool_info.parameters.CommandLine` and fell back to `json.dumps(tool_info)`, falsely matching `open(`/`handoff` inside read-only inspection calls (producing an absurd `0.8%` median pre-first-write triage and `BORDERLINE` `24.3%` pooled / `25.5%` median). `v1.1` (`2969474`) fixed nested `CommandLine` parsing after 4/6 streams existed; `v1.2` fixed 3 additional Riemann cold-audit catches (chained `--help` before `knowledge-validate`, Python `subprocess.run(["agents-remember", ...])`, and strict 500-char truncated heredoc detection) offline on all 6 saved streams. Both Council seats accepted the instrument fix with full disclosure.
+2. **Closure-rule tightening (Opus C2):** Pre-registration checked raw `worklist_open_items == 0` + `knowledge-validate ok=true`; `v1.1`/`v1.2` upgraded verification to AR's real closeout gate `evaluate_leaf_gate == pass`. All `6/6` runs hit `openItemCount == 0` and `violationCount == 0`; `261112-BUG-L76 rep1` (`triageA=47.0%`) was excluded from the 5-run closed set solely for 3 due `knowledge-deferral-due-file` items (`DFR-82832Z`, `DFR-NDPEXV`, `DFR-69Y75A`). Including `BUG-L76 rep1` (pre-registered rule) raises pooled `triageA` from `41.2%` to `42.4%` — verdict unchanged.
+3. **Excluded timed-out attempt & scope (Opus C3):** `261112-BUG-L76 rep2` timed out on attempt 1 (`1,800s`) before passing cleanly on a fresh sandbox in attempt 2 (`1,708.3s`); excluding timed-out attempt 1 biases mean E2E wall slightly downward. Scope is 3 already-spent leaves (`5` fully-closed runs, `6` total), 1 model (`gemini-4-neon-high`), and AR CLI commands rather than mounted MCP tools.
+
+### 3.2 Sensitivity Table Across Attribution & Baseline Definitions (5 Fully-Closed Runs)
+
+| Definition / Sensitivity Variant | Triage Pooled | Triage Median | Gates Pooled | Gate Reading (`>= 25%`) |
+| :--- | ---: | ---: | ---: | :--- |
+| **`v1.2` as reported (Riemann Bugs 1–3 fixed)** | **`41.2%`** | **`38.3%`** | **`29.9%`** | **`PASS_CLEAR`** |
+| Riemann strict truncated-heredoc re-parse (`reviews/.../riemann.md`) | `26.2%–32.2%` | `30.8%–34.7%` | `41.6%` | **`PASS_CLEAR`** |
+| Opus `v1.1` minus harness learning (`ar_help` + `curator_docs/`, `-4.9%`) | `44.1%` | `40.7%` | `24.6%` | **`PASS_CLEAR`** |
+| Definition B (time-to-first-write milestone) | `39.6%` | `41.4%` | — | **`PASS_CLEAR`** |
+| Analytic proportional reasoning attribution (Opus) | `~30%` | — | — | **`PASS_CLEAR`** |
+| Strictest lower bound (`v1.1` pre-1st-write minus learning, Opus) | `24.1%` | `22.4%` | — | `BORDERLINE` (20–25%) |
+| Pre-registered broken `v1.0` (`json.dumps` fallback, 6 runs) | `24.3%` | `25.5%` | `44.0%` | `BORDERLINE` (broken instrument) |
+| **Post-`FEA-R06` projection (`validate`/`ingest` ~5.5× faster)** | **`~39%–55%`** | — | **`~8%–11%`** | **`PASS_CLEAR` (wide headroom)** |
+
+### 3.3 Phase 3 Headroom & `FEA-R06` Baseline Pinning (Opus C4 & Riemann Condition 2)
+- At current post-`FEA-R05` shares (`triage ~30%–41%`), clearing Plan 002's unified **`>= 20%` net E2E reduction** over `A2` requires System 1 to remove **`~49%–67%` of triage time** (including System 1's own dossier runtime).
+- Landing **`FEA-R06`** (`tasks/004-ar-fea-r06-fast-knowledge-validate-draft.md`, cutting `knowledge-validate`/`knowledge-ingest` `~44.5s → ~7s`) first delivers an immediate free zero-ML E2E win and lifts post-`FEA-R06` triage share to **`~39%–55%`** (requiring `~36%–51%` triage compression in Phase 3). `protocols/pre_registration_plan002.md` explicitly pins whether `FEA-R06` is included in the Phase 3 `A2` baseline.
+- **Council Cold Audits Archived:** `reviews/runs/phase0_1a_write_replay/opus.md` (`AGREE WITH CONDITIONS`) and `reviews/runs/phase0_1a_write_replay/riemann.md` (`AGREE WITH CONDITIONS`) — **2/2 unanimous clearance to execute Plan 002 Phase 1**.
