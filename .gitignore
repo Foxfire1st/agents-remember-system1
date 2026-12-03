@@ -16,6 +16,7 @@ cache/
 *.npz
 *.tar
 datasets/dataset_v4/work/cut_live_embs.npz
+datasets/upstream_hunk_v1/*.jsonl
 
 # Local bot mailbox drop folder (archived reviews live under reviews/datasets/ and reviews/runs/)
 reviews/grok_bot_mail_box/

@@ -1,0 +1,255 @@
+{
+  "schema": "plan002-t2-reconstruction-spot-audit/v1",
+  "generated_at": "2026-12-03T01:34:17.667954+00:00",
+  "n": 50,
+  "inter_rater": {
+    "agreement_n": 45,
+    "agreement_rate": 0.9,
+    "cohens_kappa": 0.8006,
+    "grader_a_pos": 26,
+    "grader_b_pos": 23,
+    "key_pos": 25
+  },
+  "grader_a_vs_reconstructed_key": {
+    "n": 50,
+    "tp": 21,
+    "tn": 20,
+    "fp": 5,
+    "fn": 4,
+    "accuracy": 0.82,
+    "precision": 0.8077,
+    "recall": 0.84,
+    "f1": 0.8235,
+    "kappa": 0.64
+  },
+  "grader_b_vs_reconstructed_key": {
+    "n": 50,
+    "tp": 17,
+    "tn": 19,
+    "fp": 6,
+    "fn": 8,
+    "accuracy": 0.72,
+    "precision": 0.7391,
+    "recall": 0.68,
+    "f1": 0.7083,
+    "kappa": 0.44
+  },
+  "consensus_ab_vs_reconstructed_key": {
+    "n": 45,
+    "tp": 17,
+    "tn": 19,
+    "fp": 5,
+    "fn": 4,
+    "accuracy": 0.8,
+    "precision": 0.7727,
+    "recall": 0.8095,
+    "f1": 0.7907,
+    "kappa": 0.5994
+  },
+  "by_positive_source": {
+    "author": {
+      "n": 22,
+      "a_match": 18,
+      "b_match": 14,
+      "both_match": 14,
+      "both_disagree_key": 4
+    },
+    "none": {
+      "n": 25,
+      "a_match": 20,
+      "b_match": 19,
+      "both_match": 19,
+      "both_disagree_key": 5
+    },
+    "attach": {
+      "n": 2,
+      "a_match": 2,
+      "b_match": 2,
+      "both_match": 2,
+      "both_disagree_key": 0
+    },
+    "attach+author": {
+      "n": 1,
+      "a_match": 1,
+      "b_match": 1,
+      "both_match": 1,
+      "both_disagree_key": 0
+    }
+  },
+  "disagreements_count": 14,
+  "disagreements": [
+    {
+      "audit_idx": 1,
+      "path": "mcp/src/agents_remember/worktrees/sync_transaction_git.py",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-CMQTZF"
+      ],
+      "grader_a": 1,
+      "grader_a_reason": "Defines merge_fault field and refusal invariant",
+      "grader_b": 0,
+      "grader_b_reason": "Docstring prose only, no code behavior"
+    },
+    {
+      "audit_idx": 3,
+      "path": "mcp/src/agents_remember/worktrees/reopen_series.py",
+      "key_label": 0,
+      "positive_source": "none",
+      "linked_inv_ids": [],
+      "grader_a": 1,
+      "grader_a_reason": "Terminal-archived series reserves from published state",
+      "grader_b": 1,
+      "grader_b_reason": "Reserves terminal-archived reopen in published location"
+    },
+    {
+      "audit_idx": 5,
+      "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-7V4K9G"
+      ],
+      "grader_a": 0,
+      "grader_a_reason": "Extracts _row_sources helper, pure refactor",
+      "grader_b": 0,
+      "grader_b_reason": "Extracts inline source lookup into helper"
+    },
+    {
+      "audit_idx": 10,
+      "path": "skills/c-13-install-and-onboard/SKILL.md",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-09DXWE",
+        "INV-R1E181"
+      ],
+      "grader_a": 1,
+      "grader_a_reason": "Changes bootstrap workflow and Architect ownership",
+      "grader_b": 0,
+      "grader_b_reason": "Updates skill frontmatter summary description prose"
+    },
+    {
+      "audit_idx": 13,
+      "path": "skills/l-01-agent-lifecycles/roles/manager.md",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-7VZRZW",
+        "INV-ZNJ14G"
+      ],
+      "grader_a": 0,
+      "grader_a_reason": "Cosmetic markdown heading rename only",
+      "grader_b": 0,
+      "grader_b_reason": "Cosmetic markdown section heading rename only"
+    },
+    {
+      "audit_idx": 14,
+      "path": "mcp/src/agents_remember/kernel/coordination_context/paths.py",
+      "key_label": 0,
+      "positive_source": "none",
+      "linked_inv_ids": [],
+      "grader_a": 1,
+      "grader_a_reason": "Resolves user agentic settings under coordination_root",
+      "grader_b": 1,
+      "grader_b_reason": "Routes coordination-root settings through validated path"
+    },
+    {
+      "audit_idx": 15,
+      "path": "skills/l-01-agent-lifecycles/composition-manifest.json",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-A6GAKX"
+      ],
+      "grader_a": 1,
+      "grader_a_reason": "Sets Architect Manager/Orchestrator delegation rule",
+      "grader_b": 0,
+      "grader_b_reason": "Updates planning operation purpose summary text"
+    },
+    {
+      "audit_idx": 22,
+      "path": "mcp/src/agents_remember/cli/paseo_role_tools.py",
+      "key_label": 0,
+      "positive_source": "none",
+      "linked_inv_ids": [],
+      "grader_a": 1,
+      "grader_a_reason": "Best-effort agent publication on running launch",
+      "grader_b": 1,
+      "grader_b_reason": "Best-effort plugin publish never blocks launch"
+    },
+    {
+      "audit_idx": 24,
+      "path": "mcp/src/agents_remember/kernel/memory_cache.py",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-DZB7MC",
+        "INV-ZCRMS7"
+      ],
+      "grader_a": 1,
+      "grader_a_reason": "Returns prepared ignore state from cache exclusion",
+      "grader_b": 0,
+      "grader_b_reason": "Returns prepared value from helper function"
+    },
+    {
+      "audit_idx": 26,
+      "path": ".claude/skills/c-12-closeout/SKILL.md",
+      "key_label": 0,
+      "positive_source": "none",
+      "linked_inv_ids": [],
+      "grader_a": 1,
+      "grader_a_reason": "Changes closeout relay parent/chat approval protocol",
+      "grader_b": 1,
+      "grader_b_reason": "Updates developer-gated closeout approval relay contract"
+    },
+    {
+      "audit_idx": 43,
+      "path": "mcp/src/agents_remember/memory/baseline.py",
+      "key_label": 0,
+      "positive_source": "none",
+      "linked_inv_ids": [],
+      "grader_a": 0,
+      "grader_a_reason": "Removes retired unconverted-memory branch, no new logic",
+      "grader_b": 1,
+      "grader_b_reason": "Requires staged-tree validation for all adoptions"
+    },
+    {
+      "audit_idx": 44,
+      "path": "mcp/src/agents_remember/application/published_intent.py",
+      "key_label": 0,
+      "positive_source": "none",
+      "linked_inv_ids": [],
+      "grader_a": 1,
+      "grader_a_reason": "Closes dirty-checkout capture in finally block",
+      "grader_b": 1,
+      "grader_b_reason": "Guarantees dirty-checkout capture cleanup via finally"
+    },
+    {
+      "audit_idx": 48,
+      "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-AZTTPZ"
+      ],
+      "grader_a": 0,
+      "grader_a_reason": "Single import line in test support",
+      "grader_b": 0,
+      "grader_b_reason": "Adds import in test support module"
+    },
+    {
+      "audit_idx": 49,
+      "path": "mcp/src/agents_remember/application/skill_resources/capsule.py",
+      "key_label": 1,
+      "positive_source": "author",
+      "linked_inv_ids": [
+        "INV-990KQM"
+      ],
+      "grader_a": 0,
+      "grader_a_reason": "Deferred import_module refactor avoiding import cycle",
+      "grader_b": 0,
+      "grader_b_reason": "Refactors direct import to lazy import_module"
+    }
+  ]
+}

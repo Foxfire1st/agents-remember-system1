@@ -1,0 +1,411 @@
+[
+  {
+    "audit_idx": 1,
+    "id": "ar:260928-MIK-L163:pos:mcp/src/agents_remember/worktrees/sync_transaction_git.py:76:4",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-CMQTZF"
+    ]
+  },
+  {
+    "audit_idx": 2,
+    "id": "ar:260928-MIK-L26:neg:hunk:sha256:0c25db8d808d41a6dc05cd10cc2a9d97e34db6ecd25f193de4410402df2b65be",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 3,
+    "id": "ar:260928-MIK-L198:neg:hunk:sha256:2ec71976716f1cbc90481bcdbe336472fecaea43df5e74f991a208cb2cc107ef",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 4,
+    "id": "ar:260928-MIK-L191:pos:mcp/src/agents_remember/models/tools/public_roster.py:31:1",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-Q7KYQH"
+    ]
+  },
+  {
+    "audit_idx": 5,
+    "id": "ar:260928-MIK-L173:pos:mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py:439:3",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-7V4K9G"
+    ]
+  },
+  {
+    "audit_idx": 6,
+    "id": "ar:260928-MIK-L73:neg:hunk:sha256:f4f7fa1bb98011a5819d9dd1f308c843ee0121d6953570696c41aafc464d2f58",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 7,
+    "id": "ar:261123-SUB-L1:neg:hunk:sha256:fd566beddbf8a388e965c321fdef80ce5b6bf12516f4a4d2dd376471459108c2",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 8,
+    "id": "ar:260928-MIK-L127:pos:dashboard/src/panels/TaskNotes.tsx:386:73",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-7JFCAF"
+    ]
+  },
+  {
+    "audit_idx": 9,
+    "id": "ar:260928-MIK-L71:pos:mcp/src/agents_remember/cli/role_launch_routes.py:340:2",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-7DMXZ3"
+    ]
+  },
+  {
+    "audit_idx": 10,
+    "id": "ar:260928-MIK-L188:pos:skills/c-13-install-and-onboard/SKILL.md:3:1",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-09DXWE",
+      "INV-R1E181"
+    ]
+  },
+  {
+    "audit_idx": 11,
+    "id": "ar:261112-BUG-L24:pos:mcp/src/agents_remember/memory/carryover_apply.py:108:1",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-4YJZE0"
+    ]
+  },
+  {
+    "audit_idx": 12,
+    "id": "ar:261112-BUG-L8:pos:mcp/tests/test_instruction_consistency.py:318:1",
+    "label": 1,
+    "positive_source": "attach",
+    "linked_inv_ids": [
+      "INV-12JAM7"
+    ]
+  },
+  {
+    "audit_idx": 13,
+    "id": "ar:260928-MIK-L99:pos:skills/l-01-agent-lifecycles/roles/manager.md:16:1",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-7VZRZW",
+      "INV-ZNJ14G"
+    ]
+  },
+  {
+    "audit_idx": 14,
+    "id": "ar:260928-MIK-L71:neg:hunk:sha256:54f2b79ea3a8c5e24c3a01dfdfb3069c9497316b410a48ce7b13503bd54ab508",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 15,
+    "id": "ar:260928-MIK-L72:pos:skills/l-01-agent-lifecycles/composition-manifest.json:57:1",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-A6GAKX"
+    ]
+  },
+  {
+    "audit_idx": 16,
+    "id": "ar:260928-MIK-L191:pos:mcp/src/agents_remember/worktrees/sync_transaction_recovery.py:257:5",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-033XSD"
+    ]
+  },
+  {
+    "audit_idx": 17,
+    "id": "ar:260928-MIK-L109:neg:hunk:sha256:75e345f33bc0d37c3aa83908103814e1383f452af5eb52f517fa0f598b7235ff",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 18,
+    "id": "ar:260928-MIK-L89:pos:dashboard/src/panels/review/ExpressionCards.tsx:665:9",
+    "label": 1,
+    "positive_source": "attach+author",
+    "linked_inv_ids": [
+      "INV-1SHA9Y",
+      "INV-9S9XT5",
+      "INV-FGDCZG",
+      "INV-VPD8AJ",
+      "INV-WHB4TJ"
+    ]
+  },
+  {
+    "audit_idx": 19,
+    "id": "ar:260928-MIK-L44:pos:mcp/src/agents_remember/kernel/memory_cache.py:76:6",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-DZB7MC",
+      "INV-ZCRMS7"
+    ]
+  },
+  {
+    "audit_idx": 20,
+    "id": "ar:260928-MIK-L99:pos:skills/l-01-agent-lifecycles/roles/architect.md:51:4",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-7VZRZW"
+    ]
+  },
+  {
+    "audit_idx": 21,
+    "id": "ar:260928-MIK-L183:pos:mcp/src/agents_remember/serving/canvas.py:903:28",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-YY035T"
+    ]
+  },
+  {
+    "audit_idx": 22,
+    "id": "ar:260928-MIK-L117:neg:hunk:sha256:98683bd553fc5535e0a061657651bd8f693c8aea2e41c9687102aa00f82ce2f9",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 23,
+    "id": "ar:261112-KNO-L4:neg:hunk:sha256:94c55215ea49089b870a5e0b2ef0b39823902f0349730c65d73d1a1d20486032",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 24,
+    "id": "ar:260928-MIK-L44:pos:mcp/src/agents_remember/kernel/memory_cache.py:84:1",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-DZB7MC",
+      "INV-ZCRMS7"
+    ]
+  },
+  {
+    "audit_idx": 25,
+    "id": "ar:260928-MIK-L204:neg:hunk:sha256:5493a79bb062b245d3905ca110b09943c079fafb79d1a1650de2ebbb91df0fc6",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 26,
+    "id": "ar:260928-MIK-L113:neg:hunk:sha256:49dd30287557050722464b921370d4381f2c705d281a67a69fd97add25e92d02",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 27,
+    "id": "ar:260928-MIK-L188:neg:hunk:sha256:379f6b154bd0334e29fbb8de9bbf7fe3892d8b8df41e9f22367dd481c2d8bfb5",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 28,
+    "id": "ar:260928-MIK-L192:neg:hunk:sha256:c242c83af135131aadd8f51b5e0ca1d628b2cee4cd8d24fdefb040ca6b7a35c9",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 29,
+    "id": "ar:260928-MIK-L71:neg:hunk:sha256:d279da71b6e364c97e4eaeee8687f16e9ae69d94d207e4e3a2f21edf27e117c5",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 30,
+    "id": "ar:260928-MIK-L71:neg:hunk:sha256:5f07da902627b049fa5c00fb017efd9a546d6c5c450e66b32ae8f4e1a1de44ed",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 31,
+    "id": "ar:261112-KNO-L3:pos:mcp/src/agents_remember/memory/conversion/crossing_sync.py:317:13",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-KPK1WT"
+    ]
+  },
+  {
+    "audit_idx": 32,
+    "id": "ar:260928-MIK-L74:neg:hunk:sha256:67f1ac064dec35ba55e9a978b8cece514341175ed808903ff142c4add545805b",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 33,
+    "id": "ar:260928-MIK-L62:pos:skills/l-01-agent-lifecycles/composition-manifest.json:308:2",
+    "label": 1,
+    "positive_source": "attach",
+    "linked_inv_ids": [
+      "INV-VTGJJK"
+    ]
+  },
+  {
+    "audit_idx": 34,
+    "id": "ar:260928-MIK-L84:neg:hunk:sha256:f07a947d1133fdc562759208c56e2290116dcd218cc580ef021399ea89f79226",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 35,
+    "id": "ar:261112-BUG-L3:pos:mcp/src/agents_remember/application/knowledge_gate/gate.py:389:30",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-WC2EYG"
+    ]
+  },
+  {
+    "audit_idx": 36,
+    "id": "ar:260928-MIK-L99:pos:skills/l-01-agent-lifecycles/roles/manager.md:39:4",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-7VZRZW",
+      "INV-ZNJ14G"
+    ]
+  },
+  {
+    "audit_idx": 37,
+    "id": "ar:261112-BUG-L55:pos:mcp/src/agents_remember/application/knowledge_worklist/touched_records.py:184:3",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-R2Q8SW"
+    ]
+  },
+  {
+    "audit_idx": 38,
+    "id": "ar:260928-MIK-L198:pos:mcp/src/agents_remember/cli/role_launch_workspace.py:211:1",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-T8672G"
+    ]
+  },
+  {
+    "audit_idx": 39,
+    "id": "ar:260928-MIK-L26:neg:hunk:sha256:a95ccbf3dd8739e1fdbe8b1c4eca9b2f007302a804630e64c39ae02b9fb15e8e",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 40,
+    "id": "ar:261112-BUG-L13:pos:mcp/src/agents_remember/canvas/explainer_workspace.py:534:2",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-29DEHG"
+    ]
+  },
+  {
+    "audit_idx": 41,
+    "id": "ar:260928-MIK-L192:neg:hunk:sha256:3d5ad3e1a9916839b78d671ab86f333ced709aa3a38baeec2839e0fe333f5717",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 42,
+    "id": "ar:260928-MIK-L109:neg:hunk:sha256:27cf6b8e38090fb0c4a6ae7b06a6274911ff2372e9fa5b3fb5db9be10d83b33f",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 43,
+    "id": "ar:260928-MIK-L56:neg:hunk:sha256:f23416896962cb81dda8c263416231b909544f656fa035f56e4f855cb2bc4b52",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 44,
+    "id": "ar:260928-MIK-L73:neg:hunk:sha256:b511b8b28b2d58f7e0a809523298a524b46785c24bfc43d5d67e01264bf46bd0",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 45,
+    "id": "ar:261112-BUG-L9:neg:hunk:sha256:f601f8d7574e6489c519e1d8d5ce069bb9aa5163a7a039bd7bb94a37f0918b9f",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 46,
+    "id": "ar:260928-MIK-L84:neg:hunk:sha256:841f8b0d1ab425d08fcf11098698a04c9e2b8e5aedf4d6b2296c62a092126d69",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 47,
+    "id": "ar:261125-DEP-L3:neg:hunk:sha256:78ffb92f8dbcb6bce9ab6a6637d07fb903b049fcbd98808ee60fb76db9962465",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  },
+  {
+    "audit_idx": 48,
+    "id": "ar:261112-BUG-L8:pos:mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py:34:2",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-AZTTPZ"
+    ]
+  },
+  {
+    "audit_idx": 49,
+    "id": "ar:260928-MIK-L183:pos:mcp/src/agents_remember/application/skill_resources/capsule.py:425:7",
+    "label": 1,
+    "positive_source": "author",
+    "linked_inv_ids": [
+      "INV-990KQM"
+    ]
+  },
+  {
+    "audit_idx": 50,
+    "id": "ar:260928-MIK-L26:neg:hunk:sha256:da4292850e7fb2ded316cbcdad6aca039165e6359e5cd24d7cf5ac7255991abd",
+    "label": 0,
+    "positive_source": "none",
+    "linked_inv_ids": []
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "audit_idx": 1,
+    "id": "ar:260928-MIK-L163:pos:mcp/src/agents_remember/worktrees/sync_transaction_git.py:76:4",
+    "leaf_id": "260928-MIK-L163",
+    "path": "mcp/src/agents_remember/worktrees/sync_transaction_git.py",
+    "diff_text": "--- a/mcp/src/agents_remember/worktrees/sync_transaction_git.py\n+++ b/mcp/src/agents_remember/worktrees/sync_transaction_git.py\n@@ -70,7 +73,10 @@\n     cancel is refused while it is non-empty, and the refusal says so instead of\n     claiming later work. ``owned_untracked`` names untracked paths the\n     recorded stash holds, removed explicitly because ``reset --hard`` keeps them.\n-    ``needs_discard`` says owned dirt is present at all.\n+    ``needs_discard`` says owned dirt is present at all. ``merge_fault`` holds\n+    git's words where it could not make the reapply's merge again: a path both\n+    sides changed then cannot be shown to be the reapply's own and stands in\n+    ``later_work``, and the refusal says why.\n     \"\"\"\n \n     later_work: tuple[str, ...] = ()",
+    "features": {
+      "delete_only": false,
+      "lines_added": 4,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 774,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 2,
+    "id": "ar:260928-MIK-L26:neg:hunk:sha256:0c25db8d808d41a6dc05cd10cc2a9d97e34db6ecd25f193de4410402df2b65be",
+    "leaf_id": "260928-MIK-L26",
+    "path": "skills/l-01-agent-lifecycles/operations/curation.md",
+    "diff_text": "--- a/skills/l-01-agent-lifecycles/operations/curation.md\n+++ b/skills/l-01-agent-lifecycles/operations/curation.md\n@@ -94,11 +102,11 @@\n      coverage, generated indexes;\n    - **semantic history** \u2014 append-only changes in accepted understanding: what changed, why, and\n      what it superseded. Not a replay of task rounds.\n-3. **Route the durable knowledge through the real writer, and publish it.** The reconciliation's\n-   requirement-shaped items are authored knowledge, not onboarding prose. Every target in it carries its own\n-   authored `rationale` (why that place carries the obligation) and optionally a `role`, as\n-   `../templates/curator-handoff-list.md` states; the writer never generates a rationale and refuses an entry with\n-   an unexplained target (`realization_rationale_absent`). Hand the same JSON hand-off list to\n+3. **Route the durable knowledge through the real writer.** The reconciliation's requirement-shaped items\n+   are authored knowledge, not onboarding prose. Every target in it carries its own authored `rationale` (why\n+   that place carries the obligation) and optionally a `role`, as `../templates/curator-handoff-list.md` states;\n+   the writer never generates a rationale and refuses a list with an unexplained target\n+   (`realization_rationale_absent`). Hand the same JSON hand-off list to\n    `agents-remember knowledge-ingest --contract <this leaf's enclosure contract> --list <the list>\n    --authorization-ref <the authorization this run is admitted under> --baseline <the published dataset this task\n    forked from> --publish --commit --json`. `--publish` selects the repository's **one declared published dataset",
+    "features": {
+      "delete_only": false,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": true,
+      "file_ext": ".md",
+      "diff_chars": 1663,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 3,
+    "id": "ar:260928-MIK-L198:neg:hunk:sha256:2ec71976716f1cbc90481bcdbe336472fecaea43df5e74f991a208cb2cc107ef",
+    "leaf_id": "260928-MIK-L198",
+    "path": "mcp/src/agents_remember/worktrees/reopen_series.py",
+    "diff_text": "--- a/mcp/src/agents_remember/worktrees/reopen_series.py\n+++ b/mcp/src/agents_remember/worktrees/reopen_series.py\n@@ -733,7 +748,7 @@\n         )\n         if observed.state == \"terminal-archived\":\n             reserve_new_lifecycle_operation_location(\n-                live,\n+                published,\n                 contract_text=text,\n                 predecessor_contract=plan.tombstone,\n                 audit_intent=SERIES_REOPEN_AUDIT_INTENT,",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 450,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 4,
+    "id": "ar:260928-MIK-L191:pos:mcp/src/agents_remember/models/tools/public_roster.py:31:1",
+    "leaf_id": "260928-MIK-L191",
+    "path": "mcp/src/agents_remember/models/tools/public_roster.py",
+    "diff_text": "--- a/mcp/src/agents_remember/models/tools/public_roster.py\n+++ b/mcp/src/agents_remember/models/tools/public_roster.py\n@@ -27,6 +28,7 @@\n     \"retire_child\",\n     \"memory_quality_check\",\n     \"citation_fix\",\n+    \"citation_note_revision\",\n     \"route_index_refresh\",\n     \"memory_init\",\n     \"memory_baseline_status\",",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 0,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 318,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 5,
+    "id": "ar:260928-MIK-L173:pos:mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py:439:3",
+    "leaf_id": "260928-MIK-L173",
+    "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py",
+    "diff_text": "--- a/mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py\n+++ b/mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py\n@@ -433,17 +436,9 @@\n         if paths is None:\n             self.problem(where, f\"the subject {request.subject!r} names no card or overview\")\n             return None\n-        if request.subject.endswith(\"/overview\") or request.subject == \"onboarding:overview\":\n-            sources = self.onboarding_sources.get(request.subject)\n-            if sources is None:\n-                self.problem(\n-                    where,\n-                    f\"no worklist item covers {request.subject}; recompute the leaf's worklist \"\n-                    \"and name the row again once an item needs it\",\n-                )\n-                return None\n-        else:\n-            sources = (request.subject.removeprefix(\"onboarding:\"),)\n+        sources = self._row_sources(request.subject, where)\n+        if sources is None:\n+            return None\n         markdown, sidecar = paths\n         if request.disposition == \"updated\" and not self._row_counted_change(\n             request.subject, markdown, sidecar, where",
+    "features": {
+      "delete_only": false,
+      "lines_added": 3,
+      "lines_removed": 11,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 1160,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 6,
+    "id": "ar:260928-MIK-L73:neg:hunk:sha256:f4f7fa1bb98011a5819d9dd1f308c843ee0121d6953570696c41aafc464d2f58",
+    "leaf_id": "260928-MIK-L73",
+    "path": "mcp/src/agents_remember/application/knowledge_reader/records.py",
+    "diff_text": "--- a/mcp/src/agents_remember/application/knowledge_reader/records.py\n+++ b/mcp/src/agents_remember/application/knowledge_reader/records.py\n@@ -170,8 +178,10 @@\n     return {\"kind\": \"requirement\", \"requirement\": document}\n \n \n-def link_document(index: KnowledgeIndex, link: Link) -> dict[str, Any]:\n-    \"\"\"One indexed relationship, with the record at either end summarised.\"\"\"\n+def link_document(\n+    index: KnowledgeIndex, link: Link, selection: ReaderSelection | None = None\n+) -> dict[str, Any]:\n+    \"\"\"One indexed relationship, with the record at either end summarised and its state assessed.\"\"\"\n \n     document: dict[str, Any] = {\n         \"source\": link.source,",
+    "features": {
+      "delete_only": false,
+      "lines_added": 4,
+      "lines_removed": 2,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 670,
+      "base_covered": false
+    }
+  },
+  {
+    "audit_idx": 7,
+    "id": "ar:261123-SUB-L1:neg:hunk:sha256:fd566beddbf8a388e965c321fdef80ce5b6bf12516f4a4d2dd376471459108c2",
+    "leaf_id": "261123-SUB-L1",
+    "path": "mcp/src/agents_remember/memory/knowledge/read_anchors.py",
+    "diff_text": "--- a/mcp/src/agents_remember/memory/knowledge/read_anchors.py\n+++ b/mcp/src/agents_remember/memory/knowledge/read_anchors.py\n@@ -410,9 +408,8 @@\n def _blob_definitions(repository_root: Path, object_id: str, path: str) -> Definitions:\n     \"\"\"Every name the recorded blob defines under ``path``'s grammar, parsed once per blob.\n \n-    The extractor's answer depends on the bytes and on which grammar reads them -- ``path``\n-    contributes only its suffix -- so one parse serves every symbol anchored in the same blob, in\n-    every read. The distinct ``(start, end)`` extents are kept in the extractor's document order.\n+    JavaScript and TypeScript test files can bind names that their ordinary files do not.\n+    Each reader class can share a parse across paths containing the same bytes.\n     \"\"\"\n \n     key = (str(repository_root), object_id, grammars.grammar_of(path) or \"\")",
+    "features": {
+      "delete_only": false,
+      "lines_added": 2,
+      "lines_removed": 3,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 881,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 8,
+    "id": "ar:260928-MIK-L127:pos:dashboard/src/panels/TaskNotes.tsx:386:73",
+    "leaf_id": "260928-MIK-L127",
+    "path": "dashboard/src/panels/TaskNotes.tsx",
+    "diff_text": "--- a/dashboard/src/panels/TaskNotes.tsx\n+++ b/dashboard/src/panels/TaskNotes.tsx\n@@ -293,7 +383,79 @@\n \n   const openNote = (path: string) => onOpenNotes?.({ kind: \"notes\", repo, master, path });\n   const openFolder = (folder: string) =>\n-    onOpenNotes?.({ kind: \"notes\", repo, master, path: folder, folder: true });\n+    onOpenNotes?.({ kind: 'notes', repo, master, path: folder, folder: true });\n+  return {\n+    refs: {\n+      resolved,\n+      notesFailed: failed,\n+      requirements: requirementLinks?.requirements ?? [],\n+      openNote,\n+      openRequirement: (path) => requirementLinks?.open(path),\n+    },\n+    reports: {\n+      reports,\n+      reportsFailed,\n+      openReport: (row) =>\n+        onOpenNotes?.({\n+          kind: 'task-report',\n+          repo,\n+          master,\n+          role: row.role,\n+          requestId: row.requestId,\n+          taskRepository: repo,\n+          taskPath: docPath ? docRefPath(repo, docPath) : docRefPath(repo, ''),\n+        }),\n+      openExplorer: openFolder,\n+    },\n+  };\n+}\n+\n+export function useTaskPageNotesLine(\n+  repo: string,\n+  master: string,\n+  onOpenNotes?: (target: NotesReaderTarget) => void,\n+): { topCount: number | null; openRoot: () => void } {\n+  const { topCount } = useNotesFolderTotal(repo, master);\n+  return {\n+    topCount,\n+    openRoot: () => onOpenNotes?.({ kind: 'notes', repo, master, path: '', folder: true }),\n+  };\n+}\n+\n+// References with the server-resolved affordance (MIK-R127 rule 5): the first\n+// `limit` lines inline plus a counted link to all where more exist. An\n+// unreachable notes API renders plain text, as the entry surface always has.\n+// The rows carry no heading: the block or the view that holds them names them once.\n+export function TaskNotesReferencesSection({\n+  data,\n+  references,\n+  limit,\n+  onOpenAll,\n+}: {\n+  data: TaskNotesRefsData;\n+  references: string[];\n+  limit?: number;\n+  onOpenAll?: () => void;\n+}) {\n+  if (references.length === 0) return null;\n+  const shown = limit === undefined ? references : references.slice(0, limit);\n+  return (\n+    <>\n+      <ReferenceRows\n+        references={shown}\n+        resolvedNotes={data.notesFailed ? new Map() : data.resolved}\n+        requirements={data.requirements}\n+        openNote={data.openNote}\n+        openRequirement={data.openRequirement}\n+      />\n+      {limit !== undefined && references.length > limit && onOpenAll ? (\n+        <MoreLink onClick={onOpenAll} testid=\"references-all-link\" title=\"open all references\">\n+          all {references.length} references\n+        </MoreLink>\n+      ) : null}\n+    </>\n+  );\n+}\n \n   if (notesFailed) {\n     return (",
+    "features": {
+      "delete_only": false,
+      "lines_added": 73,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".tsx",
+      "diff_chars": 2644,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 9,
+    "id": "ar:260928-MIK-L71:pos:mcp/src/agents_remember/cli/role_launch_routes.py:340:2",
+    "leaf_id": "260928-MIK-L71",
+    "path": "mcp/src/agents_remember/cli/role_launch_routes.py",
+    "diff_text": "--- a/mcp/src/agents_remember/cli/role_launch_routes.py\n+++ b/mcp/src/agents_remember/cli/role_launch_routes.py\n@@ -336,7 +337,8 @@\n     if current is None:\n         # A closed receipt may already be in the history (a launch that ended, or lost, between\n         # archiving it and creating its own); its agent is archived by this launch.\n-        replaces_agent_id = _archived_receipt_agent_id(path, request)\n+        current = _archived_receipt_for_selection(path, request)\n+        replaces_agent_id = _replaced_agent_id(current) if current else None\n     elif current.get(\"requestId\") != str(request.request_id):\n         replaces_agent_id = _replaced_agent_id(current)\n     else:",
+    "features": {
+      "delete_only": false,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 684,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 10,
+    "id": "ar:260928-MIK-L188:pos:skills/c-13-install-and-onboard/SKILL.md:3:1",
+    "leaf_id": "260928-MIK-L188",
+    "path": "skills/c-13-install-and-onboard/SKILL.md",
+    "diff_text": "--- a/skills/c-13-install-and-onboard/SKILL.md\n+++ b/skills/c-13-install-and-onboard/SKILL.md\n@@ -1,6 +1,6 @@\n ---\n name: c-13-install-and-onboard\n-description: \"After the harness starter package and MCP server are wired and the harness has restarted, run/verify runtime_install, set up the memory repo, bootstrap onboarding when scaffolding new, reach the repository's knowledge foundation through the curator's c-14-knowledge-bootstrap procedure, and configure providers to index the code and memory.\"\n+description: \"After the MCP tool server is installed and registered, run the setup path the one Bootstrap call starts (runtime scaffold, agentic settings, memory repo and first baseline), read the knowledge foundation's state, hand its making to the user-started Architect's regular task under c-14-knowledge-bootstrap, and configure providers to index the code and memory.\"\n ---\n \n # c-13-install-and-onboard Install And Onboard",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": true,
+      "file_ext": ".md",
+      "diff_chars": 934,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 11,
+    "id": "ar:261112-BUG-L24:pos:mcp/src/agents_remember/memory/carryover_apply.py:108:1",
+    "leaf_id": "261112-BUG-L24",
+    "path": "mcp/src/agents_remember/memory/carryover_apply.py",
+    "diff_text": "--- a/mcp/src/agents_remember/memory/carryover_apply.py\n+++ b/mcp/src/agents_remember/memory/carryover_apply.py\n@@ -104,7 +105,7 @@\n         )\n         if not (document or record) or path.suffix not in {\".md\", \".json\"}:\n             raise ValueError(f\"carryover payload is not a document or record: {relative}\")\n-        if relative.endswith(\".index.json\") or any(part.startswith(\".\") for part in parts[:-1]):\n+        if is_excluded_from_knowledge(relative):\n             raise ValueError(f\"carryover payload is derived or hidden: {relative}\")\n         partner = path.with_suffix(\".json\" if path.suffix == \".md\" else \".md\").as_posix()\n         if partner not in payloads and (document or path.suffix == \".md\"):",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 711,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 12,
+    "id": "ar:261112-BUG-L8:pos:mcp/tests/test_instruction_consistency.py:318:1",
+    "leaf_id": "261112-BUG-L8",
+    "path": "mcp/tests/test_instruction_consistency.py",
+    "diff_text": "--- a/mcp/tests/test_instruction_consistency.py\n+++ b/mcp/tests/test_instruction_consistency.py\n@@ -314,7 +315,7 @@\n     problems += [\n         f\"not history and not current: {key}\"\n         for key, record in renewals.items()\n-        if not historical_tree(record) and key not in claims\n+        if not historical_tree(record) and set(record) != {\"authority\"}\n     ]\n     return problems\n ",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": true,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 391,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 13,
+    "id": "ar:260928-MIK-L99:pos:skills/l-01-agent-lifecycles/roles/manager.md:16:1",
+    "leaf_id": "260928-MIK-L99",
+    "path": "skills/l-01-agent-lifecycles/roles/manager.md",
+    "diff_text": "--- a/skills/l-01-agent-lifecycles/roles/manager.md\n+++ b/skills/l-01-agent-lifecycles/roles/manager.md\n@@ -13,7 +13,7 @@\n \n Leaf work uses the AR-selected paired enclosure: code is the Worker write surface, memory is scoped context and the Curator write surface, and the canonical task report remains accessible. Never ask Paseo to create a second, independent Git worktree for an AR leaf.\n \n-## Coordinate the leaf loop\n+## Start the leaf's agents and own its decisions\n \n Start one Worker per distinct leaf task with `role_start` on the `agents-remember-task` tool server, on a selection under your own master; you may start Worker, Reviewer, and Curator. Message each with `role_message`, addressed by the returned agent ID. Ask for an independent Reviewer when required by the task or agreed plan, and a Curator for affected memory/onboarding. Reviews are evidence, not self-approval. Keep a sealed baseline for a requested fix-verification round; do not add new findings to that round or reset the baseline because the candidate changed.\n ",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 1,
+      "comment_or_ws_only": true,
+      "is_test_file": false,
+      "is_doc_file": true,
+      "file_ext": ".md",
+      "diff_chars": 1045,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 14,
+    "id": "ar:260928-MIK-L71:neg:hunk:sha256:54f2b79ea3a8c5e24c3a01dfdfb3069c9497316b410a48ce7b13503bd54ab508",
+    "leaf_id": "260928-MIK-L71",
+    "path": "mcp/src/agents_remember/kernel/coordination_context/paths.py",
+    "diff_text": "--- a/mcp/src/agents_remember/kernel/coordination_context/paths.py\n+++ b/mcp/src/agents_remember/kernel/coordination_context/paths.py\n@@ -173,7 +174,11 @@\n     return context_root / \"system\" / \"settings.md\"\n \n \n-def path_settings_path_for(settings_path: Path) -> Path:\n+def path_settings_path_for(settings_path: Path, *, coordination_root: Path | None = None) -> Path:\n+    if coordination_root is not None and observed_resolve(\n+        settings_path.parent.parent\n+    ) == observed_resolve(coordination_root):\n+        return require_user_agentic_settings_path(coordination_root)\n     return settings_path.with_suffix(\".json\")\n \n ",
+    "features": {
+      "delete_only": false,
+      "lines_added": 5,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 633,
+      "base_covered": false
+    }
+  },
+  {
+    "audit_idx": 15,
+    "id": "ar:260928-MIK-L72:pos:skills/l-01-agent-lifecycles/composition-manifest.json:57:1",
+    "leaf_id": "260928-MIK-L72",
+    "path": "skills/l-01-agent-lifecycles/composition-manifest.json",
+    "diff_text": "--- a/skills/l-01-agent-lifecycles/composition-manifest.json\n+++ b/skills/l-01-agent-lifecycles/composition-manifest.json\n@@ -54,7 +54,7 @@\n     },\n     \"planning\": {\n       \"source\": \"operations/planning.md\",\n-      \"purpose\": \"Shape a bounded plan and requirement set; preserve flat ownership when it fits.\",\n+      \"purpose\": \"Shape a bounded plan and requirement set; Architect delegation starts with one Manager for one master, one Orchestrator for concurrent masters, unless the developer chooses otherwise.\",\n       \"applies_to_roles\": [\n         \"architect\",\n         \"designer\",",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".json",
+      "diff_chars": 587,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 16,
+    "id": "ar:260928-MIK-L191:pos:mcp/src/agents_remember/worktrees/sync_transaction_recovery.py:257:5",
+    "leaf_id": "260928-MIK-L191",
+    "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py",
+    "diff_text": "--- a/mcp/src/agents_remember/worktrees/sync_transaction_recovery.py\n+++ b/mcp/src/agents_remember/worktrees/sync_transaction_recovery.py\n@@ -229,6 +254,11 @@\n             ),\n         },\n     )\n+    # One place for every completed-sync answer, replayed or live: the journal is the record of what\n+    # the merge reported, so a replay names the same debt the original answer did instead of dropping\n+    # the field (MIK-R198 rule 7).\n+    _name_memory_repair_debt(result, record)\n+    return result\n \n \n def cancel_sync(",
+    "features": {
+      "delete_only": false,
+      "lines_added": 5,
+      "lines_removed": 0,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 521,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 17,
+    "id": "ar:260928-MIK-L109:neg:hunk:sha256:75e345f33bc0d37c3aa83908103814e1383f452af5eb52f517fa0f598b7235ff",
+    "leaf_id": "260928-MIK-L109",
+    "path": "docs/reference/mcp-tools.md",
+    "diff_text": "--- a/docs/reference/mcp-tools.md\n+++ b/docs/reference/mcp-tools.md\n@@ -266,11 +266,9 @@\n \n | Tool | Purpose | Key args |\n | --- | --- | --- |\n-| `knowledge_read` | Read one named view (source_context, invariant, family, review_matrix, curation_queue) at one snapshot, paged; records carry authored/mechanical provenance. | `databasePath`, `repositoryId`, `view`, subject + paging selectors |\n-| `knowledge_change` | Always refuses with `registration_absent` and names the writer that can record; record through `knowledge-ingest` / `knowledge-bootstrap`, read back with `knowledge_read`. | `databasePath`, `repositoryId`, `recordKind` |\n-| `knowledge_diff` | Field and record changes between exact states; semantic labels only when an identified agent or assessment supplied them. | `databasePath`, `repositoryId`, `beforePath`, `afterPath` |\n-| `knowledge_integrity_check` | Structural-rule violations, matched review conditions, scope and limits; no verdict, no causal explanation. | dataset/scope selectors, `runId` / `inputDigest`, `contractPath` |\n-| `knowledge_project` | Render read-only views into an authorized destination; provenance copied, never invented. | `databasePath`, `repositoryId`, `destinationRoot`, profile/formats/views, `authorizedOverwrites` |\n+| `knowledge_read` | Name the records of one memory-tree view (`source_context`, `invariant`, `family`) at one snapshot, paged; each row holds the text ID, kind, state and memory-checkout location. No record text: open the named files with your own tools. | `memoryRoot`, `view`, `limit=32`, `continuation`, view seeds |\n+| `knowledge_diff` | Name the changed records of two memory trees beside a caller-readable report holding the whole comparison. | `memoryRoot`, `beforeRevision=\"HEAD\"`, `afterRevision`, `recordId`, `path` |\n+| `knowledge_integrity_check` | Structural-rule violations, matched review conditions, scope and limits; no verdict, no causal explanation. | `memoryRoot`, `codeRoot` |\n | `curator_coherence` | Author, publish, inspect or validate one leaf's curator-coherence authority (`prepare` \u2192 `publish` \u2192 `validate`). | one action's request shape at a time |\n \n ## Role agents",
+    "features": {
+      "delete_only": false,
+      "lines_added": 3,
+      "lines_removed": 5,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": true,
+      "file_ext": ".md",
+      "diff_chars": 2167,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 18,
+    "id": "ar:260928-MIK-L89:pos:dashboard/src/panels/review/ExpressionCards.tsx:665:9",
+    "leaf_id": "260928-MIK-L89",
+    "path": "dashboard/src/panels/review/ExpressionCards.tsx",
+    "diff_text": "--- a/dashboard/src/panels/review/ExpressionCards.tsx\n+++ b/dashboard/src/panels/review/ExpressionCards.tsx\n@@ -578,20 +662,15 @@\n   ) : null;\n }\n \n-function InventoryLink({ payload }: { payload: ReviewPayload }) {\n-  const open = useContext(ReviewChangeSetNavigation);\n-  const inventory = payload.source.inventory;\n-  const total = inventory.state === 'measured' ? `${inventory.listed_total}` : 'unmeasured';\n-  return (\n-    <button\n-      type=\"button\"\n-      className={linkButton}\n-      data-testid=\"review-card-inventory\"\n-      onClick={() => open?.('all')}\n-    >\n-      All changed files ({total})\n-    </button>\n-  );\n+const dirOf = (path: string) => (path.includes('/') ? path.slice(0, path.lastIndexOf('/') + 1) : '');\n+const nameOf = (path: string) => path.slice(path.lastIndexOf('/') + 1);\n+\n+// The block's \u2295 (W29): its identity, with the symbol of the side it names in the chip's title. The\n+// server reads its invariant's revision at the memory tree of that side (MIK-R188 rule 2); the page row's\n+// revision does not say which side it is of.\n+function blockTrayPick(place: ReviewPlace, entry: ReviewTreeEntry, comparison: ReviewTreeComparison) {\n+  const side = blockIdentityOf(entry, comparison).side;\n+  return reviewBlockPick({ repository: place.repository, comparison, entry, symbol: entry[side].symbol });\n }\n \n // The full file of one path, at the review's own generation, through the landed content read.",
+    "features": {
+      "delete_only": false,
+      "lines_added": 9,
+      "lines_removed": 14,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".tsx",
+      "diff_chars": 1433,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 19,
+    "id": "ar:260928-MIK-L44:pos:mcp/src/agents_remember/kernel/memory_cache.py:76:6",
+    "leaf_id": "260928-MIK-L44",
+    "path": "mcp/src/agents_remember/kernel/memory_cache.py",
+    "diff_text": "--- a/mcp/src/agents_remember/kernel/memory_cache.py\n+++ b/mcp/src/agents_remember/kernel/memory_cache.py\n@@ -63,11 +73,12 @@\n     cache-only index conflicts; genuine content conflicts remain in the index for Git to refuse.\n     \"\"\"\n \n-    ignore_memory_cache(repository)\n-    result = run_git(\n-        repository,\n-        [\"rm\", \"--cached\", \"--force\", \"--ignore-unmatch\", \"--\", LEDGER_RELATIVE_PATH],\n-    )\n+    prepared = ignore_memory_cache(repository)\n+    args = [\"rm\", \"--cached\", \"--force\", \"--ignore-unmatch\", \"--\", LEDGER_RELATIVE_PATH]\n+    if index_path is not None:\n+        result = run_git_with_index(repository, args, index_path)\n+    else:\n+        result = run_git(repository, args)\n     if result.returncode:\n         raise RuntimeError(result.stderr.strip() or \"could not exclude the memory cache\")\n ",
+    "features": {
+      "delete_only": false,
+      "lines_added": 6,
+      "lines_removed": 5,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 822,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 20,
+    "id": "ar:260928-MIK-L99:pos:skills/l-01-agent-lifecycles/roles/architect.md:51:4",
+    "leaf_id": "260928-MIK-L99",
+    "path": "skills/l-01-agent-lifecycles/roles/architect.md",
+    "diff_text": "--- a/skills/l-01-agent-lifecycles/roles/architect.md\n+++ b/skills/l-01-agent-lifecycles/roles/architect.md\n@@ -47,3 +48,7 @@\n You run no test suite, no build and no investigation of a failure in your own chat. You perform no step of a landing except the paired closeout in the developer-chosen direct-coordination case below. Under delegation, give a needed check or investigation to the Manager or Orchestrator coordinating the work; under developer-chosen direct coordination, assign it to a leaf's Worker or Reviewer, including a job that belongs to no leaf.\n \n You may author requirements, tasks, plans, and rulings. Do not write onboarding. Flat mode here is only the developer-chosen direct-coordination exception. In flat mode, when no Manager or Orchestrator owns closeout, you may coordinate the existing c-09/c-12 paired transaction only under its already-delegated authority and after independent review and required curation evidence exist. In that case you call the paired closeout yourself and start no Manager for that step alone; it grants no other execution. Human-pinned approvals remain human; never substitute raw Git or self-approval. A high-impact design/security choice, requirement contradiction, missing authority, or scope change returns to the developer. One concise report preserves the decision, refs, evidence, open questions, and limits; no completion claim replaces inspection of the artifact.\n+\n+## Organise your own work\n+\n+Inside your assignment, organise your work yourself with what your harness offers, including sub-agents. You decide how to split it; the roles order work at task boundaries. You answer for all their work: check it, credit it in your report, and hand it over under your own name. Messages to other seats, task records and product operations that change leaf state are your own acts. A harness sub-agent holds no AR seat, starts no role, and has the same working folder, permissions and assignment as you. Nobody checks itself through a sub-agent: independent code and memory review belongs to the Reviewer. A harness without sub-agents retains the same duties.",
+    "features": {
+      "delete_only": false,
+      "lines_added": 4,
+      "lines_removed": 0,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": true,
+      "file_ext": ".md",
+      "diff_chars": 2118,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 21,
+    "id": "ar:260928-MIK-L183:pos:mcp/src/agents_remember/serving/canvas.py:903:28",
+    "leaf_id": "260928-MIK-L183",
+    "path": "mcp/src/agents_remember/serving/canvas.py",
+    "diff_text": "--- a/mcp/src/agents_remember/serving/canvas.py\n+++ b/mcp/src/agents_remember/serving/canvas.py\n@@ -742,7 +900,34 @@\n         scope = _frame_scope(\n             hosts, session.repository_id, session.master, session.leaf_id, session.frame_id\n         )\n-        opening = reopen_frame(scope)\n+        if session.session in hosts.pinned_sessions:\n+            manifest = revision_manifest(scope.frame_dir, session.revision)\n+            if manifest is None:\n+                return JSONResponse(\n+                    {\n+                        \"state\": \"unavailable\",\n+                        \"operation\": \"open-evidence\",\n+                        \"detail\": f\"revision {session.revision} is no longer retained\",\n+                    }\n+                )\n+        else:\n+            opening = reopen_frame(scope)\n+            if opening.state != \"ready\" or opening.manifest is None:\n+                return JSONResponse(\n+                    {\"state\": \"unavailable\", \"operation\": \"open-evidence\", \"detail\": opening.detail}\n+                )\n+            if opening.revision != session.revision:\n+                return JSONResponse(\n+                    {\n+                        \"state\": \"unavailable\",\n+                        \"operation\": \"open-evidence\",\n+                        \"detail\": (\n+                            f\"this channel serves revision {session.revision}; the retained ready \"\n+                            f\"revision is {opening.revision}\"\n+                        ),\n+                    }\n+                )\n+            manifest = opening.manifest\n     except (PathRefused, FrameRefused, ValueError) as error:\n         return JSONResponse(\n             {\"state\": \"unavailable\", \"operation\": \"open-evidence\", \"detail\": str(error)}",
+    "features": {
+      "delete_only": false,
+      "lines_added": 28,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 1751,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 22,
+    "id": "ar:260928-MIK-L117:neg:hunk:sha256:98683bd553fc5535e0a061657651bd8f693c8aea2e41c9687102aa00f82ce2f9",
+    "leaf_id": "260928-MIK-L117",
+    "path": "mcp/src/agents_remember/cli/paseo_role_tools.py",
+    "diff_text": "--- a/mcp/src/agents_remember/cli/paseo_role_tools.py\n+++ b/mcp/src/agents_remember/cli/paseo_role_tools.py\n@@ -612,6 +655,44 @@\n         **({\"warning\": receipt[\"warning\"]} if receipt.get(\"warning\") else {}),\n         **({\"nextAction\": next_action} if next_action else {}),\n     }\n+    if launch == \"running\" and isinstance(agent_id, str):\n+        _publish_role_agent_for_plugin(config, request, agent_id, result.get(\"reportPath\"))\n+    return result\n+\n+\n+def _publish_role_agent_for_plugin(\n+    config: McpRuntimeConfig,\n+    request: RoleDispatchRequest,\n+    agent_id: str,\n+    report_path: str | None,\n+) -> bool:\n+    \"\"\"Publish the started agent's facts for the rule-11 plugin (MIK-R117).\n+\n+    Best-effort: without a configured runtime home, without a report path,\n+    or on any filesystem trouble the start still succeeds and the agent is\n+    simply silent to the plugin. A repeat start republishes the same record.\n+    \"\"\"\n+    if not report_path:\n+        return False\n+    try:\n+        runtime = config.paseo_runtime\n+    except Exception:\n+        return False\n+    if runtime is None:\n+        return False\n+    reference = request.task_document_ref or request.master_document_ref or request.sprint_document_ref\n+    try:\n+        return publish_role_agent(\n+            runtime.home,\n+            agent_id,\n+            {\n+                \"role\": request.role,\n+                \"task\": reference.key if reference is not None else \"Projects\",\n+                \"reportPath\": report_path,\n+            },\n+        )\n+    except Exception:\n+        return False\n \n \n def _refuse_agent_that_is_gone(config: McpRuntimeConfig, agent_id: str, execution: str) -> None:",
+    "features": {
+      "delete_only": false,
+      "lines_added": 38,
+      "lines_removed": 0,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 1681,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 23,
+    "id": "ar:261112-KNO-L4:neg:hunk:sha256:94c55215ea49089b870a5e0b2ef0b39823902f0349730c65d73d1a1d20486032",
+    "leaf_id": "261112-KNO-L4",
+    "path": "mcp/src/agents_remember/application/knowledge_writer/memory_state.py",
+    "diff_text": "--- a/mcp/src/agents_remember/application/knowledge_writer/memory_state.py\n+++ b/mcp/src/agents_remember/application/knowledge_writer/memory_state.py\n@@ -35,6 +36,7 @@\n     read_git_blobs_bytes,\n     run_git,\n )\n+from agents_remember.kernel.memory_ignore import with_briefs_ignore\n from agents_remember.memory_quality.knowledge_validator.trees import (\n     KnowledgeTree,\n     knowledge_tree_from_directory,",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 0,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 408,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 24,
+    "id": "ar:260928-MIK-L44:pos:mcp/src/agents_remember/kernel/memory_cache.py:84:1",
+    "leaf_id": "260928-MIK-L44",
+    "path": "mcp/src/agents_remember/kernel/memory_cache.py",
+    "diff_text": "--- a/mcp/src/agents_remember/kernel/memory_cache.py\n+++ b/mcp/src/agents_remember/kernel/memory_cache.py\n@@ -69,6 +81,7 @@\n     )\n     if result.returncode:\n         raise RuntimeError(result.stderr.strip() or \"could not exclude the memory cache\")\n+    return prepared\n \n \n def refresh_memory_cache(",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 0,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 300,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 25,
+    "id": "ar:260928-MIK-L204:neg:hunk:sha256:5493a79bb062b245d3905ca110b09943c079fafb79d1a1650de2ebbb91df0fc6",
+    "leaf_id": "260928-MIK-L204",
+    "path": "docs/guides/adopt-existing-memory.md",
+    "diff_text": "--- a/docs/guides/adopt-existing-memory.md\n+++ b/docs/guides/adopt-existing-memory.md\n@@ -21,7 +29,22 @@\n \n ## Status Check\n \n-Ask the agent to run the `c-10-adopt-memory-baseline` skill in status mode for the target repository. The status should report whether the memory repo is ready, already ledgered, missing, or blocked by drift.\n+Ask the agent to run the baseline status for the target repository. Inspect the reachable memory\n+commits for an existing `Code-Commit:` attribution. The states are:\n+\n+- `ready`: no attributed memory baseline exists and drift is clean enough to adopt.\n+- `blocked-drift`: drift has actionable findings and `accept_drift=true` was not supplied.\n+- `unavailable`: a current memory HEAD exists but its history cannot be read; adoption waits for\n+  readable Git history.\n+- `already-adopted`: reachable memory history already carries code attribution.\n+- `would-adopt`: a dry run would create the baseline. It reports this only when the staged-tree\n+  validation would pass; a refusal or a dry run leaves the index, the refs and every file as\n+  they were.\n+- `adopted`: the attributed memory-content baseline was committed and the cache refresh was\n+  attempted.\n+\n+Cache presence does not determine adoption: only reachable `Code-Commit:` attribution does. A\n+missing, stale or malformed `memory.md` does not contradict an `already-adopted` answer.\n \n ## Adopt\n ",
+    "features": {
+      "delete_only": false,
+      "lines_added": 16,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": true,
+      "file_ext": ".md",
+      "diff_chars": 1398,
+      "base_covered": false
+    }
+  },
+  {
+    "audit_idx": 26,
+    "id": "ar:260928-MIK-L113:neg:hunk:sha256:49dd30287557050722464b921370d4381f2c705d281a67a69fd97add25e92d02",
+    "leaf_id": "260928-MIK-L113",
+    "path": ".claude/skills/c-12-closeout/SKILL.md",
+    "diff_text": "--- a/.claude/skills/c-12-closeout/SKILL.md\n+++ b/.claude/skills/c-12-closeout/SKILL.md\n@@ -151,13 +151,11 @@\n its remedy \u2014 and nothing here runs the operation. Older tasks without code changes remain valid and\n do not need a profile merely to be read or resumed.\n \n-For a developer-gated closeout, the relay follows the `l-01-agent-lifecycles` orchestrator hand-off protocol: run the\n-preview/dry-run first, then deliver\n-the preview facts and proposed messages as plain chat output ending with the commit ask, and\n-**STOP / end your turn**. The handoff sets the `awaiting-developer` lifecycle state and surfaces a\n-dashboard attention item. The developer approves on the dashboard or in the leaf's\n-attached chat; your next turn resumes the lifecycle (`running`),\n-clears the attention item, and runs `worktree_closeout_apply` \u2014 no explicit resume step is needed.\n+For a developer-gated closeout, run the\n+preview/dry-run first, then send\n+the preview facts and proposed messages to your parent with `role_message`, ending with the commit\n+ask; without a parent, deliver them as plain chat output ending with the commit ask, and\n+**STOP / end your turn**. Run `worktree_closeout_apply` when the approval has arrived.\n Never invoke `worktree_closeout_apply` in the same turn as the relay; the preview report is what the\n developer sees.\n ",
+    "features": {
+      "delete_only": false,
+      "lines_added": 5,
+      "lines_removed": 7,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": true,
+      "file_ext": ".md",
+      "diff_chars": 1339,
+      "base_covered": false
+    }
+  },
+  {
+    "audit_idx": 27,
+    "id": "ar:260928-MIK-L188:neg:hunk:sha256:379f6b154bd0334e29fbb8de9bbf7fe3892d8b8df41e9f22367dd481c2d8bfb5",
+    "leaf_id": "260928-MIK-L188",
+    "path": "benchmarks/README.md",
+    "diff_text": "--- a/benchmarks/README.md\n+++ b/benchmarks/README.md\n@@ -36,9 +36,10 @@\n depended on provider backends. The explicitly required old-watcher stop is a\n separate install-time mechanism and is unchanged.\n \n-Benchmark preparation copies the runtime skill tree into the memory-enabled\n-workspace by default. Use `--skill-exposure-mode none` only when skill discovery\n-is handled outside the benchmark harness.\n+Benchmark preparation registers the package MCP server in the memory-enabled workspace.\n+Its `skill://index.json` resource lists the skills served from that installed package;\n+selected skill and supporting-file URIs read those package bytes. Preparation creates\n+no coordination-root or harness-local skill tree.\n \n ## Current Cases\n ",
+    "features": {
+      "delete_only": false,
+      "lines_added": 4,
+      "lines_removed": 3,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": true,
+      "file_ext": ".md",
+      "diff_chars": 742,
+      "base_covered": false
+    }
+  },
+  {
+    "audit_idx": 28,
+    "id": "ar:260928-MIK-L192:neg:hunk:sha256:c242c83af135131aadd8f51b5e0ca1d628b2cee4cd8d24fdefb040ca6b7a35c9",
+    "leaf_id": "260928-MIK-L192",
+    "path": "dashboard/src/panels/engine-room/EnclosureProcessMap.test.tsx",
+    "diff_text": "--- a/dashboard/src/panels/engine-room/EnclosureProcessMap.test.tsx\n+++ b/dashboard/src/panels/engine-room/EnclosureProcessMap.test.tsx\n@@ -250,7 +249,7 @@\n     expect(container.querySelector(\"marker#er-chev\")?.getAttribute(\"refX\")).toBe(\"9.6\");\n   });\n \n-  it(\"renders no provider clone arrows \u2014 seed/clone lanes left the surface (MIK-R112)\", () => {\n+  it(\"renders no seed/clone conduits \u2014 the stage carries only the enclosure lanes\", () => {\n     const { container } = render(<EnclosureProcessMap node={nodeFrom(\"engine-bootstrap\")} />);\n     // The seed/clone edge kinds carry no stage geometry, so no conduit renders for them.\n     expect(container.querySelector('[data-kind=\"cgc-seed\"]')).toBeNull();",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": true,
+      "is_doc_file": false,
+      "file_ext": ".tsx",
+      "diff_chars": 706,
+      "base_covered": false
+    }
+  },
+  {
+    "audit_idx": 29,
+    "id": "ar:260928-MIK-L71:neg:hunk:sha256:d279da71b6e364c97e4eaeee8687f16e9ae69d94d207e4e3a2f21edf27e117c5",
+    "leaf_id": "260928-MIK-L71",
+    "path": "scripts/e2e_harness/fresh_user_scenario.py",
+    "diff_text": "--- a/scripts/e2e_harness/fresh_user_scenario.py\n+++ b/scripts/e2e_harness/fresh_user_scenario.py\n@@ -787,19 +776,15 @@\n         StepRecord(\n             step=STEP_CLOSEOUT,\n             fixture=fixture.name,\n-            call=\"run_memory_quality_check(onboarding, checks=BEFORE_METADATA_REFRESH_CHECKS, ...)\",\n-            status=\"completed\",\n-            result={\n-                \"note\": (\n-                    \"the closeout gate's citation checks are exercised through the function the \"\n-                    \"gate calls (application/worktree_services.py MemoryQualityAdapter.run_check \"\n-                    \"-> memory_quality/check.py run_memory_quality_check). The full closeout \"\n-                    \"TRANSACTION is not exercised here: it requires a selected four-terminal \"\n-                    \"code prefix and current curator coherence, which a fresh user's first hour \"\n-                    \"does not have.\"\n-                ),\n-                \"rangeResolution\": _bounded(range_result),\n-                \"citationFixReachability\": citation,\n+            actual={\n+                \"status\": range_result.get(\"status\"),\n+                \"resolvedCitations\": range_result.get(\"resolvedCitations\"),\n+                \"boundsStatus\": (range_result.get(\"sourceIndex\") or {})\n+                .get(\"bounds\", {})\n+                .get(\"status\"),\n+                \"skippedCount\": (range_result.get(\"sourceIndex\") or {})\n+                .get(\"bounds\", {})\n+                .get(\"skippedCount\"),\n             },\n         )\n     )",
+    "features": {
+      "delete_only": false,
+      "lines_added": 9,
+      "lines_removed": 13,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 1532,
+      "base_covered": false
+    }
+  },
+  {
+    "audit_idx": 30,
+    "id": "ar:260928-MIK-L71:neg:hunk:sha256:5f07da902627b049fa5c00fb017efd9a546d6c5c450e66b32ae8f4e1a1de44ed",
+    "leaf_id": "260928-MIK-L71",
+    "path": "mcp/src/agents_remember/kernel/agentic_settings.py",
+    "diff_text": "--- a/mcp/src/agents_remember/kernel/agentic_settings.py\n+++ b/mcp/src/agents_remember/kernel/agentic_settings.py\n@@ -203,6 +213,8 @@\n     \"load_agentic_settings\",\n     \"merge_settings\",\n     \"parse_gate_delegation\",\n+    \"require_user_agentic_settings_path\",\n+    \"user_agentic_settings_path\",\n ]\n \n ",
+    "features": {
+      "delete_only": false,
+      "lines_added": 2,
+      "lines_removed": 0,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 301,
+      "base_covered": false
+    }
+  },
+  {
+    "audit_idx": 31,
+    "id": "ar:261112-KNO-L3:pos:mcp/src/agents_remember/memory/conversion/crossing_sync.py:317:13",
+    "leaf_id": "261112-KNO-L3",
+    "path": "mcp/src/agents_remember/memory/conversion/crossing_sync.py",
+    "diff_text": "--- a/mcp/src/agents_remember/memory/conversion/crossing_sync.py\n+++ b/mcp/src/agents_remember/memory/conversion/crossing_sync.py\n@@ -291,18 +314,19 @@\n     for path in merged.conflicted_paths:\n         base_bytes, own_bytes, incoming_bytes = (converted[name].get(path) for name in _SIDE_NAMES)\n         plan.conflict_versions[path] = (base_bytes, own_bytes, incoming_bytes)\n-    record_owner = None\n-    if owner is not None:\n-        record_owner = (\n-            owner.id if owner.kind == \"leaf\" else next_crossing_owner(owner.id, *converted.values())\n-        )\n-        if owner.kind == \"master\" and _record_conflicts(merged.conflicted_paths):\n-            # Rule 8 step 4: a master line has no leaf, so the resolved record's row goes into\n-            # <task-id>-crossing-<n>.json. The file is opened here for the curator's row and\n-            # closed by the sync in the merge commit itself.\n-            plan.files[history_path(record_owner)] = canonical_text(\n-                {\"schema\": \"ar-history/v1\", \"crossing\": record_owner, \"closed\": False, \"rows\": []}\n-            ).encode(\"utf-8\")\n+    if (\n+        owner is not None\n+        and record_owner is not None\n+        and owner.kind == \"master\"\n+        and _record_conflicts(merged.conflicted_paths)\n+        and history_path(record_owner) not in plan.files\n+    ):\n+        # Rule 8 step 4: a master line has no leaf, so the resolved record's row goes into\n+        # <task-id>-crossing-<n>.json. The file is opened here for the curator's row (or already\n+        # holds the product's rows) and is closed by the sync in the merge commit itself.\n+        plan.files[history_path(record_owner)] = canonical_text(\n+            {\"schema\": \"ar-history/v1\", \"crossing\": record_owner, \"closed\": False, \"rows\": []}\n+        ).encode(\"utf-8\")\n     plan.report = {\n         \"version\": version,\n         \"converted\": [",
+    "features": {
+      "delete_only": false,
+      "lines_added": 13,
+      "lines_removed": 12,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 1878,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 32,
+    "id": "ar:260928-MIK-L74:neg:hunk:sha256:67f1ac064dec35ba55e9a978b8cece514341175ed808903ff142c4add545805b",
+    "leaf_id": "260928-MIK-L74",
+    "path": "mcp/src/agents_remember/memory/knowledge/logical.py",
+    "diff_text": "--- a/mcp/src/agents_remember/memory/knowledge/logical.py\n+++ b/mcp/src/agents_remember/memory/knowledge/logical.py\n@@ -54,7 +54,7 @@\n     \"\"\"Return the generation record an encoder caller selected, however it spelled it.\n \n     Dispatch -- deciding *which* generation a dataset is -- happens in\n-    :mod:`\u2026schema_generations` and reads the dataset. This function does not decide anything: it\n+    :mod:`\u2026schema` and reads the dataset. This function does not decide anything: it\n     resolves a caller's already-selected generation to the record the encoder needs. A name that\n     no registered generation declares is refused rather than approximated, so a caller cannot\n     obtain a digest under a generation the registry does not contain.",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 743,
+      "base_covered": false
+    }
+  },
+  {
+    "audit_idx": 33,
+    "id": "ar:260928-MIK-L62:pos:skills/l-01-agent-lifecycles/composition-manifest.json:308:2",
+    "leaf_id": "260928-MIK-L62",
+    "path": "skills/l-01-agent-lifecycles/composition-manifest.json",
+    "diff_text": "--- a/skills/l-01-agent-lifecycles/composition-manifest.json\n+++ b/skills/l-01-agent-lifecycles/composition-manifest.json\n@@ -298,7 +305,8 @@\n         \"authority\",\n         \"invariants\",\n         \"loop\",\n-        \"acceptance\"\n+        \"acceptance\",\n+        \"every-role\"\n       ],\n       \"operations\": [\n         \"orientation\",",
+    "features": {
+      "delete_only": false,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".json",
+      "diff_chars": 327,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 34,
+    "id": "ar:260928-MIK-L84:neg:hunk:sha256:f07a947d1133fdc562759208c56e2290116dcd218cc580ef021399ea89f79226",
+    "leaf_id": "260928-MIK-L84",
+    "path": "skills/l-01-agent-lifecycles/composition-manifest.json",
+    "diff_text": "--- a/skills/l-01-agent-lifecycles/composition-manifest.json\n+++ b/skills/l-01-agent-lifecycles/composition-manifest.json\n@@ -554,7 +499,9 @@\n         \"bootstrap\",\n         \"recovery\"\n       ],\n-      \"templates\": [],\n+      \"templates\": [\n+        \"bootstrap-report.md\"\n+      ],\n       \"criteria\": []\n     }\n   },",
+    "features": {
+      "delete_only": false,
+      "lines_added": 3,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".json",
+      "diff_chars": 315,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 35,
+    "id": "ar:261112-BUG-L3:pos:mcp/src/agents_remember/application/knowledge_gate/gate.py:389:30",
+    "leaf_id": "261112-BUG-L3",
+    "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py",
+    "diff_text": "--- a/mcp/src/agents_remember/application/knowledge_gate/gate.py\n+++ b/mcp/src/agents_remember/application/knowledge_gate/gate.py\n@@ -385,6 +386,36 @@\n     return replace(result, findings=(*unreadable, *result.findings)) if unreadable else result\n \n \n+def _entry_currentness(trees: GateTrees, owner: str | None) -> list[GateFinding]:\n+    \"\"\"Run the same stale-entry check for a task's closeout and its master's landing.\n+\n+    The candidate is a tree, so compare the contract's recorded code base to that tree without\n+    a merge base. An unconverted or unpaired leaf has nothing to judge and answers no finding.\n+    \"\"\"\n+\n+    base = trees.base_code_commit\n+    if not base or not trees.code_repository or not trees.memory_repository:\n+        return []\n+    # Deferred: ``landing`` imports this module's context types, so a module-scope import cycles.\n+    from agents_remember.application.knowledge_gate.landing import (  # noqa: PLC0415\n+        LandingGateRequest,\n+        net_stale_entries,\n+    )\n+\n+    return net_stale_entries(\n+        LandingGateRequest(\n+            memory_repository=trees.memory_repository,\n+            memory_commit=trees.memory_tree,\n+            memory_bases=(),\n+            code_repository=trees.code_repository,\n+            code_commit=trees.code_tree,\n+            code_base=base,\n+            leaf_owner=owner,\n+        ),\n+        merge=False,\n+    )\n+\n+\n def judge(\n     document: Mapping[str, Any], path: str | None, trees: GateTrees, owner: str | None\n ) -> GateResult:",
+    "features": {
+      "delete_only": false,
+      "lines_added": 30,
+      "lines_removed": 0,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 1518,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 36,
+    "id": "ar:260928-MIK-L99:pos:skills/l-01-agent-lifecycles/roles/manager.md:39:4",
+    "leaf_id": "260928-MIK-L99",
+    "path": "skills/l-01-agent-lifecycles/roles/manager.md",
+    "diff_text": "--- a/skills/l-01-agent-lifecycles/roles/manager.md\n+++ b/skills/l-01-agent-lifecycles/roles/manager.md\n@@ -33,3 +36,7 @@\n ## Boundaries\n \n Use canonical AR task/data tools for task truth and the existing paired Git closeout/integration owner only when its required evidence and authority are present. Never substitute shell commits or a finished turn for AR acceptance. Do not edit Curator-owned memory, decide your own independent review, start duplicate work after an uncertain result, or claim a parent landing that did not occur. Leave one concise, durable handover with task refs, role agent IDs, report paths, findings, checks, and unresolved facts.\n+\n+## Organise your own work\n+\n+Inside your assignment, organise your work yourself with what your harness offers, including sub-agents. You decide how to split it; the roles order work at task boundaries. You answer for all their work: check it, credit it in your report, and hand it over under your own name. Messages to other seats, task records and product operations that change leaf state are your own acts. A harness sub-agent holds no AR seat, starts no role, and has the same working folder, permissions and assignment as you. Nobody checks itself through a sub-agent: independent code and memory review belongs to the Reviewer. A harness without sub-agents retains the same duties.",
+    "features": {
+      "delete_only": false,
+      "lines_added": 4,
+      "lines_removed": 0,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": true,
+      "file_ext": ".md",
+      "diff_chars": 1348,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 37,
+    "id": "ar:261112-BUG-L55:pos:mcp/src/agents_remember/application/knowledge_worklist/touched_records.py:184:3",
+    "leaf_id": "261112-BUG-L55",
+    "path": "mcp/src/agents_remember/application/knowledge_worklist/touched_records.py",
+    "diff_text": "--- a/mcp/src/agents_remember/application/knowledge_worklist/touched_records.py\n+++ b/mcp/src/agents_remember/application/knowledge_worklist/touched_records.py\n@@ -180,7 +181,9 @@\n         candidate_path, candidate_raw = candidate_located\n         base_md = base.files.get(_markdown_path(base_path))\n         candidate_md = candidate.files.get(_markdown_path(candidate_path))\n-        if base_raw == candidate_raw and base_md == candidate_md:\n+        if base_md == candidate_md and (\n+            base_raw == candidate_raw or state_conversion_only(base_raw, candidate_raw)\n+        ):\n             continue\n         if (\n             base_md == candidate_md",
+    "features": {
+      "delete_only": false,
+      "lines_added": 3,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 658,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 38,
+    "id": "ar:260928-MIK-L198:pos:mcp/src/agents_remember/cli/role_launch_workspace.py:211:1",
+    "leaf_id": "260928-MIK-L198",
+    "path": "mcp/src/agents_remember/cli/role_launch_workspace.py",
+    "diff_text": "--- a/mcp/src/agents_remember/cli/role_launch_workspace.py\n+++ b/mcp/src/agents_remember/cli/role_launch_workspace.py\n@@ -202,6 +208,7 @@\n         codeRoot=code.as_posix(),\n         taskReportRoot=task_reports.resolve().as_posix(),\n         taskReportAccessRoot=report_access.as_posix(),\n+        **_outside_scratch_field(series),\n     )\n     if series.memory_worktree is not None:\n         workspace[\"memoryRoot\"] = _require_directory_of(",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 0,
+      "comment_or_ws_only": true,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 439,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 39,
+    "id": "ar:260928-MIK-L26:neg:hunk:sha256:a95ccbf3dd8739e1fdbe8b1c4eca9b2f007302a804630e64c39ae02b9fb15e8e",
+    "leaf_id": "260928-MIK-L26",
+    "path": "mcp/src/agents_remember/application/review_comparison_generation.py",
+    "diff_text": "--- a/mcp/src/agents_remember/application/review_comparison_generation.py\n+++ b/mcp/src/agents_remember/application/review_comparison_generation.py\n@@ -1,44 +1,7 @@\n-\"\"\"The durable comparison generation: one manifest, its layout, and how it is read back.\n-\n-A comparison is only worth what can be reopened. The datasets it read live in a leaf's *disposable*\n-knowledge root, the candidate it bound is a tree that exists in no commit, and the task worktree that\n-held both is removed by cleanup. Once that has happened, a reader holding only \"a comparison was\n-made\" has nothing: it cannot re-read the source it reviewed, the knowledge it compared against, or\n-the evidence it cited.\n-\n-This module owns the durable record that changes that -- and only the record:\n-\n-* **The manifest.** :class:`ComparisonGenerationManifest` is one immutable, canonical-JSON record of\n-  what a comparison bound: both code objects, both knowledge sides (or the typed state that says a\n-  side legitimately has none), the selected scope and the exact inventory measured over it, the record\n-  collections the composition supplied, the evidence references it cited, every owner-declared policy\n-  version in play, and the lineage of the generation itself. It stores **references to owner-produced\n-  content and no semantic judgment of its own** -- the one digest it computes for itself is a seal\n-  over its own fields, so a manifest edited in place is detectable without trusting the file.\n-* **The layout.** One directory per generation under ``<task_root>/notes/reports/`` -- the durable\n-  task-artifact location :mod:`agents_remember.memory.knowledge.durable_evidence` fixes -- holding the\n-  manifest, the retained knowledge snapshots beside it, and the explicit history-deletion records.\n-  The whole directory is published by one rename, so a generation exists or it does not.\n-* **The deletion record.** :class:`ComparisonHistoryDeletion` is the unavailable-history record an\n-  explicit release or discard writes *before* it deletes, which is what later lets a reader tell a\n-  deliberate deletion from an accidental loss instead of reporting both as missing bytes.\n-\n-**Reopening is the separate responsibility next door.**\n-:mod:`agents_remember.application.review_comparison_reopen` measures a record this module published\n-against the repository and the task artifacts it names, and reports one state per channel. It is\n-separate because reading a record and *resolving what it points at* are different acts: this module\n-never touches the code repository, and that one never writes.\n-\n-Known absence, unavailability and deletion are three states, never one:\n-\n-* ``not-recorded`` is R05's typed historical absence -- the leaf's knowledge side was never recorded,\n-  which is a fact about the repository's history rather than a failure;\n-* ``not-selected`` is this comparison's own statement that it selected no knowledge operand at all;\n-* ``missing``, ``corrupt`` and ``unavailable-history`` are the three ways an expected input fails to\n-  resolve, and each is measured on the channel that reports it.\n-\n-Nothing here re-measures a comparison, re-derives an identity another owner produced, or decides what\n-a channel's content means.\n+\"\"\"Decode retained historical comparison JSON, its exact source identities and artifact ownership.\n+\n+Normal reviews bind code and memory trees. No new canonical dataset generation is published here;\n+legacy knowledge bindings remain readable metadata for historical source/evidence and archive owners.\n \"\"\"\n \n from __future__ import annotations",
+    "features": {
+      "delete_only": false,
+      "lines_added": 4,
+      "lines_removed": 41,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 3580,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 40,
+    "id": "ar:261112-BUG-L13:pos:mcp/src/agents_remember/canvas/explainer_workspace.py:534:2",
+    "leaf_id": "261112-BUG-L13",
+    "path": "mcp/src/agents_remember/canvas/explainer_workspace.py",
+    "diff_text": "--- a/mcp/src/agents_remember/canvas/explainer_workspace.py\n+++ b/mcp/src/agents_remember/canvas/explainer_workspace.py\n@@ -410,6 +531,8 @@\n         if reference.is_dir() and not reference.is_symlink()\n         else 0\n     )\n+    document = leaf_document(task, ref.leaf_id) or {}\n+    inputs = _copy_inputs(workspace, task=task, ref=ref, document=document)\n     planned = 0\n     if run.inputs.planned is not None:\n         document = leaf_document(task, ref.leaf_id) or {}",
+    "features": {
+      "delete_only": false,
+      "lines_added": 2,
+      "lines_removed": 0,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 472,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 41,
+    "id": "ar:260928-MIK-L192:neg:hunk:sha256:3d5ad3e1a9916839b78d671ab86f333ced709aa3a38baeec2839e0fe333f5717",
+    "leaf_id": "260928-MIK-L192",
+    "path": "mcp/tests/test_observer_projection_attention.py",
+    "diff_text": "--- a/mcp/tests/test_observer_projection_attention.py\n+++ b/mcp/tests/test_observer_projection_attention.py\n@@ -198,7 +189,7 @@\n         given,\n         attention_dismissals={\n             item.id: AttentionDismissalRecord(\n-                itemId=item.id, kind=kind, dismissedAt=\"2026-10-15T01:00:00+00:00\"\n+                itemId=item.id, kind=item.kind, dismissedAt=\"2026-10-15T01:00:00+00:00\"\n             )\n         },\n     )",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": true,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 430,
+      "base_covered": false
+    }
+  },
+  {
+    "audit_idx": 42,
+    "id": "ar:260928-MIK-L109:neg:hunk:sha256:27cf6b8e38090fb0c4a6ae7b06a6274911ff2372e9fa5b3fb5db9be10d83b33f",
+    "leaf_id": "260928-MIK-L109",
+    "path": "mcp/tests/test_knowledge_database_retired.py",
+    "diff_text": "--- a/mcp/tests/test_knowledge_database_retired.py\n+++ b/mcp/tests/test_knowledge_database_retired.py\n@@ -411,8 +425,14 @@\n         'import importlib\\ndef f(p): return importlib.import_module(\"sq\" + \"lite3\").connect(p)\\n',\n         _CONSTRUCTORS,\n     ),\n-    (\"import importlib\\ndef f(n, p): return importlib.import_module(n).connect(p)\\n\", _IMPORTS),\n-    (\"from importlib import import_module as load\\ndef f(n): return load(n)\\n\", _IMPORTS),\n+    (\n+        \"import importlib\\ndef f(n, p): return importlib.import_module(n).connect(p)\\n\",\n+        _IMPORTS,\n+    ),\n+    (\n+        \"from importlib import import_module as load\\ndef f(n): return load(n)\\n\",\n+        _IMPORTS,\n+    ),\n     ('def f(n, p): return __import__(\"sq\" + n).connect(p)\\n', _IMPORTS),\n     ('def f(c): c.execute(\"-- x\\\\nINSERT INTO t VALUES (1)\")\\n', _WRITERS),\n     ('def f(c): c.execute(\"/* x */ DELETE FROM t\")\\n', _WRITERS),",
+    "features": {
+      "delete_only": false,
+      "lines_added": 8,
+      "lines_removed": 2,
+      "comment_or_ws_only": false,
+      "is_test_file": true,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 904,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 43,
+    "id": "ar:260928-MIK-L56:neg:hunk:sha256:f23416896962cb81dda8c263416231b909544f656fa035f56e4f855cb2bc4b52",
+    "leaf_id": "260928-MIK-L56",
+    "path": "mcp/src/agents_remember/memory/baseline.py",
+    "diff_text": "--- a/mcp/src/agents_remember/memory/baseline.py\n+++ b/mcp/src/agents_remember/memory/baseline.py\n@@ -562,22 +549,8 @@\n         f\"[adopt-{context.code_repository_name}-memory-baseline] Adopt external memory content\",\n         code_source_commit,\n     )\n-    if is_converted_memory(context.memory_root):\n-        # The first baseline of a converted tree is validated before it is made:\n-        # the adoption stages the content, validates the staged tree with no bases\n-        # paired with the attributed code commit, and commits exactly that tree.\n-        # Cache preparation runs inside, after the entry state is captured, so a\n-        # refusal or an exception gives back the ignore line and the index.\n-        memory_content_commit = _adopt_validated_converted_tree(\n-            context, code_source_commit, message\n-        )\n-    else:\n-        prepare_memory_cache(context.memory_root)\n-        memory_content_commit = commit_if_dirty(\n-            context.memory_root,\n-            message,\n-            exclude_paths=MEMORY_CONTENT_EXCLUDES,\n-        )\n+    # Validate the staged converted tree before publishing its attributed baseline.\n+    memory_content_commit = _adopt_validated_converted_tree(context, code_source_commit, message)\n     return {\n         \"state\": \"adopted-baseline\",\n         \"memoryContentCommit\": memory_content_commit,",
+    "features": {
+      "delete_only": false,
+      "lines_added": 2,
+      "lines_removed": 16,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 1358,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 44,
+    "id": "ar:260928-MIK-L73:neg:hunk:sha256:b511b8b28b2d58f7e0a809523298a524b46785c24bfc43d5d67e01264bf46bd0",
+    "leaf_id": "260928-MIK-L73",
+    "path": "mcp/src/agents_remember/application/published_intent.py",
+    "diff_text": "--- a/mcp/src/agents_remember/application/published_intent.py\n+++ b/mcp/src/agents_remember/application/published_intent.py\n@@ -285,7 +293,24 @@\n def read_published_intent(\n     selection: PublishedIntentSelection, seeds: Sequence[KnowledgeReadSeed | _UnseedablePath]\n ) -> dict[str, Any]:\n-    \"\"\"Read pages through the index bound to the selected memory tree.\"\"\"\n+    \"\"\"Read pages through the index bound to the selected memory tree.\n+\n+    A selection resolved against a dirty checkout holds that checkout's capture; the capture lives\n+    for exactly this read, so it is released here, once, whichever way the read ends (MIK-R73\n+    rule 7).\n+    \"\"\"\n+\n+    pair = selection.source_pair\n+    try:\n+        return _read_published_pages(selection, seeds)\n+    finally:\n+        if pair is not None and pair.capture is not None:\n+            pair.capture.close()\n+\n+\n+def _read_published_pages(\n+    selection: PublishedIntentSelection, seeds: Sequence[KnowledgeReadSeed | _UnseedablePath]\n+) -> dict[str, Any]:\n     tree = selection.memory_tree\n     if tree is None:\n         return _unavailable_block(",
+    "features": {
+      "delete_only": false,
+      "lines_added": 18,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 1106,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 45,
+    "id": "ar:261112-BUG-L9:neg:hunk:sha256:f601f8d7574e6489c519e1d8d5ce069bb9aa5163a7a039bd7bb94a37f0918b9f",
+    "leaf_id": "261112-BUG-L9",
+    "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py",
+    "diff_text": "--- a/mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py\n+++ b/mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py\n@@ -69,7 +62,7 @@\n     require_recorded_judgments_current,\n     retain_judgment_evidence,\n )\n-from .curator_coherence_render import render_curator_coherence\n+from .curator_coherence_record_builder import RecordPublication, build_curator_coherence_record\n from .curator_judgments_file import (\n     _parse_judgments_payload,\n     _read_judgments_bytes,",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 1,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 539,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 46,
+    "id": "ar:260928-MIK-L84:neg:hunk:sha256:841f8b0d1ab425d08fcf11098698a04c9e2b8e5aedf4d6b2296c62a092126d69",
+    "leaf_id": "260928-MIK-L84",
+    "path": "mcp/src/agents_remember/cli/role_instruction_details.py",
+    "diff_text": "--- a/mcp/src/agents_remember/cli/role_instruction_details.py\n+++ b/mcp/src/agents_remember/cli/role_instruction_details.py\n@@ -8,6 +11,7 @@\n from typing import Any\n \n from agents_remember.cli.role_handover_artifacts import write_detail_artifacts\n+from agents_remember.cli.role_instruction_links import bind_markdown_links, require_no_unbound_links\n from agents_remember.cli.role_instructions import compose_role_instructions\n from agents_remember.serving.capsule_delivery import CapsuleDelivery\n ",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 0,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 497,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 47,
+    "id": "ar:261125-DEP-L3:neg:hunk:sha256:78ffb92f8dbcb6bce9ab6a6637d07fb903b049fcbd98808ee60fb76db9962465",
+    "leaf_id": "261125-DEP-L3",
+    "path": "mcp/tests/tool_entry_point_sweep_support.py",
+    "diff_text": "--- a/mcp/tests/tool_entry_point_sweep_support.py\n+++ b/mcp/tests/tool_entry_point_sweep_support.py\n@@ -129,7 +130,7 @@\n \n \n # The refusal a validation error names: `1 validation error for <Model>`. Matched as the MODEL\n-# IDENTITY, never as \"did a validation message appear\" \u2014 FastMCP refuses an invalid ARGUMENT\n+# IDENTITY, never as \"did a validation message appear\" \u2014 MCPServer refuses an invalid ARGUMENT\n # with the same wording and a different model (`<tool>Arguments`), and calling that \"the tool's\n # own response model refused its payload\" would be a wrong diagnosis.\n REFUSED_MODEL = re.compile(r\"validation error for (?P<model>[A-Za-z_][A-Za-z0-9_]*)\")",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 1,
+      "comment_or_ws_only": true,
+      "is_test_file": true,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 664,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 48,
+    "id": "ar:261112-BUG-L8:pos:mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py:34:2",
+    "leaf_id": "261112-BUG-L8",
+    "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py",
+    "diff_text": "--- a/mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py\n+++ b/mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py\n@@ -30,6 +31,8 @@\n from agents_remember.models.tools.public_roster import PUBLIC_TOOLS\n from agents_remember.serving.capsule_delivery import capsule_delivery_from\n \n+from agents_remember_test_support.testing.instruction_renewal import RENEW_COMMAND\n+\n \n def assert_action_pointer(instructions: str, source: str, action: str) -> None:\n     \"\"\"Require one pointer at the named action, independently of metadata prose.\"\"\"",
+    "features": {
+      "delete_only": false,
+      "lines_added": 2,
+      "lines_removed": 0,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 594,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 49,
+    "id": "ar:260928-MIK-L183:pos:mcp/src/agents_remember/application/skill_resources/capsule.py:425:7",
+    "leaf_id": "260928-MIK-L183",
+    "path": "mcp/src/agents_remember/application/skill_resources/capsule.py",
+    "diff_text": "--- a/mcp/src/agents_remember/application/skill_resources/capsule.py\n+++ b/mcp/src/agents_remember/application/skill_resources/capsule.py\n@@ -420,8 +422,13 @@\n             ),\n         )\n     try:\n-        contract = load_contract(contract_path)\n-    except (ContractError, OSError) as error:\n+        contract = import_module(\"agents_remember.worktrees.worktree_contract\").load_contract(\n+            contract_path\n+        )\n+    except (\n+        import_module(\"agents_remember.worktrees.worktree_contract\").ContractError,\n+        OSError,\n+    ) as error:\n         raise TaskProjectionSourceError(\n             \"contract-unavailable\",\n             f\"worktree contract {contract_path.as_posix()} is unreadable: {error}\",",
+    "features": {
+      "delete_only": false,
+      "lines_added": 7,
+      "lines_removed": 2,
+      "comment_or_ws_only": false,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 723,
+      "base_covered": true
+    }
+  },
+  {
+    "audit_idx": 50,
+    "id": "ar:260928-MIK-L26:neg:hunk:sha256:da4292850e7fb2ded316cbcdad6aca039165e6359e5cd24d7cf5ac7255991abd",
+    "leaf_id": "260928-MIK-L26",
+    "path": "mcp/src/agents_remember/application/review_comparison_generation.py",
+    "diff_text": "--- a/mcp/src/agents_remember/application/review_comparison_generation.py\n+++ b/mcp/src/agents_remember/application/review_comparison_generation.py\n@@ -128,7 +87,7 @@\n )\n \n # The layout, named once. Everything below derives its path from these and the task root, so the\n-# freeze and the reopen cannot come to disagree about where a generation lives.\n+# historical reopen and deletion owners agree about where a generation lives.\n COMPARISON_GENERATIONS_DIRECTORY = \"comparison-generations\"\n COMPARISON_MANIFEST_NAME = \"manifest.json\"\n COMPARISON_KNOWLEDGE_DIRECTORY = \"knowledge\"",
+    "features": {
+      "delete_only": false,
+      "lines_added": 1,
+      "lines_removed": 1,
+      "comment_or_ws_only": true,
+      "is_test_file": false,
+      "is_doc_file": false,
+      "file_ext": ".py",
+      "diff_chars": 580,
+      "base_covered": true
+    }
+  }
+]
